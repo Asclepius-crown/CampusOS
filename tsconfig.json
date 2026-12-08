@@ -1,0 +1,3 @@
+{
+  "extends": "@CampusOS/config/tsconfig.base.json"
+}
