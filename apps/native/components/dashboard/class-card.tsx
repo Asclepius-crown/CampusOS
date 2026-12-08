@@ -1,0 +1,108 @@
+import { Ionicons } from "@expo/vector-icons";
+import { Pressable, Text, View } from "react-native";
+
+import { colors } from "@/constants/theme";
+import type { ClassSession } from "@/data/dashboard-data";
+import { formatClassTime, type ClassStatus } from "@/utils/timetable";
+
+const statusStyles: Record<
+  ClassStatus,
+  { label: string; color: string; backgroundColor: string }
+> = {
+  upcoming: {
+    label: "Upcoming",
+    color: colors.green,
+    backgroundColor: "rgba(32, 200, 120, 0.1)",
+  },
+  ongoing: {
+    label: "Ongoing",
+    color: colors.white,
+    backgroundColor: colors.green,
+  },
+  completed: {
+    label: "Completed",
+    color: colors.muted,
+    backgroundColor: colors.soft,
+  },
+};
+
+type Props = {
+  classItem: ClassSession;
+  status: ClassStatus;
+  onSelect: (classItem: ClassSession) => void;
+};
+
+export function ClassCard({ classItem, status, onSelect }: Props) {
+  const { time, period } = formatClassTime(classItem.start);
+  const statusStyle = statusStyles[status];
+  const isCompleted = status === "completed";
+
+  return (
+    <Pressable
+      accessibilityRole="button"
+      accessibilityLabel={`${classItem.name}, ${time} ${period}, ${statusStyle.label}. ${classItem.faculty}, ${classItem.location}`}
+      onPress={() => onSelect(classItem)}
+      className="mt-3 flex-row items-center rounded-[26px] bg-white p-3.5"
+      style={({ pressed }) => [
+        { gap: 12, boxShadow: "0 8px 20px rgba(23, 23, 23, 0.08)" },
+        isCompleted && { opacity: 0.72 },
+        status === "ongoing" && { borderWidth: 1, borderColor: "rgba(32, 200, 120, 0.35)" },
+        pressed && { transform: [{ scale: 0.99 }] },
+      ]}
+    >
+      <View
+        className="w-[62px] items-center rounded-2xl py-3"
+        style={{ backgroundColor: isCompleted ? colors.soft : "rgba(32, 200, 120, 0.1)" }}
+      >
+        <Text className="text-[17px] font-bold text-[#171717]">{time}</Text>
+        <Text
+          className="mt-0.5 text-[10px] font-semibold text-[#858585]"
+          style={{ letterSpacing: 0.8 }}
+        >
+          {period}
+        </Text>
+      </View>
+
+      <View className="min-w-0 flex-1">
+        <View className="flex-row items-center" style={{ gap: 8 }}>
+          <Text className="text-[10px] font-semibold text-[#858585]" style={{ letterSpacing: 1 }}>
+            {classItem.code}
+          </Text>
+          <View
+            className="rounded-full px-2 py-0.5"
+            style={{ backgroundColor: statusStyle.backgroundColor }}
+          >
+            <Text className="text-[10px] font-semibold" style={{ color: statusStyle.color }}>
+              {statusStyle.label}
+            </Text>
+          </View>
+        </View>
+
+        <Text
+          className="mt-1 text-[15px] font-semibold text-[#171717]"
+          numberOfLines={1}
+        >
+          {classItem.name}
+        </Text>
+
+        <View className="mt-1.5 flex-row items-center" style={{ gap: 6 }}>
+          <Ionicons name="person-outline" size={12} color={colors.muted} />
+          <Text className="flex-1 text-[11px] text-[#858585]" numberOfLines={1}>
+            {classItem.faculty}
+          </Text>
+        </View>
+
+        <View className="mt-0.5 flex-row items-center" style={{ gap: 6 }}>
+          <Ionicons name="location-outline" size={12} color={colors.muted} />
+          <Text className="flex-1 text-[11px] text-[#858585]" numberOfLines={1}>
+            {classItem.location}
+          </Text>
+        </View>
+      </View>
+
+      <View className="h-8 w-8 items-center justify-center rounded-full bg-[#F6F7F9]">
+        <Ionicons name="chevron-forward" size={16} color={colors.muted} />
+      </View>
+    </Pressable>
+  );
+}
