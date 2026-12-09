@@ -43,6 +43,19 @@ const CATEGORY_THEME: Record<BeuCourseCategory, SubjectTheme> = {
   elective: "rose",
 };
 
+const LEGACY_MOCK_SUBJECT_KEYS = new Set([
+  "CS-701::compiler design",
+  "CS-702::distributed systems",
+  "CS-703::machine learning",
+  "CS-704::software engineering",
+]);
+
+function isLegacyMockSubject(subject: Pick<ClassroomSubject, "code" | "name">) {
+  return LEGACY_MOCK_SUBJECT_KEYS.has(
+    `${normalizeCourseCode(subject.code)}::${normalizeCourseTitle(subject.name)}`,
+  );
+}
+
 type ClassroomListItem = ClassroomSubject & {
   courseId?: string;
   branchSlug?: string;
@@ -211,7 +224,7 @@ export default function ClassroomScreen() {
 
   const subjects = useMemo(() => {
     const customSubjects: ClassroomListItem[] = (data?.subjects ?? []).filter(
-      (subject) => subject.semester === activeSemester,
+      (subject) => subject.semester === activeSemester && !isLegacyMockSubject(subject),
     );
     const beuSubjects = beuSubjectsBySemester.get(activeSemester) ?? [];
     if (customSubjects.length === 0) return beuSubjects;
@@ -374,7 +387,7 @@ export default function ClassroomScreen() {
           </View>
 
           {/* Semester Selector */}
-          <View style={{ marginTop: 18 }}>
+          <View style={{ marginTop: 18, position: "relative", zIndex: 20 }}>
             <Pressable
               accessibilityRole="button"
               accessibilityState={{ expanded: semesterDropdownOpen }}
@@ -418,7 +431,12 @@ export default function ClassroomScreen() {
             {semesterDropdownOpen ? (
               <View
                 style={{
-                  marginTop: 8,
+                  position: "absolute",
+                  top: 54,
+                  left: 0,
+                  right: 0,
+                  zIndex: 30,
+                  elevation: 8,
                   borderRadius: 16,
                   borderCurve: "continuous",
                   borderWidth: 1,
@@ -426,7 +444,7 @@ export default function ClassroomScreen() {
                   backgroundColor: colors.white,
                   padding: 8,
                   maxHeight: 280,
-                  boxShadow: "0 10px 24px rgba(23, 23, 23, 0.1)",
+                  boxShadow: "0 10px 24px rgba(23, 23, 23, 0.14)",
                 }}
               >
                 <ScrollView

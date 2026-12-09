@@ -10,52 +10,8 @@ import { z } from "zod";
 
 import { publicProcedure, router } from "../index";
 
-const INITIAL_SUBJECTS = [
-  {
-    semester: 7,
-    code: "CS-701",
-    name: "Compiler Design",
-    faculty: "Prof. R. K. Verma",
-    credits: 4,
-    schedule: "Mon, Wed · 10:00 AM",
-    room: "Room 304",
-    theme: "indigo" as const,
-  },
-  {
-    semester: 7,
-    code: "CS-703",
-    name: "Machine Learning",
-    faculty: "Dr. Anjali Singh",
-    credits: 4,
-    schedule: "Tue, Thu · 11:30 AM",
-    room: "AI Lab 2",
-    theme: "green" as const,
-  },
-  {
-    semester: 7,
-    code: "CS-702",
-    name: "Distributed Systems",
-    faculty: "Prof. Siddharth Rao",
-    credits: 3,
-    schedule: "Mon, Fri · 02:00 PM",
-    room: "Room 210",
-    theme: "amber" as const,
-  },
-  {
-    semester: 7,
-    code: "CS-704",
-    name: "Software Engineering",
-    faculty: "Dr. Meera Nair",
-    credits: 3,
-    schedule: "Wed, Fri · 03:30 PM",
-    room: "Seminar Hall B",
-    theme: "rose" as const,
-  },
-];
-
 const INITIAL_NOTIFICATIONS = [
-  { title: "Machine Learning assignment is due tomorrow", read: false },
-  { title: "Compiler Design lab moved to Room 304", read: false },
+  { title: "Welcome to CampusOS Classroom", read: false },
 ];
 
 async function ensureWorkspace(ownerKey: string) {
@@ -81,14 +37,9 @@ async function ensureWorkspace(ownerKey: string) {
     ).lean();
 
     if (claimed) {
-      await Promise.all([
-        ClassroomSubject.insertMany(
-          INITIAL_SUBJECTS.map((subject) => ({ ...subject, ownerKey })),
-        ),
-        ClassroomNotification.insertMany(
-          INITIAL_NOTIFICATIONS.map((item) => ({ ...item, ownerKey })),
-        ),
-      ]);
+      await ClassroomNotification.insertMany(
+        INITIAL_NOTIFICATIONS.map((item) => ({ ...item, ownerKey })),
+      );
       return claimed;
     }
   }
