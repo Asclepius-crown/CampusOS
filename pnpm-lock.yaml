@@ -576,6 +576,9 @@ importers:
       '@trpc/server':
         specifier: 'catalog:'
         version: 11.36.6(@types/express@5.0.6)(@types/ws@7.4.7)(typescript@6.0.3)
+      mongoose:
+        specifier: 'catalog:'
+        version: 9.13.2(socks@2.8.11)
       zod:
         specifier: 'catalog:'
         version: 4.6.7

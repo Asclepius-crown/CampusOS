@@ -13,6 +13,7 @@
     "@CampusOS/db": "workspace:*",
     "@trpc/client": "catalog:",
     "@trpc/server": "catalog:",
+    "mongoose": "catalog:",
     "zod": "catalog:"
   },
   "devDependencies": {
