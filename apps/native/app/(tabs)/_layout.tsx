@@ -56,7 +56,7 @@ export default function TabLayout() {
       <Tabs.Screen
         name="tasks"
         options={{
-          title: "Tasks",
+          title: "Class",
           tabBarIcon: ({ color, focused }) => (
             <View
               className="h-7 w-11 items-center justify-center rounded-full"
@@ -74,7 +74,7 @@ export default function TabLayout() {
       <Tabs.Screen
         name="classroom"
         options={{
-          title: "Classroom",
+          title: "Subject",
           tabBarIcon: ({ color, focused }) => (
             <View
               className="h-7 w-11 items-center justify-center rounded-full"

@@ -226,7 +226,7 @@ export default function ClassroomScreen() {
                   color: colors.ink,
                 }}
               >
-                My Classroom
+                My Subjects
               </Text>
               <Text
                 style={{
@@ -241,7 +241,7 @@ export default function ClassroomScreen() {
 
             <Pressable
               accessibilityRole="button"
-              accessibilityLabel="Classroom notifications"
+              accessibilityLabel="Subject notifications"
               onPress={() => setNotificationsOpen(true)}
               hitSlop={8}
               style={({ pressed }) => [
@@ -793,7 +793,7 @@ export default function ClassroomScreen() {
               }}
             >
               <Text style={{ fontSize: 17, fontWeight: "700", color: colors.ink }}>
-                Classroom Updates
+                Subject Updates
               </Text>
               {unreadCount > 0 ? (
                 <Pressable
@@ -831,7 +831,7 @@ export default function ClassroomScreen() {
               </ScrollView>
             ) : (
               <Text style={{ fontSize: 13.5, color: colors.muted, paddingVertical: 8 }}>
-                No classroom updates yet.
+                No subject updates yet.
               </Text>
             )}
 

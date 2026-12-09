@@ -9,6 +9,6 @@ export const colors = {
   soft: "#F6F7F9",
   input: "#F7F8FA",
   border: "#E5E7EB",
-  nav: "#191919",
+  nav: "#FFFFFF",
   white: "#FFFFFF",
 } as const;

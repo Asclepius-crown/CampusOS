@@ -4,7 +4,7 @@ export default function TasksScreen() {
   return (
     <PlaceholderScreen
       icon="checkbox-outline"
-      title="Tasks"
+      title="Class"
       description="Assignments, deadlines and reminders will appear here soon."
     />
   );
