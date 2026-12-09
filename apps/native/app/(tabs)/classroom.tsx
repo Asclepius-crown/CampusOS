@@ -1,13 +1,14 @@
 import { Ionicons, MaterialCommunityIcons } from "@expo/vector-icons";
 import { useMutation, useQuery } from "@tanstack/react-query";
 import { useRouter } from "expo-router";
-import { useMemo, useState } from "react";
+import { useMemo, useRef, useState } from "react";
 import {
   ActivityIndicator,
   Modal,
   Pressable,
   RefreshControl,
   ScrollView,
+  StyleSheet,
   Text,
   TextInput,
   View,
@@ -114,6 +115,12 @@ export default function ClassroomScreen() {
   const [selectedSemester, setSelectedSemester] = useState<number | undefined>(undefined);
   const [searchQuery, setSearchQuery] = useState("");
   const [semesterDropdownOpen, setSemesterDropdownOpen] = useState(false);
+  const [dropdownAnchor, setDropdownAnchor] = useState<{
+    top: number;
+    left: number;
+    width: number;
+  } | null>(null);
+  const semesterButtonRef = useRef<View>(null);
   const [notificationsOpen, setNotificationsOpen] = useState(false);
   const [selectedSubject, setSelectedSubject] = useState<ClassroomListItem | null>(null);
   const [addModalOpen, setAddModalOpen] = useState(false);
@@ -387,12 +394,27 @@ export default function ClassroomScreen() {
           </View>
 
           {/* Semester Selector */}
-          <View style={{ marginTop: 18, position: "relative", zIndex: 20 }}>
+          <View ref={semesterButtonRef} collapsable={false} style={{ marginTop: 18 }}>
             <Pressable
               accessibilityRole="button"
               accessibilityState={{ expanded: semesterDropdownOpen }}
               accessibilityLabel={`Selected semester: ${activeSemesterLabel}. Tap to change semester.`}
-              onPress={() => setSemesterDropdownOpen((open) => !open)}
+              onPress={() => {
+                if (semesterDropdownOpen) {
+                  setSemesterDropdownOpen(false);
+                  return;
+                }
+                if (semesterButtonRef.current) {
+                  semesterButtonRef.current.measureInWindow((x, y, width, height) => {
+                    if (width > 0) {
+                      setDropdownAnchor({ top: y + height + 6, left: x, width });
+                    }
+                    setSemesterDropdownOpen(true);
+                  });
+                } else {
+                  setSemesterDropdownOpen(true);
+                }
+              }}
               style={({ pressed }) => [
                 {
                   height: 48,
@@ -427,76 +449,6 @@ export default function ClassroomScreen() {
                 color="#374151"
               />
             </Pressable>
-
-            {semesterDropdownOpen ? (
-              <View
-                style={{
-                  position: "absolute",
-                  top: 54,
-                  left: 0,
-                  right: 0,
-                  zIndex: 30,
-                  elevation: 8,
-                  borderRadius: 16,
-                  borderCurve: "continuous",
-                  borderWidth: 1,
-                  borderColor: colors.border,
-                  backgroundColor: colors.white,
-                  padding: 8,
-                  maxHeight: 280,
-                  boxShadow: "0 10px 24px rgba(23, 23, 23, 0.14)",
-                }}
-              >
-                <ScrollView
-                  nestedScrollEnabled
-                  showsVerticalScrollIndicator={false}
-                  contentContainerStyle={{ gap: 4 }}
-                >
-                  {semesters.map((semester) => {
-                    const isSelected = semester.semester === activeSemester;
-                    return (
-                      <Pressable
-                        key={semester.semester}
-                        accessibilityRole="button"
-                        accessibilityState={{ selected: isSelected }}
-                        onPress={() => handleSelectSemester(semester.semester)}
-                        style={({ pressed }) => [
-                          {
-                            flexDirection: "row",
-                            alignItems: "center",
-                            justifyContent: "space-between",
-                            paddingHorizontal: 12,
-                            paddingVertical: 10,
-                            borderRadius: 12,
-                            borderCurve: "continuous",
-                            backgroundColor: isSelected ? "#E7F8EE" : "transparent",
-                          },
-                          pressed && !isSelected && { backgroundColor: "#F5F6F8" },
-                        ]}
-                      >
-                        <View style={{ flexDirection: "row", alignItems: "center", gap: 10 }}>
-                          <Text
-                            style={{
-                              fontSize: 14.5,
-                              fontWeight: isSelected ? "700" : "500",
-                              color: isSelected ? "#159B5B" : colors.ink,
-                            }}
-                          >
-                            {semester.label}
-                          </Text>
-                          <Text style={{ fontSize: 12, color: colors.muted }}>
-                            {semester.count} {semester.count === 1 ? "subject" : "subjects"}
-                          </Text>
-                        </View>
-                        {isSelected ? (
-                          <Ionicons name="checkmark-circle" size={18} color="#159B5B" />
-                        ) : null}
-                      </Pressable>
-                    );
-                  })}
-                </ScrollView>
-              </View>
-            ) : null}
           </View>
 
           {/* Search Input */}
@@ -865,6 +817,90 @@ export default function ClassroomScreen() {
           )}
         </View>
       </ScrollView>
+
+      {/* Floating Semester Dropdown Modal */}
+      <Modal
+        visible={semesterDropdownOpen}
+        transparent
+        animationType="fade"
+        onRequestClose={() => setSemesterDropdownOpen(false)}
+      >
+        <View style={{ flex: 1 }}>
+          <Pressable
+            accessibilityRole="button"
+            accessibilityLabel="Close semester dropdown"
+            onPress={() => setSemesterDropdownOpen(false)}
+            style={StyleSheet.absoluteFill}
+          />
+          <View
+            style={{
+              position: "absolute",
+              top: dropdownAnchor?.top ?? insets.top + 132,
+              left: dropdownAnchor?.left ?? 20,
+              width: dropdownAnchor?.width,
+              right: dropdownAnchor?.width ? undefined : 20,
+              maxHeight: 280,
+              borderRadius: 16,
+              borderCurve: "continuous",
+              borderWidth: 1,
+              borderColor: colors.border,
+              backgroundColor: colors.white,
+              padding: 8,
+              elevation: 10,
+              boxShadow: "0 12px 28px rgba(23, 23, 23, 0.16)",
+            }}
+          >
+            <ScrollView
+              showsVerticalScrollIndicator
+              bounces={false}
+              contentContainerStyle={{ gap: 4 }}
+            >
+              {semesters.map((semester) => {
+                const isSelected = semester.semester === activeSemester;
+                return (
+                  <Pressable
+                    key={semester.semester}
+                    accessibilityRole="button"
+                    accessibilityState={{ selected: isSelected }}
+                    onPress={() => handleSelectSemester(semester.semester)}
+                    style={({ pressed }) => [
+                      {
+                        flexDirection: "row",
+                        alignItems: "center",
+                        justifyContent: "space-between",
+                        paddingHorizontal: 12,
+                        paddingVertical: 10,
+                        borderRadius: 12,
+                        borderCurve: "continuous",
+                        backgroundColor: isSelected ? "#E7F8EE" : "transparent",
+                      },
+                      pressed && !isSelected && { backgroundColor: "#F5F6F8" },
+                    ]}
+                  >
+                    <View style={{ flexDirection: "row", alignItems: "center", gap: 10 }}>
+                      <Text
+                        style={{
+                          fontSize: 14.5,
+                          fontWeight: isSelected ? "700" : "500",
+                          color: isSelected ? "#159B5B" : colors.ink,
+                        }}
+                      >
+                        {semester.label}
+                      </Text>
+                      <Text style={{ fontSize: 12, color: colors.muted }}>
+                        {semester.count} {semester.count === 1 ? "subject" : "subjects"}
+                      </Text>
+                    </View>
+                    {isSelected ? (
+                      <Ionicons name="checkmark-circle" size={18} color="#159B5B" />
+                    ) : null}
+                  </Pressable>
+                );
+              })}
+            </ScrollView>
+          </View>
+        </View>
+      </Modal>
 
       {/* Notifications Modal */}
       <Modal
