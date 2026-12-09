@@ -4,6 +4,7 @@ import { betterAuth } from "better-auth";
 import { mongodbAdapter } from "better-auth/adapters/mongodb";
 
 export type AuthConfig = {
+  NODE_ENV: "development" | "production" | "test";
   BETTER_AUTH_URL: string;
   BETTER_AUTH_SECRET: string;
   CORS_ORIGIN: string;
@@ -24,12 +25,21 @@ export function createAuth(
       "http://localhost:8081",
     ],
     emailAndPassword: { enabled: true },
+    user: {
+      additionalFields: {
+        enrollmentNumber: {
+          type: "string",
+          required: false,
+          input: true,
+        },
+      },
+    },
     secret: env.BETTER_AUTH_SECRET,
     baseURL: env.BETTER_AUTH_URL,
     advanced: {
       defaultCookieAttributes: {
-        sameSite: "none",
-        secure: true,
+        sameSite: env.NODE_ENV === "production" ? "none" : "lax",
+        secure: env.NODE_ENV === "production",
         httpOnly: true,
       },
     },

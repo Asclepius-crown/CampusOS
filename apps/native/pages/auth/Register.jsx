@@ -38,23 +38,33 @@ export default function Register() {
   };
 
   const handleRegister = async () => {
+    if (loading) return;
     if (!validate()) return;
     setLoading(true);
     setErrors({});
 
-    await authClient.signUp.email(
-      { name: values.fullName.trim(), email: values.email.trim(), password: values.password },
-      {
-        onError(error) {
-          setErrors({ form: error.error?.message || "Unable to create account. Please try again." });
-          setLoading(false);
+    try {
+      await authClient.signUp.email(
+        {
+          name: values.fullName.trim(),
+          email: values.email.trim(),
+          password: values.password,
+          enrollmentNumber: values.enrollment.trim(),
         },
-        onSuccess() {
-          setLoading(false);
-          router.replace("/registration-success");
+        {
+          onError(error) {
+            setErrors({ form: error.error?.message || "Unable to create account. Please try again." });
+          },
+          onSuccess() {
+            router.replace("/registration-success");
+          },
         },
-      },
-    );
+      );
+    } catch {
+      setErrors({ form: "Unable to connect. Check your connection and try again." });
+    } finally {
+      setLoading(false);
+    }
   };
 
   return (

@@ -19,7 +19,7 @@ export default function RegistrationSuccess() {
         <View style={styles.pending}>
           <Text style={styles.pendingText}>Institutional verification pending</Text>
         </View>
-        <AuthButton title="Continue to Login" onPress={() => router.replace("/login")} />
+        <AuthButton title="Continue to CampusOS" onPress={() => router.replace("/(tabs)")} />
       </View>
     </AuthLayout>
   );

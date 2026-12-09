@@ -31,24 +31,29 @@ export default function Login() {
   };
 
   const handleLogin = async () => {
+    if (loading) return;
     if (!validate()) return;
     setLoading(true);
     setErrors({});
 
-    await authClient.signIn.email(
-      { email: email.trim(), password },
-      {
-        onError(error) {
-          setErrors({ form: error.error?.message || "Unable to sign in. Check your details and try again." });
-          setLoading(false);
+    try {
+      await authClient.signIn.email(
+        { email: email.trim(), password, rememberMe: remember },
+        {
+          onError(error) {
+            setErrors({ form: error.error?.message || "Unable to sign in. Check your details and try again." });
+          },
+          onSuccess() {
+            queryClient.clear();
+            router.replace("/(tabs)");
+          },
         },
-        onSuccess() {
-          setLoading(false);
-          queryClient.refetchQueries();
-          router.replace("/(tabs)");
-        },
-      },
-    );
+      );
+    } catch {
+      setErrors({ form: "Unable to connect. Check your connection and try again." });
+    } finally {
+      setLoading(false);
+    }
   };
 
   return (

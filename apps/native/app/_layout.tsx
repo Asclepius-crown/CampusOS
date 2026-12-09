@@ -4,12 +4,14 @@ import { Stack } from "expo-router";
 import * as SplashScreen from "expo-splash-screen";
 import { StatusBar } from "expo-status-bar";
 import { useCallback, useState } from "react";
-import { View } from "react-native";
+import { ActivityIndicator, View } from "react-native";
 import { GestureHandlerRootView } from "react-native-gesture-handler";
 import { KeyboardProvider } from "react-native-keyboard-controller";
 
 import { AnimatedSplashScreen } from "@/components/splash-screen";
+import { colors } from "@/constants/theme";
 import { AppThemeProvider } from "@/contexts/app-theme-context";
+import { authClient } from "@/lib/auth-client";
 import { queryClient } from "@/utils/trpc";
 
 SplashScreen.preventAutoHideAsync().catch(() => {});
@@ -20,6 +22,16 @@ export const unstable_settings = {
 };
 
 function StackLayout() {
+  const { data: session, isPending } = authClient.useSession();
+
+  if (isPending) {
+    return (
+      <View style={{ flex: 1, alignItems: "center", justifyContent: "center" }}>
+        <ActivityIndicator color={colors.green} />
+      </View>
+    );
+  }
+
   return (
     <Stack
       screenOptions={{
@@ -27,13 +39,17 @@ function StackLayout() {
         contentStyle: { backgroundColor: "#FFFFFF" },
       }}
     >
-      <Stack.Screen name="login" />
-      <Stack.Screen name="register" />
-      <Stack.Screen name="forgot-password" />
-      <Stack.Screen name="verify-otp" />
-      <Stack.Screen name="reset-password" />
+      <Stack.Protected guard={!session} redirectTo="/(tabs)">
+        <Stack.Screen name="login" />
+        <Stack.Screen name="register" />
+        <Stack.Screen name="forgot-password" />
+        <Stack.Screen name="verify-otp" />
+        <Stack.Screen name="reset-password" />
+      </Stack.Protected>
       <Stack.Screen name="registration-success" />
-      <Stack.Screen name="(tabs)" />
+      <Stack.Protected guard={!!session} redirectTo="/login">
+        <Stack.Screen name="(tabs)" />
+      </Stack.Protected>
       <Stack.Screen name="modal" options={{ headerShown: true, title: "Modal", presentation: "modal" }} />
     </Stack>
   );

@@ -6,13 +6,19 @@ import express from "express";
 
 import { createContext } from "./context";
 import { ENV } from "./env.server";
-import { auth } from "./services";
+import { auth, db } from "./services";
 
 const app = express();
 
 app.use(
   cors({
-    origin: ENV.CORS_ORIGIN,
+    origin: (origin, callback) => {
+      const allowedOrigins = [
+        ENV.CORS_ORIGIN,
+        ...(ENV.NODE_ENV === "development" ? ["http://localhost:8081"] : []),
+      ];
+      callback(null, !origin || allowedOrigins.includes(origin));
+    },
     methods: ["GET", "POST", "OPTIONS"],
     allowedHeaders: ["Content-Type", "Authorization"],
     credentials: true,
@@ -33,6 +39,16 @@ app.use(express.json());
 
 app.get("/", (_req, res) => {
   res.status(200).send("OK");
+});
+
+app.get("/health", async (_req, res) => {
+  try {
+    await db.command({ ping: 1 });
+    res.status(200).json({ status: "ok", database: "connected" });
+  } catch (error) {
+    console.error("MongoDB health check failed:", error);
+    res.status(503).json({ status: "unavailable", database: "disconnected" });
+  }
 });
 
 app.listen(3000, () => {

@@ -4,7 +4,9 @@ import type { DatabaseConfig } from "./config";
 
 export async function createDb(env: DatabaseConfig) {
   await mongoose.connect(env.DATABASE_URL);
-  return mongoose.connection.getClient().db();
+  const db = mongoose.connection.getClient().db();
+  await db.command({ ping: 1 });
+  return db;
 }
 
 export type Database = Awaited<ReturnType<typeof createDb>>;
