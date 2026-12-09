@@ -8,7 +8,7 @@ import { colors } from "@/constants/theme";
 const icons = {
   index: { active: "home", inactive: "home-outline" },
   class: { active: "checkbox", inactive: "checkbox-outline" },
-  syllabus: { active: "book", inactive: "book-outline" },
+  classroom: { active: "school", inactive: "school-outline" },
   profile: { active: "person", inactive: "person-outline" },
 } as const;
 
@@ -72,16 +72,16 @@ export default function TabLayout() {
         }}
       />
       <Tabs.Screen
-        name="syllabus"
+        name="classroom"
         options={{
-          title: "Syllabus",
+          title: "Subject",
           tabBarIcon: ({ color, focused }) => (
             <View
               className="h-7 w-11 items-center justify-center rounded-full"
               style={{ backgroundColor: focused ? "rgba(32, 200, 120, 0.16)" : "transparent" }}
             >
               <Ionicons
-                name={focused ? icons.syllabus.active : icons.syllabus.inactive}
+                name={focused ? icons.classroom.active : icons.classroom.inactive}
                 size={20}
                 color={color}
               />

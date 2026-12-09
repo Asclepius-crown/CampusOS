@@ -50,6 +50,7 @@ function StackLayout() {
       <Stack.Protected guard={!!session} redirectTo="/login">
         <Stack.Screen name="(tabs)" />
         <Stack.Screen name="subject-details" />
+        <Stack.Screen name="syllabus" options={{ headerShown: true, title: "Syllabus" }} />
         <Stack.Screen
           name="previous-year-questions"
           options={{ headerShown: true, title: "Previous Year Questions" }}
