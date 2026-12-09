@@ -1,0 +1,70 @@
+{
+  "title": "Professional Skill Development",
+  "code": "100608",
+  "category": "theory",
+  "unitCount": 6,
+  "units": [
+    {
+      "title": "Unit 1.0: Communication Skills",
+      "hours": null,
+      "topics": [
+        "Public Speaking",
+        "Group Discussion",
+        "Gestures And Body Language & Professional Presentation Skills"
+      ]
+    },
+    {
+      "title": "Unit 2.0: Interpersonal Skills",
+      "hours": null,
+      "topics": [
+        "Group Dynamics",
+        "Negotiation Skills",
+        "Leadership",
+        "Emotional Intelligence"
+      ]
+    },
+    {
+      "title": "Unit 3.0: Employability and Corporate Skills I",
+      "hours": null,
+      "topics": [
+        "Time Management And Effective Planning",
+        "Stress Management",
+        "People Skills",
+        "Team Work",
+        "Development Of Leadership Qualities"
+      ]
+    },
+    {
+      "title": "Unit 4.0: Employability and Corporate Skills II",
+      "hours": null,
+      "topics": [
+        "Decision Making And Negotiation Skills",
+        "Positive Attitude",
+        "Self-motivation",
+        "Professional Ethics",
+        "Business Etiquettes",
+        "Balancing Board Room"
+      ]
+    },
+    {
+      "title": "Unit 5.0: Business Writing and Interview Skills",
+      "hours": null,
+      "topics": [
+        "Business Writing Skills",
+        "Resume Writing",
+        "Interview Skills",
+        "Technical Presentation",
+        "Guest Lecture"
+      ]
+    },
+    {
+      "title": "Unit 6.0: Professional Ethics and Entrepreneurship",
+      "hours": null,
+      "topics": [
+        "Professional Ethics",
+        "Project Management",
+        "Entrepreneurship"
+      ]
+    }
+  ]
+}

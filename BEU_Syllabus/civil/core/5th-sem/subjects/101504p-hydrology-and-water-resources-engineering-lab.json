@@ -1,0 +1,33 @@
+{
+  "title": "Hydrology and Water Resources Engineering Lab",
+  "code": "101504P",
+  "category": "lab",
+  "unitCount": 3,
+  "units": [
+    {
+      "title": "Perform all Experiments",
+      "hours": null,
+      "topics": []
+    },
+    {
+      "title": "List of Experiments:",
+      "hours": null,
+      "topics": [
+        "1. Introduction to Darcy’s law",
+        "2. Determination of hydraulic conductivity",
+        "3. Steady flow into a well in unconfined aquifer",
+        "4. Steady flow into a well in confined aquifer",
+        "5. Measurement of infiltration using double ring infiltrometer",
+        "6. Rainfall measurement using rain gauge",
+        "7. Evaporation measurement using evaporimeter",
+        "8. Analysis of rainfall data",
+        "9. Analysis of evaporation data"
+      ]
+    },
+    {
+      "title": "Prescribed Experiments",
+      "hours": null,
+      "topics": []
+    }
+  ]
+}

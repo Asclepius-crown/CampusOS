@@ -1,0 +1,63 @@
+{
+  "title": "Structural Analysis",
+  "code": "101405",
+  "category": "theory",
+  "unitCount": 6,
+  "units": [
+    {
+      "title": "Unit 1.0",
+      "hours": null,
+      "topics": [
+        "Analysis of indeterminate structures by force methods",
+        "Flexibility coefficients",
+        "Influence line and Rolling loads",
+        "Beam",
+        "Frames and arches"
+      ]
+    },
+    {
+      "title": "Unit 2.0",
+      "hours": null,
+      "topics": [
+        "Energy Methods: Principle of minimum potential energy",
+        "Principle of virtual work",
+        "Castigliano's theorems",
+        "Reciprocal theorem"
+      ]
+    },
+    {
+      "title": "Unit 3.0",
+      "hours": null,
+      "topics": [
+        "Muller Breslau Principles and its applications to determinate and indeterminate structures"
+      ]
+    },
+    {
+      "title": "Unit 4.0",
+      "hours": null,
+      "topics": [
+        "Analysis of Beams and Frames: Moment Area method",
+        "Slope deflection method",
+        "Three Moment Equation"
+      ]
+    },
+    {
+      "title": "Unit 5.0",
+      "hours": null,
+      "topics": [
+        "Moments distribution methods",
+        "Effect of symmetry and ant symmetry",
+        "Sway correction"
+      ]
+    },
+    {
+      "title": "Unit 6.0",
+      "hours": null,
+      "topics": [
+        "Lateral load analysis: Portal and Cantilever methods",
+        "Matrix method of structural analysis",
+        "Displacement/Stiffness methods"
+      ]
+    }
+  ]
+}

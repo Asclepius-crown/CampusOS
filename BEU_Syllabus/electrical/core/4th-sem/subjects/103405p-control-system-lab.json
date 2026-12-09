@@ -1,0 +1,26 @@
+{
+  "title": "Control System Lab",
+  "code": "103405P",
+  "category": "lab",
+  "unitCount": 2,
+  "units": [
+    {
+      "title": "Topics Part 1",
+      "hours": null,
+      "topics": [
+        "To study the potentiometer as an error detector.",
+        "To study the PID controller for an oven.",
+        "To study the synchro transmission-receiver & output v/s input characteristics.",
+        "To study the characteristics of a small A.C. servomotor.",
+        "Determine the transient response of a 2nd order system.",
+        "To study the performance of an Analog PID controller using a simulated system.",
+        "To study the behavior of DC-separated excited motors at open-loop and closed-loop control systems."
+      ]
+    },
+    {
+      "title": "Prescribed Experiments",
+      "hours": null,
+      "topics": []
+    }
+  ]
+}

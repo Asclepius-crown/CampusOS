@@ -1,0 +1,25 @@
+{
+  "title": "Mining Geology Lab",
+  "code": "113305P",
+  "category": "lab",
+  "unitCount": 2,
+  "units": [
+    {
+      "title": "Topics Part 1",
+      "hours": null,
+      "topics": [
+        "Megascopic identification and description of Rock Forming Minerals.",
+        "Megascopic identification and description of important Rocks.",
+        "Practices on Basic Concept of Contours, Attitude of Beds, Width of Outcrop, True and Apparent Dips.",
+        "Study of ecological Maps, preparation and description of Geological Cross Sections.",
+        "Megascopic identification, description and distribution of Ore Forming Minerals and Industrial Minerals.",
+        "Plotting of important Mineral deposits / mine locations on map of India."
+      ]
+    },
+    {
+      "title": "Prescribed Experiments",
+      "hours": null,
+      "topics": []
+    }
+  ]
+}

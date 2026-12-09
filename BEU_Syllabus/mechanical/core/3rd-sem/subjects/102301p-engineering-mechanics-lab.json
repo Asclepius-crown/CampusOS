@@ -1,0 +1,31 @@
+{
+  "title": "Engineering Mechanics Lab",
+  "code": "102301P",
+  "category": "lab",
+  "unitCount": 2,
+  "units": [
+    {
+      "title": "Topics Part 1",
+      "hours": null,
+      "topics": [
+        "Practical based on mechanical advantage of different machines.",
+        "Verification of triangle law & parallelogram law of forces.",
+        "Verification of polygon law of forces.",
+        "Determination of moment of inertia of a flywheel.",
+        "Crank Lever apparatus.",
+        "Verification of support reactions of a simply supported beam.",
+        "Verification of condition of equilibrium of a system of forces.",
+        "Verification of axial forces in the members of a truss.",
+        "Verification of equilibrium of three dimensional forces.",
+        "Determination of coefficient of friction between two surfaces.",
+        "Verification of centroid of different laminae.",
+        "Verification of Newton's laws of motion."
+      ]
+    },
+    {
+      "title": "Prescribed Experiments",
+      "hours": null,
+      "topics": []
+    }
+  ]
+}

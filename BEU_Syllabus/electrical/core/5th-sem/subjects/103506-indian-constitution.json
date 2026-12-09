@@ -1,0 +1,94 @@
+{
+  "title": "Indian Constitution",
+  "code": "103506",
+  "category": "theory",
+  "unitCount": 6,
+  "units": [
+    {
+      "title": "Unit 1.0: 7 hrs",
+      "hours": null,
+      "topics": [
+        "The Indian Constitution",
+        "meaning",
+        "genesis of the Indian Constitution",
+        "Preamble – Salient features",
+        "Components",
+        "types of Constitution",
+        "Functions",
+        "Basic Structure of the Constitution",
+        "Constitutionalism."
+      ]
+    },
+    {
+      "title": "Unit 2.0: 6 hrs",
+      "hours": null,
+      "topics": [
+        "The Union and its Territory",
+        "Citizenship",
+        "Fundamental Rights",
+        "and Fundamental Duties",
+        "Directive Principles of State Policy"
+      ]
+    },
+    {
+      "title": "Unit 3.0: 8 hrs",
+      "hours": null,
+      "topics": [
+        "The Union Territory",
+        "The Panchayats",
+        "The Municipalities",
+        "Composition",
+        "Wards",
+        "Cooperative societies",
+        "definition",
+        "number and term of members of Board and its Office Bearers",
+        "relationship between the Union and the State",
+        "The SC and ST – Affirmative Action"
+      ]
+    },
+    {
+      "title": "Unit 4.0: 9 hrs",
+      "hours": null,
+      "topics": [
+        "Organs of Government",
+        "The Executive, The Legislative Union, and The Judiciary.",
+        "The States",
+        "The Executive",
+        "The Governor – Executive Power of the State",
+        "Appointment of Governor",
+        "Terms of Office of Governor",
+        "Qualifications for appointment as Governor",
+        "conditions of Governor’s Office",
+        "Council of Ministers",
+        "Duties of Chief Minister",
+        "Judiciary High Court",
+        "Subordinate High Court"
+      ]
+    },
+    {
+      "title": "Unit 5.0: 6 hrs",
+      "hours": null,
+      "topics": [
+        "Relation between the Union and the State",
+        "Legislative relations, and administrative relations.",
+        "Finance",
+        "Property",
+        "Contracts",
+        "Rights",
+        "Liabilities",
+        "Obligations",
+        "Suits",
+        "Right to Property"
+      ]
+    },
+    {
+      "title": "Unit 6.0: 6 hrs",
+      "hours": null,
+      "topics": [
+        "Official Language of the Union.",
+        "Amendment of the Constitution",
+        "Power of Parliament to amend the Constitution and procedure."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,138 @@
+{
+  "title": "Open Elective- II",
+  "code": "ELECTIVE",
+  "category": "elective",
+  "unitCount": 2,
+  "units": [],
+  "electiveOptions": [
+    {
+      "title": "Metro Systems and Engineering",
+      "code": "101839",
+      "modules": [
+        {
+          "title": "General",
+          "hours": null,
+          "topics": [
+            "Overview of Metro Systems",
+            "Need for Metros",
+            "Routing Studies",
+            "Basic Planning and Financials"
+          ]
+        },
+        {
+          "title": "Civil Engineering",
+          "hours": null,
+          "topics": [
+            "Overview and Construction Methods for Elevated and Underground Stations",
+            "Viaduct Spans and Bridges",
+            "Underground Tunnels",
+            "Depots",
+            "Commercial and Service Buildings",
+            "Initial Surveys and Investigations",
+            "Basics of Construction Planning and Management",
+            "Construction Quality and Safety Systems",
+            "Traffic Integration",
+            "Multimodal Transfers and Pedestrian Facilities",
+            "Environmental and Social Safeguards",
+            "Track Systems - Permanent Way",
+            "Facilities Management"
+          ]
+        },
+        {
+          "title": "Electronics and Communication Engineering",
+          "hours": null,
+          "topics": [
+            "Signaling Systems",
+            "Automatic Fare Collection",
+            "Operation Control Centre (OCC and BCC)",
+            "SCADA and Other Control Systems",
+            "Platform Screen Doors"
+          ]
+        },
+        {
+          "title": "Mechanical and TV + AC",
+          "hours": null,
+          "topics": [
+            "Rolling Stock",
+            "Vehicle Dynamics and Structure",
+            "Tunnel Ventilation Systems",
+            "Air Conditioning for Stations and Buildings",
+            "Fire Control Systems",
+            "Lifts and Escalators"
+          ]
+        },
+        {
+          "title": "Electrical",
+          "hours": null,
+          "topics": [
+            "OHE",
+            "Traction Power",
+            "Substations - TSS and ASS",
+            "Power SCADA",
+            "Standby and Back-up Systems",
+            "Green Buildings",
+            "Carbon Credits and Clear Air Mechanics"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Economic Policies in India",
+      "code": "101838",
+      "modules": [
+        {
+          "title": "Module 1: Framework of Indian Economy",
+          "hours": null,
+          "topics": [
+            "National Income - Trends and Structure of National Income",
+            "Demographic Features and Indicators of Economic Growth",
+            "Development Rural-Urban Migration and Issues Related to Urbanization",
+            "Poverty Debate and Inequality, Nature, Policy and Implications",
+            "Unemployment - Nature",
+            "Central and State Government's Policies",
+            "Policy Implications",
+            "Employment Trends in Organized and Unorganized Sector"
+          ]
+        },
+        {
+          "title": "Module 2: Development Strategies in India",
+          "hours": null,
+          "topics": [
+            "Agricultural - Pricing, Marketing and Financing of Primary Sector",
+            "Economic Reforms - Rationale of Economic Reforms",
+            "Liberalization, Privatization and Globalization of the Economy",
+            "Changing Structure of India's Foreign Trade",
+            "Role of Public Sector - Redefining the Role of Public Sector",
+            "Government Policy Towards Public Sector",
+            "Problems Associated with Privatization",
+            "Issues Regarding Deregulation-Disinvestment and Future of Economic Reforms"
+          ]
+        },
+        {
+          "title": "Module 3: The Economic Policy and Infrastructure Development",
+          "hours": null,
+          "topics": [
+            "Energy and Transport",
+            "Social Infrastructure - Education, Health and Gender Related Issues",
+            "Social Inclusion",
+            "Issues and Policies in Financing Infrastructure Development",
+            "Indian Financial System - Issues of Financial Inclusion",
+            "Financial Sector Reforms - Review of Monetary Policy of R.B.I.",
+            "Capital Market in India"
+          ]
+        },
+        {
+          "title": "Module 4: The Economic Policy and Industrial Sector",
+          "hours": null,
+          "topics": [
+            "Industrial Sector in Pre-reforms Period",
+            "Growth and Pattern of Industrialization",
+            "Industrial Sector in Post-reform Period - Growth and Pattern of Micro, Small, Medium Enterprises",
+            "Problems of India's Industrial Exports",
+            "Labor Market - Issues in Labor Market Reforms and Approaches to Employment Generation"
+          ]
+        }
+      ]
+    }
+  ]
+}

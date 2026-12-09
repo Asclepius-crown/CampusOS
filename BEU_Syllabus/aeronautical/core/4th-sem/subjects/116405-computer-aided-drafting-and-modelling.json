@@ -1,0 +1,51 @@
+{
+  "title": "Computer Aided Drafting and Modelling",
+  "code": "116405",
+  "category": "theory",
+  "unitCount": 6,
+  "units": [
+    {
+      "title": "Unit-1.0: Basic Computer Aided Drafting",
+      "hours": null,
+      "topics": [
+        "Various CAD Software, AutoCAD Interface, Coordinate System, Angular Measurements, Drawing Aids (Grid, Snap, Ortho, Osnap), Layers, Line Types, Creating Templates",
+        "Creating Basic Objects: Lines, Arc, Circles, Ellipses, Polyline, Polygons"
+      ]
+    },
+    {
+      "title": "Unit-2.0: Advanced Computer Aided Drafting",
+      "hours": null,
+      "topics": [
+        "Modify 2D Entities: Erase, Trim, Extend, Copy, Move, Mirror, Offset, Fillet, Chamfer, Array, Rotate, Scale, Hatch, Text And Dimensioning, Tolerances, Layers, Printing And Plotting"
+      ]
+    },
+    {
+      "title": "Unit-3.0: Application of Computer Aided Drafting",
+      "hours": null,
+      "topics": [
+        "Drawing Orthographic And Isometric Views Using Drafting Software"
+      ]
+    },
+    {
+      "title": "Unit-4.0: Computer Aided Design Software-Solid Modelling",
+      "hours": null,
+      "topics": [
+        "Introduction To Solid Modelling, Sketcher Mode, Constraints, 3D Commands: Extrude, Revolve, Sweep, Loft, Draft, Boolean Operations, Parametric Modelling, Aeronautical Components"
+      ]
+    },
+    {
+      "title": "Unit-5.0: Computer Aided Design Software-Surface Modelling and Assembly",
+      "hours": null,
+      "topics": [
+        "Surface Modelling: Extrude, Offset, Sweep, Trim, Fill, Assembly Commands, Top-Down And Bottom-Up Approaches, Exploded Views"
+      ]
+    },
+    {
+      "title": "Unit-6.0: Drafting and Plotting using CAD Software",
+      "hours": null,
+      "topics": [
+        "Orthographic Projections, Sectional Views, Isometric Views, Dimensioning, Geometric Tolerances, Assembly Drawings, Bill Of Material, Page Setup, Plot Command"
+      ]
+    }
+  ]
+}

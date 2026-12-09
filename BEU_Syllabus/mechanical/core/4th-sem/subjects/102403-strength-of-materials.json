@@ -1,0 +1,74 @@
+{
+  "title": "Strength of Materials",
+  "code": "102403",
+  "category": "theory",
+  "unitCount": 6,
+  "units": [
+    {
+      "title": "Unit 1.0",
+      "hours": null,
+      "topics": [
+        "Deformation in solids",
+        "Hooke's law",
+        "Stress and strain",
+        "Tension, compression and shear stresses",
+        "Elastic constants and their relations",
+        "Volumetric, linear and shear strains",
+        "Principal stresses and principal planes",
+        "Mohr's circle",
+        "Theories of failure"
+      ]
+    },
+    {
+      "title": "Unit 2.0",
+      "hours": null,
+      "topics": [
+        "Beams and types transverse loading on beams",
+        "Shear force and bend moment diagrams",
+        "Types of beam supports",
+        "Simply supported and over-hanging beams",
+        "Cantilevers"
+      ]
+    },
+    {
+      "title": "Unit 3.0",
+      "hours": null,
+      "topics": [
+        "Theory of bending of beams",
+        "Bending stress distribution and neutral axis",
+        "Shear stress distribution",
+        "Point and distributed loads"
+      ]
+    },
+    {
+      "title": "Unit 4.0",
+      "hours": null,
+      "topics": [
+        "Moment of inertia about an axis and polar moment of inertia",
+        "Deflection of a beam using double integration method",
+        "Computation of slopes and deflection in beams",
+        "Maxwell's reciprocal theorems"
+      ]
+    },
+    {
+      "title": "Unit 5.0",
+      "hours": null,
+      "topics": [
+        "Torsion",
+        "Stresses and deformation in circular and hollow shafts",
+        "Stepped shafts",
+        "Deflection of shafts fixed at both ends",
+        "Stresses and deflection of helical springs"
+      ]
+    },
+    {
+      "title": "Unit 6.0",
+      "hours": null,
+      "topics": [
+        "Axial and hoop stresses in cylinders subjected to internal pressure",
+        "Deformation of thick and thin cylinders",
+        "Deformation in spherical shells subjected to internal pressure"
+      ]
+    }
+  ]
+}

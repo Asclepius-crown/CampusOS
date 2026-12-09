@@ -1,0 +1,29 @@
+{
+  "title": "Flight Vehicle Design Lab",
+  "code": "116701P",
+  "category": "lab",
+  "unitCount": 2,
+  "units": [
+    {
+      "title": "Topics Part 1",
+      "hours": null,
+      "topics": [
+        "Conduct a mission profile and requirement analysis for a selected flight vehicle.",
+        "Perform empirical aircraft weight estimation using standard statistical methods.",
+        "Determine fuel fraction and fuel weight distribution for a multi-segment mission.",
+        "Construct wing loading and thrust loading constraint diagrams using computational tools.",
+        "Analyze airfoil aerodynamic characteristics using XFOIL across multiple flow conditions",
+        "Perform wing and tail sizing using aerodynamic and geometric design parameters.",
+        "Compute aircraft stability and control derivatives using AVL or equivalent software",
+        "Simulate aircraft performance for take-off, climb, cruise, and landing phases.",
+        "Develop a conceptual CAD model of a complete flight vehicle configuration.",
+        "Prepare and present a comprehensive conceptual flight vehicle design report.."
+      ]
+    },
+    {
+      "title": "Prescribed Experiments",
+      "hours": null,
+      "topics": []
+    }
+  ]
+}

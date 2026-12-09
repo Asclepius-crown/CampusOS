@@ -1,0 +1,91 @@
+{
+  "title": "Business Analytics",
+  "code": "104701",
+  "category": "theory",
+  "unitCount": 5,
+  "units": [
+    {
+      "title": "Module 1: Business Analytics",
+      "hours": null,
+      "topics": [
+        "Overview Of Business Analytics",
+        "Scope Of Business Analytics",
+        "Business Analytics Process",
+        "Relationship Of Business Analytics Process And Organisation",
+        "Competitive Advantages Of Business Analytics",
+        "Statistical Tools: Statistical Notation",
+        "Descriptive Statistical Methods",
+        "Review Of Probability Distribution And Data Modelling",
+        "Sampling And Estimation Methods Overview"
+      ]
+    },
+    {
+      "title": "Module 2: Trendiness and Regression Analysis",
+      "hours": null,
+      "topics": [
+        "Modelling Relationships And Trends In Data",
+        "Simple Linear Regression",
+        "Important Resources",
+        "Business Analytics Personnel",
+        "Data And Models For Business Analytics",
+        "Problem Solving",
+        "Visualizing And Exploring Data",
+        "Business Analytics Technology"
+      ]
+    },
+    {
+      "title": "Module 3: Organization Structures of Business Analytics",
+      "hours": null,
+      "topics": [
+        "Team Management",
+        "Management Issues",
+        "Designing Information Policy",
+        "Outsourcing",
+        "Ensuring Data Quality",
+        "Measuring Contribution Of Business Analytics",
+        "Managing Changes",
+        "Descriptive Analytics",
+        "Predictive Analytics",
+        "Predictive Modelling Predictive Analytics Analysis",
+        "Data Mining",
+        "Data Mining Methodologies",
+        "Prescriptive Analytics And Its Step In The Business Analytics Process",
+        "Prescriptive Modelling",
+        "Nonlinear Optimization"
+      ]
+    },
+    {
+      "title": "Module 4: Forecasting Techniques",
+      "hours": null,
+      "topics": [
+        "Qualitative And Judgmental Forecasting",
+        "Statistical Forecasting Models",
+        "Forecasting Models For Stationary Time Series",
+        "Forecasting Models For Time Series With A Linear Trend",
+        "Forecasting Time Series With Seasonality",
+        "Regression Forecasting With Causal Variables",
+        "Selecting Appropriate Forecasting Models",
+        "Monte Carlo Simulation And Risk Analysis",
+        "Monte Carlo Simulation Using Analytic Solver Platform",
+        "New Product Development Model",
+        "Newsvendor Model",
+        "Overbooking Model",
+        "Cash Budget Model"
+      ]
+    },
+    {
+      "title": "Module 5: Decision Analysis and Recent Trends",
+      "hours": null,
+      "topics": [
+        "Decision Analysis: Formulating Decision Problems",
+        "Decision Strategies With The Without Outcome Probabilities",
+        "Decision Trees",
+        "The Value Of Information",
+        "Utility And Decision Making",
+        "Recent Trends: In Embedded And Collaborative Business Intelligence",
+        "Visual Data Recovery",
+        "Data Storytelling And Data Journalism"
+      ]
+    }
+  ]
+}

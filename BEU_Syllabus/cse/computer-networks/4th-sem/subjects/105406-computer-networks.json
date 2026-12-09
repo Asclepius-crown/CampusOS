@@ -1,0 +1,77 @@
+{
+  "title": "Computer Networks",
+  "code": "105406",
+  "category": "theory",
+  "unitCount": 6,
+  "units": [
+    {
+      "title": "Unit-1.0",
+      "hours": null,
+      "topics": [
+        "Overview of Data Communication and Networking: OSI Reference Model",
+        "TCP/IP Protocol Suite",
+        "Network Architecture and Physical Topology"
+      ]
+    },
+    {
+      "title": "Unit-2.0",
+      "hours": null,
+      "topics": [
+        "Physical Layer: Analog and Digital Signals",
+        "Transmission Impairment",
+        "Data Rate Limits",
+        "Performance Analysis of a Network",
+        "Representation and Synchronization of Bits",
+        "Analog and Digital Transmission Multiplexing and Spreading Techniques",
+        "Guided Transmission Media",
+        "Circuit",
+        "Packet and Virtual Circuit Switching"
+      ]
+    },
+    {
+      "title": "Unit-3.0",
+      "hours": null,
+      "topics": [
+        "Data Link Layer: Framing",
+        "Flow and Error Control (Noiseless and Noisy Channels Protocols)",
+        "PointToPoint Protocol",
+        "Random Access protocols (Pure/slotted ALOHA, CSMA/CD, CSMA/CA)",
+        "Controlled Access Protocol (Bit-Map, Polling and Token Passing)",
+        "Channelization (TDMA, FDMA, CDMA)",
+        "Physical Addressing and Ethernet",
+        "Connecting LANs and Virtual LANs"
+      ]
+    },
+    {
+      "title": "Unit-4.0",
+      "hours": null,
+      "topics": [
+        "Network Layer: Internet Protocol version 4 and 6",
+        "Address Mapping (ARP, RARP, BOOTP and DHCP)",
+        "ICMP and IGMP",
+        "Routing Algorithms"
+      ]
+    },
+    {
+      "title": "Unit-5.0",
+      "hours": null,
+      "topics": [
+        "Transport Layer: UDP",
+        "TCP",
+        "Congestion Control and QoS",
+        "Client-Server Model and Socket Interface"
+      ]
+    },
+    {
+      "title": "Unit-6.0",
+      "hours": null,
+      "topics": [
+        "Application Layer: DNS",
+        "Remote Logging",
+        "Electronic Mail (SMTP, POP)",
+        "FTP",
+        "Introduction to WWW and HTTP"
+      ]
+    }
+  ]
+}

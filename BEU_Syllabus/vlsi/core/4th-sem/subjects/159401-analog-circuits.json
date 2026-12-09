@@ -1,0 +1,83 @@
+{
+  "title": "Analog Circuits",
+  "code": "159401",
+  "category": "theory",
+  "unitCount": 6,
+  "units": [
+    {
+      "title": "Unit 1.0: Small Signal Amplifiers",
+      "hours": null,
+      "topics": [
+        "CB, CE, CC Configurations",
+        "Hybrid Model For Transistor At Low Frequencies",
+        "RC Coupled Amplifiers",
+        "Mid Band Model",
+        "Gain And Impedance",
+        "Comparisons Of Different Configurations",
+        "Emitter Follower",
+        "Darlington Pair (Derive Voltage Gain, Current Gain, Input And Output Impedance)",
+        "Hybrid-Model At High Frequencies (Pi - Model)"
+      ]
+    },
+    {
+      "title": "Unit 2.0: Multistage Amplifiers-I",
+      "hours": null,
+      "topics": [
+        "Cascade And Cascode Amplifiers",
+        "Calculations Of Gain, Impedance And Bandwidth",
+        "Design Of Multistage Amplifiers"
+      ]
+    },
+    {
+      "title": "Unit 3.0: Multistage Amplifiers-II",
+      "hours": null,
+      "topics": [
+        "Feedback Amplifiers: Feedback Concept",
+        "Classification Of Feedback Amplifiers",
+        "Properties Of Negative Feedback Amplifiers",
+        "Impedance Considerations In Different Configurations",
+        "Analysis Of Feedback Amplifiers"
+      ]
+    },
+    {
+      "title": "Unit 4.0: Field Effect Transistor",
+      "hours": null,
+      "topics": [
+        "Introduction",
+        "Classification",
+        "FET Characteristics",
+        "Operating Point",
+        "Biasing",
+        "FET Small Signal Model",
+        "Enhancement And Depletion Type MOSFETs",
+        "FET Amplifier Configurations (CD, CG And CS)"
+      ]
+    },
+    {
+      "title": "Unit 5.0: Oscillators",
+      "hours": null,
+      "topics": [
+        "Barkhausen Criterion",
+        "Sinusoidal Oscillators",
+        "The RC Phase-Shift Oscillator",
+        "Resonant Circuit Oscillators",
+        "A General Form Of Oscillator Circuit",
+        "The Wien-Bridge Oscillator",
+        "Crystal Oscillators",
+        "Hartley, Colpitt's And Clapp's Oscillator"
+      ]
+    },
+    {
+      "title": "Unit 6.0: Power Amplifiers",
+      "hours": null,
+      "topics": [
+        "Power Dissipations In Transistors",
+        "Amplifiers Classification (Class-A, Class-B, Class-C, Class-AB)",
+        "Efficiency Analysis",
+        "Push-Pull And Complementary Push-Pull Amplifiers",
+        "Cross Over Distortion And Harmonic Distortion In Push-Pull Amplifier",
+        "Tuned Amplifiers (Single, Double And Stagger Tuned Amplifier)"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,82 @@
+{
+  "title": "Database Management Systems",
+  "code": "dbms",
+  "category": "theory",
+  "unitCount": 9,
+  "units": [
+    {
+      "title": "Topics Part 1",
+      "hours": null,
+      "topics": [
+        "Data Abstraction, Data Independence.",
+        "Data Definition Language (DDL), Data Manipulation Language (DML).",
+        "Data models: Entity-relationship model, network model, relational and object oriented data models."
+      ]
+    },
+    {
+      "title": "Topics Part 2",
+      "hours": null,
+      "topics": [
+        "Integrity constraints, data manipulation operations."
+      ]
+    },
+    {
+      "title": "Topics Part 3",
+      "hours": null,
+      "topics": [
+        "Relational algebra, Tuple and domain relational calculus.",
+        "SQL3, DDL and DML constructs.",
+        "Open source and Commercial DBMS - MYSQL, ORACLE, DB2, SQL server."
+      ]
+    },
+    {
+      "title": "Topics Part 4",
+      "hours": null,
+      "topics": [
+        "Relational database design: Domain and data dependency, Armstrong’s axioms, Normal forms, Dependency preservation, Lossless design.",
+        "Query processing and optimization: Evaluation of relational algebra expressions, Query equivalence, Join strategies, Query optimization algorithms."
+      ]
+    },
+    {
+      "title": "Topics Part 5",
+      "hours": null,
+      "topics": [
+        "Indices, B-trees, hashing."
+      ]
+    },
+    {
+      "title": "Topics Part 6",
+      "hours": null,
+      "topics": [
+        "Concurrency control, ACID property, Serializability of scheduling.",
+        "Locking and timestamp based schedulers.",
+        "Multi-version and optimistic Concurrency Control schemes."
+      ]
+    },
+    {
+      "title": "Topics Part 7",
+      "hours": null,
+      "topics": [
+        "Database recovery."
+      ]
+    },
+    {
+      "title": "Topics Part 8",
+      "hours": null,
+      "topics": [
+        "Authentication, Authorization and access control.",
+        "DAC, MAC and RBAC models.",
+        "Intrusion detection, SQL injection."
+      ]
+    },
+    {
+      "title": "Topics Part 9",
+      "hours": null,
+      "topics": [
+        "Object oriented and object relational databases.",
+        "Logical databases, Web databases.",
+        "Distributed databases, Data warehousing and data mining."
+      ]
+    }
+  ]
+}

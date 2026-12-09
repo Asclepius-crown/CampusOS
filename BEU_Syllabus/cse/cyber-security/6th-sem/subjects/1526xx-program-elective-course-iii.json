@@ -1,0 +1,431 @@
+{
+  "title": "Program Elective Course-III",
+  "code": "1526XX",
+  "category": "elective",
+  "unitCount": 5,
+  "units": [],
+  "electiveOptions": [
+    {
+      "title": "Program Elective Course-III: Quantum Computing",
+      "code": "152612",
+      "modules": [
+        {
+          "title": "Unit-1.0: Introduction to Quantum Computing",
+          "hours": null,
+          "topics": [
+            "Motivation for studying Quantum Computing",
+            "Major players in the industry (IBM, Microsoft, Rigetti, D-Wave etc.)",
+            "Origin of Quantum Computing",
+            "Overview of major concepts in Quantum Computing",
+            "Qubits and multi-qubits states",
+            "Bra-ket notation",
+            "Bloch Sphere representation",
+            "Quantum Superposition",
+            "Quantum Entanglement"
+          ]
+        },
+        {
+          "title": "Unit-2.0: Math Foundation for Quantum Computing",
+          "hours": null,
+          "topics": [
+            "Matrix Algebra: basis vectors and orthogonality",
+            "Inner product and Hilbert spaces",
+            "Matrices and tensors",
+            "Unitary operators and projectors",
+            "Dirac notation",
+            "Eigen values and Eigen vectors"
+          ]
+        },
+        {
+          "title": "Unit-3.0: Building Blocks for Quantum Program",
+          "hours": null,
+          "topics": [
+            "Architecture of a Quantum Computing platform",
+            "Details of q-bit system of information representation: Block Sphere",
+            "Multi-qubits States"
+          ]
+        },
+        {
+          "title": "Unit-4.0: Quantum Superposition",
+          "hours": null,
+          "topics": [
+            "Quantum superposition of qubits (valid and invalid superposition)",
+            "Quantum Entanglement",
+            "Useful states from quantum algorithmic perceptive e.g. Bell State",
+            "Operation on qubits: Measuring and transforming using gates"
+          ]
+        },
+        {
+          "title": "Unit-5.0: Quantum Logic gates and Circuit",
+          "hours": null,
+          "topics": [
+            "Pauli",
+            "Hadamard",
+            "Phase shift",
+            "Controlled gates",
+            "Ising",
+            "Deutsch",
+            "Swap etc.",
+            "Programming model for a Quantum Computing Program: Steps performed on classical computer",
+            "Steps performed on Quantum Computer",
+            "Moving data between bits and qubits"
+          ]
+        },
+        {
+          "title": "Unit-6.0: Quantum Algorithms",
+          "hours": null,
+          "topics": [
+            "Basic techniques exploited by quantum algorithms",
+            "Amplitude amplification",
+            "Quantum Fourier Transform",
+            "Phase Kick-back",
+            "Quantum Phase estimation",
+            "Quantum Walks",
+            "Major Algorithms: Shor's Algorithm",
+            "Grover's Algorithm",
+            "Deutsch's Algorithm",
+            "Deutsch Jozsa Algorithm",
+            "OSS Toolkits for implementing Quantum program: IBM quantum experience",
+            "Microsoft Q",
+            "Rigetti PyQuil (QPU/QVM)"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Program Elective Course-III: Real Time Systems",
+      "code": "152613",
+      "modules": [
+        {
+          "title": "Unit-1.0: Introduction",
+          "hours": null,
+          "topics": [
+            "Hard vs. Soft real time systems",
+            "A reference model of real time system",
+            "Real-time scheduling: Clock driven approach",
+            "Weighted Round-robin approach",
+            "Priority driven approach",
+            "Dynamic vs. static system",
+            "Effective Release Times and Deadlines",
+            "EDF and LST algorithm",
+            "Optimality and Non-Optimality of the EDF and LST algorithms",
+            "Off line vs. online Scheduling"
+          ]
+        },
+        {
+          "title": "Unit-2.0: Clock-Driven Scheduling",
+          "hours": null,
+          "topics": [
+            "Static",
+            "Time-Driven scheduler",
+            "General structure of Cyclic Schedules",
+            "Cyclic Executives",
+            "Improving the Average Response Time Of Aperiodic Jobs",
+            "Scheduling Sporadic Jobs"
+          ]
+        },
+        {
+          "title": "Unit-3.0: Priority Driven Scheduling Of Periodic Tasks",
+          "hours": null,
+          "topics": [
+            "Fixe-priority vs. Dynamic priority algorithms",
+            "Maximum Schedulable Utilization",
+            "Optimality of the RM and DM algorithms",
+            "A Schedulability test for fixed-priority tasks with short response times",
+            "Sufficient Schedulability conditions for the RM and DM algorithms"
+          ]
+        },
+        {
+          "title": "Unit-4.0: Scheduling Aperiodic and Sporadic Jobs in Priority-Driven Systems",
+          "hours": null,
+          "topics": [
+            "Assumptions and Approaches",
+            "Deferrable Servers",
+            "Sporadic Servers",
+            "Constant Utilization",
+            "Total Bandwidth and Weighted Fair-Queueing Servers"
+          ]
+        },
+        {
+          "title": "Unit-5.0: Resources and Resource Access control",
+          "hours": null,
+          "topics": [
+            "Resource contention",
+            "Resource access control",
+            "Non-preemptive critical section",
+            "Basic Priority-Inheritance protocol",
+            "Basic Priority Ceiling Protocol",
+            "Stack based",
+            "Priority-ceiling protocol",
+            "Preemption ceiling protocol"
+          ]
+        },
+        {
+          "title": "Unit-6.0: Multiprocessor scheduling, Resource Access Control, and Synchronization",
+          "hours": null,
+          "topics": [
+            "Model of multiprocessor & distributed systems",
+            "Task assignment",
+            "Multiprocessor Priority-ceiling protocol",
+            "Elements of Scheduling Algorithms For End-to-End Periodic Tasks- IPS protocols",
+            "PM protocols",
+            "MPM protocol"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Program Elective Course-III: Bitcoin and Crypto Currencies",
+      "code": "152614",
+      "modules": [
+        {
+          "title": "Unit-1.0: Introduction to Cryptography",
+          "hours": null,
+          "topics": [
+            "Cryptographic Hash Functions",
+            "SHA-256",
+            "Hash Pointers and Data Structures",
+            "Merkle tree"
+          ]
+        },
+        {
+          "title": "Unit-2.0: Digital Signatures",
+          "hours": null,
+          "topics": [
+            "Elliptic curve group",
+            "Elliptic Curve Digital Signature Algorithm (ECDSA)",
+            "Public Keys as Identities",
+            "A Simple Crypto currency"
+          ]
+        },
+        {
+          "title": "Unit-3.0: Centralization vs. Decentralization",
+          "hours": null,
+          "topics": [
+            "Distributed consensus",
+            "Consensus without identity using a block chain"
+          ]
+        },
+        {
+          "title": "Unit-4.0: Incentives and proof of work",
+          "hours": null,
+          "topics": [
+            "Bitcoin transactions",
+            "Bitcoin Scripts",
+            "Applications of Bitcoin scripts",
+            "Bitcoin blocks",
+            "The Bitcoin network"
+          ]
+        },
+        {
+          "title": "Unit-5.0: Simple Local Storage",
+          "hours": null,
+          "topics": [
+            "Hot and Cold Storage",
+            "Splitting and Sharing Keys",
+            "Online Wallets and Exchanges",
+            "Payment Services",
+            "Transaction Fees",
+            "Currency Exchange Markets"
+          ]
+        },
+        {
+          "title": "Unit-6.0: Bitcoin Mining",
+          "hours": null,
+          "topics": [
+            "Mining pools",
+            "Mining incentives and strategies",
+            "Bitcoin and Anonymity: Anonymity Basics",
+            "Mixing",
+            "Zerocoin and Zerocash"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Program Elective Course-III: Block Chain Technology",
+      "code": "152615",
+      "modules": [
+        {
+          "title": "Unit-1.0: Introduction",
+          "hours": null,
+          "topics": [
+            "Overview of Block chain",
+            "Public Ledgers",
+            "Bitcoin",
+            "Smart Contracts",
+            "Block in a Block chain",
+            "Transactions",
+            "Distributed Consensus",
+            "Public vs Private Block chain",
+            "Understanding Crypto currency to Block chain",
+            "Permissioned Model of Block chain",
+            "Overview of Security aspects of Block chain Basic Crypto Primitives: Cryptographic Hash Function",
+            "Properties of a hash function",
+            "Hash pointer and Merkle tree",
+            "Digital Signature",
+            "Public Key Cryptography",
+            "A basic crypto currency"
+          ]
+        },
+        {
+          "title": "Unit-2.0: Understanding Block chain with Crypto currency",
+          "hours": null,
+          "topics": [
+            "Bitcoin and Block chain: Creation of coins",
+            "Payments and double spending",
+            "Bitcoin Scripts",
+            "Bitcoin P2P Network",
+            "Transaction in Bitcoin Network",
+            "Block Mining",
+            "Block propagation and block relay"
+          ]
+        },
+        {
+          "title": "Unit-3.0: Working with Consensus in Bitcoin",
+          "hours": null,
+          "topics": [
+            "Distributed consensus in open environments",
+            "Consensus in a Bitcoin network",
+            "Proof of Work (PoW) - basic introduction",
+            "Hashcash PoW",
+            "Bitcoin PoW",
+            "Attacks on PoW and the monopoly problem",
+            "Proof of Stake",
+            "Proof of Burn and Proof of Elapsed Time",
+            "The life of a Bitcoin Miner",
+            "Mining Difficulty",
+            "Mining Pool"
+          ]
+        },
+        {
+          "title": "Unit-4.0: Understanding Block chain for Enterprises",
+          "hours": null,
+          "topics": [
+            "Permissioned Block chain: Permissioned model and use cases",
+            "Design issues for Permissioned block chains",
+            "Execute contracts",
+            "State machine replication",
+            "Overview of Consensus models for permissioned block chain- Distributed consensus in closed environment",
+            "Paxos",
+            "RAFT Consensus",
+            "Byzantine general problem",
+            "Byzantine fault tolerant system",
+            "Lamport-Shostak-Pease BFT Algorithm",
+            "BFT over Asynchronous systems"
+          ]
+        },
+        {
+          "title": "Unit-5.0: Enterprise application of Block chain",
+          "hours": null,
+          "topics": [
+            "Cross border payments",
+            "Know Your Customer (KYC)",
+            "Food Security",
+            "Mortgage over Block chain",
+            "Block chain enabled Trade",
+            "We Trade - Trade Finance Network",
+            "Supply Chain Financing",
+            "Identity on Block chain"
+          ]
+        },
+        {
+          "title": "Unit-6.0: Block chain application development",
+          "hours": null,
+          "topics": [
+            "Hyperledger Fabric- Architecture",
+            "Identities and Policies",
+            "Membership and Access Control",
+            "Channels",
+            "Transaction Validation",
+            "Writing smart contract using Hyperledger Fabric",
+            "Writing smart contract using Ethereum",
+            "Overview of Ripple and Corda"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Program Elective Course-III: Pattern Recognition",
+      "code": "152616",
+      "modules": [
+        {
+          "title": "Unit-1.0: Introduction to Pattern Recognition",
+          "hours": null,
+          "topics": [
+            "Definition",
+            "Applications of Pattern Recognition",
+            "Supervised vs. Unsupervised Learning",
+            "Statistical vs. Structural Pattern Recognition",
+            "Pattern Recognition System Design",
+            "Overview of Feature Extraction and Selection"
+          ]
+        },
+        {
+          "title": "Unit-2.0: Statistical Pattern Recognition",
+          "hours": null,
+          "topics": [
+            "Bayes Decision Theory",
+            "Maximum Likelihood Estimation",
+            "Bayesian Classifier",
+            "Naïve Bayes Classifier",
+            "Parametric and Non-Parametric Approaches",
+            "K-Nearest Neighbors (KNN)",
+            "Probabilistic Graphical Models"
+          ]
+        },
+        {
+          "title": "Unit-3.0: Feature Extraction and Dimensionality Reduction",
+          "hours": null,
+          "topics": [
+            "Feature Selection Techniques",
+            "Principal Component Analysis (PCA)",
+            "Linear Discriminant Analysis (LDA)",
+            "Independent Component Analysis (ICA)",
+            "Singular Value Decomposition (SVD)",
+            "Feature Engineering for Pattern Recognition"
+          ]
+        },
+        {
+          "title": "Unit-4.0: Machine Learning for Pattern Recognition",
+          "hours": null,
+          "topics": [
+            "Support Vector Machines (SVM)",
+            "Decision Trees",
+            "Random Forest",
+            "Neural Networks (MLP, CNNs)",
+            "Deep Learning Approaches",
+            "Autoencoders",
+            "Performance Evaluation Metrics (Precision, Recall, F1-score, ROC Curve)"
+          ]
+        },
+        {
+          "title": "Unit-5.0: Clustering and Unsupervised Learning",
+          "hours": null,
+          "topics": [
+            "K-Means Clustering",
+            "Hierarchical Clustering",
+            "DBSCAN",
+            "Gaussian Mixture Models (GMM)",
+            "Self-Organizing Maps (SOM)",
+            "Hidden Markov Models (HMM)",
+            "Applications of Clustering in Pattern Recognition"
+          ]
+        },
+        {
+          "title": "Unit-6.0: Applications and Emerging Trends",
+          "hours": null,
+          "topics": [
+            "Pattern Recognition in Image Processing",
+            "Speech Recognition",
+            "Biometrics",
+            "Natural Language Processing (NLP)",
+            "Object Detection and Recognition",
+            "AI-driven Pattern Recognition",
+            "Ethical Considerations in Pattern Recognition"
+          ]
+        }
+      ]
+    }
+  ]
+}

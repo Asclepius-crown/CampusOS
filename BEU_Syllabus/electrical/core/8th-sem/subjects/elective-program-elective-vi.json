@@ -1,0 +1,264 @@
+{
+  "title": "Program Elective- VI",
+  "code": "ELECTIVE",
+  "category": "elective",
+  "unitCount": 3,
+  "units": [],
+  "electiveOptions": [
+    {
+      "title": "Power Quality And FACTS",
+      "code": "100804",
+      "modules": [
+        {
+          "title": "Module 1: Transmission Lines And Series/Shunt Reactive Power Compensation (4 hours)",
+          "hours": "4 hours",
+          "topics": [
+            "Basics Of AC Transmission",
+            "Analysis Of Uncompensated AC Transmission Lines",
+            "Passive Reactive Power Compensation",
+            "Shunt And Series Compensation At The Mid-point Of An AC Line",
+            "Comparison Of Series And Shunt Compensation"
+          ]
+        },
+        {
+          "title": "Module 2: Thyristor-based Flexible AC Transmission Controllers (FACTS) (6 hours)",
+          "hours": "6 hours",
+          "topics": [
+            "Description And Characteristics Of Thyristor-based FACTS Devices: Static VAR Compensator (SVC)",
+            "Thyristor Controlled Series Capacitor (TCSC)",
+            "Thyristor Controlled Braking Resistor And Single Pole Single Throw (SPST) Switch",
+            "Configurations/Modes Of Operation",
+            "Harmonics And Control Of SVC And TCSC",
+            "Fault Current Limiter"
+          ]
+        },
+        {
+          "title": "Module 3: Voltage Source Converter Based (FACTS) Controllers (8 hours)",
+          "hours": "8 hours",
+          "topics": [
+            "Voltage Source Converters (VSC): Six Pulse VSC",
+            "Multi-pulse And Multi-level Converters",
+            "Pulse-Width Modulation For VSCs",
+            "Selective Harmonic Elimination",
+            "Sinusoidal PWM And Space Vector Modulation",
+            "STATCOM: Principle Of Operation",
+            "Reactive Power Control: Type I And Type II Controllers",
+            "Static Synchronous Series Compensator (SSSC) And Unified Power Flow Controller (UPFC): Principle Of Operation And Control",
+            "Working Principle Of Interphase Power Flow Controller",
+            "Other Devices: GTO Controlled Series Compensator",
+            "Fault Current Limiter"
+          ]
+        },
+        {
+          "title": "Module 4: Application Of FACTS (4 hours)",
+          "hours": "4 hours",
+          "topics": [
+            "Application Of FACTS Devices For Power-flow Control And Stability Improvement",
+            "Simulation Example Of Power Swing Damping In A Single-machine Infinite Bus System Using A TCSC",
+            "Simulation Example Of Voltage Regulation Of Transmission Mid-point Voltage Using A STATCOM"
+          ]
+        },
+        {
+          "title": "Module 5: Power Quality Problems In Distribution Systems (4 hours)",
+          "hours": "4 hours",
+          "topics": [
+            "Power Quality Problems In Distribution Systems: Transient And Steady State Variations In Voltage And Frequency",
+            "Unbalance",
+            "Sags",
+            "Swells",
+            "Interruptions",
+            "Wave-form Distortions: Harmonics",
+            "Noise",
+            "Notching",
+            "DC- Offsets",
+            "Fluctuations",
+            "Flicker And Its Measurement",
+            "Tolerance Of Equipment: CBEMA Curve"
+          ]
+        },
+        {
+          "title": "Module 6: DSTATCOM (8 hours)",
+          "hours": "8 hours",
+          "topics": [
+            "Reactive Power Compensation",
+            "Harmonics And Unbalance Mitigation In Distribution Systems Using DSTATCOM And Shunt Active Filters",
+            "Synchronous Reference Frame Extraction Of Reference Currents",
+            "Current Control Techniques In For DSTATCOM"
+          ]
+        },
+        {
+          "title": "Module 7: Dynamic Voltage Restorer And Unified Power Quality Conditioner (6 hours)",
+          "hours": "6 hours",
+          "topics": [
+            "Voltage Sag/Swell Mitigation: Dynamic Voltage Restorer – Working Principle And Control Strategies",
+            "Series Active Filtering",
+            "Unified Power Quality Conditioner (UPQC): Working Principle",
+            "Capabilities And Control Strategies"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Power System Dynamics And Control",
+      "code": "100805",
+      "modules": [
+        {
+          "title": "Module 1: Introduction To Power System Operations (3 hours)",
+          "hours": "3 hours",
+          "topics": [
+            "Introduction To Power System Stability",
+            "Power System Operations And Control",
+            "Stability Problems In Power System",
+            "Impact On Power System Operations And Control"
+          ]
+        },
+        {
+          "title": "Module 2: Analysis Of Linear Dynamical System And Numerical Methods (5 hours)",
+          "hours": "5 hours",
+          "topics": [
+            "Analysis Of Dynamical System",
+            "Concept Of Equilibrium",
+            "Small And Large Disturbance Stability",
+            "Modal Analysis Of Linear System",
+            "Analysis Using Numerical Integration Techniques",
+            "Issues In Modeling: Slow And Fast Transients",
+            "Stiff System"
+          ]
+        },
+        {
+          "title": "Module 3: Modeling Of Synchronous Machines And Associated Controllers (12 hours)",
+          "hours": "12 hours",
+          "topics": [
+            "Modeling Of Synchronous Machine: Physical Characteristics",
+            "Rotor Position Dependent Model",
+            "D-Q Transformation",
+            "Model With Standard Parameters",
+            "Steady State Analysis Of Synchronous Machine",
+            "Short Circuit Transient Analysis Of A Synchronous Machine",
+            "Synchronization Of Synchronous Machine To An Infinite Bus",
+            "Modeling Of Excitation And Prime Mover Systems",
+            "Physical Characteristics And Models",
+            "Excitation System Control",
+            "Automatic Voltage Regulator",
+            "Prime Mover Control Systems",
+            "Speed Governors"
+          ]
+        },
+        {
+          "title": "Module 4: Modeling Of Other Power System Components (10 hours)",
+          "hours": "10 hours",
+          "topics": [
+            "Modeling Of Transmission Lines And Loads",
+            "Transmission Line Physical Characteristics",
+            "Transmission Line Modeling",
+            "Load Models - Induction Machine Model",
+            "Frequency And Voltage Dependence Of Loads",
+            "Other Subsystems – HVDC And FACTS Controllers",
+            "Wind Energy Systems"
+          ]
+        },
+        {
+          "title": "Module 5: Stability Analysis (11 hours)",
+          "hours": "11 hours",
+          "topics": [
+            "Angular Stability Analysis In Single Machine Infinite Bus System",
+            "Angular Stability In Multi-machine Systems–Intra-plant",
+            "Local And Inter-area Modes",
+            "Frequency Stability: Centre Of Inertia Motion",
+            "Load Sharing: Governor Droop",
+            "Single Machine Load Bus System: Voltage Stability",
+            "Introduction To Torsional Oscillations And The SSR Phenomenon",
+            "Stability Analysis Tools: Transient Stability Programs",
+            "Small Signal Analysis Programs"
+          ]
+        },
+        {
+          "title": "Module 6: Enhancing System Stability (4 hours)",
+          "hours": "4 hours",
+          "topics": [
+            "Planning Measures",
+            "Stabilizing Controllers (Power System Stabilizers)",
+            "Operational Measures-Preventive Control",
+            "Emergency Control"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Advanced Electric Drives",
+      "code": "103802",
+      "modules": [
+        {
+          "title": "Module 1: Power Converters For AC Drives (10 hours)",
+          "hours": "10 hours",
+          "topics": [
+            "PWM Control Of Inverter",
+            "Selected Harmonic Elimination",
+            "Space Vector Modulation",
+            "Current Control Of VSI",
+            "Three Level Inverter",
+            "Different Topologies",
+            "SVM For 3 Level Inverter",
+            "Diode Rectifier With Boost Chopper",
+            "PWM Converter As Line Side Rectifier",
+            "Current Fed Inverters With Self-commutated Devices",
+            "Control Of CSI",
+            "H Bridge As A 4-Q Drive"
+          ]
+        },
+        {
+          "title": "Module 2: Induction Motor Drives (10 hours)",
+          "hours": "10 hours",
+          "topics": [
+            "Different Transformations And Reference Frame Theory",
+            "Modeling Of Induction Machines",
+            "Voltage Fed Inverter Control-v/f Control",
+            "Vector Control",
+            "Direct Torque And Flux Control (DTC)"
+          ]
+        },
+        {
+          "title": "Module 3: Synchronous Motor Drives (6 hours)",
+          "hours": "6 hours",
+          "topics": [
+            "Modeling Of Synchronous Machines",
+            "Open Loop v/f Control",
+            "Vector Control",
+            "Direct Torque Control",
+            "CSI Fed Synchronous Motor Drives"
+          ]
+        },
+        {
+          "title": "Module 4: Permanent Magnet Motor Drives (6 hours)",
+          "hours": "6 hours",
+          "topics": [
+            "Introduction To Various PM Motors",
+            "BLDC And PMSM Drive Configuration",
+            "Comparison",
+            "Block Diagrams",
+            "Speed And Torque Control In BLDC And PMSM"
+          ]
+        },
+        {
+          "title": "Module 5: Switched Reluctance Motor Drives (6 hours)",
+          "hours": "6 hours",
+          "topics": [
+            "Evolution Of Switched Reluctance Motors",
+            "Various Topologies For SRM Drives",
+            "Comparison",
+            "Closed Loop Speed And Torque Control Of SRM"
+          ]
+        },
+        {
+          "title": "Module 6: DSP Based Motion Control (6 hours)",
+          "hours": "6 hours",
+          "topics": [
+            "Use Of DSPs In Motion Control",
+            "Various DSPs Available",
+            "Realization Of Some Basic Blocks In DSP For Implementation Of DSP Based Motion Control"
+          ]
+        }
+      ]
+    }
+  ]
+}

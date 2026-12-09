@@ -1,0 +1,57 @@
+{
+  "title": "Aircraft Materials and Production",
+  "code": "116404",
+  "category": "theory",
+  "unitCount": 6,
+  "units": [
+    {
+      "title": "Unit-1.0: Introduction, Light Metal Alloys and Aircraft Steels",
+      "hours": null,
+      "topics": [
+        "Properties Of Flight Vehicle Materials, Strength/Weight Ratio, Classification: Ferrous, Nonferrous, Ceramics, Composites, Polymers",
+        "Aluminium Alloys: Types, Identification, Properties, Heat Treatment, High Strength And Corrosion Alloys",
+        "Magnesium Alloys, Steels: Plain Carbon, Low Alloy Steels, Corrosion And Heat Resistant Steels, Maraging Steels",
+        "Applications To Aerospace Vehicles, Emerging Trends"
+      ]
+    },
+    {
+      "title": "Unit-2.0: High strength alloys, Composite Materials, Adhesives and Sealants",
+      "hours": null,
+      "topics": [
+        "Heat Resistant Materials: Iron, Nickel, Cobalt Base Alloys, Refractory Materials, Ceramics, Titanium Alloys, Inconel, Monel, Nimonic, Superalloys",
+        "Composites: Definition, Characteristics, Fibers (Glass, Carbon, Aramid, Boron), Matrix Materials, Manufacturing, Repairing, Bonded Structures, Adhesive Bonding, Sandwich Structures"
+      ]
+    },
+    {
+      "title": "Unit-3.0: Manufacturing Process-Casting-I",
+      "hours": null,
+      "topics": [
+        "Foundry Technology: Patterns, Allowances, Moulding Materials, Sand Properties, Core Making, Gating System Design",
+        "Moulding Practices: Green Sand, Dry Sand, Loam, Shell Moulding, Permanent Moulding, CO2 Moulding"
+      ]
+    },
+    {
+      "title": "Unit-4.0: Manufacturing Process-Casting-II",
+      "hours": null,
+      "topics": [
+        "Metal Casting: Sand Casting, Shell Mould, Investment Casting, Vacuum Casting, Die Casting, Centrifugal Casting, Continuous Casting, Casting Defects, Riser Design",
+        "Plastic Manufacturing: Compression Moulding, Transfer Moulding, Injection Moulding, Extrusion, Blow Moulding, Thermoforming"
+      ]
+    },
+    {
+      "title": "Unit-5.0: Manufacturing Process-Welding and Joining",
+      "hours": null,
+      "topics": [
+        "Welding, Soldering, Brazing, Adhesive Bonding, Arc Welding, Gas Welding, Resistance Welding, TIG, MIG, Friction Welding, Explosive Welding, Electron Beam, Laser Beam",
+        "Welding Defects, Electrodes, Riveting, Jig Design For Wing And Fuselage"
+      ]
+    },
+    {
+      "title": "Unit-6.0: Other Aircraft Manufacturing Processes",
+      "hours": null,
+      "topics": [
+        "Metal Working: Hot And Cold Working, Rolling, Extrusion, Forging, Sheet Metal Forming, Hydroforming, Marforming, High Energy Rate Forming, Integral Machining, Rapid Prototyping, Additive And Subtractive Processes"
+      ]
+    }
+  ]
+}

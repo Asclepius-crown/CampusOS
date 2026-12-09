@@ -1,0 +1,33 @@
+{
+  "title": "Instrumentation & Sensors Lab",
+  "code": "162503P",
+  "category": "lab",
+  "unitCount": 2,
+  "units": [
+    {
+      "title": "Topics Part 1",
+      "hours": null,
+      "topics": [
+        "Study of Generalized Measurement System",
+        "Calibration of Measuring Instruments",
+        "Evaluation of Static Characteristics of Sensors",
+        "Dynamic Response of First-Order Measurement System",
+        "Error Analysis and Statistical Treatment of Measurement Data",
+        "Measurement of Temperature Using RTD",
+        "Measurement of Temperature Using Thermistor",
+        "Measurement of Temperature Using Thermocouple",
+        "Displacement Measurement Using LVDT",
+        "Measurement of Force Using Strain Gauge",
+        "Measurement of Pressure Using Piezoresistive Sensor",
+        "Measurement of Humidity Using Resistive / Capacitive Sensor",
+        "Study of MEMS Sensors and Actuators",
+        "Study of Smart Sensors and Wireless Sensor Systems"
+      ]
+    },
+    {
+      "title": "Prescribed Experiments",
+      "hours": null,
+      "topics": []
+    }
+  ]
+}

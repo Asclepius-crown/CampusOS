@@ -1,0 +1,145 @@
+{
+  "title": "Open Elective- IV",
+  "code": "ELECTIVE",
+  "category": "elective",
+  "unitCount": 2,
+  "units": [],
+  "electiveOptions": [
+    {
+      "title": "Fluid Machinery",
+      "code": "103808",
+      "modules": [
+        {
+          "title": "Module 1: Introduction (2 hours)",
+          "hours": "2 hours",
+          "topics": [
+            "Classification Of Fluid Machinery"
+          ]
+        },
+        {
+          "title": "Module 2: Dynamic Action Of Fluid Jet (4 hours)",
+          "hours": "4 hours",
+          "topics": [
+            "Impact Of Fluid Jet On Fixed And Moving Flat Places",
+            "Impact Of Jet On Fixed And Moving Curved Vanes",
+            "Flow Over Radial Vanes",
+            "Jet Propulsions"
+          ]
+        },
+        {
+          "title": "Module 3: Euler's Fundamental Equation (2 hours)",
+          "hours": "2 hours",
+          "topics": [
+            "Euler's Fundamental Equation",
+            "Degree Of Reaction"
+          ]
+        },
+        {
+          "title": "Module 4: Hydraulic Turbines (10 hours)",
+          "hours": "10 hours",
+          "topics": [
+            "Hydraulic Turbines",
+            "Introduction",
+            "Classification",
+            "Impulse Turbine",
+            "Construction Details",
+            "Velocity Triangles",
+            "Power And Efficiency Calculations",
+            "Reaction Turbines",
+            "Constructional Details",
+            "Working Principle",
+            "Velocity Triangles",
+            "Power And Efficiency Calculations",
+            "Draft Tube",
+            "Cavitation",
+            "Governing"
+          ]
+        },
+        {
+          "title": "Module 5: Principle Of Similarity In Fluid Machinery (3 hours)",
+          "hours": "3 hours",
+          "topics": [
+            "Principle Of Similarity In Fluid Machinery",
+            "Testing Models And Selection Of Hydraulic Turbines"
+          ]
+        },
+        {
+          "title": "Module 6: Positive Displacement Pumps (4 hours)",
+          "hours": "4 hours",
+          "topics": [
+            "Positive Displacement Pumps: Reciprocating Pump",
+            "Working Principle",
+            "Classification",
+            "Slip",
+            "Indicator Diagram",
+            "Effect Of Friction And Acceleration",
+            "Theory Of Air Vessel",
+            "Performance Characteristics Gas Gear Oil Pump And Screw Pump"
+          ]
+        },
+        {
+          "title": "Module 7: Rotodynamic Pumps (7 hours)",
+          "hours": "7 hours",
+          "topics": [
+            "Rotodynamic Pumps: Introduction",
+            "Classification",
+            "Centrifugal Pump",
+            "Main Components",
+            "Working Principle Velocity Triangle",
+            "Effect Of Shape Of Blade Specific Speed",
+            "Heats",
+            "Power And Efficiency",
+            "Calculations Minimum Steering Speed",
+            "Multi Stage Pumps",
+            "Performance Characteristic",
+            "Comparison With Reciprocating Pump"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Internet Of Things",
+      "code": "100808",
+      "modules": [
+        {
+          "title": "Module 1: Introduction (9 hours)",
+          "hours": "9 hours",
+          "topics": [
+            "Internet Of Things Promises Definition Scope",
+            "Sensors For IoT Applications",
+            "Structure Of IoT",
+            "IoT Map Device"
+          ]
+        },
+        {
+          "title": "Module 2: Seven Generations Of IoT Sensors To Appear (9 hours)",
+          "hours": "9 hours",
+          "topics": [
+            "Industrial Sensors Description & Characteristics–First Generation – Description & Characteristics–Advanced Generation – Description & Characteristics–Integrated IoT Sensors – Description & Characteristics–Polytronics Systems – Description & Characteristics–Sensors Swarm – Description & Characteristics–Printed Electronics – Description & Characteristics–IoT Generation Roadmap"
+          ]
+        },
+        {
+          "title": "Module 3: Technological Analysis (9 hours)",
+          "hours": "9 hours",
+          "topics": [
+            "Wireless Sensor Structure–Energy Storage Module–Power Management Module–RF Module–Sensing Module"
+          ]
+        },
+        {
+          "title": "Module 4: IoT Development Examples (9 hours)",
+          "hours": "9 hours",
+          "topics": [
+            "ACOEM Eagle – En Ocean Push Button – NEST Sensor – Ninja Blocks -Focus On Wearable Electronics"
+          ]
+        },
+        {
+          "title": "Module 5: Preparing IoT Projects (9 hours)",
+          "hours": "9 hours",
+          "topics": [
+            "Creating The Sensor Project: Preparing Raspberry Pi-Clayster Libraries - Hardware- Interacting With The Hardware - Interfacing The Hardware- Internal Representation Of Sensor Values - Persisting Data - External Representation Of Sensor Values - Exporting Sensor Data - Creating The Actuator Project- Hardware - Interfacing The Hardware - Creating A Controller - Representing Sensor Values - Parsing Sensor Data - Calculating Control States - Creating A Camera - Hardware -Accessing The Serial Port On Raspberry Pi - Interfacing The Hardware - Creating Persistent Default Settings Adding Configurable Properties - Persisting The Settings - Working With The Current Settings Initializing The Camera"
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,83 @@
+{
+  "title": "Food Microbiology",
+  "code": "115304",
+  "category": "theory",
+  "unitCount": 6,
+  "units": [
+    {
+      "title": "Unit 1.0: Food Microbiology",
+      "hours": null,
+      "topics": [
+        "Developments in food microbiology",
+        "Prokaryotic and eukaryotic cell",
+        "Morphology",
+        "Structure",
+        "Microbiology and reproduction of bacteria",
+        "Yeast and mould"
+      ]
+    },
+    {
+      "title": "Unit 2.0: Culture and Microbial Growth",
+      "hours": null,
+      "topics": [
+        "Serial dilution",
+        "Pour plate",
+        "Streak plate",
+        "Spread plate",
+        "Slant broth and enrichment culture",
+        "Lyophilization",
+        "Growth curves",
+        "Synchronous growth",
+        "Doubling/generation time",
+        "Intrinsic and extrinsic factors",
+        "Relationship between number of generations and total number of microbes"
+      ]
+    },
+    {
+      "title": "Unit 3.0: Food Spoilage",
+      "hours": null,
+      "topics": [
+        "Microbiology of raw milk and fermented milk products viz. yoghurt",
+        "Cheese",
+        "Cereals products",
+        "Fruits and vegetable",
+        "Meat and meat products",
+        "Egg and fish"
+      ]
+    },
+    {
+      "title": "Unit 4.0: Spoilage and their effect on Human I",
+      "hours": null,
+      "topics": [
+        "Bacterial and fungal food spoilage",
+        "Food poisoning",
+        "Food borne infection",
+        "Food borne intoxication"
+      ]
+    },
+    {
+      "title": "Unit 5.0: Spoilage and their effect on Human II",
+      "hours": null,
+      "topics": [
+        "Toxins produced by Staphylococcus",
+        "Clostridium",
+        "Aspergillum",
+        "Bacterial pathogens- Salmonella",
+        "Bacillus",
+        "Listeria",
+        "E. coli",
+        "Shigella",
+        "Campylobacter"
+      ]
+    },
+    {
+      "title": "Unit 6.0: Microbial Control",
+      "hours": null,
+      "topics": [
+        "Source of microorganisms",
+        "Physical and chemical agents used in microbial control",
+        "Disinfected agents and its dynamics"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,479 @@
+{
+  "title": "Program Elective- VI",
+  "code": "ELECTIVE",
+  "category": "elective",
+  "unitCount": 7,
+  "units": [],
+  "electiveOptions": [
+    {
+      "title": "Program Elective: Hydraulic Modeling",
+      "code": "119810",
+      "modules": [
+        {
+          "title": "Unit-1.0: (5 hrs)",
+          "hours": "5 hrs",
+          "topics": [
+            "Basics Of Hydraulic Modelling (similarity Mechanics",
+            "Model Laws",
+            "Distinction Between Numerical And Hydraulic Models"
+          ]
+        },
+        {
+          "title": "Unit-2.0: (6 hrs)",
+          "hours": "6 hrs",
+          "topics": [
+            "Classification Of Hydraulic Modelling",
+            "Materials Used In The Model",
+            "Scale Effect",
+            "Design",
+            "Construction",
+            "Operation And Interpretation Of The Results)"
+          ]
+        },
+        {
+          "title": "Unit-3.0: (9 hrs)",
+          "hours": "9 hrs",
+          "topics": [
+            "Role Of Instrumentation And Data Processing",
+            "Gravity Dominated Models (modelling Of Energy Dissipaters",
+            "Overflow Spillways",
+            "Siphon Spillways",
+            "Bridge Piers",
+            "Vortex Formation",
+            "Cavitation",
+            "Flow Induced Vibrations)",
+            "Gravity Friction Models: (pumped Flow Models",
+            "Ship Models",
+            "Surge Tank Models)"
+          ]
+        },
+        {
+          "title": "Unit-4.0: (8 hrs)",
+          "hours": "8 hrs",
+          "topics": [
+            "Friction Dominated Models",
+            "River Models With Fixed And Mobile Bed",
+            "Basin And Reservoir Models",
+            "Tidal Models With Fixed And Mobile Bed"
+          ]
+        },
+        {
+          "title": "Unit-5.0: (7 hrs)",
+          "hours": "7 hrs",
+          "topics": [
+            "Estuarine Models",
+            "Harbor And Breakwater Models",
+            "Models Of Offshore Structures",
+            "Hybrid And Analogue Models"
+          ]
+        },
+        {
+          "title": "Unit-6.0: (7 hrs)",
+          "hours": "7 hrs",
+          "topics": [
+            "Scope And Limitations Of Hydraulic Modelling",
+            "Complementary Aspects Of Numerical And Hydraulic Modelling"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Program Elective: Biological Processes for Contaminant Removal",
+      "code": "119811",
+      "modules": [
+        {
+          "title": "Unit-1.0: (5 hrs)",
+          "hours": "5 hrs",
+          "topics": [
+            "Basics Of Hydraulic Modelling (similarity Mechanics",
+            "Model Laws",
+            "Distinction Between Numerical And Hydraulic Models"
+          ]
+        },
+        {
+          "title": "Unit-2.0: (6 hrs)",
+          "hours": "6 hrs",
+          "topics": [
+            "Classification Of Hydraulic Modelling",
+            "Materials Used In The Model",
+            "Scale Effect",
+            "Design",
+            "Construction",
+            "Operation And Interpretation Of The Results)"
+          ]
+        },
+        {
+          "title": "Unit-3.0: (9 hrs)",
+          "hours": "9 hrs",
+          "topics": [
+            "Role Of Instrumentation And Data Processing",
+            "Gravity Dominated Models (modelling Of Energy Dissipaters",
+            "Overflow Spillways",
+            "Siphon Spillways",
+            "Bridge Piers",
+            "Vortex Formation",
+            "Cavitation",
+            "Flow Induced Vibrations)",
+            "Gravity Friction Models: (pumped Flow Models",
+            "Ship Models",
+            "Surge Tank Models)"
+          ]
+        },
+        {
+          "title": "Unit-4.0: (8 hrs)",
+          "hours": "8 hrs",
+          "topics": [
+            "Friction Dominated Models",
+            "River Models With Fixed And Mobile Bed",
+            "Basin And Reservoir Models",
+            "Tidal Models With Fixed And Mobile Bed"
+          ]
+        },
+        {
+          "title": "Unit-5.0: (7 hrs)",
+          "hours": "7 hrs",
+          "topics": [
+            "Estuarine Models",
+            "Harbor And Breakwater Models",
+            "Models Of Offshore Structures",
+            "Hybrid And Analogue Models"
+          ]
+        },
+        {
+          "title": "Unit-6.0: (7 hrs)",
+          "hours": "7 hrs",
+          "topics": [
+            "Scope And Limitations Of Hydraulic Modelling",
+            "Complementary Aspects Of Numerical And Hydraulic Modelling"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Program Elective: Rural Water Supply and Onsite Sanitation Systems",
+      "code": "119812",
+      "modules": [
+        {
+          "title": "Unit-1.0: (8 hrs)",
+          "hours": "8 hrs",
+          "topics": [
+            "Attributes Of Water Supply Systems",
+            "Drinking Water Quality",
+            "Relationships Between Diseases And Water Quality",
+            "Hygiene And Sanitation"
+          ]
+        },
+        {
+          "title": "Unit-2.0: (9 hrs)",
+          "hours": "9 hrs",
+          "topics": [
+            "Need For Water Treatment",
+            "Point Of Use Water Treatment Systems",
+            "Filters",
+            "Bio-Sand Filters",
+            "Disinfection Systems For Rural Areas",
+            "Chlorination",
+            "Solar Disinfection Systems",
+            "Removal Of Arsenic",
+            "Fluoride And Iron"
+          ]
+        },
+        {
+          "title": "Unit-3.0: (5 hrs)",
+          "hours": "5 hrs",
+          "topics": [
+            "Onsite Sanitation Systems: Nexus Between Water Quality And Sanitation"
+          ]
+        },
+        {
+          "title": "Unit-4.0: (6 hrs)",
+          "hours": "6 hrs",
+          "topics": [
+            "Importance Of Hydrogeology On Selection Of Onsite Sanitation Systems"
+          ]
+        },
+        {
+          "title": "Unit-5.0: (7 hrs)",
+          "hours": "7 hrs",
+          "topics": [
+            "Design Of Septic Tanks",
+            "Single Pit And Double Pit Toilets"
+          ]
+        },
+        {
+          "title": "Unit-6.0: (7 hrs)",
+          "hours": "7 hrs",
+          "topics": [
+            "Small Bore Systems",
+            "Bio Digesters",
+            "Reed Beds",
+            "Constructed Wetlands",
+            "Sludge/Septage Management Systems"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Program Elective: Sustainable Construction Methods",
+      "code": "119813",
+      "modules": [
+        {
+          "title": "Unit-1.0: (9 hrs)",
+          "hours": "9 hrs",
+          "topics": [
+            "Types Of Foundations And Construction Methods",
+            "Basics Of Formwork And Staging",
+            "Common Building Construction Methods (conventional Walls And Slabs",
+            "Conventional Framed Structure With Blockwork Walls)"
+          ]
+        },
+        {
+          "title": "Unit-2.0: (7 hrs)",
+          "hours": "7 hrs",
+          "topics": [
+            "Modular Construction Methods For Repetitive Works",
+            "Precast Concrete Construction Methods",
+            "Basics Of Slip Forming For Tall Structures"
+          ]
+        },
+        {
+          "title": "Unit-3.0: (5 hrs)",
+          "hours": "5 hrs",
+          "topics": [
+            "Basic Construction Methods For Steel Structures",
+            "Basics Of Construction Methods For Bridges"
+          ]
+        },
+        {
+          "title": "Unit-4.0: (9 hrs)",
+          "hours": "9 hrs",
+          "topics": [
+            "Identification Of Cutting Edge Sustainable Construction Materials",
+            "Technologies",
+            "And Project Management Strategies For Use In The Construction Industry And Evaluation Of Their Potential To Reduce The Negative Environmental Impacts Of Construction Activity"
+          ]
+        },
+        {
+          "title": "Unit-5.0: (7 hrs)",
+          "hours": "7 hrs",
+          "topics": [
+            "Examination Of The Current LEED For New Construction Rating System",
+            "And Case Study Analysis Of Highly Successful Recent \"green Construction Projects\" Through Student Team Assignments And Presentations"
+          ]
+        },
+        {
+          "title": "Unit-6.0: (5 hrs)",
+          "hours": "5 hrs",
+          "topics": [
+            "Preparation For The LEED Green Associate Professional Licensing Exam"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Program Elective: Construction Engineering Materials",
+      "code": "119814",
+      "modules": [
+        {
+          "title": "Unit-1.0: (7 hrs)",
+          "hours": "7 hrs",
+          "topics": [
+            "Design",
+            "Production",
+            "Application Of Construction Materials Unique To Civil Engineering"
+          ]
+        },
+        {
+          "title": "Unit-2.0: (7 hrs)",
+          "hours": "7 hrs",
+          "topics": [
+            "Specification",
+            "And Quality Control Of Construction Materials Unique To Civil Engineering"
+          ]
+        },
+        {
+          "title": "Unit-3.0: (7 hrs)",
+          "hours": "7 hrs",
+          "topics": [
+            "Stones",
+            "Bricks",
+            "Mortars",
+            "Plain",
+            "Reinforced & Prestressed Concrete"
+          ]
+        },
+        {
+          "title": "Unit-4.0: (7 hrs)",
+          "hours": "7 hrs",
+          "topics": [
+            "Construction Chemicals",
+            "Structural Steel",
+            "High Tensile Steel"
+          ]
+        },
+        {
+          "title": "Unit-5.0: (7 hrs)",
+          "hours": "7 hrs",
+          "topics": [
+            "Carbon Composites",
+            "Plastics In Construction"
+          ]
+        },
+        {
+          "title": "Unit-6.0: (7 hrs)",
+          "hours": "7 hrs",
+          "topics": [
+            "3D Printing",
+            "Recycling Of Construction & Demolition Wastes"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Program Elective: Solid and Hazardous Waste Management",
+      "code": "119815",
+      "modules": [
+        {
+          "title": "Unit-1.0: (7 hrs)",
+          "hours": "7 hrs",
+          "topics": [
+            "Solid Wastes: Origin",
+            "Analysis",
+            "Composition And Characteristics",
+            "Integrated Solid Waste Management System: Collection",
+            "Storage",
+            "Segregation",
+            "Reuse And Recycling Possibilities",
+            "Transportation",
+            "Treatment / Processing And Transformation Techniques",
+            "Final Disposal"
+          ]
+        },
+        {
+          "title": "Unit-2.0: (7 hrs)",
+          "hours": "7 hrs",
+          "topics": [
+            "Management Of: Municipal",
+            "Biomedical",
+            "Nuclear",
+            "Electronic And Industrial Solid Wastes And The Rules And Regulations"
+          ]
+        },
+        {
+          "title": "Unit-3.0: (7 hrs)",
+          "hours": "7 hrs",
+          "topics": [
+            "Introduction To Hazardous Wastes",
+            "Definition Of Hazardous Waste",
+            "The Magnitude Of The Problem",
+            "Hazardous Waste: Risk Assessment",
+            "Environmental Legislation",
+            "Characterization And Site Assessment"
+          ]
+        },
+        {
+          "title": "Unit-4.0: (7 hrs)",
+          "hours": "7 hrs",
+          "topics": [
+            "Waste Minimization And Resource Recovery",
+            "Transportation Of Hazardous Waste",
+            "Physical",
+            "Chemical And Biological Treatment",
+            "Ground Water Contamination",
+            "Landfill Disposal"
+          ]
+        },
+        {
+          "title": "Unit-5.0: (7 hrs)",
+          "hours": "7 hrs",
+          "topics": [
+            "Current Management Practices",
+            "Environmental Audit",
+            "Pollution Prevention",
+            "Facility Development And Operation"
+          ]
+        },
+        {
+          "title": "Unit-6.0: (7 hrs)",
+          "hours": "7 hrs",
+          "topics": [
+            "Site Remediation: Quantitative Risk Assessment",
+            "Site And Subsurface Characterization",
+            "Containment",
+            "Remedial Alternatives"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Program Elective: Bridge Engineering",
+      "code": "119816",
+      "modules": [
+        {
+          "title": "Unit-1.0: (7 hrs)",
+          "hours": "7 hrs",
+          "topics": [
+            "General",
+            "Classification Of Bridges",
+            "Site Selection",
+            "Geometric And Hydraulic Design Consideration",
+            "Loading Standards For Highway And Railway Bridges",
+            "General Design Consideration"
+          ]
+        },
+        {
+          "title": "Unit-2.0: (7 hrs)",
+          "hours": "7 hrs",
+          "topics": [
+            "Optimum Spans",
+            "Concrete Bridges: Culverts",
+            "Slab",
+            "T-Beam",
+            "Box Girder Bridges",
+            "Balanced Cantilever Bridge",
+            "Cable Stayed Bridge",
+            "Extrados Bridges",
+            "Arch Bridge"
+          ]
+        },
+        {
+          "title": "Unit-3.0: (7 hrs)",
+          "hours": "7 hrs",
+          "topics": [
+            "Special Requirements For Prestressed Concrete Bridges",
+            "Steel Bridges: Plate Girder Bridge",
+            "Truss Bridge",
+            "Suspension Cable Bridge",
+            "Cable Stayed Bridge"
+          ]
+        },
+        {
+          "title": "Unit-4.0: (7 hrs)",
+          "hours": "7 hrs",
+          "topics": [
+            "Substructures: Design Of Piers And Abutments",
+            "Pile And Well Foundations",
+            "Bearings And Expansion Joints"
+          ]
+        },
+        {
+          "title": "Unit-5.0: (7 hrs)",
+          "hours": "7 hrs",
+          "topics": [
+            "Special Wearing Coats",
+            "Seismic Design Considerations",
+            "Aerodynamic Stability Considerations"
+          ]
+        },
+        {
+          "title": "Unit-6.0: (7 hrs)",
+          "hours": "7 hrs",
+          "topics": [
+            "Special Durability Measures",
+            "Provisions For Inspection And Maintenance"
+          ]
+        }
+      ]
+    }
+  ]
+}

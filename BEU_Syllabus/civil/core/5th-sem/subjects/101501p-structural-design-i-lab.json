@@ -1,0 +1,29 @@
+{
+  "title": "Structural Design-I Lab",
+  "code": "101501P",
+  "category": "lab",
+  "unitCount": 3,
+  "units": [
+    {
+      "title": "Perform all Experiments",
+      "hours": null,
+      "topics": []
+    },
+    {
+      "title": "List of Experiments:",
+      "hours": null,
+      "topics": [
+        "1. Design and drawing of singly reinforced, doubly reinforced rectangular and T-section simply supported and continuous beam.",
+        "2. Design and drawing of one way, two way simply supported and continuous slab system.",
+        "3. Design and drawing of Dog-legged and open wall type staircases.",
+        "4. Design and drawing of columns and foundation.",
+        "5. Design and drawing of Retaining wall. (Cantilever and counterfort)"
+      ]
+    },
+    {
+      "title": "Prescribed Experiments",
+      "hours": null,
+      "topics": []
+    }
+  ]
+}

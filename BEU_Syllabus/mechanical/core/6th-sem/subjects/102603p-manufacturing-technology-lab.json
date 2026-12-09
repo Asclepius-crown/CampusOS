@@ -1,0 +1,37 @@
+{
+  "title": "Manufacturing Technology Lab",
+  "code": "102603P",
+  "category": "lab",
+  "unitCount": 3,
+  "units": [
+    {
+      "title": "Topics Part 1",
+      "hours": null,
+      "topics": [
+        "Measurement of angle using Sine Center / Sine bar / bevel protractor",
+        "Measurement of alignment using Autocollimator / Roller set",
+        "Measurement of cutting tool forces using: a. Lathe tool Dynamometerb. Drill tool Dynamometer",
+        "a. Lathe tool Dynamometer",
+        "b. Drill tool Dynamometer",
+        "Measurement of Screw Threads Parameters using Two wire or Three-wire method",
+        "Measurements of Surface roughness, Using Tally Surf/Mechanical Comparator",
+        "Measurement of gear tooth profile using gear tooth Vernier/Gear tooth micrometer",
+        "Calibration of Micrometer using slip gauges",
+        "Measurement using Optical Flats"
+      ]
+    },
+    {
+      "title": "Topics Part 2",
+      "hours": null,
+      "topics": [
+        "a. Lathe tool Dynamometer",
+        "b. Drill tool Dynamometer"
+      ]
+    },
+    {
+      "title": "Prescribed Experiments",
+      "hours": null,
+      "topics": []
+    }
+  ]
+}

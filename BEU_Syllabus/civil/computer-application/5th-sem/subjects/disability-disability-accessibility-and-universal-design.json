@@ -1,0 +1,65 @@
+{
+  "title": "Disability, Accessibility and Universal Design",
+  "code": "disability",
+  "category": "theory",
+  "unitCount": 7,
+  "units": [
+    {
+      "title": "Topics Part 1",
+      "hours": null,
+      "topics": [
+        "Understanding concepts of diversity (may please include all vulnerable groups), inclusion, need and significance, impacts."
+      ]
+    },
+    {
+      "title": "Topics Part 2",
+      "hours": null,
+      "topics": [
+        "Theory of disability.",
+        "Various concepts and models.",
+        "Prevalence."
+      ]
+    },
+    {
+      "title": "Topics Part 3",
+      "hours": null,
+      "topics": [
+        "Disability Classification, functional limitations and key coping strategies in the environment.",
+        "For eg. Physical, Movement disabilities, Vision Impairments.",
+        "Hearing, Speech, Cognitive, Learning and other disabilities as per the RPWD Act 2016."
+      ]
+    },
+    {
+      "title": "Topics Part 4",
+      "hours": null,
+      "topics": [
+        "Physical, Social, Institutional Barriers in diverse National and International Contexts.",
+        "Introduction to Harmonized Guidelines, NBC, and other exemplary international codes and guidelines.",
+        "Basics of Accessibility Codes and their review."
+      ]
+    },
+    {
+      "title": "Topics Part 5",
+      "hours": null,
+      "topics": [
+        "Legislative Policies and Programs UNCRPD, RPWD Act, 2016, SDGs, and urban development programs in Indian context other international and national policies."
+      ]
+    },
+    {
+      "title": "Topics Part 6",
+      "hours": null,
+      "topics": [
+        "Evolution from Barrier Free Environment to Universal Design.",
+        "Definitions, Associated Myths and Concepts, Terminologies and Perspectives.",
+        "Universal Design Principles (International, Indian, UD goals) and their criteria."
+      ]
+    },
+    {
+      "title": "Topics Part 7",
+      "hours": null,
+      "topics": [
+        "Built Environment Case Studies from Urban Transportation and other contexts like peri urban, rural settings."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "title": "Strata Control Lab",
+  "code": "113507P",
+  "category": "lab",
+  "unitCount": 2,
+  "units": [
+    {
+      "title": "Topics Part 1",
+      "hours": null,
+      "topics": [
+        "Strata Behavior And Strata Control Management Plan Of A Mine",
+        "Conventional Support Systems",
+        "Constructional Features And Working Of Friction Props",
+        "Constructional Features And Working Of Hydraulic Props",
+        "Methods To Support Roofs By Cable Bolts And Roof Bolts",
+        "Withdrawal Of Supports By Sylvester Prop Withdrawal",
+        "Various Instruments Used For Monitoring Strata Behavior In Underground Geo-Structures",
+        "Stowing System And Its Necessary Arrangements On The Surface With Its Types"
+      ]
+    },
+    {
+      "title": "Prescribed Experiments",
+      "hours": null,
+      "topics": []
+    }
+  ]
+}

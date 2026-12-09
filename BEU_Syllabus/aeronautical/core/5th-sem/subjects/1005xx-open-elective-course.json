@@ -1,0 +1,834 @@
+{
+  "title": "Open Elective Course",
+  "code": "1005XX",
+  "category": "elective",
+  "unitCount": 9,
+  "units": [],
+  "electiveOptions": [
+    {
+      "title": "Open Elective: Design Thinking",
+      "code": "100512",
+      "modules": [
+        {
+          "title": "Unit 1.0: Basics of Design Thinking",
+          "hours": null,
+          "topics": [
+            "Over view of design thinking",
+            "Design Thinking Skills",
+            "Introduction to the Essential Ideation Techniques",
+            "Core elements of design thinking"
+          ]
+        },
+        {
+          "title": "Unit 2.0: Design Thinking Process",
+          "hours": null,
+          "topics": [
+            "Stages of design thinking process (explain with examples) Empathize",
+            "Define",
+            "Ideate",
+            "Prototype",
+            "Test",
+            "Design thinking frameworks: \"Head, Heart and Hand\"",
+            "\"Inspire, Ideate, Implement\"",
+            "\"Double Diamond\"",
+            "Mindset for design thinking: innovation heuristics",
+            "Behavior models",
+            "Ask 5 Why/5W+H questions",
+            "Overcoming cognitive fixedness",
+            "Exercises and case based discussions"
+          ]
+        },
+        {
+          "title": "Unit 3.0: Design Thinking in IT",
+          "hours": null,
+          "topics": [
+            "Diagrams and Maps in Design Thinking - Empathy map",
+            "Affinity diagram",
+            "Mind map",
+            "Journey map",
+            "Combining ideas into complex innovation concepts",
+            "Design Thinking to Business Process modeling Agile in Virtual collaboration environment",
+            "Thinking vs Agile Methodology"
+          ]
+        },
+        {
+          "title": "Unit 4.0: Design Thinking & Customer Centricity",
+          "hours": null,
+          "topics": [
+            "Scenario based Prototyping",
+            "Design Understanding customer needs: Voice of customer",
+            "Customer population",
+            "Type of customer needs",
+            "Gathering customer needs",
+            "Organizing and prioritizing customer needs",
+            "Generating concepts",
+            "Concept selection",
+            "Use of Design Thinking to Enhance Customer Experience",
+            "Parameters of Product experience",
+            "Alignment of Customer Expectations with Product Design"
+          ]
+        },
+        {
+          "title": "Unit 5.0: Innovation",
+          "hours": null,
+          "topics": [
+            "Innovation",
+            "Difference between innovation and creativity",
+            "Role of creativity and innovation",
+            "Creativity to Innovation"
+          ]
+        },
+        {
+          "title": "Unit 6.0: Process of Product Design",
+          "hours": null,
+          "topics": [
+            "Process of Product Design: introduction to product design",
+            "Product strategies",
+            "Product value",
+            "Product planning",
+            "Product specifications",
+            "Stages of Product Design",
+            "Examples of best product designs and functions"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Open Elective: Internet of Things",
+      "code": "100513",
+      "modules": [
+        {
+          "title": "Unit 1.0: Introduction to IoT",
+          "hours": null,
+          "topics": [
+            "Basics of IoT and its building blocks",
+            "Concept of IR 4.0 and IoT",
+            "Structure and planning involved for making an IoT project",
+            "Introducing IoT platforms",
+            "Development boards used in IoT Projects"
+          ]
+        },
+        {
+          "title": "Unit 2.0: Sensors",
+          "hours": null,
+          "topics": [
+            "Communication protocols used in IoT",
+            "Sensors and Actuators",
+            "Choosing the sensors and develop the boards depending on the requirements",
+            "Creating custom sensors and boards (digital and analog electronics circuits)",
+            "Introducing Embedded Systems"
+          ]
+        },
+        {
+          "title": "Unit 3.0: Raspberry Pi",
+          "hours": null,
+          "topics": [
+            "Introducing Raspberry pi",
+            "Setting up a Raspberry pi as our customized IoT server",
+            "Introducing ESP boards ESP8266/ESP32",
+            "Embedded C programming language"
+          ]
+        },
+        {
+          "title": "Unit 4.0: Arduino",
+          "hours": null,
+          "topics": [
+            "Arduino IDE",
+            "Setting up Arduino IDE to program other boards"
+          ]
+        },
+        {
+          "title": "Unit 5.0: IoT Web Applications",
+          "hours": null,
+          "topics": [
+            "Introducing Python Programming",
+            "Development of IoT web applications",
+            "Flask framework in Python programming",
+            "HTML",
+            "CSS and JavaScript programming languages for creating interactive GUIs",
+            "Introducing APIs and how to use them in the applications"
+          ]
+        },
+        {
+          "title": "Unit 6.0: IoT Security",
+          "hours": null,
+          "topics": [
+            "Security policies",
+            "Risk assessment",
+            "Concept of Cyber-security",
+            "Authentication techniques used in web applications",
+            "Authorization techniques used in web applications",
+            "Security in cloud computing",
+            "Securing your products from online attacks"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Open Elective: Green Energy Technologies",
+      "code": "100514",
+      "modules": [
+        {
+          "title": "Unit 1.0: Solar Energy Technology",
+          "hours": null,
+          "topics": [
+            "Solar energy- history",
+            "Sun light- properties",
+            "Solar cell physics",
+            "Dark and illuminate junctions characteristics",
+            "PV cell architecture and fabrication",
+            "PV cell PV Module and Array- characteristics",
+            "Estimation of solar panel requirement for the given application",
+            "Tilt angle calculation",
+            "Algorithm for maximum power point tracking"
+          ]
+        },
+        {
+          "title": "Unit 2.0: Solar Thermal Energy Technology",
+          "hours": null,
+          "topics": [
+            "Concentrating and non- Concentrating Solar thermal Collectors",
+            "Black bodies and radiation",
+            "Inclined surfaces and diffuse radiation Models",
+            "Absorber",
+            "Reflection plates",
+            "Operation",
+            "Collector Efficiency",
+            "Solar collector efficiency Factor"
+          ]
+        },
+        {
+          "title": "Unit 3.0: Wind Energy Technology",
+          "hours": null,
+          "topics": [
+            "Wind energy",
+            "Current status and future prospects in India",
+            "Wind resource assessment",
+            "Wind Turbines: types and components of horizontal and vertical axis wind turbines",
+            "Power extracted from wind",
+            "Betz limit",
+            "Airfoil",
+            "Lift and drag force-characteristics",
+            "Stand-alone systems",
+            "Wind pumps and small wind turbine - schemes and system design"
+          ]
+        },
+        {
+          "title": "Unit 4.0: Fuel Cell",
+          "hours": null,
+          "topics": [
+            "Operating principle of fuel cell",
+            "Types of fuel cell and polarization curves",
+            "Low and high temperature fuel cells",
+            "Fuel cell stacks",
+            "Advantage of electrochemical energy Conversion"
+          ]
+        },
+        {
+          "title": "Unit 5.0: Hydrogen Energy Technology",
+          "hours": null,
+          "topics": [
+            "Hydrogen energy System- components",
+            "Concepts and working principles of electrolysers",
+            "Methodologies of hydrogen energy extraction process",
+            "Monitoring",
+            "Control"
+          ]
+        },
+        {
+          "title": "Unit 6.0: Ocean Energy Technologies",
+          "hours": null,
+          "topics": [
+            "Ocean Energy: Introduction and types",
+            "Tidal Energy: General Arrangement",
+            "Components and working principle",
+            "Wave Energy: General Arrangement",
+            "Components and working principle",
+            "Marine Current: General Arrangement",
+            "Components and working principle",
+            "Ocean Thermal Energy Conversion: General Arrangement",
+            "Components and working principle"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Open Elective: Optimization Techniques",
+      "code": "100515",
+      "modules": [
+        {
+          "title": "Unit 1.0: Introduction",
+          "hours": null,
+          "topics": [
+            "Optimal design problem formulation",
+            "Concept of duality",
+            "Examples of optimization problems"
+          ]
+        },
+        {
+          "title": "Unit 2.0: Linear Programming Problems",
+          "hours": null,
+          "topics": [
+            "Linear programming",
+            "Simplex method and Dual method",
+            "Applications"
+          ]
+        },
+        {
+          "title": "Unit 3.0: Single Variable Optimization",
+          "hours": null,
+          "topics": [
+            "Optimality Criteria",
+            "Bracketing methods"
+          ]
+        },
+        {
+          "title": "Unit 4.0: Single Variable Optimization (Direct Search & Gradient based)",
+          "hours": null,
+          "topics": [
+            "Direct search methods",
+            "Gradient based methods"
+          ]
+        },
+        {
+          "title": "Unit 5.0: Multivariable Unconstrained Optimization",
+          "hours": null,
+          "topics": [
+            "Optimality Criteria",
+            "Direct search method",
+            "Gradient based methods"
+          ]
+        },
+        {
+          "title": "Unit 6.0: Constrained Optimization",
+          "hours": null,
+          "topics": [
+            "Optimality Criteria",
+            "Transformation methods",
+            "Applications"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Open Elective: Non-Destructive Testing",
+      "code": "100516",
+      "modules": [
+        {
+          "title": "Unit 1.0: Introduction to Non-Destructive Testing",
+          "hours": null,
+          "topics": [
+            "NDT versus Mechanical Testing",
+            "Overview of the Non-Destructive Testing Methods for the detection of manufacturing defects as well as material characterization",
+            "Various physical characteristics of materials and their applications in NDT",
+            "Visual Testing",
+            "Types of VT",
+            "Relative merits and limitations"
+          ]
+        },
+        {
+          "title": "Unit 2.0: Liquid Penetrant Testing",
+          "hours": null,
+          "topics": [
+            "Liquid Penetrant Testing Principles",
+            "Types and properties of liquid penetrants",
+            "Developers",
+            "Testing Procedure",
+            "Control and measurement of penetrant process variables"
+          ]
+        },
+        {
+          "title": "Unit 3.0: Magnetic Particle Testing",
+          "hours": null,
+          "topics": [
+            "Magnetic Particle Testing- Theory of magnetism",
+            "Inspection materials",
+            "Magnetization methods",
+            "Interpretation and evaluation of test indications",
+            "Principles and methods of demagnetization",
+            "Residual magnetism"
+          ]
+        },
+        {
+          "title": "Unit 4.0: Ultrasonic Inspection Method",
+          "hours": null,
+          "topics": [
+            "Characteristics of ultrasonic waves",
+            "Types of Ultrasonic Waves Principles of wave propagation Attenuation",
+            "Principle of pulse echo method",
+            "Through transmission method",
+            "Resonance method",
+            "Data presentation A, B and C scan displays - Ultrasonic testing and evaluation of base material",
+            "Ultrasonic test indications",
+            "Safety and precautions",
+            "Focusing Techniques: Synthetic aperture focusing technique (SAFT)",
+            "Time of flight diffraction (TOFD)",
+            "Signal analysis",
+            "Capabilities",
+            "Effectiveness and Limitations of Ultrasonic Testing"
+          ]
+        },
+        {
+          "title": "Unit 5.0: Radiography",
+          "hours": null,
+          "topics": [
+            "Principle",
+            "Interaction of X-Ray with matter",
+            "Imaging",
+            "Film and film less techniques",
+            "Types and use of filters and screens",
+            "Geometric factors",
+            "Inverse square law",
+            "Characteristics of films graininess",
+            "Density",
+            "Speed",
+            "Contrast",
+            "Characteristic curves",
+            "Penetrameters",
+            "Exposure charts; Radiographic equivalence",
+            "Applications",
+            "Fluoroscopy Xero-Radiography",
+            "Computed Radiography",
+            "Computed Tomography"
+          ]
+        },
+        {
+          "title": "Unit 6.0: Industrial Applications of Non-Destructive Evaluation",
+          "hours": null,
+          "topics": [
+            "Span of NDE Activities Railways",
+            "Nuclear",
+            "Non-nuclear and Chemical Industries",
+            "Aircraft and Aerospace Industries",
+            "Automotive Industries",
+            "Offshore Gas and Petroleum Projects",
+            "Coal Mining Industry",
+            "NDE of pressure vessels",
+            "Castings",
+            "Welded constructions"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Open Elective: Embedded Systems",
+      "code": "100517",
+      "modules": [
+        {
+          "title": "Unit 1.0: Introduction to Embedded System",
+          "hours": null,
+          "topics": [
+            "Block diagram of embedded system",
+            "Embedded system vs. General Computing system",
+            "Harvard and Von-Neumann Architecture",
+            "RISC and CISC Processors",
+            "Main components of an Embedded system",
+            "Important characteristics of an embedded system: processor power",
+            "Memory",
+            "Operating system",
+            "Reliability",
+            "Performance",
+            "Power consumption",
+            "Flexibility",
+            "Advantages & Disadvantages of an Embedded system",
+            "Application areas of an Embedded system"
+          ]
+        },
+        {
+          "title": "Unit 2.0: Atmel & PIC Microcontroller IC",
+          "hours": null,
+          "topics": [
+            "Atmel Microcontroller: Basics of ATMEL Microcontroller: Pin Diagram and its functions",
+            "Atmel Microcontroller family",
+            "Arduino Microcontroller board: IDE (Integrated development Environment)",
+            "Types of Arduino Board and its specifications",
+            "PIC Microcontroller: Introduction",
+            "Pin Configuration",
+            "Architecture",
+            "Instruction Set",
+            "Application"
+          ]
+        },
+        {
+          "title": "Unit 3.0: Programming using Embedded C",
+          "hours": null,
+          "topics": [
+            "Introduction to Embedded C",
+            "Embedded C & C Language",
+            "Embedded C basic operators",
+            "Instruction set of Embedded C:Arithmetic operations",
+            "Logical operations",
+            "Data transfer operation",
+            "Decision control and Looping",
+            "Timer/Counter Programming",
+            "Serial communication programming"
+          ]
+        },
+        {
+          "title": "Unit 4.0: Communication Standards",
+          "hours": null,
+          "topics": [
+            "Modes of data communication: Serial & Parallel",
+            "Synchronous and Asynchronous Communication",
+            "Serial communication standards RS 232 and RS485",
+            "External Communication Interface: Bluetooth",
+            "Wi-Fi",
+            "Zigbee",
+            "GSM",
+            "GPRS"
+          ]
+        },
+        {
+          "title": "Unit 5.0: Communication Protocol",
+          "hours": null,
+          "topics": [
+            "Communication protocols: UART",
+            "SPI",
+            "I2C",
+            "RTOS (Real time operating system): Basics of RTOS",
+            "Types of RTOs and Characteristics of RTOS"
+          ]
+        },
+        {
+          "title": "Unit 6.0: Interfacing I/O Devices",
+          "hours": null,
+          "topics": [
+            "I/O Interfacing with: Switch(s) and Keypad",
+            "LCD and LED Display",
+            "OLED and TFT Display",
+            "Relay",
+            "Interfacing with: ADC and DAC",
+            "Stepper motor DC Motor",
+            "Other Sub systems: Reset circuit",
+            "Oscillator circuit",
+            "Watch dog timer"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Open Elective: Renewable Energy Sources",
+      "code": "100518",
+      "modules": [
+        {
+          "title": "Unit 1.0: Solar Energy",
+          "hours": null,
+          "topics": [
+            "Sun as a source of energy",
+            "Solar energy-Importance",
+            "Solar radiation at the earth's surface",
+            "Measurement of Solar radiation-Pyroheliometer",
+            "Pyranometer",
+            "Sunshine recorder",
+            "Solar still",
+            "Solar pond",
+            "Storage of solar energy for heating"
+          ]
+        },
+        {
+          "title": "Unit 2.0: Wind Energy",
+          "hours": null,
+          "topics": [
+            "Factors influencing wind",
+            "Wind shear and turbulence",
+            "Wind speed monitoring",
+            "Site selection for wind turbine",
+            "Wind Energy Conversion System (WECS)",
+            "Classification of WECS",
+            "WECS- Characteristics"
+          ]
+        },
+        {
+          "title": "Unit 3.0: Biomass Energy",
+          "hours": null,
+          "topics": [
+            "Photosynthesis process",
+            "Biomass fuels",
+            "Biomass conversion technologies",
+            "Urban waste to energy conversion",
+            "Biomass gasification",
+            "Biomass to ethanol production",
+            "Biomass electrical power generation",
+            "Factors affecting the biomass generation"
+          ]
+        },
+        {
+          "title": "Unit 4.0: Hydrogen Energy",
+          "hours": null,
+          "topics": [
+            "Concepts of hydrogen energy",
+            "Components of hydrogen energy",
+            "Working principles of electrolysers",
+            "Hydrogen energy extraction",
+            "Methodologies",
+            "Hydrogen energy extraction process",
+            "Monitoring and control"
+          ]
+        },
+        {
+          "title": "Unit 5.0: Ocean",
+          "hours": null,
+          "topics": [
+            "Principle of Ocean Thermal Energy Conversion: off shore and onshore",
+            "Tidal Current",
+            "High and Low Tides",
+            "Ocean tidal energy conversion schemes"
+          ]
+        },
+        {
+          "title": "Unit 6.0: Geothermal Energy",
+          "hours": null,
+          "topics": [
+            "Origin and distribution of geothermal energy",
+            "Site selection for geothermal energy",
+            "Economic aspects about tidal energy",
+            "Conversion plant"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Open Elective: MATLAB for Engineers",
+      "code": "100519",
+      "modules": [
+        {
+          "title": "Unit 1.0: Introduction to MATLAB",
+          "hours": null,
+          "topics": [
+            "MATLAB",
+            "Command window",
+            "Computing with MATLAB",
+            "Math Built-in functions",
+            "Variables",
+            "Numbers",
+            "Operators",
+            "Expressions",
+            "Input and output",
+            "Vector in MATLAB",
+            "Matrices in MATLAB",
+            "Arrays in MATLAB",
+            "Muti-dimensional matrices and Arrays",
+            "Array addressing",
+            "Cell Arrays",
+            "Structure Arrays",
+            "Built in functions for analyzing arrays",
+            "Element by Element Operations",
+            "Polynomial Operations Using Arrays"
+          ]
+        },
+        {
+          "title": "Unit 2.0: Plots",
+          "hours": null,
+          "topics": [
+            "Introduction to graphs & plots",
+            "Different type of plot designing",
+            "2D & 3D plots",
+            "Scientific data based plots",
+            "Plot editing & handling",
+            "Plotting Images",
+            "Plot commands",
+            "Multiple plots on the same page",
+            "Line plots",
+            "Mesh and surface plots",
+            "Plots with special graphics",
+            "Files and File Management- Import/Export"
+          ]
+        },
+        {
+          "title": "Unit 3.0: GUI",
+          "hours": null,
+          "topics": [
+            "Introduction to Graphical User Interface",
+            "GUIDE tool",
+            "Interfacing of MATLAB script and GUI"
+          ]
+        },
+        {
+          "title": "Unit 4.0: Programming using MATLAB",
+          "hours": null,
+          "topics": [
+            "Operators and Variables",
+            "Operators and Functions",
+            "Conditional statements",
+            "Loops",
+            "Nested Loops",
+            "The break and continue commands",
+            "Function file",
+            "Debugging Mat Lab Programs",
+            "Examples of simple User-defined functions",
+            "Comparison between script files and function files"
+          ]
+        },
+        {
+          "title": "Unit 5.0: Mathematical Computing with MATLAB",
+          "hours": null,
+          "topics": [
+            "Polynomial Addition and Subtraction",
+            "Polynomial Multiplication and Division",
+            "Formulation of Polynomial Equation",
+            "Polynomial Differentiation and Integration",
+            "Polynomial Curve Fitting",
+            "Examples",
+            "Solving equation of one variable",
+            "Finding minimum or maximum of a function"
+          ]
+        },
+        {
+          "title": "Unit 6.0: Introduction to MATLAB Toolboxes and Simulink",
+          "hours": null,
+          "topics": [
+            "Simulink Introduction",
+            "Image & Video processing Toolbox",
+            "Fuzzy Logic Toolbox",
+            "Neural Network Toolbox",
+            "SIMSCAPE",
+            "Machine Learning",
+            "Artificial Intelligence"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Open Elective: Additive Manufacturing",
+      "code": "100520",
+      "modules": [
+        {
+          "title": "Unit 1.0: Additive Manufacturing Introduction and Data Preparation for 3D Printing",
+          "hours": null,
+          "topics": [
+            "CAD-CAM and its integration",
+            "CAD- Part and Surface modeling",
+            "CAD file formats",
+            "Additive v/s Conventional Manufacturing processes",
+            "Process chain for 3D Printing",
+            "Classification of 3D Printing Processes",
+            "Product design and prototyping",
+            "Reverse Engineering for 3D Printing",
+            "3D Scanners and working",
+            "Data Preparation for 3D Printing: STL interface Specification",
+            "STL data generation",
+            "STL data Manipulation",
+            "Advantages and limitations of STL file format",
+            "Open files",
+            "Repair of STL files",
+            "Alternative 3D Printing interfaces",
+            "Part orientation and support generation",
+            "Factors affecting part orientation",
+            "Various models for part orientation determination",
+            "The function of part supports",
+            "Support structure design",
+            "Automatic support structure generation",
+            "Model Slicing and Contour Data organization",
+            "Direct and adaptive slicing: Identification of peak features",
+            "Adaptive layer thickness determination",
+            "Tool path generation"
+          ]
+        },
+        {
+          "title": "Unit 2.0: 3D Printing Materials",
+          "hours": null,
+          "topics": [
+            "Various forms of 3D printing raw material- Liquid",
+            "Solid",
+            "Wire",
+            "Powder",
+            "Polymers",
+            "Metals",
+            "Non-Metals",
+            "Ceramics",
+            "Polymers and their properties",
+            "Powder Preparation and their desired properties",
+            "3D Printing material for FDM",
+            "SLA",
+            "SLS",
+            "Binder Jetting",
+            "Material Jetting and Direct Energy deposition 3D printing processes",
+            "Choosing the right 3D Printing material on the basis of performance requirements and material properties"
+          ]
+        },
+        {
+          "title": "Unit 3.0: Solid based 3D Printing Processes",
+          "hours": null,
+          "topics": [
+            "Basic principle and working of Fused Deposition Modeling (FDM) process",
+            "Construction details and working of established FDM based 3D printers for plastics parts",
+            "Producing a part using FDM based 3D Printer",
+            "Liquefaction",
+            "Solidification and bonding",
+            "Laminated Object Manufacturing process",
+            "Accuracy",
+            "Precision and Tolerance in 3D printing",
+            "3D Printer software- Fusion 360",
+            "Solidworks",
+            "Onshape",
+            "Tinkercad",
+            "UltimakerCura",
+            "MeshLab",
+            "Simplyfy 3D",
+            "Repetier host",
+            "Slic3r",
+            "Etc. use and operation of anyone",
+            "Cost estimation of FDM 3D printed component"
+          ]
+        },
+        {
+          "title": "Unit 4.0: Liquid based 3D Printing Processes",
+          "hours": null,
+          "topics": [
+            "Photo polymerization",
+            "Principle and working of stereo lithography apparatus",
+            "SLA based 3D printing processes",
+            "SLA based 3D printing process materials",
+            "Scanning techniques",
+            "Curing processes",
+            "Cost estimation of SLA 3D printed component"
+          ]
+        },
+        {
+          "title": "Unit 5.0: Powder based 3D Printing Processes",
+          "hours": null,
+          "topics": [
+            "Powder fusion mechanism",
+            "Principle and working of Selective Laser Sintering (SLS) process",
+            "SLS based 3D printers",
+            "Laser Engineering Net Shaping process",
+            "Electron Beam Melting",
+            "Binder Jet 3D Printing",
+            "Materials and Process parameters for SLS based 3D printing processes",
+            "Cost estimation of SLS based 3D printed component"
+          ]
+        },
+        {
+          "title": "Unit 6.0: Post Processing and Quality",
+          "hours": null,
+          "topics": [
+            "Need of post processing: Functional and Aesthetic reasons",
+            "Steps of Post Processing: Cleaning/Support removal",
+            "Fixing",
+            "Curing or hardening",
+            "Surface finishing",
+            "Colouring",
+            "Cleaning: Support Removal (FDM and Material Jetting); Powder Removal (SLS and Powder Bed Fusion); Washing (SLA and Photopolymerisation)",
+            "Fixing: Filling",
+            "Gluing",
+            "Welding",
+            "Surface finishing: Sanding",
+            "Polishing",
+            "Tumbling",
+            "Hydro dipping",
+            "Epoxy coating",
+            "Electro Plating",
+            "Vapour smoothing-Acetone treatment",
+            "Colouring",
+            "Coating",
+            "Priming and Painting",
+            "Inspection and testing: Digital",
+            "Visual",
+            "Physical",
+            "Defects and their causes"
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "title": "Automation in Manufacturing Lab",
+  "code": "102605P",
+  "category": "lab",
+  "unitCount": 2,
+  "units": [
+    {
+      "title": "Topics Part 1",
+      "hours": null,
+      "topics": [
+        "Case study on automated system of any industry.",
+        "Practice programming on manual part program.",
+        "Practice Programming on APT.",
+        "Demonstration on robot.",
+        "Performance on robot.",
+        "Demonstration on CNC lathe.",
+        "Performance on CNC lathe.",
+        "Performance and simulation with CNC lathe software.",
+        "Demonstration on CNC milling.",
+        "Performance on CNC milling.",
+        "Performance and simulation with CNC milling software.",
+        "Case study on Computer aided process planning.",
+        "Case study on part coding and group technology.",
+        "Case study on Computer aided quality control.",
+        "Case study on flexible manufacturing system."
+      ]
+    },
+    {
+      "title": "Prescribed Experiments",
+      "hours": null,
+      "topics": []
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+# Communication Skills Lab (100101P)
+
+- **Branch:** Fire Tech. & Safety (FIRE)
+- **Track:** Core / Standard Curriculum
+- **Semester:** 1st Semester
+- **Category:** lab
+- **Units:** 2
+- **Source:** https://www.beuconnect.in/syllabus/fire/1st-sem
+
+## Laboratory Experiments
+
+- LE-1 Skills of Communication (LSRW)
+- LE-2 Introduction: Social, Academic, and Professional
+- LE-3 Oral Presentation
+- LE-4 Anchoring and Addressing
+- LE-5 Interview
+- LE-6 Group Discussion
+- LE-7 Debate, Seminar, Symposium, Conference
+- LE-8 Just A Minute Technique with Out of the Box Thinking
+- LE-9 Sounds, Intonation, and IPA
+- LE-10 Activities: Role Play, Peer Activities, and Group Activities
+
+## Prescribed Experiments

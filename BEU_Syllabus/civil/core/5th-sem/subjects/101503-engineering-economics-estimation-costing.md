@@ -1,0 +1,37 @@
+# Engineering Economics, Estimation & Costing (101503)
+
+- **Branch:** Civil Engineering (CIVIL)
+- **Track:** Core / Standard Curriculum
+- **Semester:** 5th Semester
+- **Category:** theory
+- **Units:** 6
+- **Source:** https://www.beuconnect.in/syllabus/civil/5th-sem
+
+## Unit- 1.0: 8 hrs
+
+- Basic Principles and Methodology of Economics. Demand/Supply – elasticity –Government Policies and Application. Theory of the Firm and Market Structure. Basic Macro-economic Concepts (including GDP/GNP/NI/Disposable Income) and Identities for both closed and open economies. Aggregate demand and Supply (IS/LM). Price Indices (WPI/CPI), Interest rates, Direct and Indirect Taxes.
+- Public Sector Economics –Welfare, Externalities, Labour Market. Components of Monetary and Financial System, Central Bank –Monetary Aggregates; Commercial Banks & their functions; Capital and Debt Markets. Monetary and Fiscal Policy Tools & their impact on the economy – Inflation and Phillips Curve.
+
+## Unit- 2.0: 7 hrs
+
+- Elements of Business/Managerial Economics and forms of organizations. Cost & Cost Control –Techniques, Types of Costs, Lifecycle costs, Budgets, Break even Analysis, Capital Budgeting, Application of Linear Programming. Investment Analysis – NPV, ROI, IRR, Payback Period, Depreciation, Time value of money (present and future worth of cash flows).
+- Business Forecasting –Elementary techniques. Statements – Cash flow, Financial. Case Study Method.
+
+## Unit- 3.0: 4 hrs
+
+- Indian economy - Brief overview of post-independence period – plans. Post reform Growth, Structure of productive activity. Issues of Inclusion – Sectors, States/Regions, Groups of people (M/F), Urbanization. Employment–Informal, Organized, Unorganized, Public, Private. Challenges and Policy Debates in Monetary, Fiscal, Social, External sectors.
+
+## Unit- 4.0: 9 hrs
+
+- Estimation / Measurements for various items- Introduction to the process of Estimation; Use of relevant Indian Standard Specifications for the same, taking out quantities from the given requirements of the work, comparison of different alternatives, Bar bending schedules, Mass haul Diagrams, Estimating Earthwork and Foundations, Estimating Concrete and Masonry, Finishes, Interiors, MEP works; BIM and quantity take-offs; adding equipment costs; labour costs; rate analysis; Material survey-Thumb rules for computation of materials requirement for different materials for buildings, percentage breakup of the cost, cost sensitive index, market survey of basic materials. Use of Computers in quantity surveying.
+
+## Unit-5.0: 5 hrs
+
+- Specifications-Types, requirements and importance, detailed specifications for buildings, roads, minor bridges and industrial structures.
+- Rate analysis-Purpose, importance and necessity of the same, factors affecting, task work, daily output from different equipment/ productivity.
+
+## Unit- 6.0: Price buildup — 9 hrs
+
+- Tender- Preparation of tender documents, importance of inviting tenders, contract types, relative merits, prequalification. general and special conditions, termination of contracts, extra work and Changes, penalty and liquidated charges, Settlement of disputes, R.A. Bill & Final Bill, Payment of advance, insurance, claims, price variation, etc. Preparing Bids- Bid
+- Price buildup: Material, Labour, Equipment costs, Risks, Direct & Indirect Overheads, Profits; Bid conditions, alternative specifications; Alternative Bids. Bid process management.
+- Introduction to Acts pertaining to-Minimum wages, Workman's compensation, Contracts, Arbitration, Easement rights.

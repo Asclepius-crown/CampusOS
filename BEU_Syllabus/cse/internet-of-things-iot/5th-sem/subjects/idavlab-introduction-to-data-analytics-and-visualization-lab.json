@@ -1,0 +1,29 @@
+{
+  "title": "Introduction to Data Analytics and Visualization Lab",
+  "code": "IDAVLab",
+  "category": "lab",
+  "unitCount": 2,
+  "units": [
+    {
+      "title": "Topics Part 1",
+      "hours": null,
+      "topics": [
+        "Introduction to NumPy for Data Analytics",
+        "Data Handling Using Pandas",
+        "Data Preprocessing of a Real Dataset",
+        "Descriptive Statistics and Exploratory Data Analysis (EDA)",
+        "Simple Linear Regression Using Scikit-learn",
+        "Classification Using Decision Tree and k-Nearest Neighbour",
+        "K-Means Clustering and Apriori Algorithm",
+        "Data Visualization Using Matplotlib and Seaborn",
+        "Time-Series Analysis of IoT Sensor Data",
+        "Interactive Visualization and IoT Dashboard"
+      ]
+    },
+    {
+      "title": "Prescribed Experiments",
+      "hours": null,
+      "topics": []
+    }
+  ]
+}

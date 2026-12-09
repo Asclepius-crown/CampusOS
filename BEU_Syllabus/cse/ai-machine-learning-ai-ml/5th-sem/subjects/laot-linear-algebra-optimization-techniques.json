@@ -1,0 +1,52 @@
+{
+  "title": "Linear Algebra & Optimization Techniques",
+  "code": "LAOT",
+  "category": "theory",
+  "unitCount": 6,
+  "units": [
+    {
+      "title": "Unit 1: Fundamentals of Linear Algebra:",
+      "hours": null,
+      "topics": [
+        "Vectors, matrices, and matrix operations, Linear systems and Gaussian elimination, Determinants and their properties, Vector spaces, subspaces, basis, and dimension, Linear independence and rank"
+      ]
+    },
+    {
+      "title": "Unit 2: Advanced Linear Algebra Concepts:",
+      "hours": null,
+      "topics": [
+        "Linear transformations and matrix representations Eigenvalues and eigenvectors, Diagonalization and Jordan form, Inner product spaces and orthogonality, Gram-Schmidt process and QR decomposition, LU factorization, Cholesky decomposition (for SPD matrices)"
+      ]
+    },
+    {
+      "title": "Unit 3: Introduction to Optimization:",
+      "hours": null,
+      "topics": [
+        "Optimization problem formulation, Objective functions and constraints, Classification: linear vs",
+        "nonlinear, constrained vs",
+        "unconstrained, Convex sets and convex functions, Optimality conditions and duality concepts"
+      ]
+    },
+    {
+      "title": "Unit 4: Linear Programming Techniques:",
+      "hours": null,
+      "topics": [
+        "Overview of NLP tasks, Parsing, Machine translation, Components of Planning System, Planning agent, State-Goal & Action Representation, Forward planning, backward chaining, Planning example: partial- order planner, Goal Stack Planning, Block world"
+      ]
+    },
+    {
+      "title": "Unit 5: Nonlinear and Unconstrained Optimization:",
+      "hours": null,
+      "topics": [
+        "Unconstrained optimization techniques, Gradient descent and Newton's method, Convergence criteria and step-size selection, Constrained optimization: Lagrange multipliers and KKT conditions, Convex optimization problems"
+      ]
+    },
+    {
+      "title": "Unit 6: Applications and Computational Tools:",
+      "hours": null,
+      "topics": [
+        "Least squares problems and regression analysis, Singular Value Decomposition (SVD), Optimization in machine learning: support vector machines, neural networks, Use of software tools like MATLAB, Python (NumPy, SciPy), and optimization libraries, Case studies and real-world problem-solving"
+      ]
+    }
+  ]
+}

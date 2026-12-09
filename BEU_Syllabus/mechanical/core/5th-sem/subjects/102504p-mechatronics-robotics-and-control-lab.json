@@ -1,0 +1,28 @@
+{
+  "title": "Mechatronics, Robotics and Control Lab",
+  "code": "102504P",
+  "category": "lab",
+  "unitCount": 2,
+  "units": [
+    {
+      "title": "Topics Part 1",
+      "hours": null,
+      "topics": [
+        "Assembly language programming of 8085 – Addition – Subtraction – Multiplication – Division – Sorting – Code Conversion.",
+        "Stepper motor interface.",
+        "Traffic light interface.",
+        "Speed control of DC motor.",
+        "Study of various types of transducers.",
+        "Study of hydraulic, pneumatic and electro-pneumatic circuits.",
+        "Modelling and analysis basic hydraulic, pneumatic and electrical circuits using software.",
+        "Study of PLC and its applications.",
+        "Study of image processing."
+      ]
+    },
+    {
+      "title": "Prescribed Experiments",
+      "hours": null,
+      "topics": []
+    }
+  ]
+}

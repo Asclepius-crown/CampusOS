@@ -1,0 +1,56 @@
+{
+  "title": "Artificial Neural Networks",
+  "code": "ANN",
+  "category": "theory",
+  "unitCount": 6,
+  "units": [
+    {
+      "title": "Unit 1: Introduction to Artificial Neural Networks:",
+      "hours": null,
+      "topics": [
+        "Introduction, Artificial Neural Networks, Historical Development of Neural Networks, Biological Neural Networks, Comparison Between them and the Computer, Comparison Between Artificial and Biological Neural Network Basic Building Blocks of Artificial Neural Networks, Artificial Neural Network (ANN) terminologies"
+      ]
+    },
+    {
+      "title": "Unit 2: Fundamental Models of Artificial Neural Networks:",
+      "hours": null,
+      "topics": [
+        "Introduction, McCulloch - Pitts Neuron Model, Learning Rules, Hebbian Learning Rule Perceptron Learning Rule, Delta Learning Rule (Widrow-Hoff Rule or Least Mean Square (LMS)Rule, Competitive Learning Rule, Out Star Learning, Boltzmann Based Learning, Hebb Net",
+        "Perceptron Networks: Introduction, Single Layer Perceptron, Brief Introduction to Multilayer Perceptron Networks"
+      ]
+    },
+    {
+      "title": "Unit 3: Adaline and Madaline Networks:",
+      "hours": null,
+      "topics": [
+        "Introduction, Adaline, Madaline",
+        "Associative Memory Networks: Introduction, Algorithms for Pattern Association, Hetero Associative Memory Neural Networks, Auto Associative Memory Network, Bi- directional Associative Memory"
+      ]
+    },
+    {
+      "title": "Unit 4: Feedback Networks:",
+      "hours": null,
+      "topics": [
+        "Introduction, Discrete Hopfiled Net, Continuous Hopfiled Net, Relation between BAM and Hopfiled Nets",
+        "Feed Forward Networks: Introduction, Back Propagation Network (BPN), Radial Basis Function Network (RBFN)"
+      ]
+    },
+    {
+      "title": "Unit 5: Applications of Neural network: Computer Vision:",
+      "hours": null,
+      "topics": [
+        "Image recognition, object detection, and segmentation",
+        "Natural Language Processing (NLP): Text generation, sentiment analysis, and language translation"
+      ]
+    },
+    {
+      "title": "Unit 6: Practical Implementation and Case Studies Model Deployment:",
+      "hours": null,
+      "topics": [
+        "Strategies for deploying neural network models in production environments",
+        "Ethical Considerations: Discussing the ethical implications and challenges in neural network applications",
+        "Case Studies: Analyzing real-world applications and success stories of neural networks"
+      ]
+    }
+  ]
+}

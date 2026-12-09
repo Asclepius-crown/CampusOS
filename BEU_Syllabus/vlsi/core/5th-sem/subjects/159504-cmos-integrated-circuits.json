@@ -1,0 +1,52 @@
+{
+  "title": "CMOS Integrated Circuits",
+  "code": "159504",
+  "category": "theory",
+  "unitCount": 6,
+  "units": [
+    {
+      "title": "Unit 1.0: Introduction to RF and HF Circuits",
+      "hours": null,
+      "topics": [
+        "Overview of RF and HF circuit applications",
+        "Introduction to passive components in high-frequency environments"
+      ]
+    },
+    {
+      "title": "Unit 2.0: Impedance Matching and Resonant Circuits",
+      "hours": null,
+      "topics": [
+        "Principles of impedance matching",
+        "Design and analysis of resonant circuits"
+      ]
+    },
+    {
+      "title": "Unit 3.0: RF Amplifiers and Filters",
+      "hours": null,
+      "topics": [
+        "Basic configurations of RF amplifiers",
+        "Design and analysis of RF filters"
+      ]
+    },
+    {
+      "title": "Unit 4.0: RF Power Amplification and Mixing",
+      "hours": null,
+      "topics": [
+        "Principles and design of RF power amplifiers",
+        "Functioning of mixers in RF systems"
+      ]
+    },
+    {
+      "title": "Unit 5.0: Oscillators in RF Systems",
+      "hours": null,
+      "topics": [
+        "Design and analysis of RF oscillators"
+      ]
+    },
+    {
+      "title": "Unit 6.0: Practical applications of RF and HF circuits in wireless communication",
+      "hours": null,
+      "topics": []
+    }
+  ]
+}

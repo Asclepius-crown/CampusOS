@@ -1,0 +1,80 @@
+{
+  "title": "Linear Integrated Circuits and Applications",
+  "code": "159502",
+  "category": "theory",
+  "unitCount": 6,
+  "units": [
+    {
+      "title": "Unit 1.0: IC Fabrication",
+      "hours": null,
+      "topics": [
+        "IC classification",
+        "Fundamental of monolithic IC technology",
+        "Epitaxial growth",
+        "Masking and etching",
+        "Diffusion of impurities",
+        "Realization of monolithic ICs and packaging",
+        "Fabrication of diodes, capacitance, resistance and FETs"
+      ]
+    },
+    {
+      "title": "Unit 2.0: Characteristics of OPAMP",
+      "hours": null,
+      "topics": [
+        "Ideal OP-AMP characteristics",
+        "DC characteristics",
+        "AC characteristics",
+        "Differential amplifier",
+        "Frequency response of OP-AMP"
+      ]
+    },
+    {
+      "title": "Unit 3.0: Basic applications of Op-Amp",
+      "hours": null,
+      "topics": [
+        "Inverting and Non-inverting Amplifiers",
+        "V/I and I/V converters",
+        "Summer",
+        "Differentiator and Integrator"
+      ]
+    },
+    {
+      "title": "Unit 4.0: Applications of OPAMP",
+      "hours": null,
+      "topics": [
+        "Instrumentation amplifier",
+        "Log and Antilog Amplifiers",
+        "First and second order active filters",
+        "Comparators",
+        "Multivibrators",
+        "Wave-form generators",
+        "Clippers",
+        "Clampers",
+        "Peak detector",
+        "S/H circuit",
+        "D/A converter (R-2R ladder and weighted resistor types)",
+        "A/D converters using Op-Amps"
+      ]
+    },
+    {
+      "title": "Unit 5.0: Special ICs",
+      "hours": null,
+      "topics": [
+        "Functional block, characteristics and application circuits with 555 Timer IC",
+        "566 voltage controlled oscillator IC",
+        "565 phase lock loop IC",
+        "Analog multiplier ICs"
+      ]
+    },
+    {
+      "title": "Unit 6.0: Application ICs",
+      "hours": null,
+      "topics": [
+        "IC voltage regulators - LM78XX, 79XX Fixed voltage regulators",
+        "LM317, 723 Variable voltage regulators",
+        "Switching regulator- SMPS- LM 380 power amplifier",
+        "ICL 8038 function generator IC"
+      ]
+    }
+  ]
+}

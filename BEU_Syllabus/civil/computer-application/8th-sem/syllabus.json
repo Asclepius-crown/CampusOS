@@ -1,0 +1,1485 @@
+{
+  "branch": "Civil Engineering (CIVIL)",
+  "branchSlug": "civil",
+  "track": "Computer Application",
+  "trackSlug": "computer-application",
+  "semester": "8th Semester",
+  "semesterSlug": "8th-sem",
+  "url": "https://www.beuconnect.in/syllabus/civil/8th-sem?track=Computer%20Application",
+  "scrapedAt": "2026-12-09T10:33:00.705Z",
+  "creditsTable": [
+    {
+      "title": "Open Elective-II",
+      "code": "-",
+      "l": "3",
+      "t": "0",
+      "p": "0",
+      "credits": "3"
+    },
+    {
+      "title": "Program Elective-IV",
+      "code": "-",
+      "l": "3",
+      "t": "0",
+      "p": "0",
+      "credits": "3"
+    },
+    {
+      "title": "Program Elective-V",
+      "code": "-",
+      "l": "3",
+      "t": "0",
+      "p": "0",
+      "credits": "3"
+    },
+    {
+      "title": "Program Elective-VI",
+      "code": "-",
+      "l": "3",
+      "t": "0",
+      "p": "0",
+      "credits": "3"
+    },
+    {
+      "title": "Project-II",
+      "code": "-",
+      "l": "0",
+      "t": "0",
+      "p": "12",
+      "credits": "6"
+    }
+  ],
+  "totalCredits": 18,
+  "courses": [
+    {
+      "title": "Open Elective- II",
+      "code": "ELECTIVE",
+      "category": "elective",
+      "unitCount": 2,
+      "units": [],
+      "electiveOptions": [
+        {
+          "title": "Open Elective: Economic Policies in India",
+          "code": "100830",
+          "modules": [
+            {
+              "title": "Unit-1.0: (10 hrs)",
+              "hours": "10 hrs",
+              "topics": [
+                "Framework Of Indian Economy: National Income - Trends And Structure Of National Income",
+                "Demographic Features And Indicators Of Economic Growth",
+                "Development Rural-Urban Migration And Issues Related To Urbanization",
+                "Poverty Debate And Inequality",
+                "Nature",
+                "Policy And Implications",
+                "Unemployment-Nature",
+                "Central And State Government's Policies",
+                "Policy Implications",
+                "Employment Trends In Organized And Unorganized Sector"
+              ]
+            },
+            {
+              "title": "Unit-2.0: (5 hrs)",
+              "hours": "5 hrs",
+              "topics": [
+                "Development Strategies In India: Agricultural- Pricing",
+                "Marketing And Financing Of Primary Sector",
+                "Economic Reforms- Rationale Of Economic Reforms",
+                "Liberalization",
+                "Privatization And Globalization Of The Economy",
+                "Changing Structure Of India's Foreign Trade"
+              ]
+            },
+            {
+              "title": "Unit-3.0: (6 hrs)",
+              "hours": "6 hrs",
+              "topics": [
+                "Role Of Public Sector- Redefining The Role Of Public Sector",
+                "Government Policy Towards Public Sector",
+                "Problems Associated With Privatization",
+                "Issues Regarding Deregulation- Disinvestment And Future Of Economic Reforms"
+              ]
+            },
+            {
+              "title": "Unit-4.0: (6 hrs)",
+              "hours": "6 hrs",
+              "topics": [
+                "The Economic Policy And Infrastructure Development: Energy And Transport",
+                "Social Infrastructure- Education",
+                "Health And Gender Related Issues",
+                "Social Inclusion",
+                "Issues And Policies In Financing Infrastructure Development"
+              ]
+            },
+            {
+              "title": "Unit-5.0: (5 hrs)",
+              "hours": "5 hrs",
+              "topics": [
+                "Indian Financial System- Issues Of Financial Inclusion",
+                "Financial Sector Reforms-Review Of Monetary Policy Of R.B.I. Capital Market In India"
+              ]
+            },
+            {
+              "title": "Unit-6.0: (10 hrs)",
+              "hours": "10 hrs",
+              "topics": [
+                "The Economic Policy And Industrial Sector: Industrial Sector In Pre-Reforms Period",
+                "Growth And Pattern Of Industrialization",
+                "Industrial Sector In Post-Reform Period- Growth And Pattern Of Micro",
+                "Small",
+                "Medium Enterprises S",
+                "Problems Of India's Industrial Exports",
+                "Labor Market- Issues In Labor Market Reforms And Approaches To Employment Generation"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Open Elective: Metro Systems and Engineering",
+          "code": "100831",
+          "modules": [
+            {
+              "title": "Unit-1.0: (5 hrs)",
+              "hours": "5 hrs",
+              "topics": [
+                "GENERAL: Overview Of Metro Systems",
+                "Need For Metros",
+                "Routing Studies",
+                "Basic Planning And Financials"
+              ]
+            },
+            {
+              "title": "Unit-2.0: (9 hrs)",
+              "hours": "9 hrs",
+              "topics": [
+                "CIVIL ENGINEERING-Overview And Construction Methods For: Elevated And Underground Stations",
+                "Viaduct Spans And Bridges",
+                "Underground Tunnels",
+                "Depots",
+                "Commercial And Service Buildings"
+              ]
+            },
+            {
+              "title": "Unit-3.0: (8 hrs)",
+              "hours": "8 hrs",
+              "topics": [
+                "Initial Surveys & Investigations",
+                "Basics Of Construction Planning & Management",
+                "Construction Quality & Safety Systems",
+                "Traffic Integration",
+                "Multimodal Transfers And Pedestrian Facilities",
+                "Environmental And Social Safeguards",
+                "Track Systems-Permanent Way",
+                "Facilities Management"
+              ]
+            },
+            {
+              "title": "Unit-4.0: (9 hrs)",
+              "hours": "9 hrs",
+              "topics": [
+                "ELECTRONICS AND COMMUNICATION ENGINEERING- Signaling Systems",
+                "Automatic Fare Collection",
+                "Operation Control Centre (OCC And BCC)",
+                "SCADA And Other Control Systems",
+                "Platform Screen Doors"
+              ]
+            },
+            {
+              "title": "Unit-5.0: (6 hrs)",
+              "hours": "6 hrs",
+              "topics": [
+                "MECHANICAL & TV + AC: Rolling Stock",
+                "Vehicle Dynamics And Structure",
+                "Tunnel Ventilation Systems",
+                "Air Conditioning For Stations And Buildings",
+                "Fire Control Systems",
+                "Lifts And Escalators"
+              ]
+            },
+            {
+              "title": "Unit-6.0: (5 hrs)",
+              "hours": "5 hrs",
+              "topics": [
+                "ELECTRICAL: OHE",
+                "Traction Power",
+                "Substations- TSS And ASS",
+                "Power SCADA",
+                "Standby And Back-Up Systems",
+                "Green Buildings",
+                "Carbon Credits And Clear Air Mechanics"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Program Elective- IV",
+      "code": "ELECTIVE",
+      "category": "elective",
+      "unitCount": 5,
+      "units": [],
+      "electiveOptions": [
+        {
+          "title": "Program Elective: Soft Computing",
+          "code": "119801",
+          "modules": [
+            {
+              "title": "Unit-1.0: (8 hrs)",
+              "hours": "8 hrs",
+              "topics": [
+                "Introduction To Soft Computing: Evolution Of Computing",
+                "Soft Computing Constituents",
+                "Soft Vs Hard Computing",
+                "From Conventional AI To Computational Intelligence: Machine Learning Basics"
+              ]
+            },
+            {
+              "title": "Unit-2.0: (6 hrs)",
+              "hours": "6 hrs",
+              "topics": [
+                "Neural Networks: Machine Learning Using Neural Network",
+                "Adaptive Networks",
+                "Feed Forward Networks",
+                "Supervised Learning Neural Networks"
+              ]
+            },
+            {
+              "title": "Unit-3.0: (6 hrs)",
+              "hours": "6 hrs",
+              "topics": [
+                "Radial Basis Function Networks: Reinforcement Learning",
+                "Unsupervised Learning Neural Networks",
+                "Adaptive Resonance Architectures",
+                "Advances In Neural Networks"
+              ]
+            },
+            {
+              "title": "Unit-4.0: (8 hrs)",
+              "hours": "8 hrs",
+              "topics": [
+                "Fuzzy Systems: Fuzzy Sets",
+                "Operations On Fuzzy Sets",
+                "Fuzzy Relations",
+                "Membership Functions: Fuzzy Rules And Fuzzy Reasoning",
+                "Fuzzy Inference Systems",
+                "Fuzzy Expert Systems",
+                "Fuzzy Decision Making",
+                "Fuzzy Based Back Propagation Network"
+              ]
+            },
+            {
+              "title": "Unit-5.0: (7 hrs)",
+              "hours": "7 hrs",
+              "topics": [
+                "Genetic Algorithm: Introduction To Genetic Algorithms (GA)",
+                "Applications Of GA In Machine Learning: Machine Learning Approach To Knowledge Acquisition",
+                "GA Based Back P"
+              ]
+            },
+            {
+              "title": "Unit-6.0: (7 hrs)",
+              "hours": "7 hrs",
+              "topics": [
+                "Matlab/Python Lib: Introduction To Matlab/Python",
+                "Arrays And Array Operations",
+                "Functions And Files",
+                "Study Of Neural Network Toolbox And Fuzzy Logic Toolbox",
+                "Simple Implementation Of Artificial Neural Network And Fuzzy Logic"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Program Elective: Distributed Database",
+          "code": "119802",
+          "modules": [
+            {
+              "title": "Unit-1.0: (8 hrs)",
+              "hours": "8 hrs",
+              "topics": [
+                "Concept And Overview Distributed Database System: What Is Distributed Database System (DDBS)",
+                "Features Of DDBS",
+                "Promises Of DDBS",
+                "Design Issue In DDBS",
+                "Distributed DBMS Architecture:- Client/Server System",
+                "Peer-To-Peer",
+                "Multi-Database System"
+              ]
+            },
+            {
+              "title": "Unit-2.0: (6 hrs)",
+              "hours": "6 hrs",
+              "topics": [
+                "Distributed Database Design: Distributed Database Design Concept",
+                "Objective Of Data Distribution",
+                "Data Fragmentation",
+                "The Allocation Of Fragment",
+                "Transparencies In Distributed Database Design"
+              ]
+            },
+            {
+              "title": "Unit-3.0: (8 hrs)",
+              "hours": "8 hrs",
+              "topics": [
+                "Distributed Transaction And Concurrency Control: Basic Concept Of Transaction Management",
+                "Objective Distributed Transaction Management",
+                "Model For Transaction Management Distributed Concurrency Control:- Objective",
+                "Concurrency Control Anomalies",
+                "Distributed Serializability",
+                "Locking Based Algorithm"
+              ]
+            },
+            {
+              "title": "Unit-4.0: (6 hrs)",
+              "hours": "6 hrs",
+              "topics": [
+                "Distributed Deadlock And Recovery: Introduction To Deadlock",
+                "Distributed Deadlock Prevention",
+                "Avoidance",
+                "Detection And Recovery",
+                "Two-Phase And Three-Phase Commit Protocol"
+              ]
+            },
+            {
+              "title": "Unit-5.0: (6 hrs)",
+              "hours": "6 hrs",
+              "topics": [
+                "Distributed Query Processing And Optimization: Concepts",
+                "Objective",
+                "And Phases Of Distributed Query Processing",
+                "Join Strategies In Fragment Relation",
+                "Global Query Optimization"
+              ]
+            },
+            {
+              "title": "Unit-6.0: (8 hrs)",
+              "hours": "8 hrs",
+              "topics": [
+                "Heterogeneous Database: Architecture Of Heterogeneous Database",
+                "Database Integration: Schema Translation And Schema Integration",
+                "Query Processing Issues In Heterogeneous Database"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Program Elective: Mobile and Wireless Computing",
+          "code": "119803",
+          "modules": [
+            {
+              "title": "Unit-1.0: (9 hrs)",
+              "hours": "9 hrs",
+              "topics": [
+                "Introduction To Wireless Networks: Applications",
+                "History",
+                "Simplified Reference Model",
+                "Wireless Transmission",
+                "Frequencies",
+                "Signals",
+                "Antennas",
+                "Signal Propagation",
+                "Multiplexing",
+                "Modulation",
+                "Spread Spectrum",
+                "Cellular Systems"
+              ]
+            },
+            {
+              "title": "Unit-2.0: (5 hrs)",
+              "hours": "5 hrs",
+              "topics": [
+                "MAC: Motivation",
+                "SDMA",
+                "FDMA",
+                "TDMA",
+                "CDMA"
+              ]
+            },
+            {
+              "title": "Unit-3.0: (5 hrs)",
+              "hours": "5 hrs",
+              "topics": [
+                "Telecommunication Systems: GSM",
+                "DECT",
+                "TETRA. UMTS",
+                "MT-2000"
+              ]
+            },
+            {
+              "title": "Unit-4.0: (9 hrs)",
+              "hours": "9 hrs",
+              "topics": [
+                "Wireless LAN",
+                "Infrared Vs Radio Transmission",
+                "Infrastructure",
+                "Adhoc Network",
+                "802.11",
+                "HIPERLAN",
+                "Bluetooth",
+                "Mobile Network Layer",
+                "Mobile IP",
+                "Dynamic Host Configuration Protocol"
+              ]
+            },
+            {
+              "title": "Unit-5.0: (9 hrs)",
+              "hours": "9 hrs",
+              "topics": [
+                "Adhoc Networks",
+                "Mobile Transport Layer",
+                "Traditional TCP",
+                "Indirect TCP",
+                "Snooping TCP",
+                "Mobile TCP",
+                "Fast Retransmit / Fast Recovery",
+                "Transmission / Time-Out Freezing",
+                "Selective Retransmission",
+                "Transaction Oriented TCP"
+              ]
+            },
+            {
+              "title": "Unit-6.0: (5 hrs)",
+              "hours": "5 hrs",
+              "topics": [
+                "Support For Mobility",
+                "File Systems",
+                "WWW",
+                "Wireless Application Protocol"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Program Elective: Cloud Computing",
+          "code": "119804",
+          "modules": [
+            {
+              "title": "Unit-1.0: Introduction (6 hrs)",
+              "hours": "6 hrs",
+              "topics": [
+                "Distributed Computing And Enabling Technologies",
+                "Cloud Fundamentals: Cloud Definition",
+                "Evolution",
+                "Architecture",
+                "Applications",
+                "Deployment Models",
+                "And Service Models"
+              ]
+            },
+            {
+              "title": "Unit-2.0: Virtualization (6 hrs)",
+              "hours": "6 hrs",
+              "topics": [
+                "Issues With Virtualization",
+                "Virtualization Technologies And Architectures",
+                "Internals Of Virtual Machine Monitors/Hypervisors",
+                "Virtualization Of Data Centers",
+                "And Issues With Multi-Tenancy"
+              ]
+            },
+            {
+              "title": "Unit-3.0: Implementation (8 hrs)",
+              "hours": "8 hrs",
+              "topics": [
+                "Study Of Cloud Computing Systems Like Amazon EC2 And S3",
+                "Google App Engine",
+                "And Microsoft Azure",
+                "Build Private/Hybrid Cloud Using Open Source Tools",
+                "SLA Management"
+              ]
+            },
+            {
+              "title": "Unit-4.0: Resource Management (10 hrs)",
+              "hours": "10 hrs",
+              "topics": [
+                "Cloud Resource Provisioning Plan (Advance Reservation",
+                "On Demand Plan",
+                "Spot Instances)",
+                "Various Scheduling And Load Balancing Techniques To Improve QoS Parameters",
+                "Resource Optimization Algorithms",
+                "Task Migration And VM Migration Technique"
+              ]
+            },
+            {
+              "title": "Unit-5.0: Security (6 hrs)",
+              "hours": "6 hrs",
+              "topics": [
+                "Vulnerability Issues And Security Threats",
+                "Application-Level Security",
+                "Data Level Security",
+                "And Virtual Machine Level Security",
+                "Infrastructure Security",
+                "And Multi-Tenancy Issues"
+              ]
+            },
+            {
+              "title": "Unit-6.0: Advances (6 hrs)",
+              "hours": "6 hrs",
+              "topics": [
+                "Green Cloud",
+                "Mobile Cloud Computing",
+                "Fog Computing",
+                "Internet Of Things"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Program Elective: Data Mining",
+          "code": "119805",
+          "modules": [
+            {
+              "title": "Unit-1.0: (8 hrs)",
+              "hours": "8 hrs",
+              "topics": [
+                "Data Warehousing And Business Analysis: - Data Warehousing Components -Building A Data Warehouse -Data Warehouse Architecture DBMS Schemas For Decision Support Data Extraction",
+                "Cleanup",
+                "And Transformation Tools -Metadata Reporting Query Tools And Applications Online Analytical Processing (OLAP) OLAP And Multidimensional Data Analysis"
+              ]
+            },
+            {
+              "title": "Unit-2.0: (6 hrs)",
+              "hours": "6 hrs",
+              "topics": [
+                "Data Mining: Data Mining Functionalities - Data Preprocessing - Data Cleaning - Data Integration And Transformation Data Reduction Data Discretization And Concept Hierarchy Generation- Architecture Of A Typical Data Mining Systems",
+                "Classification Of Data Mining Systems"
+              ]
+            },
+            {
+              "title": "Unit-3.0: (6 hrs)",
+              "hours": "6 hrs",
+              "topics": [
+                "Association Rule Mining: Efficient And Scalable Frequent Item Set Mining Methods Mining Various Kinds Of Association Rules - Association Mining To Correlation Analysis Constraint Based Association Mining"
+              ]
+            },
+            {
+              "title": "Unit-4.0: (8 hrs)",
+              "hours": "8 hrs",
+              "topics": [
+                "Classification And Prediction: Issues Regarding Classification And Prediction Classification By Decision Tree Introduction Bayesian Classification Rule Based Classification - Classification By Back Propagation - Support Vector Machines - Associative Classification - Lazy Learners - Other Classification Methods - Prediction - Accuracy And Error Measures - Evaluating The Accuracy Of A Classifier Or Predictor - Ensemble Methods - Model Section"
+              ]
+            },
+            {
+              "title": "Unit-5.0: (8 hrs)",
+              "hours": "8 hrs",
+              "topics": [
+                "Cluster Analysis: - Types Of Data In Cluster Analysis - A Categorization Of Major Clustering Methods - Partitioning Methods - Hierarchical Methods - Density-Based Methods - Grid-Based Methods - Model-Based Clustering Methods - Clustering High-Dimensional Data Constraint-Based Cluster Analysis - Outlier Analysis"
+              ]
+            },
+            {
+              "title": "Unit-6.0: (6 hrs)",
+              "hours": "6 hrs",
+              "topics": [
+                "Mining Object",
+                "Spatial",
+                "Multimedia",
+                "Text And Web Data: Multidimensional Analysis And Descriptive Mining Of Complex Data Objects Spatial Data Mining Multimedia Data Mining - Text Mining - Mining The World Wide Web"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Program Elective- V",
+      "code": "ELECTIVE",
+      "category": "elective",
+      "unitCount": 4,
+      "units": [],
+      "electiveOptions": [
+        {
+          "title": "Program Elective: Software Engineering",
+          "code": "119806",
+          "modules": [
+            {
+              "title": "Unit- 1.0: Introduction: (8 hrs)",
+              "hours": "8 hrs",
+              "topics": [
+                "What Is Software Engineering And Its History",
+                "Software Crisis",
+                "Evolution Of A Programming System Product",
+                "Characteristics Of Software",
+                "Brooks' No Silver Bullet",
+                "And Software Myths",
+                "Software Development Life Cycles: Software Development Process",
+                "The Code-And-Fix Model",
+                "The Waterfall Model",
+                "The Evolutionary Model",
+                "The Incremental Implementation",
+                "Prototyping",
+                "The Spiral Model",
+                "Software Reuse",
+                "Critical Comparisons Of SDLC Models",
+                "An Introduction To Non-Traditional Software Development Process: Rational Unified Process",
+                "Rapid Application Development",
+                "Agile Development Process"
+              ]
+            },
+            {
+              "title": "Unit- 2.0: Requirements: (8 hrs)",
+              "hours": "8 hrs",
+              "topics": [
+                "Importance Of Requirement Analysis",
+                "User Needs",
+                "Software Features And Software Requirements",
+                "Classes Of User Requirements: Enduring And Volatile",
+                "Sub Phases Of Requirement Analysis",
+                "Functional And Nonfunctional Requirements",
+                "Barriers To Eliciting User Requirements",
+                "The Software Requirements Document And SRS Standards",
+                "Requirements Engineering",
+                "Case Study Of SRS For A Real Time System",
+                "Tools For Requirements Gathering: Document Flow Chart",
+                "Decision Table",
+                "Decision Tree",
+                "Introduction To Nontraditional Requirements"
+              ]
+            },
+            {
+              "title": "Unit- 3.0: Software Design: (6 hrs)",
+              "hours": "6 hrs",
+              "topics": [
+                "Goals Of Good Software Design",
+                "Design Strategies And Methodologies",
+                "Data Oriented Software Design",
+                "Coupling",
+                "Cohesion",
+                "Modular Structure",
+                "Packaging",
+                "Structured Analysis: DFD",
+                "Data Dictionary",
+                "Structured Design: Structure Chart",
+                "Object Oriented Design",
+                "Top-Down And Bottom-Up Approach",
+                "UML",
+                "UML Diagrams",
+                "Design Patterns"
+              ]
+            },
+            {
+              "title": "Unit- 4.0: Software Project Management: (6 hrs)",
+              "hours": "6 hrs",
+              "topics": [
+                "Overview Of Project Manager Responsibilities & Project Planning",
+                "Software Measurement And Metrics: Line Of Code (LOC)",
+                "Function Point (FP) Based Measures",
+                "Various Size Oriented Measures: Halstead's Software Science",
+                "Project Size Estimation Metrics Project Estimation",
+                "Techniques",
+                "COCOMO",
+                "Staffing Level Estimation",
+                "Scheduling",
+                "Organization & Team Structures Staffing",
+                "Risk Management"
+              ]
+            },
+            {
+              "title": "Unit- 5.0: Software Coding & Testing: (7 hrs)",
+              "hours": "7 hrs",
+              "topics": [
+                "Development: Selecting A Language",
+                "Coding Guidelines",
+                "Writing Code",
+                "Code Documentation",
+                "Testing Process",
+                "Design Of Test Cases",
+                "Functional Testing: Boundary Value Analysis",
+                "Equivalence Class Testing",
+                "Decision Table Testing",
+                "Cause Effect Graphing",
+                "Structural Testing",
+                "Cyclomatic Complexity Measures: Control Flow Graphs",
+                "Path Testing",
+                "Data Flow And Mutation Testing",
+                "Integration And System Testing",
+                "Debugging",
+                "Alpha & Beta Testing",
+                "Testing Tools & Standards"
+              ]
+            },
+            {
+              "title": "Unit- 6.0: Software Maintenance: (7 hrs)",
+              "hours": "7 hrs",
+              "topics": [
+                "Management Of Maintenance",
+                "Maintenance Process",
+                "Maintenance Models",
+                "Regression Testing",
+                "Reverse Engineering",
+                "Software Reengineering",
+                "Configuration Management",
+                "Documentation",
+                "Software Reliability & Quality Management: Introduction To Reliability And Metrics To Reliability Measure",
+                "Overview Of S/W Quality Management System ISO 9000",
+                "SEI CMM"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Program Elective: Embedded System",
+          "code": "119807",
+          "modules": [
+            {
+              "title": "Unit-1.0: (7 hrs)",
+              "hours": "7 hrs",
+              "topics": [
+                "Introduction To Embedded Systems: Definition Of Embedded System",
+                "Embedded Systems Vs General Computing Systems",
+                "History Of Embedded Systems",
+                "Classification",
+                "Major Application Areas",
+                "Purpose Of Embedded Systems",
+                "Characteristics And Quality Attributes Of Embedded Systems"
+              ]
+            },
+            {
+              "title": "Unit-2.0: (7 hrs)",
+              "hours": "7 hrs",
+              "topics": [
+                "Typical Embedded System: Core Of The Embedded System: General Purpose And Domain Specific Processors",
+                "ASICS",
+                "PLDs",
+                "Commercial Off-The-Shelf Components (COTS)"
+              ]
+            },
+            {
+              "title": "Unit-3.0: (7 hrs)",
+              "hours": "7 hrs",
+              "topics": [
+                "Memory: ROM",
+                "RAM",
+                "Memory According To The Type Of Interface",
+                "Memory Shadowing",
+                "Memory Selection For Embedded Systems",
+                "Sensors And Actuators",
+                "Communication Interface: Onboard And External Communication Interfaces"
+              ]
+            },
+            {
+              "title": "Unit-4.0: (6 hrs)",
+              "hours": "6 hrs",
+              "topics": [
+                "Embedded Firmware: Reset Circuit",
+                "Brown-Out Protection Circuit",
+                "Oscillator Unit",
+                "Real Time Clock",
+                "Watchdog Timer",
+                "Embedded Firmware Design Approaches And Development Languages"
+              ]
+            },
+            {
+              "title": "Unit-5.0: (8 hrs)",
+              "hours": "8 hrs",
+              "topics": [
+                "RTOS Based Embedded System Design: Operating System Basics",
+                "Types Of Operating Systems",
+                "Tasks",
+                "Process And Threads",
+                "Multiprocessing And Multitasking",
+                "Task Scheduling"
+              ]
+            },
+            {
+              "title": "Unit-6.0: (7 hrs)",
+              "hours": "7 hrs",
+              "topics": [
+                "Task Communication: Shared Memory",
+                "Message Passing",
+                "Remote Procedure Call And Sockets",
+                "Task Synchronization: Task Communication/Synchronization Issues",
+                "Task Synchronization Techniques",
+                "Device Drivers",
+                "How To Choose An RTOS"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Program Elective: Information Retrieval and Web search",
+          "code": "119808",
+          "modules": [
+            {
+              "title": "Unit-1.0: (6 hrs)",
+              "hours": "6 hrs",
+              "topics": [
+                "Introduction To Information Retrieval: Goals And History Of IR",
+                "The Impact Of The Web On IR",
+                "Unstructured And Semi-Structured Text",
+                "Basic IR Models Inverted Index And Boolean Queries",
+                "Boolean And Vector-Space Retrieval Models",
+                "Ranked Retrieval",
+                "Text-Similarity Metrics"
+              ]
+            },
+            {
+              "title": "Unit-2.0: (7 hrs)",
+              "hours": "7 hrs",
+              "topics": [
+                "Vector-Space Retrieval Model: Text-Similarity Metrics",
+                "TF-IDF (term Frequency-Inverse Document Frequency) Weighting",
+                "Cosine Similarity",
+                "Ranked Retrieval Concepts"
+              ]
+            },
+            {
+              "title": "Unit-3.0: (7 hrs)",
+              "hours": "7 hrs",
+              "topics": [
+                "Tokenization And Indexing: Basic Tokenizing",
+                "Stop-Word Removal",
+                "Stemming",
+                "Inverted Index Structure",
+                "Efficient Processing Of Sparse Vectors",
+                "Implementation Aspects (e.g., Java)"
+              ]
+            },
+            {
+              "title": "Unit-4.0: (6 hrs)",
+              "hours": "6 hrs",
+              "topics": [
+                "Evaluation Of IR Systems: Recall",
+                "Precision",
+                "F-Measure",
+                "NDCG (Normalized Discounted Cumulative Gain)",
+                "Experimental Evaluation On Benchmark Text Collections"
+              ]
+            },
+            {
+              "title": "Unit-5.0: (8 hrs)",
+              "hours": "8 hrs",
+              "topics": [
+                "Text Representation",
+                "Classification & Clustering: Text Classification Problem",
+                "Naive Bayes Classification",
+                "K-Nearest Neighbours",
+                "Support Vector Machines (SVM)",
+                "Feature Selection",
+                "Text Clustering Principles",
+                "Word Statistics (Zipf's Law, Morphology)",
+                "Porter Stemmer",
+                "Thesauri And Index Term Selection"
+              ]
+            },
+            {
+              "title": "Unit-6.0: (8 hrs)",
+              "hours": "8 hrs",
+              "topics": [
+                "Query Operations: Relevance Feedback",
+                "Query Expansion Web Search Internals: Spidering And Metacrawlers",
+                "Directed Crawling",
+                "Link Analysis (HITS, PageRank)",
+                "Shopping Agents",
+                "Information Extraction And Integration: Semantic Web Basics",
+                "Ethical Issues In IR: Privacy",
+                "Fairness",
+                "Fake News & Disinformation",
+                "Filter Bubbles",
+                "Viewpoint Diversity",
+                "Internet Addiction",
+                "Extremism Concerns IR Applications: Information Extraction",
+                "Question Answering",
+                "Opinion Summarization",
+                "Social Network"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Program Elective: Computer Graphics",
+          "code": "119809",
+          "modules": [
+            {
+              "title": "Unit-1.0: (8 hrs)",
+              "hours": "8 hrs",
+              "topics": [
+                "Introduction And Line Generation: Types Of Computer Graphics",
+                "Graphic Displays- Random Scan Displays",
+                "Raster Scan Displays",
+                "Frame Buffer And Video Controller",
+                "RGB Color Model",
+                "Direct Coding",
+                "Lookup Table",
+                "Storage Tube Graphics Display",
+                "Raster Scan Display",
+                "3D Viewing Devices",
+                "Plotters",
+                "Printers",
+                "Digitizers",
+                "Light Pens Etc.",
+                "Active & Passive Graphics Devices",
+                "Computer Graphics Software"
+              ]
+            },
+            {
+              "title": "Unit-2.0: (9 hrs)",
+              "hours": "9 hrs",
+              "topics": [
+                "Points And Lines",
+                "Line Drawing Algorithms",
+                "DDA Algorithm",
+                "Bresenham's Line Algorithm",
+                "Circle Generating Algorithms",
+                "Mid-Point Circle Generating Algorithm",
+                "And Parallel Version Of These Algorithms",
+                "Ellipse Generating Algorithm",
+                "Scan Line Polygon",
+                "Fill Algorithm",
+                "Boundary Fill Algorithm",
+                "Flood Fill Algorithm",
+                "Transformations: Basic Transformation",
+                "Matrix Representations And Homogenous Coordinates",
+                "Composite Transformations",
+                "Reflections And Shearing"
+              ]
+            },
+            {
+              "title": "Unit-3.0: (9 hrs)",
+              "hours": "9 hrs",
+              "topics": [
+                "Windowing And Clipping: Viewing Pipeline",
+                "Viewing Transformations",
+                "2-D Clipping Algorithms- Line Clipping Algorithms Such As Cohen Sutherland Line Clipping Algorithm",
+                "Liang Barsky Algorithm",
+                "Line Clipping Against Non-Rectangular Clip Windows",
+                "Polygon Clipping Sutherland Hodgeman Polygon Clipping",
+                "Weiler And Atherton Polygon Clipping",
+                "Curve Clipping",
+                "Text Clipping"
+              ]
+            },
+            {
+              "title": "Unit-4.0: (4 hrs)",
+              "hours": "4 hrs",
+              "topics": [
+                "Three Dimensional: 3-D Geometric Primitives",
+                "3-D Object Representation",
+                "3-D Transformation",
+                "3-D Viewing",
+                "Projections",
+                "3-D Clipping"
+              ]
+            },
+            {
+              "title": "Unit-5.0: (6 hrs)",
+              "hours": "6 hrs",
+              "topics": [
+                "Curves And Surfaces: Quadric Surfaces",
+                "Spheres",
+                "Ellipsoid",
+                "Blobby Objects",
+                "Introductory Concepts Of Spline",
+                "Bspline And Bezier Curves And Surfaces"
+              ]
+            },
+            {
+              "title": "Unit-6.0: (6 hrs)",
+              "hours": "6 hrs",
+              "topics": [
+                "Hidden Lines And Surfaces: Back Face Detection Algorithm",
+                "Depth Buffer Method",
+                "A- Buffer Method",
+                "Scan Line Method",
+                "Basic Illumination Models- Ambient Light",
+                "Diffuse Reflection",
+                "Specular Reflection And Phong Model",
+                "Combined Approach",
+                "Warn Model",
+                "Intensity Attenuation",
+                "Color Consideration",
+                "Transparency And Shadows"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Program Elective- VI",
+      "code": "ELECTIVE",
+      "category": "elective",
+      "unitCount": 7,
+      "units": [],
+      "electiveOptions": [
+        {
+          "title": "Program Elective: Hydraulic Modeling",
+          "code": "119810",
+          "modules": [
+            {
+              "title": "Unit-1.0: (5 hrs)",
+              "hours": "5 hrs",
+              "topics": [
+                "Basics Of Hydraulic Modelling (similarity Mechanics",
+                "Model Laws",
+                "Distinction Between Numerical And Hydraulic Models"
+              ]
+            },
+            {
+              "title": "Unit-2.0: (6 hrs)",
+              "hours": "6 hrs",
+              "topics": [
+                "Classification Of Hydraulic Modelling",
+                "Materials Used In The Model",
+                "Scale Effect",
+                "Design",
+                "Construction",
+                "Operation And Interpretation Of The Results)"
+              ]
+            },
+            {
+              "title": "Unit-3.0: (9 hrs)",
+              "hours": "9 hrs",
+              "topics": [
+                "Role Of Instrumentation And Data Processing",
+                "Gravity Dominated Models (modelling Of Energy Dissipaters",
+                "Overflow Spillways",
+                "Siphon Spillways",
+                "Bridge Piers",
+                "Vortex Formation",
+                "Cavitation",
+                "Flow Induced Vibrations)",
+                "Gravity Friction Models: (pumped Flow Models",
+                "Ship Models",
+                "Surge Tank Models)"
+              ]
+            },
+            {
+              "title": "Unit-4.0: (8 hrs)",
+              "hours": "8 hrs",
+              "topics": [
+                "Friction Dominated Models",
+                "River Models With Fixed And Mobile Bed",
+                "Basin And Reservoir Models",
+                "Tidal Models With Fixed And Mobile Bed"
+              ]
+            },
+            {
+              "title": "Unit-5.0: (7 hrs)",
+              "hours": "7 hrs",
+              "topics": [
+                "Estuarine Models",
+                "Harbor And Breakwater Models",
+                "Models Of Offshore Structures",
+                "Hybrid And Analogue Models"
+              ]
+            },
+            {
+              "title": "Unit-6.0: (7 hrs)",
+              "hours": "7 hrs",
+              "topics": [
+                "Scope And Limitations Of Hydraulic Modelling",
+                "Complementary Aspects Of Numerical And Hydraulic Modelling"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Program Elective: Biological Processes for Contaminant Removal",
+          "code": "119811",
+          "modules": [
+            {
+              "title": "Unit-1.0: (5 hrs)",
+              "hours": "5 hrs",
+              "topics": [
+                "Basics Of Hydraulic Modelling (similarity Mechanics",
+                "Model Laws",
+                "Distinction Between Numerical And Hydraulic Models"
+              ]
+            },
+            {
+              "title": "Unit-2.0: (6 hrs)",
+              "hours": "6 hrs",
+              "topics": [
+                "Classification Of Hydraulic Modelling",
+                "Materials Used In The Model",
+                "Scale Effect",
+                "Design",
+                "Construction",
+                "Operation And Interpretation Of The Results)"
+              ]
+            },
+            {
+              "title": "Unit-3.0: (9 hrs)",
+              "hours": "9 hrs",
+              "topics": [
+                "Role Of Instrumentation And Data Processing",
+                "Gravity Dominated Models (modelling Of Energy Dissipaters",
+                "Overflow Spillways",
+                "Siphon Spillways",
+                "Bridge Piers",
+                "Vortex Formation",
+                "Cavitation",
+                "Flow Induced Vibrations)",
+                "Gravity Friction Models: (pumped Flow Models",
+                "Ship Models",
+                "Surge Tank Models)"
+              ]
+            },
+            {
+              "title": "Unit-4.0: (8 hrs)",
+              "hours": "8 hrs",
+              "topics": [
+                "Friction Dominated Models",
+                "River Models With Fixed And Mobile Bed",
+                "Basin And Reservoir Models",
+                "Tidal Models With Fixed And Mobile Bed"
+              ]
+            },
+            {
+              "title": "Unit-5.0: (7 hrs)",
+              "hours": "7 hrs",
+              "topics": [
+                "Estuarine Models",
+                "Harbor And Breakwater Models",
+                "Models Of Offshore Structures",
+                "Hybrid And Analogue Models"
+              ]
+            },
+            {
+              "title": "Unit-6.0: (7 hrs)",
+              "hours": "7 hrs",
+              "topics": [
+                "Scope And Limitations Of Hydraulic Modelling",
+                "Complementary Aspects Of Numerical And Hydraulic Modelling"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Program Elective: Rural Water Supply and Onsite Sanitation Systems",
+          "code": "119812",
+          "modules": [
+            {
+              "title": "Unit-1.0: (8 hrs)",
+              "hours": "8 hrs",
+              "topics": [
+                "Attributes Of Water Supply Systems",
+                "Drinking Water Quality",
+                "Relationships Between Diseases And Water Quality",
+                "Hygiene And Sanitation"
+              ]
+            },
+            {
+              "title": "Unit-2.0: (9 hrs)",
+              "hours": "9 hrs",
+              "topics": [
+                "Need For Water Treatment",
+                "Point Of Use Water Treatment Systems",
+                "Filters",
+                "Bio-Sand Filters",
+                "Disinfection Systems For Rural Areas",
+                "Chlorination",
+                "Solar Disinfection Systems",
+                "Removal Of Arsenic",
+                "Fluoride And Iron"
+              ]
+            },
+            {
+              "title": "Unit-3.0: (5 hrs)",
+              "hours": "5 hrs",
+              "topics": [
+                "Onsite Sanitation Systems: Nexus Between Water Quality And Sanitation"
+              ]
+            },
+            {
+              "title": "Unit-4.0: (6 hrs)",
+              "hours": "6 hrs",
+              "topics": [
+                "Importance Of Hydrogeology On Selection Of Onsite Sanitation Systems"
+              ]
+            },
+            {
+              "title": "Unit-5.0: (7 hrs)",
+              "hours": "7 hrs",
+              "topics": [
+                "Design Of Septic Tanks",
+                "Single Pit And Double Pit Toilets"
+              ]
+            },
+            {
+              "title": "Unit-6.0: (7 hrs)",
+              "hours": "7 hrs",
+              "topics": [
+                "Small Bore Systems",
+                "Bio Digesters",
+                "Reed Beds",
+                "Constructed Wetlands",
+                "Sludge/Septage Management Systems"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Program Elective: Sustainable Construction Methods",
+          "code": "119813",
+          "modules": [
+            {
+              "title": "Unit-1.0: (9 hrs)",
+              "hours": "9 hrs",
+              "topics": [
+                "Types Of Foundations And Construction Methods",
+                "Basics Of Formwork And Staging",
+                "Common Building Construction Methods (conventional Walls And Slabs",
+                "Conventional Framed Structure With Blockwork Walls)"
+              ]
+            },
+            {
+              "title": "Unit-2.0: (7 hrs)",
+              "hours": "7 hrs",
+              "topics": [
+                "Modular Construction Methods For Repetitive Works",
+                "Precast Concrete Construction Methods",
+                "Basics Of Slip Forming For Tall Structures"
+              ]
+            },
+            {
+              "title": "Unit-3.0: (5 hrs)",
+              "hours": "5 hrs",
+              "topics": [
+                "Basic Construction Methods For Steel Structures",
+                "Basics Of Construction Methods For Bridges"
+              ]
+            },
+            {
+              "title": "Unit-4.0: (9 hrs)",
+              "hours": "9 hrs",
+              "topics": [
+                "Identification Of Cutting Edge Sustainable Construction Materials",
+                "Technologies",
+                "And Project Management Strategies For Use In The Construction Industry And Evaluation Of Their Potential To Reduce The Negative Environmental Impacts Of Construction Activity"
+              ]
+            },
+            {
+              "title": "Unit-5.0: (7 hrs)",
+              "hours": "7 hrs",
+              "topics": [
+                "Examination Of The Current LEED For New Construction Rating System",
+                "And Case Study Analysis Of Highly Successful Recent \"green Construction Projects\" Through Student Team Assignments And Presentations"
+              ]
+            },
+            {
+              "title": "Unit-6.0: (5 hrs)",
+              "hours": "5 hrs",
+              "topics": [
+                "Preparation For The LEED Green Associate Professional Licensing Exam"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Program Elective: Construction Engineering Materials",
+          "code": "119814",
+          "modules": [
+            {
+              "title": "Unit-1.0: (7 hrs)",
+              "hours": "7 hrs",
+              "topics": [
+                "Design",
+                "Production",
+                "Application Of Construction Materials Unique To Civil Engineering"
+              ]
+            },
+            {
+              "title": "Unit-2.0: (7 hrs)",
+              "hours": "7 hrs",
+              "topics": [
+                "Specification",
+                "And Quality Control Of Construction Materials Unique To Civil Engineering"
+              ]
+            },
+            {
+              "title": "Unit-3.0: (7 hrs)",
+              "hours": "7 hrs",
+              "topics": [
+                "Stones",
+                "Bricks",
+                "Mortars",
+                "Plain",
+                "Reinforced & Prestressed Concrete"
+              ]
+            },
+            {
+              "title": "Unit-4.0: (7 hrs)",
+              "hours": "7 hrs",
+              "topics": [
+                "Construction Chemicals",
+                "Structural Steel",
+                "High Tensile Steel"
+              ]
+            },
+            {
+              "title": "Unit-5.0: (7 hrs)",
+              "hours": "7 hrs",
+              "topics": [
+                "Carbon Composites",
+                "Plastics In Construction"
+              ]
+            },
+            {
+              "title": "Unit-6.0: (7 hrs)",
+              "hours": "7 hrs",
+              "topics": [
+                "3D Printing",
+                "Recycling Of Construction & Demolition Wastes"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Program Elective: Solid and Hazardous Waste Management",
+          "code": "119815",
+          "modules": [
+            {
+              "title": "Unit-1.0: (7 hrs)",
+              "hours": "7 hrs",
+              "topics": [
+                "Solid Wastes: Origin",
+                "Analysis",
+                "Composition And Characteristics",
+                "Integrated Solid Waste Management System: Collection",
+                "Storage",
+                "Segregation",
+                "Reuse And Recycling Possibilities",
+                "Transportation",
+                "Treatment / Processing And Transformation Techniques",
+                "Final Disposal"
+              ]
+            },
+            {
+              "title": "Unit-2.0: (7 hrs)",
+              "hours": "7 hrs",
+              "topics": [
+                "Management Of: Municipal",
+                "Biomedical",
+                "Nuclear",
+                "Electronic And Industrial Solid Wastes And The Rules And Regulations"
+              ]
+            },
+            {
+              "title": "Unit-3.0: (7 hrs)",
+              "hours": "7 hrs",
+              "topics": [
+                "Introduction To Hazardous Wastes",
+                "Definition Of Hazardous Waste",
+                "The Magnitude Of The Problem",
+                "Hazardous Waste: Risk Assessment",
+                "Environmental Legislation",
+                "Characterization And Site Assessment"
+              ]
+            },
+            {
+              "title": "Unit-4.0: (7 hrs)",
+              "hours": "7 hrs",
+              "topics": [
+                "Waste Minimization And Resource Recovery",
+                "Transportation Of Hazardous Waste",
+                "Physical",
+                "Chemical And Biological Treatment",
+                "Ground Water Contamination",
+                "Landfill Disposal"
+              ]
+            },
+            {
+              "title": "Unit-5.0: (7 hrs)",
+              "hours": "7 hrs",
+              "topics": [
+                "Current Management Practices",
+                "Environmental Audit",
+                "Pollution Prevention",
+                "Facility Development And Operation"
+              ]
+            },
+            {
+              "title": "Unit-6.0: (7 hrs)",
+              "hours": "7 hrs",
+              "topics": [
+                "Site Remediation: Quantitative Risk Assessment",
+                "Site And Subsurface Characterization",
+                "Containment",
+                "Remedial Alternatives"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Program Elective: Bridge Engineering",
+          "code": "119816",
+          "modules": [
+            {
+              "title": "Unit-1.0: (7 hrs)",
+              "hours": "7 hrs",
+              "topics": [
+                "General",
+                "Classification Of Bridges",
+                "Site Selection",
+                "Geometric And Hydraulic Design Consideration",
+                "Loading Standards For Highway And Railway Bridges",
+                "General Design Consideration"
+              ]
+            },
+            {
+              "title": "Unit-2.0: (7 hrs)",
+              "hours": "7 hrs",
+              "topics": [
+                "Optimum Spans",
+                "Concrete Bridges: Culverts",
+                "Slab",
+                "T-Beam",
+                "Box Girder Bridges",
+                "Balanced Cantilever Bridge",
+                "Cable Stayed Bridge",
+                "Extrados Bridges",
+                "Arch Bridge"
+              ]
+            },
+            {
+              "title": "Unit-3.0: (7 hrs)",
+              "hours": "7 hrs",
+              "topics": [
+                "Special Requirements For Prestressed Concrete Bridges",
+                "Steel Bridges: Plate Girder Bridge",
+                "Truss Bridge",
+                "Suspension Cable Bridge",
+                "Cable Stayed Bridge"
+              ]
+            },
+            {
+              "title": "Unit-4.0: (7 hrs)",
+              "hours": "7 hrs",
+              "topics": [
+                "Substructures: Design Of Piers And Abutments",
+                "Pile And Well Foundations",
+                "Bearings And Expansion Joints"
+              ]
+            },
+            {
+              "title": "Unit-5.0: (7 hrs)",
+              "hours": "7 hrs",
+              "topics": [
+                "Special Wearing Coats",
+                "Seismic Design Considerations",
+                "Aerodynamic Stability Considerations"
+              ]
+            },
+            {
+              "title": "Unit-6.0: (7 hrs)",
+              "hours": "7 hrs",
+              "topics": [
+                "Special Durability Measures",
+                "Provisions For Inspection And Maintenance"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Project- II",
+      "code": "100801P",
+      "category": "lab",
+      "unitCount": 0,
+      "units": []
+    }
+  ]
+}

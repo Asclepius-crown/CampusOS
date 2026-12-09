@@ -1,0 +1,543 @@
+{
+  "branch": "VLSI Design & Technology (VLSI)",
+  "branchSlug": "vlsi",
+  "track": "Core / Standard Curriculum",
+  "trackSlug": "core",
+  "semester": "4th Semester",
+  "semesterSlug": "4th-sem",
+  "url": "https://www.beuconnect.in/syllabus/vlsi/4th-sem",
+  "scrapedAt": "2026-12-09T10:02:10.850Z",
+  "creditsTable": [
+    {
+      "title": "Analog Circuits",
+      "code": "159401",
+      "l": "3",
+      "t": "0",
+      "p": "0",
+      "credits": "3"
+    },
+    {
+      "title": "Analog Communication",
+      "code": "159402",
+      "l": "3",
+      "t": "0",
+      "p": "0",
+      "credits": "3"
+    },
+    {
+      "title": "Digital Circuits",
+      "code": "159403",
+      "l": "3",
+      "t": "1",
+      "p": "0",
+      "credits": "4"
+    },
+    {
+      "title": "Electromagnetic Theory",
+      "code": "159404",
+      "l": "3",
+      "t": "1",
+      "p": "0",
+      "credits": "4"
+    },
+    {
+      "title": "Semiconductor Physics and Devices",
+      "code": "159405",
+      "l": "3",
+      "t": "0",
+      "p": "0",
+      "credits": "3"
+    },
+    {
+      "title": "NPTEL Courses-1",
+      "code": "100408P",
+      "l": "0",
+      "t": "0",
+      "p": "4",
+      "credits": "2"
+    },
+    {
+      "title": "Analog Circuits Lab",
+      "code": "159401P",
+      "l": "0",
+      "t": "0",
+      "p": "2",
+      "credits": "1"
+    },
+    {
+      "title": "Analog Communication Lab",
+      "code": "159402P",
+      "l": "0",
+      "t": "0",
+      "p": "2",
+      "credits": "1"
+    },
+    {
+      "title": "Digital Circuits Lab",
+      "code": "159403P",
+      "l": "0",
+      "t": "0",
+      "p": "2",
+      "credits": "1"
+    },
+    {
+      "title": "Semiconductor Physics and Devices Lab",
+      "code": "159405P",
+      "l": "0",
+      "t": "0",
+      "p": "2",
+      "credits": "1"
+    }
+  ],
+  "totalCredits": 23,
+  "courses": [
+    {
+      "title": "Analog Circuits",
+      "code": "159401",
+      "category": "theory",
+      "unitCount": 6,
+      "units": [
+        {
+          "title": "Unit 1.0: Small Signal Amplifiers",
+          "hours": null,
+          "topics": [
+            "CB, CE, CC Configurations",
+            "Hybrid Model For Transistor At Low Frequencies",
+            "RC Coupled Amplifiers",
+            "Mid Band Model",
+            "Gain And Impedance",
+            "Comparisons Of Different Configurations",
+            "Emitter Follower",
+            "Darlington Pair (Derive Voltage Gain, Current Gain, Input And Output Impedance)",
+            "Hybrid-Model At High Frequencies (Pi - Model)"
+          ]
+        },
+        {
+          "title": "Unit 2.0: Multistage Amplifiers-I",
+          "hours": null,
+          "topics": [
+            "Cascade And Cascode Amplifiers",
+            "Calculations Of Gain, Impedance And Bandwidth",
+            "Design Of Multistage Amplifiers"
+          ]
+        },
+        {
+          "title": "Unit 3.0: Multistage Amplifiers-II",
+          "hours": null,
+          "topics": [
+            "Feedback Amplifiers: Feedback Concept",
+            "Classification Of Feedback Amplifiers",
+            "Properties Of Negative Feedback Amplifiers",
+            "Impedance Considerations In Different Configurations",
+            "Analysis Of Feedback Amplifiers"
+          ]
+        },
+        {
+          "title": "Unit 4.0: Field Effect Transistor",
+          "hours": null,
+          "topics": [
+            "Introduction",
+            "Classification",
+            "FET Characteristics",
+            "Operating Point",
+            "Biasing",
+            "FET Small Signal Model",
+            "Enhancement And Depletion Type MOSFETs",
+            "FET Amplifier Configurations (CD, CG And CS)"
+          ]
+        },
+        {
+          "title": "Unit 5.0: Oscillators",
+          "hours": null,
+          "topics": [
+            "Barkhausen Criterion",
+            "Sinusoidal Oscillators",
+            "The RC Phase-Shift Oscillator",
+            "Resonant Circuit Oscillators",
+            "A General Form Of Oscillator Circuit",
+            "The Wien-Bridge Oscillator",
+            "Crystal Oscillators",
+            "Hartley, Colpitt's And Clapp's Oscillator"
+          ]
+        },
+        {
+          "title": "Unit 6.0: Power Amplifiers",
+          "hours": null,
+          "topics": [
+            "Power Dissipations In Transistors",
+            "Amplifiers Classification (Class-A, Class-B, Class-C, Class-AB)",
+            "Efficiency Analysis",
+            "Push-Pull And Complementary Push-Pull Amplifiers",
+            "Cross Over Distortion And Harmonic Distortion In Push-Pull Amplifier",
+            "Tuned Amplifiers (Single, Double And Stagger Tuned Amplifier)"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Analog Communication",
+      "code": "159402",
+      "category": "theory",
+      "unitCount": 6,
+      "units": [
+        {
+          "title": "Unit 1.0: Introduction To The Communication System",
+          "hours": null,
+          "topics": [
+            "Block Diagram Of Communication System",
+            "Comparative Study Of Analog And Digital Communication"
+          ]
+        },
+        {
+          "title": "Unit 2.0: Modulation And Demodulation",
+          "hours": null,
+          "topics": [
+            "Modulation (Upward Frequency Translation) And Demodulation (Downward Frequency Translation)",
+            "The Need For Modulation",
+            "Broad Classification Of Modulation [Linear (Amplitude-AM) And Exponential (Frequency-FM And Phase-PM)]"
+          ]
+        },
+        {
+          "title": "Unit 3.0: Generation And Demodulation Of DSB And SSB",
+          "hours": null,
+          "topics": [
+            "Generation Of Double Side Band (DSB) With Carrier",
+            "Double Side Band With Suppressed Carrier (DSB-SC)",
+            "Single Side Band With Suppressed Carrier",
+            "Demodulation Of Double Side Band With Carrier -Incoherent Detector Or Envelope Detector",
+            "Peak Diode Detector",
+            "Coherent Or Synchronous Detection Of DSBSC And Single Side Band With Suppressed Carrier"
+          ]
+        },
+        {
+          "title": "Unit 4.0: Superhetrodyne Receivers",
+          "hours": null,
+          "topics": [
+            "Characteristics",
+            "Intermediate Frequency And Its Advantages",
+            "Image Rejection Of The Receiver"
+          ]
+        },
+        {
+          "title": "Unit 5.0: FM Signal Generation And Demodulation",
+          "hours": null,
+          "topics": [
+            "Generation Of FM Signals (Direct And Indirect Methods)",
+            "Demodulation"
+          ]
+        },
+        {
+          "title": "Unit 6.0: Noise And Analog Pulse Modulation",
+          "hours": null,
+          "topics": [
+            "Different Types Of Noise",
+            "SNR In AM, FM And PM System",
+            "Use Of Emphasis Circuit In FM For SNR Optimization",
+            "Analog Pulse Modulation: PAM, PWM, PPM And Demodulation",
+            "Comparative Study Of Various Analog Pulse Modulation"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Digital Circuits",
+      "code": "159403",
+      "category": "theory",
+      "unitCount": 6,
+      "units": [
+        {
+          "title": "Unit 1.0: Digital Principle",
+          "hours": null,
+          "topics": [
+            "Analog Vs Digital",
+            "Number System",
+            "Computer Codes",
+            "Digital Signals",
+            "Waveforms Positive And Negative Logic",
+            "Logic Gate: Basic, Universal And Others",
+            "Truth Table",
+            "Logic Functions",
+            "IC Chips",
+            "Timing Diagram",
+            "Electrical Analogy"
+          ]
+        },
+        {
+          "title": "Unit 2.0: Boolean Laws And Theorems",
+          "hours": null,
+          "topics": [
+            "Logic Functions",
+            "Conversion Of Logic Functions Into Truth Table And Vice Versa",
+            "SOP And POS Forms Of Representation",
+            "Canonical Form",
+            "Minterms And Maxterms",
+            "Simplification Of Logic Functions By Theorems And Karnaugh's Map",
+            "Don't Care Conditions"
+          ]
+        },
+        {
+          "title": "Unit 3.0: Analysis And Synthesis Of Combinational Logic Circuits",
+          "hours": null,
+          "topics": [
+            "Comparators",
+            "Multiplexers",
+            "Encoder",
+            "Decoder",
+            "7 Segment Display",
+            "Half Adder And Full Adder",
+            "Subtractors",
+            "Serial And Parallel Adders",
+            "BCD Adder"
+          ]
+        },
+        {
+          "title": "Unit 4.0: Sequential Circuit Blocks And Latches",
+          "hours": null,
+          "topics": [
+            "Flip-Flops-Race Around Condition",
+            "Master-Slave And Edge Triggered SR, JK, D And T Flip Flop",
+            "Shift Registers",
+            "Counters-Synchronous And Asynchronous: Design Of Ripple Counter"
+          ]
+        },
+        {
+          "title": "Unit 5.0: Timing Circuit",
+          "hours": null,
+          "topics": [
+            "Multivibrators",
+            "Monostable And Astable Timer: LM555"
+          ]
+        },
+        {
+          "title": "Unit 6.0: Integrated Circuit Logic Families And Building Blocks",
+          "hours": null,
+          "topics": [
+            "Integrated Circuit Logic Families: RTL, DTL, TTL, CMOS, III./I2L (Integrated Injection Logic And Emitter Coupled Logic)",
+            "Use Of Building Blocks: Designing Larger Systems Such As Digital-To-Analog Converters (DAC): Weighted Resistors And R-2R",
+            "Analog-To-Digital (ADC) Converter, Counter And Succession"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Electromagnetic Theory",
+      "code": "159404",
+      "category": "theory",
+      "unitCount": 6,
+      "units": [
+        {
+          "title": "Unit 1.0: Introduction To Vector Algebra And Electrostatics",
+          "hours": null,
+          "topics": [
+            "Introduction To Vector Algebra",
+            "Coordinate Systems And Transformation",
+            "Vector Calculus",
+            "Electrostatics: Coulomb's Law",
+            "Gauss's Law And Its Applications",
+            "The Potential Functions",
+            "Equipotential Surface",
+            "Poisson's And Laplace's Equation",
+            "Applications (Solution For Some Simple Cases)",
+            "Capacitance",
+            "Electrostatic Energy",
+            "Conductor Properties And Boundary Conditions Between Dielectrics And Dielectric-Conductor Interface",
+            "Uniqueness Theorem"
+          ]
+        },
+        {
+          "title": "Unit 2.0: Magnetostatics",
+          "hours": null,
+          "topics": [
+            "Biot-Savart Law",
+            "Ampere's Circuital Law",
+            "Curl",
+            "Stoke's Theorem",
+            "Magnetic Flux And Magnetic Flux Density",
+            "Energy Stored In Magnetic Field",
+            "Ampere's Force Law",
+            "Magnetic Vector Potential",
+            "Analogy Between Electric And Magnetic Field"
+          ]
+        },
+        {
+          "title": "Unit 3.0: Maxwell's Equations And Electromagnetic Waves",
+          "hours": null,
+          "topics": [
+            "Maxwell's Equations",
+            "Equation Of Continuity For Time Varying Field",
+            "Inconsistency Of Ampere's Circuital Law",
+            "Maxwell's Equations In Differential And Integral Form",
+            "Electromagnetic Waves: Solution Of Wave Equation In Free Space",
+            "Uniform Plane Wave Propagation",
+            "Uniform Plane Waves",
+            "The Wave Equation For Conducting Medium",
+            "Wave Propagation In Lossless Medium And In Conductive Medium",
+            "Conductors And Dielectrics",
+            "Polarization"
+          ]
+        },
+        {
+          "title": "Unit 4.0: Reflections And Refractions",
+          "hours": null,
+          "topics": [
+            "Reflection By A Perfect Conductor With Normal As Well As Oblique Incidence",
+            "Reflection And Refraction By Perfect Dielectrics With Normal And Oblique Incidence",
+            "Surface Impedance"
+          ]
+        },
+        {
+          "title": "Unit 5.0: Poynting Vector",
+          "hours": null,
+          "topics": [
+            "Poynting Theorem",
+            "Instantaneous, Average And Complex Poynting Vector",
+            "Power Loss In A Plane Conductor"
+          ]
+        },
+        {
+          "title": "Unit 6.0: Transmission Lines",
+          "hours": null,
+          "topics": [
+            "Transmission Line Theory",
+            "Low Loss Radio-Frequency And UHF Transmission Line",
+            "UHF Line As A Transformer",
+            "Voltage Step Up Of The Quarter Wave Transformer",
+            "Transmission Line Chart (Smith Chart)"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Semiconductor Physics and Devices",
+      "code": "159405",
+      "category": "theory",
+      "unitCount": 6,
+      "units": [
+        {
+          "title": "Unit 1.0: Basics Of Semiconductor Physics",
+          "hours": null,
+          "topics": [
+            "Semiconductor Carrier Modelling- Bonding Model",
+            "Energy Band Model",
+            "Carriers",
+            "Band Gap",
+            "Carrier Properties (Effective Mass, Intrinsic Carrier Concentration, Doping)",
+            "Density Of States",
+            "Fermi Function",
+            "Equilibrium Carrier Concentration (Formula For N And P And NP Product)",
+            "Charge Neutrality Relationship",
+            "Determination Of Fermi Level",
+            "Carrier Concentration",
+            "Temperature Dependence",
+            "Carrier Action - Drift",
+            "Mobility",
+            "Drift Current",
+            "Resistivity",
+            "Diffusion Current",
+            "Total Current",
+            "Relation Between The Diffusion Constants And Mobility (Einstein's Relationship)",
+            "Recombination-Generation (Band-To-Band, R-G Centres, Auger, Impact Ionization)",
+            "Equation Of State",
+            "Continuity Equation",
+            "Minority Carrier Diffusion Equation"
+          ]
+        },
+        {
+          "title": "Unit 2.0: PN Junction Diode",
+          "hours": null,
+          "topics": [
+            "Step Junction",
+            "Built-In Potential",
+            "Depletion Width",
+            "Depletion Approximation",
+            "Electrostatic Relationship (Charge Density, Depletion Width, Potential, Electric Field) For Va = 0, Va I 0 And Va I 0",
+            "Ideal Diode Equation (Qualitative And Quantitative Derivation: Band Model, Assumptions, Approximation, Boundary Condition)",
+            "Deviation From Ideal (R-G Current, Series Resistance, High Level Injection)",
+            "Junction Breakdown (Avalanche And Zener)",
+            "Reverse Bias Junction Capacitance",
+            "Forward Bias Diffusion Capacitance",
+            "Qualitative Understanding Of Turn On And Turn-Off Transients",
+            "Zener Diode",
+            "Tunnel Diode",
+            "Varactor Diode",
+            "Schottky Diode"
+          ]
+        },
+        {
+          "title": "Unit 3.0: Physics And Technologies Of BJT",
+          "hours": null,
+          "topics": [
+            "Operational Considerations",
+            "Modes And Configurations",
+            "Performance Parameters (Emitter Efficiency, Base Transport Factor, Common Base Current Gain, Common Emitter Current Gain And Their Derivation For An Ideal Transistor",
+            "Deviation From Ideal (Base Width Modulation Punch Through, Avalanche Breakdown, Geometrical Effects, R-G Current)",
+            "Small Signal Modelling"
+          ]
+        },
+        {
+          "title": "Unit 4.0: Physics And Technologies Of FET",
+          "hours": null,
+          "topics": [
+            "JUNCTION FET (Theory Of Operation, I-V Relationship)",
+            "MOS CAPACITOR (Energy Band Diagram, Gate-Voltage Relationship, Capacitance-Voltage Characteristics)",
+            "MOSFET (Theory Of Operation, Threshold Voltage, I-V Characteristics)",
+            "NON IDEAL MOS (M-S Work Function Difference, Oxide Charges, Threshold Adjustment And Considerations)"
+          ]
+        },
+        {
+          "title": "Unit 5.0: Introduction To UJT, SCR, Triac And Diac",
+          "hours": null,
+          "topics": [
+            "UJT, SCR, Triac And Diac (Construction, Working, Characteristics And Application)",
+            "UJT Relaxation Oscillator"
+          ]
+        },
+        {
+          "title": "Unit 6.0: Optoelectronic Devices",
+          "hours": null,
+          "topics": [
+            "Photo Diodes (PIN And Avalanche)",
+            "Solar Cell",
+            "LED",
+            "Solid State LASER Diodes"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "NPTEL Courses-1",
+      "code": "100408P",
+      "category": "lab",
+      "unitCount": 0,
+      "units": []
+    },
+    {
+      "title": "Analog Circuits Lab",
+      "code": "159401P",
+      "category": "lab",
+      "unitCount": 0,
+      "units": []
+    },
+    {
+      "title": "Analog Communication Lab",
+      "code": "159402P",
+      "category": "lab",
+      "unitCount": 0,
+      "units": []
+    },
+    {
+      "title": "Digital Circuits Lab",
+      "code": "159403P",
+      "category": "lab",
+      "unitCount": 0,
+      "units": []
+    },
+    {
+      "title": "Semiconductor Physics and Devices Lab",
+      "code": "159405P",
+      "category": "lab",
+      "unitCount": 0,
+      "units": []
+    }
+  ]
+}

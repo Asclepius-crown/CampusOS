@@ -1,0 +1,551 @@
+{
+  "branch": "Computer Science & Eng. (CSE)",
+  "branchSlug": "cse",
+  "track": "AI & Machine Learning (AI & ML)",
+  "trackSlug": "ai-machine-learning-ai-ml",
+  "semester": "5th Semester",
+  "semesterSlug": "5th-sem",
+  "url": "https://www.beuconnect.in/syllabus/cse/5th-sem?track=AI%20%26%20Machine%20Learning%20(AI%20%26%20ML)",
+  "scrapedAt": "2026-12-09T10:31:38.315Z",
+  "creditsTable": [
+    {
+      "title": "Artificial Intelligence",
+      "code": "AI",
+      "l": "3",
+      "t": "0",
+      "p": "0",
+      "credits": "3"
+    },
+    {
+      "title": "Linear Algebra & Optimization Techniques",
+      "code": "LAOT",
+      "l": "3",
+      "t": "1",
+      "p": "0",
+      "credits": "4"
+    },
+    {
+      "title": "Artificial Neural Networks",
+      "code": "ANN",
+      "l": "3",
+      "t": "0",
+      "p": "0",
+      "credits": "3"
+    },
+    {
+      "title": "Program Elective-I",
+      "code": "PE-I",
+      "l": "3",
+      "t": "0",
+      "p": "0",
+      "credits": "3"
+    },
+    {
+      "title": "Artificial Intelligence Lab",
+      "code": "AILab",
+      "l": "0",
+      "t": "0",
+      "p": "4",
+      "credits": "1"
+    },
+    {
+      "title": "Artificial Neural Networks Lab",
+      "code": "ANNLab",
+      "l": "0",
+      "t": "0",
+      "p": "4",
+      "credits": "1"
+    },
+    {
+      "title": "Internship-II",
+      "code": "Internship",
+      "l": "0",
+      "t": "0",
+      "p": "0",
+      "credits": "4"
+    }
+  ],
+  "totalCredits": 19,
+  "courses": [
+    {
+      "title": "Artificial Intelligence",
+      "code": "AI",
+      "category": "theory",
+      "unitCount": 6,
+      "units": [
+        {
+          "title": "Unit-1.0: Introduction:",
+          "hours": null,
+          "topics": [
+            "Overview, Turing test, Intelligent agents"
+          ]
+        },
+        {
+          "title": "Unit-2.0: Problem Solving:",
+          "hours": null,
+          "topics": [
+            "Solving Problems by Searching: Uninformed search - Depth First Search, Breadth First Search, DFID, Heuristic search - Generate and Test, Best First Search, Beam Search, Hill Climbing, A*"
+          ]
+        },
+        {
+          "title": "Unit-3.0: Advanced Search and Game Playing",
+          "hours": null,
+          "topics": [
+            "Problem reduction search – AND/OR Graphs, AO*, Constraint satisfaction, Means-ends analysis, Stochastic search methods - Simulated Annealing, Particle Swarm Optimization, Game Playing - Minimax algorithm, Alpha-beta pruning"
+          ]
+        },
+        {
+          "title": "Unit-4.0: Knowledge and Reasoning:",
+          "hours": null,
+          "topics": [
+            "Building a knowledge base - Propositional logic, first order logic, Inference in first order logic, Resolution – refutation proofs, Theorem Proving in First Order Logic, Planning, partial order planning, Uncertain Knowledge and Reasoning, Probabilities, Bayesian Networks"
+          ]
+        },
+        {
+          "title": "Unit-5.0: Learning:",
+          "hours": null,
+          "topics": [
+            "Overview of different forms of learning: unsupervised, supervised, semi-supervised, K-means clustering algorithm, Decision Trees, Neural Networks, Deep Learning"
+          ]
+        },
+        {
+          "title": "Unit-6.0: Advanced topics:",
+          "hours": null,
+          "topics": [
+            "Introduction to Computer Vision, Natural Language Processing, Expert Systems, Robotics, Genetic Algorithm"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Linear Algebra & Optimization Techniques",
+      "code": "LAOT",
+      "category": "theory",
+      "unitCount": 6,
+      "units": [
+        {
+          "title": "Unit 1: Fundamentals of Linear Algebra:",
+          "hours": null,
+          "topics": [
+            "Vectors, matrices, and matrix operations, Linear systems and Gaussian elimination, Determinants and their properties, Vector spaces, subspaces, basis, and dimension, Linear independence and rank"
+          ]
+        },
+        {
+          "title": "Unit 2: Advanced Linear Algebra Concepts:",
+          "hours": null,
+          "topics": [
+            "Linear transformations and matrix representations Eigenvalues and eigenvectors, Diagonalization and Jordan form, Inner product spaces and orthogonality, Gram-Schmidt process and QR decomposition, LU factorization, Cholesky decomposition (for SPD matrices)"
+          ]
+        },
+        {
+          "title": "Unit 3: Introduction to Optimization:",
+          "hours": null,
+          "topics": [
+            "Optimization problem formulation, Objective functions and constraints, Classification: linear vs",
+            "nonlinear, constrained vs",
+            "unconstrained, Convex sets and convex functions, Optimality conditions and duality concepts"
+          ]
+        },
+        {
+          "title": "Unit 4: Linear Programming Techniques:",
+          "hours": null,
+          "topics": [
+            "Overview of NLP tasks, Parsing, Machine translation, Components of Planning System, Planning agent, State-Goal & Action Representation, Forward planning, backward chaining, Planning example: partial- order planner, Goal Stack Planning, Block world"
+          ]
+        },
+        {
+          "title": "Unit 5: Nonlinear and Unconstrained Optimization:",
+          "hours": null,
+          "topics": [
+            "Unconstrained optimization techniques, Gradient descent and Newton's method, Convergence criteria and step-size selection, Constrained optimization: Lagrange multipliers and KKT conditions, Convex optimization problems"
+          ]
+        },
+        {
+          "title": "Unit 6: Applications and Computational Tools:",
+          "hours": null,
+          "topics": [
+            "Least squares problems and regression analysis, Singular Value Decomposition (SVD), Optimization in machine learning: support vector machines, neural networks, Use of software tools like MATLAB, Python (NumPy, SciPy), and optimization libraries, Case studies and real-world problem-solving"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Artificial Neural Networks",
+      "code": "ANN",
+      "category": "theory",
+      "unitCount": 6,
+      "units": [
+        {
+          "title": "Unit 1: Introduction to Artificial Neural Networks:",
+          "hours": null,
+          "topics": [
+            "Introduction, Artificial Neural Networks, Historical Development of Neural Networks, Biological Neural Networks, Comparison Between them and the Computer, Comparison Between Artificial and Biological Neural Network Basic Building Blocks of Artificial Neural Networks, Artificial Neural Network (ANN) terminologies"
+          ]
+        },
+        {
+          "title": "Unit 2: Fundamental Models of Artificial Neural Networks:",
+          "hours": null,
+          "topics": [
+            "Introduction, McCulloch - Pitts Neuron Model, Learning Rules, Hebbian Learning Rule Perceptron Learning Rule, Delta Learning Rule (Widrow-Hoff Rule or Least Mean Square (LMS)Rule, Competitive Learning Rule, Out Star Learning, Boltzmann Based Learning, Hebb Net",
+            "Perceptron Networks: Introduction, Single Layer Perceptron, Brief Introduction to Multilayer Perceptron Networks"
+          ]
+        },
+        {
+          "title": "Unit 3: Adaline and Madaline Networks:",
+          "hours": null,
+          "topics": [
+            "Introduction, Adaline, Madaline",
+            "Associative Memory Networks: Introduction, Algorithms for Pattern Association, Hetero Associative Memory Neural Networks, Auto Associative Memory Network, Bi- directional Associative Memory"
+          ]
+        },
+        {
+          "title": "Unit 4: Feedback Networks:",
+          "hours": null,
+          "topics": [
+            "Introduction, Discrete Hopfiled Net, Continuous Hopfiled Net, Relation between BAM and Hopfiled Nets",
+            "Feed Forward Networks: Introduction, Back Propagation Network (BPN), Radial Basis Function Network (RBFN)"
+          ]
+        },
+        {
+          "title": "Unit 5: Applications of Neural network: Computer Vision:",
+          "hours": null,
+          "topics": [
+            "Image recognition, object detection, and segmentation",
+            "Natural Language Processing (NLP): Text generation, sentiment analysis, and language translation"
+          ]
+        },
+        {
+          "title": "Unit 6: Practical Implementation and Case Studies Model Deployment:",
+          "hours": null,
+          "topics": [
+            "Strategies for deploying neural network models in production environments",
+            "Ethical Considerations: Discussing the ethical implications and challenges in neural network applications",
+            "Case Studies: Analyzing real-world applications and success stories of neural networks"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Program Elective-I",
+      "code": "PE-I",
+      "category": "elective",
+      "unitCount": 5,
+      "units": [],
+      "electiveOptions": [
+        {
+          "title": "Software Engineering",
+          "code": "SE",
+          "modules": [
+            {
+              "title": "Unit-1.0 Introduction:",
+              "hours": null,
+              "topics": [
+                "Propositional Logic: Statements, Connectives, Well-formed Formulas, Truth Tables, Tautologies What is Software Engineering and its history, software crisis, Evolution of a Programming System Product, Characteristics of Software, Brooks’ No Silver Bullet, and Software Myths, Software Development Life Cycles: Software Development Process, The Code-and-Fix model, The Waterfall model, The Evolutionary Model, The Incremental Implementation, Prototyping, The Spiral Model, Software Reuse, Critical Comparisons of SDLC models, An Introduction to Non-Traditional Software Development Process: Rational Unified Process, Rapid Application Development, Agile Development Process"
+              ]
+            },
+            {
+              "title": "Unit-2.0 Requirements:",
+              "hours": null,
+              "topics": [
+                "Importance of Requirement Analysis, User Needs, Software Features and Software Requirements, Classes of User Requirements: Enduring and Volatile, Sub phases of Requirement Analysis, Functional and Nonfunctional requirements, Barriers to Eliciting User requirements, The software requirements document and SRS standards, Requirements ngineering, Case Study of SRS for a Real Time System",
+                "Tools for Requirements Gathering: Document Flow Chart, Decision Table, Decision Tree, Introduction to nontraditional Requirements"
+              ]
+            },
+            {
+              "title": "Unit-3.0 Software Design:",
+              "hours": null,
+              "topics": [
+                "Goals of good software design, Design strategies and methodologies, Data oriented software design, Coupling, Cohesion, Modular structure, Packaging, Structured Analysis: DFD, Data Dictionary, Structured Design: Structure chart, Object oriented design, Top-down and bottom-up approach, UML, UML Diagrams, Design patterns"
+              ]
+            },
+            {
+              "title": "Unit-4.0 Software Project Management:",
+              "hours": null,
+              "topics": [
+                "Overview of Project Manager Responsibilities & project planning, Software Measurement and Metrics: Line of Code (LOC), Function Point (FP) based measures, Various Size Oriented Measures: Halstead's software science, Project Size estimation Metrics Project Estimation, Techniques, COCOMO, Staffing Level Estimation, Scheduling, Organization & Team Structures Staffing, Risk Management"
+              ]
+            },
+            {
+              "title": "Unit-5.0 Software Coding & Testing:",
+              "hours": null,
+              "topics": [
+                "Recurrence Relations: Generating Functions, Function of Sequences, Partial Fractions, Calculating Development: Selecting a language, Coding guidelines, Writing code, Code documentation",
+                "Testing process, Design of test cases, Functional Testing: Boundary value analysis, Equivalence class testing, Decision table testing, Cause effect graphing, Structural testing, Cyclomatic Complexity Measures: Control flow graphs, Path testing, Data flow and mutation testing, Unit testing, Integration and system testing, Debugging, Alpha & beta testing, testing tools & standards"
+              ]
+            },
+            {
+              "title": "Unit-6.0 Software Maintenance:",
+              "hours": null,
+              "topics": [
+                "Management of maintenance, Maintenance process, Maintenance models, Regression testing, Reverse engineering, Software reengineering, Configuration management, documentation",
+                "Software Reliability & Quality Management: Introduction to reliability and metrics to reliability measure, Overview of S/W Quality management System ISO 9000, SEI CMM"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Embedded System",
+          "code": "ES",
+          "modules": [
+            {
+              "title": "UNIT – 1: Introduction to Embedded Systems",
+              "hours": null,
+              "topics": [
+                "Introduction to Embedded Systems, Embedded Computing, Embedded System Trends, Complex Systems and Microprocessors, Embedded System Design Process, Formalization for System Design, Embedded System Architecture and Applications"
+              ]
+            },
+            {
+              "title": "UNIT – 2: Embedded Processors and Instruction Sets",
+              "hours": null,
+              "topics": [
+                "Instruction Set Architecture, Instruction Set Preliminaries, ARM and SHARC Processors, CPU Architecture, Programming I/O, CPU Performance, Power Consumption and Processor Selection"
+              ]
+            },
+            {
+              "title": "UNIT – 3: Embedded Computing Platforms and Interfacing",
+              "hours": null,
+              "topics": [
+                "Embedded Computing Platforms, CPU Bus Architecture, Component Interfacing, Designing with Microprocessors, Memory and I/O Interfacing, Embedded System Development, Testing and Debugging"
+              ]
+            },
+            {
+              "title": "UNIT – 4: Embedded Programming and Program Analysis",
+              "hours": null,
+              "topics": [
+                "Introduction to Program Design, Assembly Language Programming, Linking, Basic Compilation Techniques, Program Analysis, Execution-Time Optimization, Performance Analysis and Power Optimization"
+              ]
+            },
+            {
+              "title": "UNIT – 5: Embedded Systems Security",
+              "hours": null,
+              "topics": [
+                "Introduction to Embedded Systems Security, Software Security, Buffer Overflow Exploits and Mitigation, Return-to-libc Attacks, Secret-Key and Public-Key Cryptography, Hash Functions, Authentication Techniques, Key Management, Data-in-Motion and Data-at-Rest Protection, IP-Based Network Security"
+              ]
+            },
+            {
+              "title": "UNIT – 6: Hardware Security and Emerging Applications",
+              "hours": null,
+              "topics": [
+                "Hardware Trojans, IC Trust and Detection, VLSI Design and Testing, Side-Channel Attacks, PCB Security, Counterfeit Detection, Hardware Metering, Watermarking of Hardware IPs, Physical Attacks and Tamper Resistance, Fault Injection Attacks, RFID Security, Smart Home Security, Medical Device Security, In-Car Wireless Security, GPS Spoofing, Jamming and Anti-Jamming Techniques, Smartphone Security"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Data Mining",
+          "code": "DM",
+          "modules": [
+            {
+              "title": "UNIT – 1: Data Warehousing and Business Analysis",
+              "hours": null,
+              "topics": [
+                "Data Warehousing Components, Building a Data Warehouse, Data Warehouse Architecture, DBMS Schemas for Decision Support, Data Extraction, Data Cleaning and Transformation Tools, Metadata, Reporting, Query Tools and Applications, Online Analytical Processing (OLAP), OLAP and Multidimensional Data Analysis"
+              ]
+            },
+            {
+              "title": "UNIT – 2: Introduction to Data Mining and Data Preprocessing",
+              "hours": null,
+              "topics": [
+                "Data Mining Functionalities, Data Preprocessing, Data Cleaning, Data Integration and Transformation, Data Reduction, Data Discretization, Concept Hierarchy Generation, Architecture of a Typical Data Mining System, Classification of Data Mining Systems"
+              ]
+            },
+            {
+              "title": "UNIT – 3: Association Rule Mining",
+              "hours": null,
+              "topics": [
+                "Efficient and Scalable Frequent Itemset Mining Methods, Mining Various Kinds of Association Rules, Association Mining to Correlation Analysis, Constraint-Based Association Mining"
+              ]
+            },
+            {
+              "title": "UNIT – 4: Classification and Prediction",
+              "hours": null,
+              "topics": [
+                "Issues Regarding Classification and Prediction, Decision Tree Classification, Bayesian Classification, Rule-Based Classification, Classification by Backpropagation, Support Vector Machines, Associative Classification, Lazy Learners, Other Classification Methods, Prediction, Accuracy and Error Measures, Evaluation of Classifier and Predictor Accuracy, Ensemble Methods, Model Selection"
+              ]
+            },
+            {
+              "title": "UNIT –5: Cluster Analysis and Outlier Detection (7 Hours)Types of Data in",
+              "hours": "7 Hours",
+              "topics": [
+                "Cluster Analysis, Categorization of Major Clustering Methods, Partitioning Methods, Hierarchical Methods, Density-Based Methods, Grid-Based Methods, Model-Based Clustering Methods, Clustering High-Dimensional Data, Constraint- Based Cluster Analysis, Outlier Analysis"
+              ]
+            },
+            {
+              "title": "UNIT – 6: Mining Complex Data and Web Data",
+              "hours": null,
+              "topics": [
+                "Multidimensional Analysis and Descriptive Mining of Complex Data Objects, Spatial Data Mining, Multimedia Data Mining, Text Mining, Mining the World Wide Web"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Internet of Things",
+          "code": "IoT",
+          "modules": [
+            {
+              "title": "UNIT–1.0: Introduction to IoT and System Architecture",
+              "hours": null,
+              "topics": [
+                "Definition, evolution, scope and applications of IoT, IoT vs",
+                "M2M and IoE, Smart Homes, Smart Cities, Healthcare and Industrial Automation, Generic IoT System Architecture (5- layer model), Sensing, Networking, Data Processing and Actuation"
+              ]
+            },
+            {
+              "title": "UNIT–2.0: IoT Hardware Platforms and Interfacing",
+              "hours": null,
+              "topics": [
+                "Microcontrollers vs Microprocessors, Arduino, NodeMCU, ESP32 and Raspberry Pi, Digital and Analog Sensors, Actuators (Motors, Relays and Servos), GPIO, ADC, PWM and Interrupts, I2C, SPI and UART Communication Protocols"
+              ]
+            },
+            {
+              "title": "UNIT–3.0: IoT Communication Technologies and Networking",
+              "hours": null,
+              "topics": [
+                "IoT Connectivity Requirements, Wireless Technologies: Wi-Fi, Bluetooth, Zigbee and LoRa, Messaging Protocols: HTTP, MQTT and CoAP, MQTT Broker Configuration (Local and Cloud), Device-to-Device and Device-to-Cloud Communication"
+              ]
+            },
+            {
+              "title": "UNIT–4.0: Cloud Integration and Data Management",
+              "hours": null,
+              "topics": [
+                "Cloud Computing for IoT: Concepts, Needs and Benefits, IoT Platforms: ThingSpeak, Firebase, Blynk and AWS IoT, Data Formats: JSON and CSV, IoT Data Storage and Retrieval, Data Visualization and Dashboard Development, Real-Time Monitoring, Alerts and Notifications"
+              ]
+            },
+            {
+              "title": "UNIT–5.0: IoT Applications, Security and Project Design",
+              "hours": null,
+              "topics": [
+                "Smart Agriculture and Smart Home Applications, Healthcare and Industrial IoT Applications, Edge, Fog and Cloud Computing, IoT Security: Encryption, Authentication and Vulnerabilities, Sustainable IoT, Ethics and Data Privacy, Capstone Project Design and Domain Selection"
+              ]
+            },
+            {
+              "title": "UNIT–6.0: Emerging Trends and IoT Ecosystem",
+              "hours": null,
+              "topics": [
+                "Artificial Intelligence of Things (AIoT), Digital Twins and 5G-enabled IoT, Blockchain Applications in IoT, Open-Source IoT Ecosystems and Emerging Standards, IoT Startups and Industry Landscape"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Block Chain Technology",
+          "code": "BCT",
+          "modules": [
+            {
+              "title": "UNIT I:",
+              "hours": null,
+              "topics": [
+                "Introduction to Blockchain, Structure of a Block, Types of Blockchain, Public Ledgers, Blockchain as public ledgers, Cryptocurrency as application of blockchain technology"
+              ]
+            },
+            {
+              "title": "UNIT II:",
+              "hours": null,
+              "topics": [
+                "Basic Cryptographic primitives used in Blockchain – Secure, Collision-resistant hash functions, Digital signature, Public key cryptosystems, Zero-knowledge proof systemsCryptographic Hash Function, SHA-256, Properties of a hash function, Hash pointer and Merkle tree"
+              ]
+            },
+            {
+              "title": "UNIT III:",
+              "hours": null,
+              "topics": [
+                "Consensus, Distributed consensus in open environments, Consensus in a Bitcoin network Types of consensusalgorithm: Proof of Work (PoW), Proof of Stake (PoS), Delegated Proof of Stake (DPoS), Ripple, Proof of Burn"
+              ]
+            },
+            {
+              "title": "UNIT IV:",
+              "hours": null,
+              "topics": [
+                "Introduction to Bitcoin, History of Bitcoin, Bitcoin Transactions, Bitcoin Mining, Bitcoin Address"
+              ]
+            },
+            {
+              "title": "UNIT V:",
+              "hours": null,
+              "topics": [
+                "Introduction to Ethereum - Ethereum Virtual Machine (EVM), Wallets for Ethereum, Differences between Ethereum and Bitcoin, Block format, Mining algorithm, Solidity, Smart Contracts, Some attacks on smart contracts"
+              ]
+            },
+            {
+              "title": "UNIT VI: Blockchain Technology: Hyper ledger Fabric:",
+              "hours": null,
+              "topics": [
+                "System architecture, ledger format, chaincode execution, transaction flow and ordering, private channels, membership service providers, Fabric Peer and Certificate Authority, Case studies of applications"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Artificial Intelligence Lab",
+      "code": "AILab",
+      "category": "lab",
+      "unitCount": 2,
+      "units": [
+        {
+          "title": "Topics Part 1",
+          "hours": null,
+          "topics": [
+            "Implement Breadth First Search (BFS) and Depth First Search (DFS) for",
+            "Implement Depth First Iterative Deepening (DFID) for a given search",
+            "Implement Best First Search and A* Search algorithms for path finding.",
+            "Implement Hill Climbing for solving a simple optimization problem.",
+            "Implement the AO* algorithm for problem reduction using AND/OR",
+            "Solve a Constraint Satisfaction Problem (CSP), such as the N-Queens",
+            "Implement the Minimax algorithm with Alpha-Beta Pruning for a two-",
+            "Develop a knowledge base using propositional logic and implement basic",
+            "Implement a Bayesian Network for reasoning under uncertainty.",
+            "Implement the K-means clustering algorithm on a sample dataset.",
+            "Implement a Decision Tree classifier and evaluate its performance.",
+            "Develop a simple application using Natural Language Processing or"
+          ]
+        },
+        {
+          "title": "Prescribed Experiments",
+          "hours": null,
+          "topics": []
+        }
+      ]
+    },
+    {
+      "title": "Artificial Neural Networks Lab",
+      "code": "ANNLab",
+      "category": "lab",
+      "unitCount": 2,
+      "units": [
+        {
+          "title": "Topics Part 1",
+          "hours": null,
+          "topics": [
+            "Implementation of McCulloch-Pitts Neuron Model – Develop a simple artificial",
+            "Implementation of Hebbian Learning Rule – Implement the Hebbian learning",
+            "Implementation of Perceptron Learning Algorithm – Train a single-layer",
+            "Implementation of Delta Learning Rule (LMS) – Implement the Least Mean",
+            "Implementation of ADALINE Network – Develop an ADALINE model for",
+            "Implementation of MADALINE Network – Implement a MADALINE network",
+            "Implementation of Associative Memory Network – Develop auto-associative and",
+            "Implementation of Hopfield Neural Network – Design a Hopfield network for",
+            "Implementation of Backpropagation Neural Network – Develop a multilayer",
+            "Implementation of Radial Basis Function Network (RBFN) – Develop an RBF",
+            "Image Classification Using Artificial Neural Networks – Develop a neural",
+            "Sentiment Analysis Using Neural Networks – Develop a simple neural network"
+          ]
+        },
+        {
+          "title": "Prescribed Experiments",
+          "hours": null,
+          "topics": []
+        }
+      ]
+    },
+    {
+      "title": "Internship-II",
+      "code": "Internship",
+      "category": "lab",
+      "unitCount": 0,
+      "units": []
+    }
+  ]
+}

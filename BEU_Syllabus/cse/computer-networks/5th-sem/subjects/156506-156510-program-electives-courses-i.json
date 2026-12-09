@@ -1,0 +1,471 @@
+{
+  "title": "Program Electives Courses-I",
+  "code": "156506-156510",
+  "category": "elective",
+  "unitCount": 5,
+  "units": [],
+  "electiveOptions": [
+    {
+      "title": "Program Elective-I: Software Engineering",
+      "code": "156506",
+      "modules": [
+        {
+          "title": "Unit 1.0: Introduction",
+          "hours": null,
+          "topics": [
+            "What is Software Engineering and its history",
+            "Software crisis",
+            "Evolution of a Programming System Product",
+            "Characteristics of Software",
+            "Brooks' No Silver Bullet",
+            "Software Myths",
+            "Software Development Life Cycles: Software Development Process",
+            "The Code-and-Fix model",
+            "The Waterfall model",
+            "The Evolutionary Model",
+            "The Incremental Implementation",
+            "Prototyping",
+            "The Spiral Model",
+            "Software Reuse",
+            "Critical Comparisons of SDLC models",
+            "An Introduction to Non-Traditional Software Development Process: Rational Unified Process",
+            "Rapid Application Development",
+            "Agile Development Process"
+          ]
+        },
+        {
+          "title": "Unit 2.0: Requirements",
+          "hours": null,
+          "topics": [
+            "Importance of Requirement Analysis",
+            "User Needs",
+            "Software Features and Software Requirements",
+            "Classes of User Requirements: Enduring and Volatile",
+            "Sub phases of Requirement Analysis",
+            "Functional and Nonfunctional requirements",
+            "Barriers to Eliciting User requirements",
+            "The software requirements document and SRS standards",
+            "Requirements engineering",
+            "Case Study of SRS for a Real Time System",
+            "Tools for Requirements Gathering: Document Flow Chart",
+            "Decision Table",
+            "Decision Tree",
+            "Introduction to nontraditional Requirements"
+          ]
+        },
+        {
+          "title": "Unit 3.0: Software Design",
+          "hours": null,
+          "topics": [
+            "Goals of good software design",
+            "Design strategies and methodologies",
+            "Data oriented software design",
+            "Coupling",
+            "Cohesion",
+            "Modular structure",
+            "Packaging",
+            "Structured Analysis: DFD",
+            "Data Dictionary",
+            "Structured Design: Structure chart",
+            "Object oriented design",
+            "Top-down and bottom-up approach",
+            "UML",
+            "UML Diagrams",
+            "Design patterns"
+          ]
+        },
+        {
+          "title": "Unit 4.0: Software Project Management",
+          "hours": null,
+          "topics": [
+            "Overview of Project Manager Responsibilities & project planning",
+            "Software Measurement and Metrics: Line of Code (LOC)",
+            "Function Point (FP) based measures",
+            "Various Size Oriented Measures: Halstead's software science",
+            "Project Size estimation Metrics Project Estimation",
+            "Techniques",
+            "COCOMO",
+            "Staffing Level Estimation",
+            "Scheduling",
+            "Organization & Team Structures Staffing",
+            "Risk Management"
+          ]
+        },
+        {
+          "title": "Unit 5.0: Software Coding & Testing",
+          "hours": null,
+          "topics": [
+            "Development: Selecting a language",
+            "Coding guidelines",
+            "Writing code",
+            "Code documentation",
+            "Testing process",
+            "Design of test cases",
+            "Functional Testing: Boundary value analysis",
+            "Equivalence class testing",
+            "Decision table testing",
+            "Cause effect graphing",
+            "Structural testing",
+            "Cyclomatic Complexity Measures: Control flow graphs",
+            "Path testing",
+            "Data flow and mutation testing",
+            "Integration and system testing",
+            "Debugging",
+            "Alpha & beta testing",
+            "Testing tools & standards"
+          ]
+        },
+        {
+          "title": "Unit 6.0: Software Maintenance",
+          "hours": null,
+          "topics": [
+            "Management of maintenance",
+            "Maintenance process",
+            "Maintenance models",
+            "Regression testing",
+            "Reverse engineering",
+            "Software reengineering",
+            "Configuration management",
+            "Documentation",
+            "Software Reliability & Quality Management: Introduction to reliability and metrics to reliability measure",
+            "Overview of S/W Quality management System ISO 9000",
+            "SEI CMM"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Program Elective-I: Pattern Recognition",
+      "code": "156507",
+      "modules": [
+        {
+          "title": "Unit 1.0: Introduction to Pattern Recognition",
+          "hours": null,
+          "topics": [
+            "Definition",
+            "Applications of Pattern Recognition",
+            "Supervised vs. Unsupervised Learning",
+            "Statistical vs. Structural Pattern Recognition",
+            "Pattern Recognition System Design",
+            "Overview of Feature Extraction and Selection"
+          ]
+        },
+        {
+          "title": "Unit 2.0: Statistical Pattern Recognition",
+          "hours": null,
+          "topics": [
+            "Bayes Decision Theory",
+            "Maximum Likelihood Estimation",
+            "Bayesian Classifier",
+            "Naïve Bayes Classifier",
+            "Parametric and Non-Parametric Approaches",
+            "K-Nearest Neighbors (KNN)",
+            "Probabilistic Graphical Models"
+          ]
+        },
+        {
+          "title": "Unit 3.0: Feature Extraction and Dimensionality Reduction",
+          "hours": null,
+          "topics": [
+            "Feature Selection Techniques",
+            "Principal Component Analysis (PCA)",
+            "Linear Discriminant Analysis (LDA)",
+            "Independent Component Analysis (ICA)",
+            "Singular Value Decomposition (SVD)",
+            "Feature Engineering for Pattern Recognition"
+          ]
+        },
+        {
+          "title": "Unit 4.0: Machine Learning for Pattern Recognition",
+          "hours": null,
+          "topics": [
+            "Support Vector Machines (SVM)",
+            "Decision Trees",
+            "Random Forest",
+            "Neural Networks (MLP, CNNs)",
+            "Deep Learning Approaches",
+            "Autoencoders",
+            "Performance Evaluation Metrics (Precision, Recall, F1-score, ROC Curve)"
+          ]
+        },
+        {
+          "title": "Unit 5.0: Clustering and Unsupervised Learning",
+          "hours": null,
+          "topics": [
+            "K-Means Clustering",
+            "Hierarchical Clustering",
+            "DBSCAN",
+            "Gaussian Mixture Models (GMM)",
+            "Self-Organizing Maps (SOM)",
+            "Hidden Markov Models (HMM)",
+            "Applications of Clustering in Pattern Recognition"
+          ]
+        },
+        {
+          "title": "Unit 6.0: Applications and Emerging Trends",
+          "hours": null,
+          "topics": [
+            "Pattern Recognition in Image Processing",
+            "Speech Recognition",
+            "Biometrics",
+            "Natural Language Processing (NLP)",
+            "Object Detection and Recognition",
+            "Al-driven Pattern Recognition",
+            "Ethical Considerations in Pattern Recognition"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Program Elective-I: Digital Signal Processing",
+      "code": "156508",
+      "modules": [
+        {
+          "title": "Unit 1.0: Discrete Fourier Transform (DFT)",
+          "hours": null,
+          "topics": [
+            "Z-transform and DTFT",
+            "Frequency domain sampling (Sampling of DTFT)",
+            "DFT and its inverse",
+            "Zero padding",
+            "DFT as a linear transformation (matrix method)",
+            "Properties",
+            "Spectrum analysis using DFT",
+            "Filtering of long data sequences using DFT: overlap save method",
+            "Overlap add method"
+          ]
+        },
+        {
+          "title": "Unit 2.0: Fast Fourier Transform (FFT)- Radix-2 FFT algorithms",
+          "hours": null,
+          "topics": [
+            "Decimation-in-time (DIT-FFT) algorithm",
+            "Decimation-in-frequency (DIF-FFT) algorithm",
+            "Inverse DFT using FFT algorithms",
+            "Goertzel algorithm",
+            "Chirp-z transform algorithm"
+          ]
+        },
+        {
+          "title": "Unit 3.0: Filter Concepts",
+          "hours": null,
+          "topics": [
+            "Frequency response and filter characteristics",
+            "Phase delay and group delay",
+            "Zero-phase filter",
+            "Linear-phase filter",
+            "Simple FIR filters",
+            "Simple IIR filters",
+            "All pass filter",
+            "Minimum-phase system",
+            "Averaging filter",
+            "Comb filter",
+            "Digital resonator",
+            "Notch filter",
+            "Digital sinusoidal oscillator"
+          ]
+        },
+        {
+          "title": "Unit 4.0: FIR and IIR Digital Filter",
+          "hours": null,
+          "topics": [
+            "Desirability of linear-phase filters",
+            "Frequency response of linear phase FIR filters",
+            "Filter specifications: absolute specifications",
+            "Relative specifications",
+            "Analog filter specifications",
+            "Design techniques: windowing",
+            "Frequency sampling method",
+            "Digital Hilbert transformer",
+            "Analog filters",
+            "Butterworth and Chebyshev approximation",
+            "Bilinear transformation method",
+            "Warping effect",
+            "Spectral transformation",
+            "Design of low pass",
+            "High pass",
+            "Band pass and band elimination filter"
+          ]
+        },
+        {
+          "title": "Unit 5.0: Realizations of Digital Filters",
+          "hours": null,
+          "topics": [
+            "FIR filter structures: direct form",
+            "Cascade form",
+            "Linear-phase form",
+            "FIR Lattice structure",
+            "IIR filter structures: direct form-I",
+            "Direct form-II",
+            "Cascade form",
+            "Parallel form",
+            "All pole lattice structure",
+            "Lattice-ladder (pole-zero) lattice structure"
+          ]
+        },
+        {
+          "title": "Unit 6.0: Multirate Signal Processing",
+          "hours": null,
+          "topics": [
+            "Decimation",
+            "Interpolation",
+            "The polyphase decomposition",
+            "Digital filter banks",
+            "Nyquist filters",
+            "Two-channel QMF"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Program Elective-I: Randomized Algorithms",
+      "code": "156509",
+      "modules": [
+        {
+          "title": "Unit 1.0: Basic Probability Theory",
+          "hours": null,
+          "topics": [
+            "Basic probability theory",
+            "Random variables",
+            "Expectation of a Random variable",
+            "Linearity of Expectation",
+            "Randomized complexity classes",
+            "Independent events",
+            "Limited independence"
+          ]
+        },
+        {
+          "title": "Unit 2.0: Simple Randomized Algorithms",
+          "hours": null,
+          "topics": [
+            "A simple Randomized algorithm for Min-cut problem and analysis",
+            "Randomized quicksort and analysis"
+          ]
+        },
+        {
+          "title": "Unit 3.0: Randomized Complexity Classes And Some More Randomized Algorithms",
+          "hours": null,
+          "topics": [
+            "Randomized Complexity Classes BPP and RP",
+            "Adleman's theorem",
+            "Randomization applied in Game theory",
+            "Minimax Principle",
+            "Lower bounds",
+            "Coupon collecting problem",
+            "Stable marriage problem",
+            "Proposal algorithm",
+            "Analysis"
+          ]
+        },
+        {
+          "title": "Unit 4.0: Analyzing Deviation From Expectation",
+          "hours": null,
+          "topics": [
+            "Calculating deviation from expectation: Tail bounds",
+            "Markov and Chebyshev inequalities",
+            "Chernoff's bounds",
+            "Algorithm for kth smallest element",
+            "Analysis"
+          ]
+        },
+        {
+          "title": "Unit 5.0: Derandomization Techniques",
+          "hours": null,
+          "topics": [
+            "Randomized algorithm for MAX-SAT and Max-cut problems",
+            "Derandomization using method of conditional probabilities and expectations"
+          ]
+        },
+        {
+          "title": "Unit 6.0: Probabilistic Method",
+          "hours": null,
+          "topics": [
+            "Hypercube routing algorithm",
+            "Probabilistic Method",
+            "The basic counting argument",
+            "The Expectation argument",
+            "Lovasz Local Lemma Proof",
+            "Explicit Constructions using the Local Lemma",
+            "Illustration and Applications"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Program Elective-I: Internet of Things",
+      "code": "156510",
+      "modules": [
+        {
+          "title": "Unit 1.0",
+          "hours": null,
+          "topics": [
+            "Introduction to IoT: Architectural Overview",
+            "Design principles and needed capabilities",
+            "IoT Applications",
+            "Sensing",
+            "Actuation",
+            "Basics of Networking",
+            "M2M and IoT Technology Fundamentals- Devices and gateways"
+          ]
+        },
+        {
+          "title": "Unit 2.0",
+          "hours": null,
+          "topics": [
+            "Data management",
+            "Business processes in IoT",
+            "Everything as a Service (XaaS)",
+            "Role of Cloud in IoT",
+            "Security aspects in IoT"
+          ]
+        },
+        {
+          "title": "Unit 3.0",
+          "hours": null,
+          "topics": [
+            "Elements of IoT: Hardware Components Computing (Arduino, Raspberry Pi)",
+            "Communication",
+            "Sensing",
+            "Actuation",
+            "I/O interfaces"
+          ]
+        },
+        {
+          "title": "Unit 4.0",
+          "hours": null,
+          "topics": [
+            "Software Components- Programming API's (using Python/Node.js/Arduino) for Communication",
+            "Protocols-MQTT",
+            "ZigBee",
+            "Bluetooth",
+            "CoAP",
+            "UDP",
+            "TCP"
+          ]
+        },
+        {
+          "title": "Unit 5.0",
+          "hours": null,
+          "topics": [
+            "IoT Application Development: Solution framework for IoT applications- Implementation of Device integration",
+            "Data acquisition and integration",
+            "Device data storage- Unstructured data storage on cloud/local server",
+            "Authentication",
+            "Authorization of devices"
+          ]
+        },
+        {
+          "title": "Unit 6.0",
+          "hours": null,
+          "topics": [
+            "IoT Case Studies: IoT case studies and mini projects based on Industrial automation",
+            "Transportation",
+            "Agriculture",
+            "Healthcare",
+            "Home Automation"
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "title": "Mine Ventilation Engineering Lab",
+  "code": "113403P",
+  "category": "lab",
+  "unitCount": 2,
+  "units": [
+    {
+      "title": "Topics Part 1",
+      "hours": null,
+      "topics": [
+        "Study of Whirling and Fixed Hygrometer and Estimation of Relative Humidity",
+        "Study of Whirling and Fixed Hygrometer and Estimation of Relative Humidity",
+        "Study of Kata Thermometer and Determination of Cooling Power in Mine Air",
+        "Determination of Air Velocity and Air Quantity Measurement by Vane Anemometer",
+        "Determination of Effective Temperature Using Dry and Wet Bulb Temperature",
+        "Study of CO and H₂S Detectors and Determination of Their Percentage",
+        "Determination of Inflammable Gas Percentage by MSA D6 Methanometer",
+        "Study of Various Types of Flame Safety Lamps",
+        "Study of Various Types of Fans and Their Characteristic Curves and Their Use in Locating Efficient Operating Point",
+        "Determination of Parallel and Series Operation of Fan",
+        "Determination of Air Pressure by Inclined Tube Manometer"
+      ]
+    },
+    {
+      "title": "Prescribed Experiments",
+      "hours": null,
+      "topics": []
+    }
+  ]
+}

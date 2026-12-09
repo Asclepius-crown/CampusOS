@@ -1,0 +1,89 @@
+{
+  "title": "Introduction to Chemical Engineering",
+  "code": "100213",
+  "category": "theory",
+  "unitCount": 6,
+  "units": [
+    {
+      "title": "Unit 1.0: Overview of Chemical Engineering",
+      "hours": null,
+      "topics": [
+        "Definition, history, scope and features of Chemical Engineering",
+        "Role of chemical engineers",
+        "Major inventions",
+        "Greatest achievements and famous personalities of chemical engineering"
+      ]
+    },
+    {
+      "title": "Unit 2.0: Components of Chemical Engineering",
+      "hours": null,
+      "topics": [
+        "Role of Chemical Engineers in Food, Medical, Energy, Environmental, Biochemical, Electronics etc",
+        "Role of Physical, Mathematics & Biological Sciences",
+        "Thermodynamics",
+        "Transport Phenomenon",
+        "Chemical Kinetics",
+        "Process Dynamics",
+        "Design and control"
+      ]
+    },
+    {
+      "title": "Unit 3.0: Chemical Process Industries",
+      "hours": null,
+      "topics": [
+        "Role of Computer in Chemical Engineering",
+        "Chemical Engineering Software",
+        "Relation between Chemical Engineering and other engineering disciplines",
+        "Evolution of chemical industries",
+        "Technological developments in major challenges",
+        "Chemical industries structure and segments of chemical industry",
+        "Raw material and production pattern"
+      ]
+    },
+    {
+      "title": "Unit 4.0: Unit Operation",
+      "hours": null,
+      "topics": [
+        "Introduction",
+        "Mechanical Separations",
+        "Fluid flow operations",
+        "Heat transfer operations",
+        "Mass transfer operations",
+        "Simultaneous heat & mass transfer operations"
+      ]
+    },
+    {
+      "title": "Unit 5.0: Unit Processes in Chemical Industry",
+      "hours": null,
+      "topics": [
+        "Introduction",
+        "Nitration process",
+        "Halogenations process",
+        "Alkylation's process",
+        "Sulfonation process",
+        "Amination process",
+        "Polymerization process",
+        "Oxidation process",
+        "Hydrogenation process"
+      ]
+    },
+    {
+      "title": "Unit 6.0: Industrial Safety",
+      "hours": null,
+      "topics": [
+        "General aspects of industrial safety",
+        "Industrial accident",
+        "Direct & indirect losses due to accidents",
+        "Mechanical, electrical, and chemical accidents & preventions",
+        "Anatomy of fire",
+        "Various steps for controlling fire hazards",
+        "Various fire extinguishers used for firefighting",
+        "Storage handling & transportation of dangerous materials",
+        "Personal protective devices used for safety",
+        "Significance of color coding",
+        "Industrial safety act 1948",
+        "Material safety and data sheet"
+      ]
+    }
+  ]
+}

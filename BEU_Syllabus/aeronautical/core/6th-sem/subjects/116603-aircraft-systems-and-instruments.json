@@ -1,0 +1,87 @@
+{
+  "title": "Aircraft Systems and Instruments",
+  "code": "116603",
+  "category": "theory",
+  "unitCount": 6,
+  "units": [
+    {
+      "title": "Unit 1.0: Aircraft Systems",
+      "hours": null,
+      "topics": [
+        "Hydraulic systems",
+        "Study of typical systems",
+        "Components",
+        "Hydraulic systems controllers",
+        "Modes of operation",
+        "Pneumatic systems",
+        "Working principles",
+        "Typical Pneumatic Power system",
+        "Brake system",
+        "Components",
+        "Landing Gear Systems",
+        "Classification",
+        "Shock absorbers and Retractive mechanism"
+      ]
+    },
+    {
+      "title": "Unit 2.0: Airplane Control Systems",
+      "hours": null,
+      "topics": [
+        "Conventional Systems",
+        "Power assisted and fully powered flight controls",
+        "Power actuated systems",
+        "Engine control systems",
+        "Push pull rod system",
+        "Operating principles",
+        "Modern control systems",
+        "Digital fly by wire systems",
+        "Auto pilot system"
+      ]
+    },
+    {
+      "title": "Unit 3.0: Engine Systems",
+      "hours": null,
+      "topics": [
+        "Piston and Jet Engines- Fuel systems",
+        "Components",
+        "Multi-engine fuel systems",
+        "Lubricating systems",
+        "Starting and Ignition systems"
+      ]
+    },
+    {
+      "title": "Unit 4.0: Air-conditioning and Pressurizing System",
+      "hours": null,
+      "topics": [
+        "Basic Air Cycle systems",
+        "Vapour Cycle Systems",
+        "Boot-strap air cycle system",
+        "Evaporative vapour cycle systems & Evaporation air cycle systems",
+        "Oxygen systems",
+        "Fire extinguishing system and smoke detection system",
+        "De-icing and anti-icing system"
+      ]
+    },
+    {
+      "title": "Unit 5.0: Aircraft Instruments I",
+      "hours": null,
+      "topics": [
+        "Flight Instruments and Navigation Instruments",
+        "Accelerometers",
+        "Air speed Indicators",
+        "Mach Meters",
+        "Altimeters"
+      ]
+    },
+    {
+      "title": "Unit 6.0: Aircraft Instruments II",
+      "hours": null,
+      "topics": [
+        "Gyroscopic Instruments- Principles and operation",
+        "Study of various types of engine instruments",
+        "Tachometers",
+        "Temperature and Pressure gauges"
+      ]
+    }
+  ]
+}

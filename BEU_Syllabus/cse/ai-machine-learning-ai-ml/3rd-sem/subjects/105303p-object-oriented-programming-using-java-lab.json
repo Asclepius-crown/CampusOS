@@ -1,0 +1,29 @@
+{
+  "title": "Object Oriented Programming Using JAVA Lab",
+  "code": "105303P",
+  "category": "lab",
+  "unitCount": 2,
+  "units": [
+    {
+      "title": "Topics Part 1",
+      "hours": null,
+      "topics": [
+        "Program to Demonstrate Basic Java Syntax and Control Structures",
+        "Program Using Classes, Objects, Methods, and Constructors",
+        "Program on Method Overloading and Constructor Overloading",
+        "Program to Demonstrate Inheritance and Use of 'super' Keyword",
+        "Program Using Method Overriding and Runtime Polymorphism",
+        "Program to Implement Abstract Class and Interface",
+        "Program on User-Defined Exceptions",
+        "Multithreading Program with Synchronization",
+        "File Handling Program Using Byte Stream & Character Stream",
+        "Program Using Java Collections Framework & JDBC Connectivity"
+      ]
+    },
+    {
+      "title": "Prescribed Experiments",
+      "hours": null,
+      "topics": []
+    }
+  ]
+}

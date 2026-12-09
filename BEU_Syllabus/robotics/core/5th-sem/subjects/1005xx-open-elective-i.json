@@ -1,0 +1,367 @@
+{
+  "title": "Open Elective-I",
+  "code": "1005XX",
+  "category": "elective",
+  "unitCount": 4,
+  "units": [],
+  "electiveOptions": [
+    {
+      "title": "Open Elective: Principle of Entrepreneurship",
+      "code": "100521",
+      "modules": [
+        {
+          "title": "Unit 1.0: Introduction to Entrepreneurship",
+          "hours": null,
+          "topics": [
+            "Definition of Entrepreneur Entrepreneurial Traits",
+            "Entrepreneur vs Manager",
+            "Creating and starting the venture: sources of new ideas",
+            "Method of generating ideas",
+            "Creative problem solving - writing business plan",
+            "Evaluating business plans",
+            "Launching formalities"
+          ]
+        },
+        {
+          "title": "Unit 2.0: Generating and Evaluating New Venture Ideas",
+          "hours": null,
+          "topics": [
+            "Sources of New Ideas",
+            "Identifying market needs",
+            "Technological advancements",
+            "Emerging trends",
+            "Methods of Generating Ideas: Brainstorming",
+            "Mind mapping",
+            "SWOT analysis",
+            "Design thinking",
+            "Creative Problem Solving: Techniques for overcoming challenges and developing innovative solutions",
+            "Opportunity Evaluation: Market analysis",
+            "Competitive analysis",
+            "Feasibility studies",
+            "Writing a Business Plan: Purpose",
+            "Structure",
+            "Key sections (executive summary, market analysis, financial projections, management team)"
+          ]
+        },
+        {
+          "title": "Unit 3.0: Financing and managing the new ventures",
+          "hours": null,
+          "topics": [
+            "Sources of capital",
+            "Record keeping",
+            "Recruitment",
+            "Motivating and leading teams",
+            "Financial controls",
+            "Marketing and sales controls",
+            "E commerce and Entrepreneurship",
+            "Internet advertising - new venture expansion strategies and issues"
+          ]
+        },
+        {
+          "title": "Unit 4.0: Industrial Financial Support",
+          "hours": null,
+          "topics": [
+            "Schemes and functions of directorate of industries",
+            "District industries center (DICs) Industrial development corporation (IDC)",
+            "State Financial corporation (SFCs)",
+            "Small scale industries development corporation (SSIDCs) Khadi and village industries commission (KVIC) Technical Consultancy organization (TCO)",
+            "Small industries service institute (SISI)",
+            "National small industries corporation (NSIC)",
+            "Small industries development bank of India (SIDBI)"
+          ]
+        },
+        {
+          "title": "Unit 5.0: Production and marketing management",
+          "hours": null,
+          "topics": [
+            "Thrust areas of production management",
+            "Selection of production techniques",
+            "Plant utilization and maintenance",
+            "Designing the work place",
+            "Inventory control",
+            "Material handling and quality control",
+            "Marketing functions",
+            "Market segmentation market research and channels of distribution",
+            "Sales promotion and product pricing"
+          ]
+        },
+        {
+          "title": "Unit 6.0: Labour legislation",
+          "hours": null,
+          "topics": [
+            "Salient provision of health",
+            "Safety",
+            "And welfare under Indian Factories Act",
+            "Industrial dispute act",
+            "Employees state insurance act",
+            "Workmen's compensation act and payment of bonus act"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Open Elective: Internet of Things",
+      "code": "100522",
+      "modules": [
+        {
+          "title": "Unit 1.0: Introduction to IoT",
+          "hours": null,
+          "topics": [
+            "Basics of IoT and its building blocks",
+            "Concept of IR 4.0 and IoT",
+            "Structure and planning involved for making an IoT project",
+            "Introducing IoT platforms",
+            "Development boards used in IoT Projects"
+          ]
+        },
+        {
+          "title": "Unit 2.0: Sensors",
+          "hours": null,
+          "topics": [
+            "Communication protocols used in IoT",
+            "Sensors and Actuators",
+            "Choosing the sensors and develop the boards depending on the requirements",
+            "Creating custom sensors and boards (digital and analog electronics circuits)",
+            "Introducing Embedded Systems"
+          ]
+        },
+        {
+          "title": "Unit 3.0: Raspberry Pi",
+          "hours": null,
+          "topics": [
+            "Introducing Raspberry pi",
+            "Setting up a Raspberry pi as our customized IoT server",
+            "Introducing ESP boards ESP8266/ESP32",
+            "Embedded C programming language"
+          ]
+        },
+        {
+          "title": "Unit 4.0: Arduino",
+          "hours": null,
+          "topics": [
+            "Arduino IDE",
+            "Setting up Arduino IDE to program other boards"
+          ]
+        },
+        {
+          "title": "Unit 5.0: IoT Web Applications",
+          "hours": null,
+          "topics": [
+            "Introducing Python Programming",
+            "Development of IoT web applications",
+            "Flask framework in Python programming",
+            "HTML",
+            "CSS and JavaScript programming languages for creating interactive GUIs",
+            "Introducing APIs and how to use them in the applications"
+          ]
+        },
+        {
+          "title": "Unit 6.0: IoT Security",
+          "hours": null,
+          "topics": [
+            "Security policies",
+            "Risk assessment",
+            "Concept of Cyber-security",
+            "Authentication techniques used in web applications",
+            "Authorization techniques used in web applications",
+            "Security in cloud computing",
+            "Securing your products from online attacks"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Open Elective: Green Energy Technologies",
+      "code": "100523",
+      "modules": [
+        {
+          "title": "Unit 1.0: Solar Energy Technology",
+          "hours": null,
+          "topics": [
+            "Solar energy- history",
+            "Sun light- properties",
+            "Solar cell physics",
+            "Dark and illuminate junctions characteristics",
+            "PV cell architecture and fabrication",
+            "PV cell- PV Unit- and Array- characteristics",
+            "Estimation of solar panel requirement for the given application",
+            "Tilt angle calculation",
+            "Algorithm for maximum power point tracking"
+          ]
+        },
+        {
+          "title": "Unit 2.0: Solar Thermal Energy Technology",
+          "hours": null,
+          "topics": [
+            "Concentrating and non- Concentrating Solar thermal Collectors",
+            "Black bodies and radiation",
+            "Inclined surfaces and diffuse radiation Models",
+            "Absorber",
+            "Reflection plates",
+            "And operation",
+            "Collector Efficiency",
+            "Solar collector efficiency Factor"
+          ]
+        },
+        {
+          "title": "Unit 3.0: Wind Energy Technology",
+          "hours": null,
+          "topics": [
+            "Wind energy",
+            "Current status and future prospects in India",
+            "Wind resource assessment",
+            "Wind Turbines: types and components of horizontal and vertical axis wind turbines",
+            "Power extracted from wind",
+            "Betz limit",
+            "Airfoil",
+            "Lift and drag force-characteristics",
+            "Stand-alone systems",
+            "Wind pumps and small wind turbine - schemes and system design"
+          ]
+        },
+        {
+          "title": "Unit 4.0: Fuel Cell",
+          "hours": null,
+          "topics": [
+            "Operating principle of fuel cell",
+            "Types of fuel cell and polarization curves",
+            "Low and high temperature fuel cells",
+            "Fuel cell stacks",
+            "Advantage of electrochemical energy Conversion"
+          ]
+        },
+        {
+          "title": "Unit 5.0: Hydrogen Energy Technology",
+          "hours": null,
+          "topics": [
+            "Hydrogen energy System- components",
+            "Concepts and working principles of electrolysers",
+            "Methodologies of hydrogen energy extraction process",
+            "Monitoring",
+            "And control"
+          ]
+        },
+        {
+          "title": "Unit 6.0: Ocean Energy Technologies",
+          "hours": null,
+          "topics": [
+            "Ocean Energy: Introduction and types",
+            "Tidal Energy: General Arrangement",
+            "Components and working principle",
+            "Wave Energy: General Arrangement",
+            "Components and working principle",
+            "Marine Current: General Arrangement",
+            "Components and working principle",
+            "Ocean Thermal Energy Conversion: General Arrangement",
+            "Components and working principle"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Open Elective: Sales and Marketing",
+      "code": "100524",
+      "modules": [
+        {
+          "title": "Unit 1.0: Introduction to Sales and Marketing",
+          "hours": null,
+          "topics": [
+            "What is Marketing? Definition",
+            "Importance",
+            "And evolution of marketing concepts",
+            "What is Sales? Definition",
+            "Role of sales in a business",
+            "And the relationship between sales and marketing",
+            "Marketing Mix (4Ps): Product",
+            "Price",
+            "Place (Distribution)",
+            "And Promotion",
+            "Consumer Behavior: Understanding consumer motivations",
+            "Buying decisions",
+            "And factors influencing purchasing"
+          ]
+        },
+        {
+          "title": "Unit 2.0: Market Analysis and Strategy",
+          "hours": null,
+          "topics": [
+            "Market Segmentation",
+            "Targeting",
+            "And Positioning (STP): Identifying target markets",
+            "Developing positioning strategies",
+            "Market Research: Understanding the purpose of market research",
+            "Types of research methods",
+            "And data analysis",
+            "Competitive Analysis: Identifying competitors",
+            "Analyzing their strengths and weaknesses",
+            "And developing competitive strategies",
+            "Strategic Marketing Planning: Developing marketing plans",
+            "Setting objectives",
+            "And measuring performance"
+          ]
+        },
+        {
+          "title": "Unit 3.0: Sales Management and Techniques",
+          "hours": null,
+          "topics": [
+            "Sales Processes and Strategies: Understanding different sales strategies",
+            "Lead generation",
+            "And sales techniques",
+            "Sales Force Management: Recruiting",
+            "Training",
+            "Motivating",
+            "And managing sales personnel",
+            "Customer Relationship Management (CRM): Understanding the importance of CRM",
+            "Managing customer interactions",
+            "And building strong relationships",
+            "Sales Communication and Negotiation: Developing effective communication skills",
+            "Negotiation techniques",
+            "And closing sales"
+          ]
+        },
+        {
+          "title": "Unit 4.0: Marketing Communication and Promotion",
+          "hours": null,
+          "topics": [
+            "Advertising: Understanding different advertising media",
+            "Campaign planning",
+            "And media buying",
+            "Sales Promotion: Understanding different types of sales promotions",
+            "Couponing",
+            "And loyalty programs",
+            "Public Relations (PR): Building positive relationships with the public",
+            "Media relations",
+            "And crisis communication",
+            "Digital Marketing: Understanding online marketing channels",
+            "Social media marketing",
+            "SEO",
+            "And email marketing"
+          ]
+        },
+        {
+          "title": "Unit 5.0: Product and Brand Management",
+          "hours": null,
+          "topics": [
+            "Developing and managing product lines",
+            "Branding strategies",
+            "And brand equity",
+            "Pricing Strategies: Understanding different pricing methods",
+            "Pricing objectives",
+            "And pricing policies"
+          ]
+        },
+        {
+          "title": "Unit 6.0: Distribution Channels",
+          "hours": null,
+          "topics": [
+            "Understanding different distribution channels",
+            "Logistics",
+            "And supply chain management",
+            "Ethics in Sales and Marketing: Understanding ethical issues in sales and marketing",
+            "And responsible marketing practices"
+          ]
+        }
+      ]
+    }
+  ]
+}

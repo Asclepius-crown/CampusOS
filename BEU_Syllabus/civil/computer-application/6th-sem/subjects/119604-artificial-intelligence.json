@@ -1,0 +1,71 @@
+{
+  "title": "Artificial Intelligence",
+  "code": "119604",
+  "category": "theory",
+  "unitCount": 6,
+  "units": [
+    {
+      "title": "Unit 1.0: Introduction",
+      "hours": null,
+      "topics": [
+        "Overview",
+        "Turing test",
+        "Intelligent agents"
+      ]
+    },
+    {
+      "title": "Unit 2.0: Problem Solving",
+      "hours": null,
+      "topics": [
+        "Solving Problems by Searching: Uninformed search - Depth First Search, Breadth First Search, DFID",
+        "Heuristic search - Generate and Test, Best First Search, Beam Search, Hill Climbing, A*"
+      ]
+    },
+    {
+      "title": "Unit 3.0: Problem reduction search",
+      "hours": null,
+      "topics": [
+        "AND/OR Graphs, AO*",
+        "Constraint satisfaction",
+        "Means- ends analysis",
+        "Stochastic search methods - Simulated Annealing, Particle Swarm Optimization",
+        "Game Playing - Minimax algorithm, Alpha- beta pruning"
+      ]
+    },
+    {
+      "title": "Unit 4.0: Knowledge and Reasoning",
+      "hours": null,
+      "topics": [
+        "Building a knowledge base - Propositional logic, first order logic",
+        "Inference in first order logic",
+        "Resolution - refutation proofs",
+        "Theorem Proving in First Order Logic",
+        "Planning, partial order planning",
+        "Uncertain Knowledge and Reasoning, Probabilities",
+        "Bayesian Networks"
+      ]
+    },
+    {
+      "title": "Unit 5.0: Learning",
+      "hours": null,
+      "topics": [
+        "Overview of different forms of learning: unsupervised, supervised, semi- supervised",
+        "K- means clustering algorithm",
+        "Decision Trees",
+        "Neural Networks",
+        "Deep Learning"
+      ]
+    },
+    {
+      "title": "Unit 6.0: Advanced topics",
+      "hours": null,
+      "topics": [
+        "Introduction to Computer Vision",
+        "Natural Language Processing",
+        "Expert Systems",
+        "Robotics",
+        "Genetic Algorithm"
+      ]
+    }
+  ]
+}

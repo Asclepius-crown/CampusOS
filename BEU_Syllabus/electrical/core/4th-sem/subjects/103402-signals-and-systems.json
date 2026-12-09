@@ -1,0 +1,106 @@
+{
+  "title": "Signals and Systems",
+  "code": "103402",
+  "category": "theory",
+  "unitCount": 6,
+  "units": [
+    {
+      "title": "Unit-1.0: Introduction to Signals and Systems",
+      "hours": null,
+      "topics": [
+        "Signals and systems as seen in everyday life",
+        "And in various branches of engineering and science",
+        "Signal properties: periodicity",
+        "Absolute integrability",
+        "Determinism and stochastic character",
+        "Some special signals of importance: the unit step",
+        "The unit impulse",
+        "The sinusoid",
+        "The complex exponential",
+        "Some special time-limited signals; continuous and discrete time signals",
+        "Continuous and discrete amplitude signals",
+        "System properties: linearity: additivity and homogeneity",
+        "Shift-invariance",
+        "Causality",
+        "Stability",
+        "Realizability",
+        "Examples"
+      ]
+    },
+    {
+      "title": "Unit-2.0: Behavior of continuous and discrete-time LTI systems",
+      "hours": null,
+      "topics": [
+        "Impulse response and step response",
+        "Convolution",
+        "Input-output behavior with aperiodic convergent inputs",
+        "Cascade interconnections",
+        "Characterization of causality and stability of LTI systems",
+        "System representation through differential equations and difference equations",
+        "State space representation of systems",
+        "State-Space analysis",
+        "Multi-input multi-output representation",
+        "State Transition Matrix and its Role",
+        "Periodic inputs to an LTI system",
+        "The notion of a frequency response and its relation to the impulse response"
+      ]
+    },
+    {
+      "title": "Unit-3.0: Fourier series and Fourier Transform",
+      "hours": null,
+      "topics": [
+        "Fourier series representation of periodic signals",
+        "Waveform Symmetries",
+        "Calculation of Fourier Coefficients",
+        "Fourier Transform",
+        "Convolution/multiplication and their effect in the frequency domain",
+        "Magnitude and phase response",
+        "Fourier domain duality",
+        "The Discrete-Time Fourier Transform (DTFT) and the Discrete Fourier Transform (DFT)",
+        "Parseval's Theorem"
+      ]
+    },
+    {
+      "title": "Unit-4.0: Laplace Transform",
+      "hours": null,
+      "topics": [
+        "Review of the Laplace Transform for continuous time signals and systems",
+        "System functions",
+        "Poles and zeros of system functions and signals",
+        "Laplace domain analysis",
+        "Solution to differential equations and system behavior"
+      ]
+    },
+    {
+      "title": "Unit-5.0: Sampling and Reconstruction",
+      "hours": null,
+      "topics": [
+        "The Sampling theorem and its implications",
+        "Spectra of sampled signals",
+        "Reconstruction: ideal interpolator",
+        "Zero-order hold",
+        "First-order hold",
+        "Aliasing and its effects",
+        "Relation between continuous and discrete time systems",
+        "Introduction to the applications of signal and system theory: modulation for communication",
+        "Filtering",
+        "Feedback control systems"
+      ]
+    },
+    {
+      "title": "Unit-6.0: Z-Transform",
+      "hours": null,
+      "topics": [
+        "The Z-Transform for discrete time signals and systems",
+        "System functions",
+        "Poles and zeros of systems and sequences",
+        "Region of convergence",
+        "Z-domain analysis; Unilateral Laplace transform",
+        "Difference equations",
+        "System representations: direct",
+        "Cascade",
+        "Parallel forms"
+      ]
+    }
+  ]
+}

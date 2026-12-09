@@ -1,0 +1,83 @@
+{
+  "title": "Mine Economics",
+  "code": "113502",
+  "category": "theory",
+  "unitCount": 6,
+  "units": [
+    {
+      "title": "Unit 1.0: Introduction",
+      "hours": null,
+      "topics": [
+        "Economic Importance Of The Mineral Industry",
+        "Special Features Of The Mineral Industry",
+        "Demand And Supply",
+        "State Of The Art Mining Industry",
+        "National Mineral Policy",
+        "Risk Factors In Mine Investment And Evaluation"
+      ]
+    },
+    {
+      "title": "Unit 2.0: Mine Sampling",
+      "hours": null,
+      "topics": [
+        "Definitions, Purpose And Scope Of Sampling",
+        "Sampling Methods And Computations",
+        "Errors And Losses In Sampling"
+      ]
+    },
+    {
+      "title": "Unit 3.0: Ore Reserve Estimation",
+      "hours": null,
+      "topics": [
+        "Classifications Of Reserves, Tenor, Grades",
+        "Preparations Of Assay Plan",
+        "Various Methods Of Ore Reserve Estimation And Problems On Ore Reserves"
+      ]
+    },
+    {
+      "title": "Unit 4.0: Financial Management",
+      "hours": null,
+      "topics": [
+        "Finance Function And Objectives Of A Firm",
+        "Generally Accepted Accounting Principles (GAAP)",
+        "Scope Of Financial Management",
+        "Sources Of Mine Funds: Shares, Debentures, Fixed Deposit, Sinking Fund, Capital Gearing",
+        "P & L Account, Balance Sheet",
+        "Cost Accounting: Introduction, Need For Cost Accounting, Elements, Factors Affecting Operating Cost",
+        "Methods Of Estimating The Future Cost",
+        "Standard Cost And Forecast",
+        "Budget And Budgetary Control"
+      ]
+    },
+    {
+      "title": "Unit 5.0: Mine Valuation",
+      "hours": null,
+      "topics": [
+        "Factors Affecting Mine Valuation",
+        "Time Value Of Money",
+        "Annuity",
+        "Redemption Of Capital",
+        "NPV",
+        "Depletion Allowance",
+        "Depreciation",
+        "Inflation",
+        "Escalation",
+        "Rates Of Return",
+        "Hoskold's Two Rate Method",
+        "Capital And Operating Cost Including Wages, Incentives, Material",
+        "Assets, Liabilities, Cash Flows And Discounted Cash Flow",
+        "Profitability Index – Their Implication In Mine Economics Evaluation"
+      ]
+    },
+    {
+      "title": "Unit 6.0: Project Appraisal",
+      "hours": null,
+      "topics": [
+        "Methods Of Project Evaluation – Payback, Annual Value, Benefit/Cost Ratio, External And Internal Rate Of Return",
+        "Evaluation Of Exploratory Mining Areas And Operating Mines",
+        "Mine Project Financing, Its Risks And Constraints",
+        "Mine Taxation: Critical Impact Of Depreciation, Depletion, Type Of Funding, Reserves, Life On Mine Profitability"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "title": "Operating System Lab",
+  "code": "105305P",
+  "category": "lab",
+  "unitCount": 2,
+  "units": [
+    {
+      "title": "Topics Part 1",
+      "hours": null,
+      "topics": [
+        "Write a program to implement FCFS scheduling algorithm.",
+        "Write a program to implement SJF scheduling algorithm.",
+        "Write a program to implement priority scheduling algorithm.",
+        "Write a program to implement round robin scheduling.",
+        "Write a program to implement banker's algorithm.",
+        "Write a device driver for any device or peripheral.",
+        "Write a program to implement disk scheduling algorithm.",
+        "Write a program to implement dining philosopher problem.",
+        "Write a program to implement producer consumer problem.",
+        "Write a program to implement LRU page replacement algorithm."
+      ]
+    },
+    {
+      "title": "Prescribed Experiments",
+      "hours": null,
+      "topics": []
+    }
+  ]
+}

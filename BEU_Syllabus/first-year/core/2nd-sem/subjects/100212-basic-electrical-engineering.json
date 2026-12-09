@@ -1,0 +1,82 @@
+{
+  "title": "Basic Electrical Engineering",
+  "code": "100212",
+  "category": "theory",
+  "unitCount": 6,
+  "units": [
+    {
+      "title": "Unit 1.0: DC Circuit Analysis and Network Theorems",
+      "hours": null,
+      "topics": [
+        "Concepts of Network",
+        "Active and Passive elements",
+        "Voltage and current sources",
+        "Concept of linearity and linear network",
+        "Unilateral and bilateral elements",
+        "R L and C as linear elements",
+        "Source Transformation",
+        "Kirchhoff's Law",
+        "Loop and nodal methods of analysis",
+        "Star – delta transformation",
+        "Network Theorems: Superposition Theorem, Thevenin's Theorem, Norton's Theorem, Maximum Power Transfer Theorem"
+      ]
+    },
+    {
+      "title": "Unit 2.0: Magnetic Circuit",
+      "hours": null,
+      "topics": [
+        "Magnetic circuit concepts",
+        "Analogy between Electric & Magnetic circuits",
+        "Magnetic circuits with DC and AC excitation",
+        "Magnetic leakage",
+        "B-H curve",
+        "Hysteresis and Eddy Current losses",
+        "Magnetic circuit calculations"
+      ]
+    },
+    {
+      "title": "Unit 3.0: Steady State Analysis of Single-Phase AC Circuits",
+      "hours": null,
+      "topics": [
+        "Sinusoidal, Square and Triangular waveforms: average and effective values, form and peak factors",
+        "Concept of phasors",
+        "Phasor representation of sinusoidally varying voltage and current",
+        "Analysis of series, parallel, and series – parallel RLC Circuits",
+        "Apparent, Active & Reactive Powers",
+        "Power factor",
+        "Causes and problems of low power factor",
+        "Power factor improvement",
+        "Resonance in Series and Parallel Circuits"
+      ]
+    },
+    {
+      "title": "Unit 4.0: Three Phase AC Circuits",
+      "hours": null,
+      "topics": [
+        "Three Phase System: its necessity and advantages",
+        "Meaning of phase sequence and star and delta connections",
+        "Balanced supply and balanced load",
+        "Line and phase voltage/current relations",
+        "Three phase power and its measurement"
+      ]
+    },
+    {
+      "title": "Unit 5.0: Electrical Machines",
+      "hours": null,
+      "topics": [
+        "Introduction to DC Machines: Principal, Operation, Construction, and types of DC machines",
+        "E.m.f. equation of generator and torque equation of motor",
+        "Single Phase Transformer: Principle of Operation, Construction, e.m.f. equation, losses in transformer, efficiency",
+        "Three Phase Induction Motor: Principal, Operation, and Construction"
+      ]
+    },
+    {
+      "title": "Unit 6.0: Electrical Practices",
+      "hours": null,
+      "topics": [
+        "Soldering: Soldering and desoldering techniques, breadboard wiring, general-purpose PCB soldering/wiring",
+        "Wiring: Types of residential and commercial wiring systems, general rules and guidelines for installation, load calculation and sizing of wire, rating of main switch, distribution board"
+      ]
+    }
+  ]
+}

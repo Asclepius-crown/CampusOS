@@ -1,0 +1,29 @@
+{
+  "title": "Sensors, Actuators and Signal Processing Lab",
+  "code": "SASPLab",
+  "category": "lab",
+  "unitCount": 2,
+  "units": [
+    {
+      "title": "Topics Part 1",
+      "hours": null,
+      "topics": [
+        "Study of Sensor Characteristics Using LM35 and Thermistor",
+        "Distance Measurement Using Ultrasonic and IR Sensors",
+        "Weight Measurement Using Load Cell and HX711 Module",
+        "Interfacing DHT22, LDR and MQ-2 Gas Sensor with Arduino",
+        "Interfacing MPU6050 (MEMS Accelerometer and Gyroscope) Using I2C",
+        "Heart-Rate and SpO₂ Measurement Using MAX30102 Sensor",
+        "DC Motor Speed and Direction Control Using L298N Driver and PWM",
+        "Servo Motor and Stepper Motor Control Using Arduino",
+        "Noise Removal from Sensor Data Using Moving Average Filter",
+        "Automatic Temperature-Controlled Fan (Sensor-Actuator Integration)"
+      ]
+    },
+    {
+      "title": "Prescribed Experiments",
+      "hours": null,
+      "topics": []
+    }
+  ]
+}

@@ -1,0 +1,898 @@
+{
+  "branch": "Civil Engineering (CIVIL)",
+  "branchSlug": "civil",
+  "track": "Computer Application",
+  "trackSlug": "computer-application",
+  "semester": "5th Semester",
+  "semesterSlug": "5th-sem",
+  "url": "https://www.beuconnect.in/syllabus/civil/5th-sem?track=Computer%20Application",
+  "scrapedAt": "2026-12-09T10:32:58.161Z",
+  "creditsTable": [
+    {
+      "title": "Structural Design-I",
+      "code": "101501",
+      "l": "3",
+      "t": "0",
+      "p": "0",
+      "credits": "30"
+    },
+    {
+      "title": "Environmental Engineering-I",
+      "code": "101502",
+      "l": "3",
+      "t": "0",
+      "p": "0",
+      "credits": "30"
+    },
+    {
+      "title": "Engineering Economics, Estimation & Costing",
+      "code": "101503",
+      "l": "3",
+      "t": "0",
+      "p": "0",
+      "credits": "30"
+    },
+    {
+      "title": "Database Management Systems",
+      "code": "-",
+      "l": "2",
+      "t": "0",
+      "p": "0",
+      "credits": "30"
+    },
+    {
+      "title": "Open Elective Course-I (select an option)",
+      "code": "-",
+      "l": "3",
+      "t": "0",
+      "p": "0",
+      "credits": "30"
+    },
+    {
+      "title": "Hydrology and Water Resources Engineering",
+      "code": "-",
+      "l": "3",
+      "t": "0",
+      "p": "0",
+      "credits": "30"
+    },
+    {
+      "title": "Professional Practice, Law & Ethics",
+      "code": "-",
+      "l": "3",
+      "t": "0",
+      "p": "0",
+      "credits": "-"
+    },
+    {
+      "title": "Structural Design-I Lab",
+      "code": "-",
+      "l": "0",
+      "t": "0",
+      "p": "2",
+      "credits": "20"
+    },
+    {
+      "title": "Environmental Engineering-I Lab",
+      "code": "-",
+      "l": "0",
+      "t": "0",
+      "p": "2",
+      "credits": "20"
+    },
+    {
+      "title": "Hydrology and Water Resources Engineering Lab",
+      "code": "-",
+      "l": "0",
+      "t": "0",
+      "p": "2",
+      "credits": "20"
+    },
+    {
+      "title": "Database Management System Lab",
+      "code": "-",
+      "l": "0",
+      "t": "0",
+      "p": "2",
+      "credits": "20"
+    },
+    {
+      "title": "Summer Entrepreneurship-II",
+      "code": "-",
+      "l": "—",
+      "t": "—",
+      "p": "—",
+      "credits": "20"
+    }
+  ],
+  "totalCredits": 850,
+  "courses": [
+    {
+      "title": "Structural Design-I",
+      "code": "101501",
+      "category": "theory",
+      "unitCount": 8,
+      "units": [
+        {
+          "title": "Topics Part 1",
+          "hours": null,
+          "topics": [
+            "Concepts of Reinforced Concrete: Introduction to RC, stress-strain characteristics of concrete and steel, and the elastic theory.",
+            "Working Stress Method: Design philosophy and assumptions of the method.",
+            "Singly Reinforced Beam Analysis and Design: Analysis and design of balanced, under-reinforced, and over-reinforced rectangular sections using the WSM."
+          ]
+        },
+        {
+          "title": "Topics Part 2",
+          "hours": null,
+          "topics": [
+            "Concepts of Limit State Method: Principles of probability and reliability, characteristic loads and strengths, partial safety factors for loads and materials, and the different limit states of collapse and serviceability.",
+            "Design of Beams for Flexure: Design of singly reinforced, doubly reinforced, rectangular, and T-sections.",
+            "Design for Shear and Bond: Principles of shear resistance, design of shear reinforcement, and ensuring proper bond and anchorage."
+          ]
+        },
+        {
+          "title": "Topics Part 3",
+          "hours": null,
+          "topics": [
+            "Design for Bending and Torsion: Design of beams subjected to combined bending and torsion as per IS Code recommendations."
+          ]
+        },
+        {
+          "title": "Topics Part 4",
+          "hours": null,
+          "topics": [
+            "Design for Axial Loads: Design of short columns subjected to direct compression.",
+            "Design for Uni-axial Bending: Design of columns subjected to combined axial load and uni-axial bending moment as per IS Code methods.",
+            "Design for Bi-axial Bending: Design of columns for axial load and bi-axial bending moment."
+          ]
+        },
+        {
+          "title": "Topics Part 5",
+          "hours": null,
+          "topics": [
+            "Design of Slabs: Design of one-way and two-way slabs.",
+            "Design of Flat Slabs: Design considerations for flat slabs.",
+            "Design of Staircases: Design of dog-legged and open-well type staircases."
+          ]
+        },
+        {
+          "title": "Topics Part 6",
+          "hours": null,
+          "topics": [
+            "Design of Isolated Footings: Design of square and rectangular isolated footings subjected to axial load and moments.",
+            "Design of Combined Foundations: Design of combined footings for supporting multiple columns."
+          ]
+        },
+        {
+          "title": "Topics Part 7",
+          "hours": null,
+          "topics": [
+            "Principles of Prestressed Concrete: Basic principles, materials, and methods of prestressing (pre-tensioning and post-tensioning).",
+            "Losses in Prestress: Analysis of various types of losses, including elastic shortening, creep, shrinkage, and friction.",
+            "Analysis of Prestressed Sections: Analysis of various types of sections (rectangular, T-section, box section, and girders) subjected to prestress and external loads."
+          ]
+        },
+        {
+          "title": "Topics Part 8",
+          "hours": null,
+          "topics": [
+            "Design of Slabs: Design of post-tensioned slabs."
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Environmental Engineering-I",
+      "code": "101502",
+      "category": "theory",
+      "unitCount": 10,
+      "units": [
+        {
+          "title": "Topics Part 1",
+          "hours": null,
+          "topics": [
+            "Sources of Water and quality issues.",
+            "Water quality requirement for different beneficial uses.",
+            "Water quality standards, water quality indices, water safety plans."
+          ]
+        },
+        {
+          "title": "Topics Part 2",
+          "hours": null,
+          "topics": [
+            "Water Supply systems; need for planned water supply schemes.",
+            "Water demand: industrial and agricultural water requirements.",
+            "Components of water supply system; transmission of water."
+          ]
+        },
+        {
+          "title": "Topics Part 3",
+          "hours": null,
+          "topics": [
+            "Distribution system; various valves used in W/S systems.",
+            "Service reservoirs and design."
+          ]
+        },
+        {
+          "title": "Topics Part 4",
+          "hours": null,
+          "topics": [
+            "Aeration, sedimentation.",
+            "Coagulation flocculation, filtration, disinfection.",
+            "Advanced treatments like adsorption, ion exchange, membrane processes."
+          ]
+        },
+        {
+          "title": "Topics Part 5",
+          "hours": null,
+          "topics": [
+            "Composition and properties of air.",
+            "Quantification of air pollutants, monitoring of air pollutants.",
+            "Air pollution- occupational hazards."
+          ]
+        },
+        {
+          "title": "Topics Part 6",
+          "hours": null,
+          "topics": [
+            "Urban air pollution, automobile pollution.",
+            "Chemistry of combustion."
+          ]
+        },
+        {
+          "title": "Topics Part 7",
+          "hours": null,
+          "topics": [
+            "Automobile engines, quality of fuel, operating conditions and interrelationship.",
+            "Air quality standards.",
+            "Control measures for Air pollution, construction and limitations."
+          ]
+        },
+        {
+          "title": "Topics Part 8",
+          "hours": null,
+          "topics": [
+            "Basic concept, measurement and various control methods."
+          ]
+        },
+        {
+          "title": "Topics Part 9",
+          "hours": null,
+          "topics": [
+            "Introduction to various types of home plumbing systems for water supply and waste water disposal.",
+            "High rise building plumbing.",
+            "Pressure reducing valves, Break pressure tanks, Storage tanks."
+          ]
+        },
+        {
+          "title": "Topics Part 10",
+          "hours": null,
+          "topics": [
+            "Building drainage for high rise buildings.",
+            "Various kinds of fixtures and fittings used."
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Engineering Economics, Estimation & Costing",
+      "code": "101503",
+      "category": "theory",
+      "unitCount": 18,
+      "units": [
+        {
+          "title": "Topics Part 1",
+          "hours": null,
+          "topics": [
+            "Basic Principles and Methodology of Economics.",
+            "Demand/Supply – elasticity – Government Policies and Application.",
+            "Theory of the Firm and Market Structure."
+          ]
+        },
+        {
+          "title": "Topics Part 2",
+          "hours": null,
+          "topics": [
+            "Basic Macro-economic Concepts (including GDP/GNP/NI/Disposable Income) and Identities for both closed and open economies.",
+            "Aggregate demand and Supply (IS/LM).",
+            "Price Indices (WPI/CPI), Interest rates, Direct and Indirect Taxes."
+          ]
+        },
+        {
+          "title": "Topics Part 3",
+          "hours": null,
+          "topics": [
+            "Public Sector Economics – Welfare, Externalities, Labour Market.",
+            "Components of Monetary and Financial System.",
+            "Central Bank – Monetary Aggregates; Commercial Banks & their functions."
+          ]
+        },
+        {
+          "title": "Topics Part 4",
+          "hours": null,
+          "topics": [
+            "Capital and Debt Markets.",
+            "Monetary and Fiscal Policy Tools & their impact on the economy – Inflation and Phillips Curve."
+          ]
+        },
+        {
+          "title": "Topics Part 5",
+          "hours": null,
+          "topics": [
+            "Elements of Business/Managerial Economics and forms of organizations.",
+            "Cost & Cost Control – Techniques, Types of Costs, Lifecycle costs, Budgets, Break even Analysis, Capital Budgeting, Application of Linear Programming.",
+            "Investment Analysis – NPV, ROI, IRR, Payback Period, Depreciation."
+          ]
+        },
+        {
+          "title": "Topics Part 6",
+          "hours": null,
+          "topics": [
+            "Time value of money (present and future worth of cash flows).",
+            "Business Forecasting – Elementary techniques.",
+            "Statements – Cash flow, Financial."
+          ]
+        },
+        {
+          "title": "Topics Part 7",
+          "hours": null,
+          "topics": [
+            "Case Study Method."
+          ]
+        },
+        {
+          "title": "Topics Part 8",
+          "hours": null,
+          "topics": [
+            "Indian economy - Brief overview of post-independence period – plans.",
+            "Post reform Growth, Structure of productive activity.",
+            "Issues of Inclusion – Sectors, States/Regions, Groups of people (M/F), Urbanization."
+          ]
+        },
+        {
+          "title": "Topics Part 9",
+          "hours": null,
+          "topics": [
+            "Employment–Informal, Organized, Unorganized, Public, Private.",
+            "Challenges and Policy Debates in Monetary, Fiscal, Social, External sectors."
+          ]
+        },
+        {
+          "title": "Topics Part 10",
+          "hours": null,
+          "topics": [
+            "Estimation / Measurements for various items- Introduction to the process of Estimation.",
+            "Use of relevant Indian Standard Specifications for the same.",
+            "Taking out quantities from the given requirements of the work, comparison of different alternatives."
+          ]
+        },
+        {
+          "title": "Topics Part 11",
+          "hours": null,
+          "topics": [
+            "Bar bending schedules, Mass haul Diagrams.",
+            "Estimating Earthwork and Foundations.",
+            "Estimating Concrete and Masonry, Finishes, Interiors, MEP works."
+          ]
+        },
+        {
+          "title": "Topics Part 12",
+          "hours": null,
+          "topics": [
+            "BIM and quantity take-offs.",
+            "Adding equipment costs; labour costs; rate analysis.",
+            "Material survey- Thumb rules for computation of materials requirement for different materials for buildings."
+          ]
+        },
+        {
+          "title": "Topics Part 13",
+          "hours": null,
+          "topics": [
+            "Percentage breakup of the cost, cost sensitive index, market survey of basic materials.",
+            "Use of Computers in quantity surveying."
+          ]
+        },
+        {
+          "title": "Topics Part 14",
+          "hours": null,
+          "topics": [
+            "Specifications- Types, requirements and importance.",
+            "Detailed specifications for buildings, roads, minor bridges and industrial structures.",
+            "Rate analysis- Purpose, importance and necessity of the same, factors affecting."
+          ]
+        },
+        {
+          "title": "Topics Part 15",
+          "hours": null,
+          "topics": [
+            "Task work, daily output from different equipment/ productivity."
+          ]
+        },
+        {
+          "title": "Topics Part 16",
+          "hours": null,
+          "topics": [
+            "Tender- Preparation of tender documents, importance of inviting tenders, contract types, relative merits, prequalification.",
+            "General and special conditions, termination of contracts, extra work and Changes.",
+            "Penalty and liquidated charges, Settlement of disputes, R.A. Bill & Final Bill."
+          ]
+        },
+        {
+          "title": "Topics Part 17",
+          "hours": null,
+          "topics": [
+            "Payment of advance, insurance, claims, price variation, etc.",
+            "Preparing Bids- Bid Price buildup: Material, Labour, Equipment costs, Risks, Direct & Indirect Overheads, Profits.",
+            "Bid conditions, alternative specifications; Alternative Bids."
+          ]
+        },
+        {
+          "title": "Topics Part 18",
+          "hours": null,
+          "topics": [
+            "Bid process management.",
+            "Introduction to Acts pertaining to-Minimum wages, Workman's compensation, Contracts, Arbitration, Easement rights."
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Database Management Systems",
+      "code": "dbms",
+      "category": "theory",
+      "unitCount": 9,
+      "units": [
+        {
+          "title": "Topics Part 1",
+          "hours": null,
+          "topics": [
+            "Data Abstraction, Data Independence.",
+            "Data Definition Language (DDL), Data Manipulation Language (DML).",
+            "Data models: Entity-relationship model, network model, relational and object oriented data models."
+          ]
+        },
+        {
+          "title": "Topics Part 2",
+          "hours": null,
+          "topics": [
+            "Integrity constraints, data manipulation operations."
+          ]
+        },
+        {
+          "title": "Topics Part 3",
+          "hours": null,
+          "topics": [
+            "Relational algebra, Tuple and domain relational calculus.",
+            "SQL3, DDL and DML constructs.",
+            "Open source and Commercial DBMS - MYSQL, ORACLE, DB2, SQL server."
+          ]
+        },
+        {
+          "title": "Topics Part 4",
+          "hours": null,
+          "topics": [
+            "Relational database design: Domain and data dependency, Armstrong’s axioms, Normal forms, Dependency preservation, Lossless design.",
+            "Query processing and optimization: Evaluation of relational algebra expressions, Query equivalence, Join strategies, Query optimization algorithms."
+          ]
+        },
+        {
+          "title": "Topics Part 5",
+          "hours": null,
+          "topics": [
+            "Indices, B-trees, hashing."
+          ]
+        },
+        {
+          "title": "Topics Part 6",
+          "hours": null,
+          "topics": [
+            "Concurrency control, ACID property, Serializability of scheduling.",
+            "Locking and timestamp based schedulers.",
+            "Multi-version and optimistic Concurrency Control schemes."
+          ]
+        },
+        {
+          "title": "Topics Part 7",
+          "hours": null,
+          "topics": [
+            "Database recovery."
+          ]
+        },
+        {
+          "title": "Topics Part 8",
+          "hours": null,
+          "topics": [
+            "Authentication, Authorization and access control.",
+            "DAC, MAC and RBAC models.",
+            "Intrusion detection, SQL injection."
+          ]
+        },
+        {
+          "title": "Topics Part 9",
+          "hours": null,
+          "topics": [
+            "Object oriented and object relational databases.",
+            "Logical databases, Web databases.",
+            "Distributed databases, Data warehousing and data mining."
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Hydrology and Water Resources Engineering",
+      "code": "hydrology",
+      "category": "theory",
+      "unitCount": 0,
+      "units": []
+    },
+    {
+      "title": "Professional Practice, Law & Ethics",
+      "code": "professional",
+      "category": "theory",
+      "unitCount": 18,
+      "units": [
+        {
+          "title": "Topics Part 1",
+          "hours": null,
+          "topics": [
+            "Respective roles of various stakeholders: Government (constituting regulatory bodies and standardization organizations, prescribing norms to ensure safety of the citizens).",
+            "Standardization Bodies (ex. BIS, IRC) (formulating standards of practice).",
+            "Professional bodies (ex. Institution of Engineers(India), Indian Roads Congress, IIA/ COA, ECI, Local Bodies/ Planning Authorities) (certifying professionals and offering platforms for interaction)."
+          ]
+        },
+        {
+          "title": "Topics Part 2",
+          "hours": null,
+          "topics": [
+            "Clients/ owners (role governed by contracts).",
+            "Developers (role governed by regulations such as RERA).",
+            "Consultants (role governed by bodies such as CEAI)."
+          ]
+        },
+        {
+          "title": "Topics Part 3",
+          "hours": null,
+          "topics": [
+            "Contractors (role governed by contracts and regulatory Acts and Standards).",
+            "Manufacturers/ Vendors/ Service agencies (role governed by contracts and regulatory Acts and Standards)."
+          ]
+        },
+        {
+          "title": "Topics Part 4",
+          "hours": null,
+          "topics": [
+            "Definition of Ethics, Professional Ethics, Business Ethics, Corporate Ethics, Engineering Ethics, Personal Ethics.",
+            "Code of Ethics as defined in the website of Institution of Engineers (India).",
+            "Profession, Professionalism, Professional Responsibility, Professional Ethics."
+          ]
+        },
+        {
+          "title": "Topics Part 5",
+          "hours": null,
+          "topics": [
+            "Conflict of Interest, Gift Vs Bribery, Environmental breaches, Negligence, Deficiencies in state-of-the-art.",
+            "Vigil Mechanism, Whistleblowing, protected disclosures."
+          ]
+        },
+        {
+          "title": "Topics Part 6",
+          "hours": null,
+          "topics": [
+            "Indian Contract Act, 1972 and amendments covering General principles of contracting.",
+            "Contract Formation & Law; Privacy of contract.",
+            "Various types of contract and their features; Valid & Voidable Contracts."
+          ]
+        },
+        {
+          "title": "Topics Part 7",
+          "hours": null,
+          "topics": [
+            "Prime and sub-contracts; Joint Ventures & Consortium.",
+            "Complex contract terminology; Tenders, Request For Proposals, Bids & Proposals; Bid Evaluation.",
+            "Contract Conditions & Specifications; Critical /“Red Flag” conditions."
+          ]
+        },
+        {
+          "title": "Topics Part 8",
+          "hours": null,
+          "topics": [
+            "Contract award & Notice To Proceed; Variations & Changes in Contracts; Differing site conditions.",
+            "Cost escalation; Delays, Suspensions & Terminations; Time extensions & Force Majeure; Delay Analysis.",
+            "Liquidated damages & Penalties; Insurance & Taxation."
+          ]
+        },
+        {
+          "title": "Topics Part 9",
+          "hours": null,
+          "topics": [
+            "Performance and Excusable Non-performance; Contract documentation; Contract Notices.",
+            "Wrong practices in contracting (Bid shopping, Bid fixing, Cartels); Reverse auction; Case Studies.",
+            "Build-Own-Operate & variations; Public- Private Partnerships; International Commercial Terms."
+          ]
+        },
+        {
+          "title": "Topics Part 10",
+          "hours": null,
+          "topics": [
+            "Arbitration – meaning, scope and types – distinction between laws of 1940 and 1996.",
+            "UNCITRAL model law – Arbitration and expert determination; Extent of judicial intervention.",
+            "International commercial arbitration."
+          ]
+        },
+        {
+          "title": "Topics Part 11",
+          "hours": null,
+          "topics": [
+            "Arbitration agreements – essential and kinds, validity, reference and interim measures by court.",
+            "Arbitration tribunal – appointment, challenge, jurisdiction of arbitral tribunal, powers, grounds of challenge, procedure and court assistance.",
+            "Award including Form and content, Grounds for setting aside an award, Enforcement, Appeal and Revision."
+          ]
+        },
+        {
+          "title": "Topics Part 12",
+          "hours": null,
+          "topics": [
+            "Enforcement of foreign awards – New York and Geneva Convention Awards.",
+            "Distinction between conciliation, negotiation, mediation and arbitration, confidentiality, resort to judicial proceedings, costs.",
+            "Dispute Resolution Boards; Lok Adalats."
+          ]
+        },
+        {
+          "title": "Topics Part 13",
+          "hours": null,
+          "topics": [
+            "Role of Labour in Civil Engineering.",
+            "Methods of engaging labour- on rolls, labour sub-contract, piece rate work.",
+            "Industrial Disputes Act, 1947; Collective bargaining."
+          ]
+        },
+        {
+          "title": "Topics Part 14",
+          "hours": null,
+          "topics": [
+            "Industrial Employment (Standing Orders) Act, 1946.",
+            "Workmen’s Compensation Act, 1923.",
+            "Building & Other Construction Workers (regulation of employment and conditions of service) Act (1996) and Rules (1998)."
+          ]
+        },
+        {
+          "title": "Topics Part 15",
+          "hours": null,
+          "topics": [
+            "RERA Act 2017, NBC 2017."
+          ]
+        },
+        {
+          "title": "Topics Part 16",
+          "hours": null,
+          "topics": [
+            "Introduction – meaning of intellectual property, main forms of IP, Copyright, Trademarks, Patents and Designs, Secrets.",
+            "Law relating to Copyright in India including Historical evolution of Copy Rights Act, 1957.",
+            "Meaning of copyright – computer programs, Ownership of copyrights and assignment, Criteria of infringement."
+          ]
+        },
+        {
+          "title": "Topics Part 17",
+          "hours": null,
+          "topics": [
+            "Piracy in Internet – Remedies and procedures in India.",
+            "Law relating to Patents under Patents Act, 1970 including Concept and historical perspective of patents law in India.",
+            "Patentable inventions with special reference to biotechnology products; Patent protection for computer programs."
+          ]
+        },
+        {
+          "title": "Topics Part 18",
+          "hours": null,
+          "topics": [
+            "Process of obtaining patent – application, examination, opposition and sealing of patents.",
+            "Patent cooperation treaty and grounds for opposition; Rights and obligations of patentee.",
+            "Duration of patents – law and policy considerations, Infringement and related remedies."
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Open Elective Course-I",
+      "code": "ELECTIVE",
+      "category": "theory",
+      "unitCount": 0,
+      "units": []
+    },
+    {
+      "title": "Structural Design-I Lab",
+      "code": "101501P",
+      "category": "lab",
+      "unitCount": 3,
+      "units": [
+        {
+          "title": "Topics Part 1",
+          "hours": null,
+          "topics": [
+            "Design and drawing of singly reinforced, doubly reinforced rectangular and T-section simply supported and continuous beam.",
+            "Design and drawing of one way, two way simply supported and continuous slab system.",
+            "Design and drawing of Dog-legged and open wall type staircases."
+          ]
+        },
+        {
+          "title": "Topics Part 2",
+          "hours": null,
+          "topics": [
+            "Design and drawing of columns and foundation.",
+            "Design and drawing of Retaining wall. (Cantilever and counterfort)."
+          ]
+        },
+        {
+          "title": "Prescribed Experiments",
+          "hours": null,
+          "topics": []
+        }
+      ]
+    },
+    {
+      "title": "Environmental Engineering-I Lab",
+      "code": "101502P",
+      "category": "lab",
+      "unitCount": 3,
+      "units": [
+        {
+          "title": "Topics Part 1",
+          "hours": null,
+          "topics": [
+            "Physical Characterization of water: Turbidity, Electrical Conductivity, pH.",
+            "Analysis of solids content of water: Dissolved, Settleable, suspended, total, volatile, inorganic etc.",
+            "Alkalinity and acidity, Hardness: total hardness, calcium and magnesium hardness."
+          ]
+        },
+        {
+          "title": "Topics Part 2",
+          "hours": null,
+          "topics": [
+            "Analysis of ions: copper, chloride and sulfate.",
+            "Optimum coagulant dose."
+          ]
+        },
+        {
+          "title": "Prescribed Experiments",
+          "hours": null,
+          "topics": []
+        }
+      ]
+    },
+    {
+      "title": "Hydrology and Water Resources Engineering Lab",
+      "code": "hydrology-lab",
+      "category": "lab",
+      "unitCount": 0,
+      "units": []
+    },
+    {
+      "title": "Database Management System Lab",
+      "code": "dbms-lab",
+      "category": "lab",
+      "unitCount": 0,
+      "units": []
+    },
+    {
+      "title": "Engineering Economics, Estimation & Costing – Experiments",
+      "code": "econ-practical",
+      "category": "lab",
+      "unitCount": 5,
+      "units": [
+        {
+          "title": "Topics Part 1",
+          "hours": null,
+          "topics": [
+            "Deriving an approximate estimate for a multistoried building by approximate methods.",
+            "Detailed estimate for the following with the required material survey for the same: Ground plus three storied RCC Framed structure building with blockwork walls.",
+            "Detailed estimate: bridge with minimum 2 spans."
+          ]
+        },
+        {
+          "title": "Topics Part 2",
+          "hours": null,
+          "topics": [
+            "Detailed estimate: factory building.",
+            "Detailed estimate: road work.",
+            "Detailed estimate: cross drainage work."
+          ]
+        },
+        {
+          "title": "Topics Part 3",
+          "hours": null,
+          "topics": [
+            "Detailed estimate: Ground plus three storied building with load-bearing walls.",
+            "Cost of finishes, MEP works for (f) above.",
+            "Preparation of valuation report in standard Government form."
+          ]
+        },
+        {
+          "title": "Topics Part 4",
+          "hours": null,
+          "topics": [
+            "Assignments on rate analysis, specifications and simple estimates.",
+            "Detailed estimate of minor structure.",
+            "Preparation of Bar bending schedule."
+          ]
+        },
+        {
+          "title": "Prescribed Experiments",
+          "hours": null,
+          "topics": []
+        }
+      ]
+    },
+    {
+      "title": "Disability, Accessibility and Universal Design",
+      "code": "disability",
+      "category": "theory",
+      "unitCount": 7,
+      "units": [
+        {
+          "title": "Topics Part 1",
+          "hours": null,
+          "topics": [
+            "Understanding concepts of diversity (may please include all vulnerable groups), inclusion, need and significance, impacts."
+          ]
+        },
+        {
+          "title": "Topics Part 2",
+          "hours": null,
+          "topics": [
+            "Theory of disability.",
+            "Various concepts and models.",
+            "Prevalence."
+          ]
+        },
+        {
+          "title": "Topics Part 3",
+          "hours": null,
+          "topics": [
+            "Disability Classification, functional limitations and key coping strategies in the environment.",
+            "For eg. Physical, Movement disabilities, Vision Impairments.",
+            "Hearing, Speech, Cognitive, Learning and other disabilities as per the RPWD Act 2016."
+          ]
+        },
+        {
+          "title": "Topics Part 4",
+          "hours": null,
+          "topics": [
+            "Physical, Social, Institutional Barriers in diverse National and International Contexts.",
+            "Introduction to Harmonized Guidelines, NBC, and other exemplary international codes and guidelines.",
+            "Basics of Accessibility Codes and their review."
+          ]
+        },
+        {
+          "title": "Topics Part 5",
+          "hours": null,
+          "topics": [
+            "Legislative Policies and Programs UNCRPD, RPWD Act, 2016, SDGs, and urban development programs in Indian context other international and national policies."
+          ]
+        },
+        {
+          "title": "Topics Part 6",
+          "hours": null,
+          "topics": [
+            "Evolution from Barrier Free Environment to Universal Design.",
+            "Definitions, Associated Myths and Concepts, Terminologies and Perspectives.",
+            "Universal Design Principles (International, Indian, UD goals) and their criteria."
+          ]
+        },
+        {
+          "title": "Topics Part 7",
+          "hours": null,
+          "topics": [
+            "Built Environment Case Studies from Urban Transportation and other contexts like peri urban, rural settings."
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Summer Entrepreneurship-II",
+      "code": "summer-ent",
+      "category": "theory",
+      "unitCount": 0,
+      "units": []
+    }
+  ]
+}

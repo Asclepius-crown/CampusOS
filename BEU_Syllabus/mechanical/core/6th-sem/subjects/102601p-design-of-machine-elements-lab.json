@@ -1,0 +1,25 @@
+{
+  "title": "Design of Machine Elements Lab",
+  "code": "102601P",
+  "category": "lab",
+  "unitCount": 2,
+  "units": [
+    {
+      "title": "Topics Part 1",
+      "hours": null,
+      "topics": [
+        "To study the design procedure of Knuckle & Cotter joint.",
+        "Design of shafts subjected to torsion, bending moment and combined bending and torsion.",
+        "Design of flat and square key",
+        "Design and drawing of riveted joints",
+        "Design and drawing of screw jack",
+        "Journal Bearing Test Rig."
+      ]
+    },
+    {
+      "title": "Prescribed Experiments",
+      "hours": null,
+      "topics": []
+    }
+  ]
+}

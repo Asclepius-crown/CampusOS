@@ -1,0 +1,68 @@
+{
+  "title": "Introduction to Industrial Management",
+  "code": "104504",
+  "category": "theory",
+  "unitCount": 6,
+  "units": [
+    {
+      "title": "Unit 1.0: Concepts of Industrial Management (6 hrs.)",
+      "hours": null,
+      "topics": [
+        "Concept and scope of Industrial Management",
+        "Productivity: Definition, measurement, productivity index",
+        "Types of production system, Industrial Ownership",
+        "Functions of Management",
+        "Evolution of Management Thought: Taylor’s Scientific Management"
+      ]
+    },
+    {
+      "title": "Unit 2.0: Introduction to Human Resources Management (4 hrs.)",
+      "hours": null,
+      "topics": [
+        "Nature of HRM",
+        "Functions and importance of HRM"
+      ]
+    },
+    {
+      "title": "Unit 3.0: Designing Organizational Structures (10 hrs.)",
+      "hours": null,
+      "topics": [
+        "Concept, Importance and characteristics of organization",
+        "Types of organization - Project, matrix and informal organization",
+        "Span of control, Delegation of authority",
+        "Work Study: Introduction, Definition, Objectives, Steps in Work Study",
+        "Method Study: Definition, Objectives, Steps of Method Study",
+        "Work Measurement: Purpose, Stop Watch Methods, allowances, Standard Time Calculations, Work Sampling",
+        "Production Planning and Control"
+      ]
+    },
+    {
+      "title": "Unit 4.0: Cost Analysis (8 hrs.)",
+      "hours": null,
+      "topics": [
+        "Cost classification: Prime cost, Overhead cost, Selling and Distribution Cost",
+        "Fixed cost, Variable cost, Implicit cost, Explicit cost, Replacement cost, Opportunity cost, Marginal cost",
+        "Inventory Control: Inventory, Cost"
+      ]
+    },
+    {
+      "title": "Unit 5.0: Quality Control (10 hrs.)",
+      "hours": null,
+      "topics": [
+        "Statistical Quality Control",
+        "Control charts for variables and attributes",
+        "Acceptance Sampling- Single sampling- Double sampling plans"
+      ]
+    },
+    {
+      "title": "Unit 6.0: Recent Trends in Industrial Management (4 hrs.)",
+      "hours": null,
+      "topics": [
+        "Material Requirement Planning (MRP)",
+        "Enterprise Resource Planning (ERP)",
+        "Just in Time (JIT)",
+        "Six Sigma-Concept and benefits"
+      ]
+    }
+  ]
+}

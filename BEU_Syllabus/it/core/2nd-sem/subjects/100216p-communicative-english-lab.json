@@ -1,0 +1,31 @@
+{
+  "title": "Communicative English Lab",
+  "code": "100216P",
+  "category": "lab",
+  "unitCount": 2,
+  "units": [
+    {
+      "title": "Topics Part 1",
+      "hours": null,
+      "topics": [
+        "Listening Comprehension and Speed (Software)",
+        "Reading Comprehension and Speed (Software)",
+        "Pronunciation: Learning and Test (Software)",
+        "Self-Introduction: Social, Academic and Professional",
+        "English Typing: Microsoft Word Document (MS Word), and Microsoft Power Point Presentation (PPT)",
+        "Oral Presentation",
+        "Interview: Online and Offline",
+        "Just A Minute Technique (JAM) and Extempore",
+        "Debate",
+        "Group Discussion",
+        "Activities: Role Play, Peer Activities, and Group Activities",
+        "Anchoring and Addressing: an Assembly, a Meeting, a Seminar, a Party"
+      ]
+    },
+    {
+      "title": "Prescribed Experiments",
+      "hours": null,
+      "topics": []
+    }
+  ]
+}

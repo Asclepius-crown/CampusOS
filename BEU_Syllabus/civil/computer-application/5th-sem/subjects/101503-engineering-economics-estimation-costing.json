@@ -1,0 +1,162 @@
+{
+  "title": "Engineering Economics, Estimation & Costing",
+  "code": "101503",
+  "category": "theory",
+  "unitCount": 18,
+  "units": [
+    {
+      "title": "Topics Part 1",
+      "hours": null,
+      "topics": [
+        "Basic Principles and Methodology of Economics.",
+        "Demand/Supply – elasticity – Government Policies and Application.",
+        "Theory of the Firm and Market Structure."
+      ]
+    },
+    {
+      "title": "Topics Part 2",
+      "hours": null,
+      "topics": [
+        "Basic Macro-economic Concepts (including GDP/GNP/NI/Disposable Income) and Identities for both closed and open economies.",
+        "Aggregate demand and Supply (IS/LM).",
+        "Price Indices (WPI/CPI), Interest rates, Direct and Indirect Taxes."
+      ]
+    },
+    {
+      "title": "Topics Part 3",
+      "hours": null,
+      "topics": [
+        "Public Sector Economics – Welfare, Externalities, Labour Market.",
+        "Components of Monetary and Financial System.",
+        "Central Bank – Monetary Aggregates; Commercial Banks & their functions."
+      ]
+    },
+    {
+      "title": "Topics Part 4",
+      "hours": null,
+      "topics": [
+        "Capital and Debt Markets.",
+        "Monetary and Fiscal Policy Tools & their impact on the economy – Inflation and Phillips Curve."
+      ]
+    },
+    {
+      "title": "Topics Part 5",
+      "hours": null,
+      "topics": [
+        "Elements of Business/Managerial Economics and forms of organizations.",
+        "Cost & Cost Control – Techniques, Types of Costs, Lifecycle costs, Budgets, Break even Analysis, Capital Budgeting, Application of Linear Programming.",
+        "Investment Analysis – NPV, ROI, IRR, Payback Period, Depreciation."
+      ]
+    },
+    {
+      "title": "Topics Part 6",
+      "hours": null,
+      "topics": [
+        "Time value of money (present and future worth of cash flows).",
+        "Business Forecasting – Elementary techniques.",
+        "Statements – Cash flow, Financial."
+      ]
+    },
+    {
+      "title": "Topics Part 7",
+      "hours": null,
+      "topics": [
+        "Case Study Method."
+      ]
+    },
+    {
+      "title": "Topics Part 8",
+      "hours": null,
+      "topics": [
+        "Indian economy - Brief overview of post-independence period – plans.",
+        "Post reform Growth, Structure of productive activity.",
+        "Issues of Inclusion – Sectors, States/Regions, Groups of people (M/F), Urbanization."
+      ]
+    },
+    {
+      "title": "Topics Part 9",
+      "hours": null,
+      "topics": [
+        "Employment–Informal, Organized, Unorganized, Public, Private.",
+        "Challenges and Policy Debates in Monetary, Fiscal, Social, External sectors."
+      ]
+    },
+    {
+      "title": "Topics Part 10",
+      "hours": null,
+      "topics": [
+        "Estimation / Measurements for various items- Introduction to the process of Estimation.",
+        "Use of relevant Indian Standard Specifications for the same.",
+        "Taking out quantities from the given requirements of the work, comparison of different alternatives."
+      ]
+    },
+    {
+      "title": "Topics Part 11",
+      "hours": null,
+      "topics": [
+        "Bar bending schedules, Mass haul Diagrams.",
+        "Estimating Earthwork and Foundations.",
+        "Estimating Concrete and Masonry, Finishes, Interiors, MEP works."
+      ]
+    },
+    {
+      "title": "Topics Part 12",
+      "hours": null,
+      "topics": [
+        "BIM and quantity take-offs.",
+        "Adding equipment costs; labour costs; rate analysis.",
+        "Material survey- Thumb rules for computation of materials requirement for different materials for buildings."
+      ]
+    },
+    {
+      "title": "Topics Part 13",
+      "hours": null,
+      "topics": [
+        "Percentage breakup of the cost, cost sensitive index, market survey of basic materials.",
+        "Use of Computers in quantity surveying."
+      ]
+    },
+    {
+      "title": "Topics Part 14",
+      "hours": null,
+      "topics": [
+        "Specifications- Types, requirements and importance.",
+        "Detailed specifications for buildings, roads, minor bridges and industrial structures.",
+        "Rate analysis- Purpose, importance and necessity of the same, factors affecting."
+      ]
+    },
+    {
+      "title": "Topics Part 15",
+      "hours": null,
+      "topics": [
+        "Task work, daily output from different equipment/ productivity."
+      ]
+    },
+    {
+      "title": "Topics Part 16",
+      "hours": null,
+      "topics": [
+        "Tender- Preparation of tender documents, importance of inviting tenders, contract types, relative merits, prequalification.",
+        "General and special conditions, termination of contracts, extra work and Changes.",
+        "Penalty and liquidated charges, Settlement of disputes, R.A. Bill & Final Bill."
+      ]
+    },
+    {
+      "title": "Topics Part 17",
+      "hours": null,
+      "topics": [
+        "Payment of advance, insurance, claims, price variation, etc.",
+        "Preparing Bids- Bid Price buildup: Material, Labour, Equipment costs, Risks, Direct & Indirect Overheads, Profits.",
+        "Bid conditions, alternative specifications; Alternative Bids."
+      ]
+    },
+    {
+      "title": "Topics Part 18",
+      "hours": null,
+      "topics": [
+        "Bid process management.",
+        "Introduction to Acts pertaining to-Minimum wages, Workman's compensation, Contracts, Arbitration, Easement rights."
+      ]
+    }
+  ]
+}

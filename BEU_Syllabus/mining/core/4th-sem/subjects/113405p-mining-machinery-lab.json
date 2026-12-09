@@ -1,0 +1,31 @@
+{
+  "title": "Mining Machinery Lab",
+  "code": "113405P",
+  "category": "lab",
+  "unitCount": 2,
+  "units": [
+    {
+      "title": "Topics Part 1",
+      "hours": null,
+      "topics": [
+        "Study and Sketch of Various Types of Wire Ropes Construction",
+        "Study of Friction Props",
+        "Study and Sketch of Hydraulic Props (Close and Open Circuit)",
+        "Study and Sketch of Safety Devices in Haulage Roads",
+        "Study and Sketch of Coal Drill and Bits",
+        "Study and Sketch of Jack Hammer Drill",
+        "Study and Sketch of Side Discharge Loader and Load Haul Dumper",
+        "Study and Sketch of Chain Conveyor & Belt Conveyor",
+        "Study and Sketch of Suspension Gear Arrangements in Friction and Drum Winders",
+        "Study and Sketch of Various Safety Hooks in Winding",
+        "Study and Sketch of Safety Devices Used in Winders",
+        "Study and Sketch of Face Pumps and Their Operations"
+      ]
+    },
+    {
+      "title": "Prescribed Experiments",
+      "hours": null,
+      "topics": []
+    }
+  ]
+}

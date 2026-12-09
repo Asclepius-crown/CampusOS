@@ -1,0 +1,95 @@
+{
+  "title": "Electronic Devices and Circuit Theory",
+  "code": "104301",
+  "category": "theory",
+  "unitCount": 6,
+  "units": [
+    {
+      "title": "Unit 1.0: Semiconductor Physics and Carrier Action",
+      "hours": null,
+      "topics": [
+        "Energy Bands and Charge Carriers in Semiconductors: E-k diagram",
+        "Charge carrier concentration",
+        "Intrinsic carrier concentration",
+        "Law of mass action",
+        "Carrier transportation: Drift, diffusion, surface effects",
+        "Continuity equation in steady state condition",
+        "Fermi level",
+        "Quasi-Fermi energy level",
+        "Hall Effect"
+      ]
+    },
+    {
+      "title": "Unit 2.0: Classical Diodes",
+      "hours": null,
+      "topics": [
+        "Junction capacitance",
+        "Varactor diode",
+        "Tunnel diode",
+        "IMPATT diode",
+        "Gunn diode",
+        "Difference between rectifying contact and ohmic contact",
+        "Schottky Diode"
+      ]
+    },
+    {
+      "title": "Unit 3.0: Bipolar Junction Transistor",
+      "hours": null,
+      "topics": [
+        "Bipolar Junction Transistor: bipolar transistor action",
+        "Minority carrier distribution",
+        "Non-ideal effects",
+        "Equivalent circuits",
+        "Ebers-Moll Model",
+        "Hybrid-pi model",
+        "Frequency limitations"
+      ]
+    },
+    {
+      "title": "Unit 4.0: Field Effect Transistors",
+      "hours": null,
+      "topics": [
+        "Field-Effect Transistors: JFET and its characteristics",
+        "Pinch off voltage and drain saturation current",
+        "MOSFET: The MOS capacitor",
+        "N-channel enhancement-mode MOSFET: transistor structure",
+        "I-V characteristics",
+        "PMOS",
+        "MOSFET dc circuit analysis",
+        "Basic MOSFET applications: switch, digital logic gate and amplifier",
+        "Biasing of FETs and MOSFETs",
+        "Non-ideal effects",
+        "MOSFET scaling",
+        "Threshold voltage modification due to short and narrow channel effects",
+        "Avalanche breakdown",
+        "Drain induced barrier effects",
+        "Basics of CMOS"
+      ]
+    },
+    {
+      "title": "Unit 5.0: Special Semiconductor Devices",
+      "hours": null,
+      "topics": [
+        "SCR, Triac and DIAC (Construction, Working, Characteristics and Application)",
+        "UJT Relaxation Oscillator",
+        "Photo Diodes (Pin and Avalanche)",
+        "Solar Cell",
+        "LED",
+        "Laser Diodes",
+        "LDR"
+      ]
+    },
+    {
+      "title": "Unit 6.0: Introduction to VLSI Technology",
+      "hours": null,
+      "topics": [
+        "VLSI Technology-An Overview",
+        "Wafer Processing",
+        "Oxidation",
+        "Epitaxial Deposition",
+        "Ion-implantation",
+        "Diffusion"
+      ]
+    }
+  ]
+}

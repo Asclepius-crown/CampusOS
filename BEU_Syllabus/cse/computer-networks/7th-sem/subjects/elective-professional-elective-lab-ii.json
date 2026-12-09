@@ -1,0 +1,33 @@
+{
+  "title": "Professional Elective Lab- II",
+  "code": "ELECTIVE",
+  "category": "lab",
+  "unitCount": 5,
+  "units": [
+    {
+      "title": "Professional Elective Lab: Advance Networking (Cisco)",
+      "hours": null,
+      "topics": []
+    },
+    {
+      "title": "Professional Elective Lab: Python as tool for Machine learning",
+      "hours": null,
+      "topics": []
+    },
+    {
+      "title": "Professional Elective Lab: Working on R",
+      "hours": null,
+      "topics": []
+    },
+    {
+      "title": "Professional Elective Lab: Image Processing Lab",
+      "hours": null,
+      "topics": []
+    },
+    {
+      "title": "Professional Elective Lab: Advance AI Laboratory",
+      "hours": null,
+      "topics": []
+    }
+  ]
+}

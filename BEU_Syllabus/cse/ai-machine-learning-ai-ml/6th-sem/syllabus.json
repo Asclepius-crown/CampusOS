@@ -1,0 +1,1487 @@
+{
+  "branch": "Computer Science & Eng. (CSE)",
+  "branchSlug": "cse",
+  "track": "AI & Machine Learning (AI & ML)",
+  "trackSlug": "ai-machine-learning-ai-ml",
+  "semester": "6th Semester",
+  "semesterSlug": "6th-sem",
+  "url": "https://www.beuconnect.in/syllabus/cse/6th-sem?track=AI%20%26%20Machine%20Learning%20(AI%20%26%20ML)",
+  "scrapedAt": "2026-12-09T10:31:39.217Z",
+  "creditsTable": [
+    {
+      "title": "Automata Theory and Compiler Design",
+      "code": "157601",
+      "l": "3",
+      "t": "0",
+      "p": "0",
+      "credits": "3"
+    },
+    {
+      "title": "Ad hoc & Network Sensors",
+      "code": "157602",
+      "l": "3",
+      "t": "0",
+      "p": "0",
+      "credits": "3"
+    },
+    {
+      "title": "Python Programming",
+      "code": "157603",
+      "l": "2",
+      "t": "0",
+      "p": "0",
+      "credits": "2"
+    },
+    {
+      "title": "Cryptography",
+      "code": "157604",
+      "l": "3",
+      "t": "0",
+      "p": "0",
+      "credits": "3"
+    },
+    {
+      "title": "AI and Ethics",
+      "code": "157605",
+      "l": "1",
+      "t": "0",
+      "p": "0",
+      "credits": "1"
+    },
+    {
+      "title": "Constitution of India",
+      "code": "157606",
+      "l": "3",
+      "t": "0",
+      "p": "0",
+      "credits": "0"
+    },
+    {
+      "title": "Program Elective Course-II",
+      "code": "1576XX",
+      "l": "3",
+      "t": "0",
+      "p": "0",
+      "credits": "3"
+    },
+    {
+      "title": "Program Elective Course-III",
+      "code": "1576XX",
+      "l": "3",
+      "t": "0",
+      "p": "0",
+      "credits": "3"
+    },
+    {
+      "title": "Ad hoc & Network Sensors Lab",
+      "code": "157602P",
+      "l": "0",
+      "t": "0",
+      "p": "4",
+      "credits": "2"
+    },
+    {
+      "title": "Python Programming Lab",
+      "code": "157603P",
+      "l": "0",
+      "t": "0",
+      "p": "2",
+      "credits": "1"
+    },
+    {
+      "title": "NPTEL Course-II Lab",
+      "code": "157607P",
+      "l": "0",
+      "t": "0",
+      "p": "4",
+      "credits": "2"
+    }
+  ],
+  "totalCredits": 23,
+  "courses": [
+    {
+      "title": "Automata Theory & Compiler Design",
+      "code": "157601",
+      "category": "theory",
+      "unitCount": 6,
+      "units": [
+        {
+          "title": "Unit-1.0",
+          "hours": null,
+          "topics": [
+            "Formal language and regular expressions",
+            "Languages",
+            "Definition languages regular expressions",
+            "Finite Automata - DFA",
+            "NFA",
+            "Conversion of regular expression to NFA",
+            "NFA to DFA"
+          ]
+        },
+        {
+          "title": "Unit-2.0",
+          "hours": null,
+          "topics": [
+            "Applications of Finite Automata to lexical analysis",
+            "Lex tools",
+            "Context Free grammars and parsing",
+            "Context free grammars",
+            "Derivation",
+            "Parse trees",
+            "Ambiguity LL(K) grammars and LL(1) parsing"
+          ]
+        },
+        {
+          "title": "Unit-3.0",
+          "hours": null,
+          "topics": [
+            "Bottom up parsing handle pruning LR Grammar Parsing",
+            "LALR parsing",
+            "Parsing ambiguous grammars",
+            "YACC programming specification",
+            "Semantics: Syntax directed translation",
+            "S-attributed and L-attributed grammars",
+            "Intermediate code - abstract syntax tree",
+            "Translation of simple statements and control flow statements"
+          ]
+        },
+        {
+          "title": "Unit-4.0",
+          "hours": null,
+          "topics": [
+            "Context Sensitive features - Chomsky hierarchy of languages and recognizers",
+            "Type checking",
+            "Type conversions",
+            "Equivalence of type expressions",
+            "Overloading of functions and operations"
+          ]
+        },
+        {
+          "title": "Unit-5.0",
+          "hours": null,
+          "topics": [
+            "Run time storage",
+            "Storage organization",
+            "Storage allocation strategies scope access to now local names",
+            "Parameters",
+            "Language facilities for dynamics storage allocation",
+            "Code optimization: Principal sources of optimization",
+            "Optimization of basic blocks",
+            "Peephole optimization",
+            "Flow graphs",
+            "Data flow analysis of flow graphs"
+          ]
+        },
+        {
+          "title": "Unit-6.0",
+          "hours": null,
+          "topics": [
+            "Code generation: Machine dependent code generation",
+            "Object code forms",
+            "Generic code generation algorithm",
+            "Register allocation and assignment",
+            "Using DAG representation of Blocks"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Ad hoc & Network Sensors",
+      "code": "157602",
+      "category": "theory",
+      "unitCount": 6,
+      "units": [
+        {
+          "title": "Unit-1.0: Introduction to Ad Hoc and Sensor Networks",
+          "hours": null,
+          "topics": [
+            "Characteristics of ad hoc wireless networks",
+            "Applications of ad hoc networks",
+            "Challenges in ad hoc networks",
+            "Wireless sensor networks (WSN) - Characteristics and applications",
+            "Design issues in WSN",
+            "Sensor network architecture - Layered architecture",
+            "Cross-layer design"
+          ]
+        },
+        {
+          "title": "Unit-2.0: MAC Protocols for Ad Hoc and Sensor Networks",
+          "hours": null,
+          "topics": [
+            "Fundamentals of MAC design",
+            "Issues in designing MAC protocols",
+            "MAC protocols for ad hoc networks",
+            "Contention-based protocols (Aloha, CSMA, MACA, MACAW)",
+            "Scheduling-based MAC protocols",
+            "MAC protocols for WSN - S-MAC",
+            "T-MAC",
+            "B-MAC",
+            "X-MAC",
+            "Energy-efficient MAC protocols"
+          ]
+        },
+        {
+          "title": "Unit-3.0: Routing Protocols in Ad Hoc and Sensor Networks",
+          "hours": null,
+          "topics": [
+            "Challenges in routing",
+            "Proactive vs. Reactive routing",
+            "Ad hoc routing protocols - AODV",
+            "DSR",
+            "DSDV",
+            "OLSR",
+            "Hybrid routing (ZRP)",
+            "Hierarchical routing",
+            "Geographic routing",
+            "Routing protocols for WSN",
+            "Flooding",
+            "SPIN",
+            "LEACH",
+            "TEEN",
+            "Directed diffusion",
+            "Geographic and Energy-Aware Routing (GEAR)"
+          ]
+        },
+        {
+          "title": "Unit-4.0: Transport and Energy Management in Wireless Sensor Networks",
+          "hours": null,
+          "topics": [
+            "Issues in transport protocols",
+            "TCP over ad hoc networks",
+            "Transport protocols for WSN",
+            "CODA",
+            "RMST",
+            "PSFQ",
+            "ESRT",
+            "Energy-efficient routing in WSN",
+            "Data aggregation",
+            "Clustering techniques for WSN",
+            "Energy harvesting in sensor networks",
+            "Sleep-wake scheduling algorithms"
+          ]
+        },
+        {
+          "title": "Unit-5.0: Localization, Synchronization, and Data Dissemination in WSN",
+          "hours": null,
+          "topics": [
+            "Localization techniques",
+            "GPS-based localization",
+            "Range-based localization (RSSI, TOA, TDOA, AOA)",
+            "Range-free localization (Centroid, DV-Hop, APIT)",
+            "Time synchronization in WSN - RBS",
+            "TPSN",
+            "Data dissemination and query processing in WSN",
+            "Mobile sink-based data collection"
+          ]
+        },
+        {
+          "title": "Unit-6.0: Security and Emerging Trends in Ad Hoc and Sensor Networks",
+          "hours": null,
+          "topics": [
+            "Security issues in ad hoc and sensor networks",
+            "Attack models - Eavesdropping",
+            "Sybil attack",
+            "Blackhole",
+            "Wormhole",
+            "Intrusion detection in WSN",
+            "Secure routing in ad hoc networks",
+            "Privacy-preserving techniques",
+            "Emerging trends",
+            "Mobile ad hoc networks (MANETs)",
+            "Vehicular ad hoc networks (VANETS)",
+            "Cognitive radio sensor networks (CRSN)",
+            "AI/ML applications in WSN"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Python Programming",
+      "code": "157603",
+      "category": "theory",
+      "unitCount": 6,
+      "units": [
+        {
+          "title": "Unit-1.0: Input and Output",
+          "hours": null,
+          "topics": [
+            "Identifiers",
+            "Keywords",
+            "Statements and Expressions",
+            "Variables",
+            "Operators",
+            "Precedence and Associativity",
+            "Data Types",
+            "Indentation",
+            "Comments",
+            "Reading Input",
+            "Print Output",
+            "Type Conversions",
+            "The type() Function and Is Operator",
+            "Dynamic and Strongly Typed Language"
+          ]
+        },
+        {
+          "title": "Unit-2.0: Control Flow statements, Function, Loops and Strings",
+          "hours": null,
+          "topics": [
+            "Control Flow Statements",
+            "The if Decision Control Flow Statement",
+            "The if...else Decision Control Flow Statement",
+            "The if...elseif...else Decision Control Statement",
+            "Nested if Statement",
+            "Built-In Functions",
+            "Commonly Used Modules",
+            "Function Definition and Calling the Function",
+            "The return Statement and void Function",
+            "Scope and Lifetime of Variables",
+            "Default Parameters",
+            "The while Loop",
+            "The for Loop",
+            "The continue and break Statements",
+            "Creating and Storing Strings",
+            "Basic String Operations",
+            "Accessing Characters in String by Index Number",
+            "String Slicing and Joining",
+            "String Methods",
+            "Formatting Strings"
+          ]
+        },
+        {
+          "title": "Unit-3.0: Lists",
+          "hours": null,
+          "topics": [
+            "Creating Lists",
+            "Basic List Operations",
+            "Indexing and Slicing in Lists",
+            "Built-In Functions Used on Lists",
+            "List Methods",
+            "The del Statement"
+          ]
+        },
+        {
+          "title": "Unit-4.0: Dictionaries, Tuples and Sets",
+          "hours": null,
+          "topics": [
+            "Creating Dictionary",
+            "Accessing and Modifying key value Pairs in Dictionaries",
+            "Built-In Functions Used on Dictionaries",
+            "Dictionary Methods",
+            "The del Statement",
+            "Tuples and Sets",
+            "Creating Tuples",
+            "Basic Tuple Operations",
+            "Indexing and Slicing in Tuples",
+            "Built-In Functions Used on Tuples",
+            "Relation between Tuples and Lists",
+            "Relation between Tuples and Dictionaries",
+            "Tuple Methods",
+            "Using zip() Function",
+            "Sets",
+            "Set Methods",
+            "Traversing of Sets",
+            "Frozen set"
+          ]
+        },
+        {
+          "title": "Unit-5.0: Files",
+          "hours": null,
+          "topics": [
+            "Types of Files",
+            "Creating and Reading Text Data",
+            "File Methods to Read and Write Data",
+            "Reading and Writing Binary Files",
+            "The Pickle Module",
+            "Reading and Writing CSV Files",
+            "Python os and os.path Modules"
+          ]
+        },
+        {
+          "title": "Unit-6.0: Object Oriented Design and Python Modules",
+          "hours": null,
+          "topics": [
+            "Programming types",
+            "Object Oriented Programming",
+            "Object Oriented Design",
+            "Inheritance and Polymorphism",
+            "Introduction to modules",
+            "Statistics module",
+            "Numpy",
+            "Introduction to popular machine learning libraries Tensor Flow & Keras"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Cryptography",
+      "code": "157604",
+      "category": "theory",
+      "unitCount": 6,
+      "units": [
+        {
+          "title": "Unit-1.0: (Introduction to Cryptography and Block Ciphers)",
+          "hours": null,
+          "topics": [
+            "Introduction to security attacks",
+            "Services and mechanism",
+            "Introduction to cryptography",
+            "Conventional Encryption: Conventional encryption model",
+            "Classical encryption techniques",
+            "Substitution ciphers and transposition ciphers",
+            "Cryptanalysis",
+            "Steganography",
+            "Stream and block ciphers",
+            "Modern Block Ciphers: Block ciphers principals",
+            "Shannon's theory of confusion and diffusion",
+            "Fiestal structure",
+            "Data encryption standard(DES)",
+            "Strength of DES",
+            "Differential and linear crypt analysis of DES",
+            "Block cipher modes of operations",
+            "Triple DES",
+            "AES"
+          ]
+        },
+        {
+          "title": "Unit-2.0: (Confidentiality and Modular Arithmetic)",
+          "hours": null,
+          "topics": [
+            "Confidentiality using conventional encryption",
+            "Traffic confidentiality",
+            "Key distribution",
+            "Random number generation",
+            "Introduction to graph",
+            "Ring and field",
+            "Prime and relative prime numbers",
+            "Modular arithmetic",
+            "Fermat's and Euler's theorem",
+            "Primality testing",
+            "Euclid's Algorithm",
+            "Chinese Remainder theorem",
+            "Discrete algorithms"
+          ]
+        },
+        {
+          "title": "Unit-3.0: (Public key cryptography and Authentication requirements)",
+          "hours": null,
+          "topics": [
+            "Principles of public key crypto systems",
+            "RSA algorithm",
+            "Security of RSA",
+            "Key management",
+            "Diffle-Hellman key exchange algorithm",
+            "Introductory idea of Elliptic curve cryptography",
+            "Elgamel encryption",
+            "Message Authentication and Hash Function: Authentication requirements",
+            "Authentication functions",
+            "Message authentication code",
+            "Hash functions",
+            "Birthday attacks",
+            "Security of hash functions and MACS"
+          ]
+        },
+        {
+          "title": "Unit-4.0: (Integrity checks and Authentication algorithms)",
+          "hours": null,
+          "topics": [
+            "MD5 message digest algorithm",
+            "Secure hash algorithm (SHA)",
+            "Digital Signatures: Digital Signatures",
+            "Authentication protocols",
+            "Digital signature standards (DSS)",
+            "Proof of digital signature algorithm",
+            "Authentication Applications: Kerberos and X.509 directory authentication service",
+            "Electronic mail security-pretty good privacy (PGP)",
+            "S/MIME"
+          ]
+        },
+        {
+          "title": "Unit-5.0: (IP Security and Key Management)",
+          "hours": null,
+          "topics": [
+            "IP Security: Architecture",
+            "Authentication header",
+            "Encapsulating security payloads",
+            "Combining security associations",
+            "Key management"
+          ]
+        },
+        {
+          "title": "Unit-6.0: (Web and System Security)",
+          "hours": null,
+          "topics": [
+            "Web Security: Secure socket layer and transport layer security",
+            "Secure electronic transaction (SET)",
+            "System Security: Intruders",
+            "Viruses and related threads",
+            "Firewall design principals",
+            "Trusted systems"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "AI and Ethics",
+      "code": "157605",
+      "category": "theory",
+      "unitCount": 6,
+      "units": [
+        {
+          "title": "Unit-1.0:",
+          "hours": null,
+          "topics": [
+            "Introduction: Definition of morality and ethics in AI",
+            "And society"
+          ]
+        },
+        {
+          "title": "Unit-2.0:",
+          "hours": null,
+          "topics": [
+            "Impact of AI: Impact on society",
+            "Impact on human psychology",
+            "Impact on the legal system",
+            "Impact on the environment and the planet",
+            "And Impact on trust"
+          ]
+        },
+        {
+          "title": "Unit-3.0:",
+          "hours": null,
+          "topics": [
+            "Ethical Initiatives in AI: International ethical initiatives",
+            "Ethical harms",
+            "And concerns",
+            "Case study: healthcare robots",
+            "Autonomous Vehicles",
+            "Warfare",
+            "And weaponization"
+          ]
+        },
+        {
+          "title": "Unit-4.0:",
+          "hours": null,
+          "topics": [
+            "AI Standards And Regulation: Model Process for Addressing Ethical Concerns During System Design",
+            "Transparency of Autonomous Systems",
+            "Data Privacy Process",
+            "Algorithmic Bias Considerations",
+            "Ontological Standard for Ethically Driven Robotics and Automation Systems"
+          ]
+        },
+        {
+          "title": "Unit-5.0:",
+          "hours": null,
+          "topics": [
+            "Rob ethics: Social and Ethical Implication of Robotics",
+            "Robotics- Ethics and Morality",
+            "Moral Theories-Ethics in Science and Technology",
+            "Ethical Issues in an ICT Society",
+            "Harmonization of Principles",
+            "Ethics and Professional Responsibility",
+            "Robotics Taxonomy"
+          ]
+        },
+        {
+          "title": "Unit-6.0:",
+          "hours": null,
+          "topics": [
+            "Challenges and Opportunities: Ethical issues in artificial intelligence",
+            "Societal Issues Concerning the Application of Artificial Intelligence in Medicine",
+            "Decision-making role in industries",
+            "And National and International Strategies on AI"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Constitution of India",
+      "code": "157606",
+      "category": "theory",
+      "unitCount": 6,
+      "units": [
+        {
+          "title": "Unit-1.0:",
+          "hours": null,
+          "topics": [
+            "Meaning of the constitution law and constitutionalism",
+            "Historical perspective of the Constitution of India",
+            "Salient features and characteristics of the Constitution of India"
+          ]
+        },
+        {
+          "title": "Unit-2.0:",
+          "hours": null,
+          "topics": [
+            "Scheme of the fundamental rights",
+            "The scheme of the Fundamental Duties and its legal status",
+            "The Directive Principles of State Policy - Its importance and implementation"
+          ]
+        },
+        {
+          "title": "Unit-3.0:",
+          "hours": null,
+          "topics": [
+            "Federal structure and distribution of legislative and financial powers between the Union and the States",
+            "Parliamentary Form of Government in India - The constitution powers and status of the President of India"
+          ]
+        },
+        {
+          "title": "Unit-4.0:",
+          "hours": null,
+          "topics": [
+            "Amendment of the Constitutional Powers and Procedure",
+            "The historical perspectives of the constitutional amendments in India"
+          ]
+        },
+        {
+          "title": "Unit-5.0:",
+          "hours": null,
+          "topics": [
+            "Emergency Provisions: National Emergency",
+            "President Rule",
+            "Financial Emergency",
+            "Local Self Government - Constitutional Scheme in India"
+          ]
+        },
+        {
+          "title": "Unit-6.0:",
+          "hours": null,
+          "topics": [
+            "Scheme of the Fundamental Right to Equality",
+            "Scheme of the Fundamental Right to certain Freedom under Article 19",
+            "Scope of the Right to Life and Personal Liberty under Article 21"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Program Elective Course-II",
+      "code": "1576XX",
+      "category": "elective",
+      "unitCount": 4,
+      "units": [],
+      "electiveOptions": [
+        {
+          "title": "Program Elective-II: Cloud Computing Network",
+          "code": "157608",
+          "modules": [
+            {
+              "title": "Unit-1.0: Introduction to Cloud Computing",
+              "hours": null,
+              "topics": [
+                "Definition and characteristics of cloud computing",
+                "Cloud service models (IaaS, PaaS, SaaS)",
+                "Deployment models (Public, Private, Hybrid, Multi-cloud)",
+                "Cloud computing architecture",
+                "Virtualization in cloud computing",
+                "Hypervisors (VMware, KVM, Xen)"
+              ]
+            },
+            {
+              "title": "Unit-2.0: Cloud Networking Basics",
+              "hours": null,
+              "topics": [
+                "Cloud network architecture",
+                "Software-Defined Networking (SDN)",
+                "Network Functions Virtualization (NFV)",
+                "Virtual Private Cloud (VPC)",
+                "Content Delivery Networks (CDN)",
+                "Cloud load balancing and traffic management"
+              ]
+            },
+            {
+              "title": "Unit-3.0: Cloud Storage and Data Management",
+              "hours": null,
+              "topics": [
+                "Cloud storage models (Object, Block, File storage)",
+                "Distributed file systems (Google File System, Hadoop HDFS)",
+                "Cloud database services (NoSQL, NewSQL)",
+                "Data consistency and replication",
+                "Cloud backup and disaster recovery"
+              ]
+            },
+            {
+              "title": "Unit-4.0: Cloud Security and Compliance",
+              "hours": null,
+              "topics": [
+                "Cloud security challenges",
+                "Identity and Access Management (IAM)",
+                "Encryption in cloud",
+                "Secure cloud networking (VPN, TLS, SSL)",
+                "Compliance standards (ISO 27001, GDPR, HIPAA)",
+                "Zero Trust security in cloud environments"
+              ]
+            },
+            {
+              "title": "Unit-5.0: Cloud Deployment and Orchestration",
+              "hours": null,
+              "topics": [
+                "Containerization (Docker, Kubernetes)",
+                "Serverless computing",
+                "Cloud automation (Terraform, Ansible)",
+                "Multi-cloud and hybrid cloud management",
+                "Microservices architecture in cloud",
+                "Edge computing and IoT integration"
+              ]
+            },
+            {
+              "title": "Unit-6.0: Emerging Trends and Case Studies",
+              "hours": null,
+              "topics": [
+                "AI and Machine Learning in cloud computing",
+                "Blockchain for cloud security",
+                "Quantum computing and cloud",
+                "Case studies on real-world cloud deployments (AWS, Azure, Google Cloud)",
+                "Future trends in cloud networking"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Program Elective-II: Distributed Computing",
+          "code": "157609",
+          "modules": [
+            {
+              "title": "Unit-1.0: Introduction to Distributed Computing",
+              "hours": null,
+              "topics": [
+                "Definition",
+                "Characteristics of distributed systems",
+                "Types of distributed architectures (client-server, peer-to-peer, multi-tier)",
+                "Distributed system models",
+                "Advantages and challenges",
+                "Design issues"
+              ]
+            },
+            {
+              "title": "Unit-2.0: Inter-Process Communication & Synchronization",
+              "hours": null,
+              "topics": [
+                "Message passing mechanisms",
+                "Remote Procedure Call (RPC)",
+                "Remote Method Invocation (RMI)",
+                "Synchronization in distributed systems",
+                "Logical clocks (Lamport & Vector clocks)",
+                "Mutual exclusion algorithms (Ricart-Agrawala, Maekawa's algorithm)"
+              ]
+            },
+            {
+              "title": "Unit-3.0: Distributed Algorithms and Fault Tolerance",
+              "hours": null,
+              "topics": [
+                "Leader election algorithms (Bully, Ring)",
+                "Distributed consensus (Paxos, RAFT)",
+                "Load balancing strategies",
+                "Distributed deadlock detection",
+                "Fault tolerance models",
+                "Checkpointing and recovery techniques"
+              ]
+            },
+            {
+              "title": "Unit-4.0: Distributed File Systems and Databases",
+              "hours": null,
+              "topics": [
+                "Distributed file systems (NFS, AFS, Google File System)",
+                "Distributed databases (CAP theorem, NoSQL, Replication & Consistency models)",
+                "Two-phase & three-phase commit protocols",
+                "Cloud-based storage architectures"
+              ]
+            },
+            {
+              "title": "Unit-5.0: Distributed Computing Frameworks & Middleware",
+              "hours": null,
+              "topics": [
+                "Hadoop ecosystem (HDFS, MapReduce, YARN)",
+                "Apache Spark",
+                "Distributed middleware (CORBA, JINI, Web services)",
+                "Edge and Fog Computing",
+                "Serverless computing"
+              ]
+            },
+            {
+              "title": "Unit-6.0: Emerging Trends and Case Studies",
+              "hours": null,
+              "topics": [
+                "Microservices and Kubernetes",
+                "Blockchain in distributed environments",
+                "AI and ML in distributed systems",
+                "Internet of Things (IoT) and distributed processing",
+                "Case studies on real-world distributed applications (Google Spanner, Amazon DynamoDB)"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Program Elective-II: Network Security",
+          "code": "157610",
+          "modules": [
+            {
+              "title": "Unit-1.0: Introduction to Network Security",
+              "hours": null,
+              "topics": [
+                "Security fundamentals",
+                "Security threats and attack vectors",
+                "Vulnerability assessment",
+                "Security policies and risk management",
+                "Overview of cybersecurity frameworks"
+              ]
+            },
+            {
+              "title": "Unit-2.0: Cryptography and Key Management",
+              "hours": null,
+              "topics": [
+                "Symmetric key cryptography (DES, AES, RC4)",
+                "Asymmetric key cryptography (RSA, ECC)",
+                "Key exchange algorithms (Diffie-Hellman, Public Key Infrastructure PKI)",
+                "Hash functions (SHA, MD5)",
+                "Digital signatures and certificates"
+              ]
+            },
+            {
+              "title": "Unit-3.0: Authentication and Access Control",
+              "hours": null,
+              "topics": [
+                "User authentication methods (passwords, multi-factor authentication, biometrics)",
+                "Access control models (DAC, MAC, RBAC)",
+                "Single Sign-On (SSO)",
+                "OAuth",
+                "Kerberos authentication",
+                "Zero Trust security model"
+              ]
+            },
+            {
+              "title": "Unit-4.0: Network Security Protocols",
+              "hours": null,
+              "topics": [
+                "IPSec (AH, ESP)",
+                "Secure Socket Layer (SSL) and Transport Layer Security (TLS)",
+                "Virtual Private Networks (VPNs)",
+                "Wireless security protocols (WEP, WPA, WPA2)",
+                "Email security (PGP, S/MIME)"
+              ]
+            },
+            {
+              "title": "Unit-5.0: Firewalls, IDS, and Security Architectures",
+              "hours": null,
+              "topics": [
+                "Types of firewalls (packet filtering, stateful, proxy-based)",
+                "Intrusion Detection and Prevention Systems (IDS/IPS)",
+                "Honeypots and deception technologies",
+                "Secure network design",
+                "Zero Trust Architecture"
+              ]
+            },
+            {
+              "title": "Unit-6.0: Emerging Trends and Case Studies",
+              "hours": null,
+              "topics": [
+                "Cloud security challenges and solutions",
+                "IoT security threats and countermeasures",
+                "Al and ML in cybersecurity",
+                "Blockchain for security",
+                "Case studies on recent cyber-attacks and defense strategies"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Program Elective-II: Internet & Intranet Engineering",
+          "code": "157611",
+          "modules": [
+            {
+              "title": "Unit 1: Fundamentals of Internet & Intranet",
+              "hours": null,
+              "topics": [
+                "Introduction to Internet and Intranet",
+                "Evolution of networking",
+                "Internet architecture and standards",
+                "Intranet applications in enterprises",
+                "TCP/IP model",
+                "IPv4 vs IPv6",
+                "Domain Name System (DNS)",
+                "HTTP/HTTPS protocols"
+              ]
+            },
+            {
+              "title": "Unit 2: Web Technologies and Communication Protocols",
+              "hours": null,
+              "topics": [
+                "Web architecture",
+                "Client-server model",
+                "HTTP and RESTful APIs",
+                "Web services (SOAP, REST)",
+                "FTP",
+                "SMTP",
+                "IMAP",
+                "WebSockets",
+                "Secure communication protocols (TLS, SSL)",
+                "Content Delivery Networks (CDN)"
+              ]
+            },
+            {
+              "title": "Unit 3: Intranet Design & Enterprise Networking",
+              "hours": null,
+              "topics": [
+                "Intranet components",
+                "Network design principles",
+                "VLANs and VPNs for intranet",
+                "Authentication and access control",
+                "Directory services (LDAP, Active Directory)",
+                "Single Sign-On (SSO)",
+                "Proxy servers and load balancing"
+              ]
+            },
+            {
+              "title": "Unit 4: Cloud Computing and Virtualization",
+              "hours": null,
+              "topics": [
+                "Introduction to cloud computing",
+                "Intranet integration with cloud services",
+                "Virtualization technologies (VMware, Hyper-V, KVM)",
+                "Software-defined networking (SDN)",
+                "Edge computing for intranet solutions",
+                "Serverless architecture"
+              ]
+            },
+            {
+              "title": "Unit 5: Security and Performance Optimization",
+              "hours": null,
+              "topics": [
+                "Security threats in intranet and internet environments",
+                "Firewalls and IDS/IPS",
+                "Zero Trust Security model",
+                "Performance tuning and caching strategies",
+                "Content optimization (compression, minification, lazy loading)",
+                "Secure API development"
+              ]
+            },
+            {
+              "title": "Unit 6: Emerging Trends and Case Studies",
+              "hours": null,
+              "topics": [
+                "IoT and Industrial Intranet",
+                "Blockchain for secure communication",
+                "AI-driven networking",
+                "Digital Twins for enterprise intranets",
+                "Case studies on large-scale intranet implementations",
+                "Future trends in Internet and Intranet technologies"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Program Elective Course-III",
+      "code": "1576XX",
+      "category": "elective",
+      "unitCount": 4,
+      "units": [],
+      "electiveOptions": [
+        {
+          "title": "Program Elective-III: Computer Graphics",
+          "code": "157612",
+          "modules": [
+            {
+              "title": "Unit-1.0",
+              "hours": null,
+              "topics": [
+                "Introduction and Line Generation: Types of computer graphics",
+                "Graphic Displays- Random scan displays",
+                "Raster scan displays",
+                "Frame buffer and video controller",
+                "RGB color model",
+                "Direct coding",
+                "Lookup table",
+                "Storage tube graphics display",
+                "Raster scan display",
+                "3D viewing devices",
+                "Plotters",
+                "Printers",
+                "Digitizers",
+                "Light pens etc.",
+                "Active & Passive graphics devices",
+                "Computer graphics software"
+              ]
+            },
+            {
+              "title": "Unit-2.0",
+              "hours": null,
+              "topics": [
+                "Points and lines",
+                "Line drawing algorithms; DDA algorithm",
+                "Bresenham's line algorithm",
+                "Circle generating algorithms",
+                "Mid-point circle generating algorithm",
+                "And parallel version of these algorithms",
+                "Ellipse generating algorithm",
+                "Scan line polygon",
+                "Fill algorithm",
+                "Boundary fill algorithm",
+                "Flood fill algorithm",
+                "Transformations: Basic transformation",
+                "Matrix representations and homogenous coordinates",
+                "Composite transformations",
+                "Reflections and shearing"
+              ]
+            },
+            {
+              "title": "Unit-3.0",
+              "hours": null,
+              "topics": [
+                "Windowing and Clipping: Viewing pipeline",
+                "Viewing transformations",
+                "2-D Clipping algorithms- Line clipping algorithms such as Cohen Sutherland line clipping algorithm",
+                "Liang Barsky algorithm",
+                "Line clipping against non-rectangular clip windows",
+                "Polygon clipping Sutherland Hodgeman polygon clipping",
+                "Weiler and Atherton polygon clipping",
+                "Curve clipping",
+                "Text clipping"
+              ]
+            },
+            {
+              "title": "Unit-4.0",
+              "hours": null,
+              "topics": [
+                "Three Dimensional: 3-D Geometric Primitives",
+                "3-D Object representation",
+                "3-D Transformation",
+                "3-D viewing",
+                "Projections",
+                "3-D Clipping"
+              ]
+            },
+            {
+              "title": "Unit-5.0",
+              "hours": null,
+              "topics": [
+                "Curves and Surfaces: Quadric surfaces",
+                "Spheres",
+                "Ellipsoid",
+                "Blobby objects",
+                "Introductory concepts of Spline",
+                "Bspline and Bezier curves and surfaces"
+              ]
+            },
+            {
+              "title": "Unit-6.0",
+              "hours": null,
+              "topics": [
+                "Hidden Lines and Surfaces: Back Face Detection algorithm",
+                "Depth buffer method",
+                "A- buffer method",
+                "Scan line method",
+                "Basic illumination models- Ambient light",
+                "Diffuse reflection",
+                "Specular reflection and Phong model",
+                "Combined approach",
+                "Warn model",
+                "Intensity Attenuation",
+                "Color consideration",
+                "Transparency and Shadows"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Program Elective-III: Quantum Computing",
+          "code": "157613",
+          "modules": [
+            {
+              "title": "Unit-1.0:",
+              "hours": null,
+              "topics": [
+                "Introduction to Quantum Computing: Motivation for studying Quantum Computing",
+                "Major players in the industry (IBM, Microsoft, Rigetti, D-Wave etc.)",
+                "Origin of Quantum Computing",
+                "Overview of major concepts in Quantum Computing",
+                "Qubits and multi-qubits states",
+                "Bra-ket notation",
+                "Bloch Sphere representation",
+                "Quantum Superposition",
+                "Quantum Entanglement"
+              ]
+            },
+            {
+              "title": "Unit-2.0:",
+              "hours": null,
+              "topics": [
+                "Math Foundation for Quantum Computing: Matrix Algebra: basis vectors and orthogonality",
+                "Inner product and Hilbert spaces",
+                "Matrices and tensors",
+                "Unitary operators and projectors",
+                "Dirac notation",
+                "Eigen values and Eigen vectors"
+              ]
+            },
+            {
+              "title": "Unit-3.0:",
+              "hours": null,
+              "topics": [
+                "Building Blocks for Quantum Program: Architecture of a Quantum Computing platform",
+                "Details of q-bit system of information representation: Block Sphere",
+                "Multi-qubits States"
+              ]
+            },
+            {
+              "title": "Unit-4.0:",
+              "hours": null,
+              "topics": [
+                "Quantum superposition of qubits (valid and invalid superposition)",
+                "Quantum Entanglement",
+                "Useful states from quantum algorithmic perceptive e.g. Bell State",
+                "Operation on qubits: Measuring and transforming using gates"
+              ]
+            },
+            {
+              "title": "Unit-5.0:",
+              "hours": null,
+              "topics": [
+                "Quantum Logic gates and Circuit: Pauli",
+                "Hadamard",
+                "Phase shift",
+                "Controlled gates",
+                "Ising",
+                "Deutsch",
+                "Swap etc.",
+                "Programming model for a Quantum Computing Program: Steps performed on classical computer",
+                "Steps performed on Quantum Computer",
+                "Moving data between bits and qubits"
+              ]
+            },
+            {
+              "title": "Unit-6.0:",
+              "hours": null,
+              "topics": [
+                "Quantum Algorithms: Basic techniques exploited by quantum algorithms",
+                "Amplitude amplification",
+                "Quantum Fourier Transform",
+                "Phase Kick-back",
+                "Quantum Phase estimation",
+                "Quantum Walks",
+                "Major Algorithms: Shor's Algorithm",
+                "Grover's Algorithm",
+                "Deutsch's Algorithm",
+                "Deutsch - Jozsa Algorithm",
+                "OSS Toolkits for implementing Quantum program: IBM quantum experience",
+                "Microsoft Q",
+                "Rigetti PyQuil (QPU/QVM)"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Program Elective-III: Block Chain Technology",
+          "code": "157614",
+          "modules": [
+            {
+              "title": "Unit-1.0:",
+              "hours": null,
+              "topics": [
+                "Introduction: Overview of Block chain",
+                "Public Ledgers",
+                "Bitcoin",
+                "Smart Contracts",
+                "Block in a Block chain",
+                "Transactions",
+                "Distributed Consensus",
+                "Public vs Private Block chain",
+                "Understanding Crypto currency to Block chain",
+                "Permissioned Model of Block chain",
+                "Overview of Security aspects of Block chain Basic Crypto Primitives: Cryptographic Hash Function",
+                "Properties of a hash function",
+                "Hash pointer and Merkle tree",
+                "Digital Signature",
+                "Public Key Cryptography",
+                "A basic crypto currency"
+              ]
+            },
+            {
+              "title": "Unit-2.0:",
+              "hours": null,
+              "topics": [
+                "Understanding Block chain with Crypto currency: Bitcoin and Block chain: Creation of coins",
+                "Payments and double spending",
+                "Bitcoin Scripts",
+                "Bitcoin P2P Network",
+                "Transaction in Bitcoin Network",
+                "Block Mining",
+                "Block propagation and block relay"
+              ]
+            },
+            {
+              "title": "Unit-3.0:",
+              "hours": null,
+              "topics": [
+                "Working with Consensus in Bitcoin: Distributed consensus in open environments",
+                "Consensus in a Bitcoin network",
+                "Proof of Work (PoW) - basic introduction",
+                "Hashcash PoW",
+                "Bitcoin PoW",
+                "Attacks on PoW and the monopoly problem",
+                "Proof of Stake",
+                "Proof of Burn and Proof of Elapsed Time",
+                "The life of a Bitcoin Miner",
+                "Mining Difficulty",
+                "Mining Pool"
+              ]
+            },
+            {
+              "title": "Unit-4.0:",
+              "hours": null,
+              "topics": [
+                "Understanding Block chain for Enterprises: Permissioned Block chain: Permissioned model and use cases",
+                "Design issues for Permissioned block chains",
+                "Execute contracts",
+                "State machine replication",
+                "Overview of Consensus models for permissioned block chain- Distributed consensus in closed environment",
+                "Paxos",
+                "RAFT Consensus",
+                "Byzantine general problem",
+                "Byzantine fault tolerant system",
+                "Lamport-Shostak-Pease BFT Algorithm",
+                "BFT over Asynchronous systems"
+              ]
+            },
+            {
+              "title": "Unit-5.0:",
+              "hours": null,
+              "topics": [
+                "Enterprise application of Block chain: Cross border payments",
+                "Know Your Customer (KYC)",
+                "Food Security",
+                "Mortgage over Block chain",
+                "Block chain enabled Trade",
+                "We Trade - Trade Finance Network",
+                "Supply Chain Financing",
+                "Identity on Block chain"
+              ]
+            },
+            {
+              "title": "Unit-6.0:",
+              "hours": null,
+              "topics": [
+                "Block chain application development: Hyperledger Fabric- Architecture",
+                "Identities and Policies",
+                "Membership and Access Control",
+                "Channels",
+                "Transaction Validation",
+                "Writing smart contract using Hyperledger Fabric",
+                "Writing smart contract using Ethereum",
+                "Overview of Ripple and Corda"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Program Elective-III: E-Commerce and ERP",
+          "code": "157615",
+          "modules": [
+            {
+              "title": "Unit-1.0",
+              "hours": null,
+              "topics": [
+                "Introduction to E- Commerce: Evolution of E-commerce",
+                "Advantage and Disadvantage of E Commerce",
+                "Roadmap of E-Commerce in India",
+                "Business Models of E-Commerce: Model Based On Transaction Party: B2B",
+                "B2C",
+                "C2B",
+                "C2C"
+              ]
+            },
+            {
+              "title": "Unit-2.0",
+              "hours": null,
+              "topics": [
+                "E marketing: The scope of E-Marketing",
+                "Identifying Web Presence goals",
+                "Uniqueness of the web",
+                "Meeting the need of website visitors",
+                "Website Design Issues: Factors that make People Return to Your Site",
+                "Strategies for Website Development",
+                "Site Adhesion: Content",
+                "Format and access: maintaining a Website",
+                "E- Advertising",
+                "E-Branding"
+              ]
+            },
+            {
+              "title": "Unit-3.0",
+              "hours": null,
+              "topics": [
+                "E-Payment System: Digital Payment Requirement",
+                "Digital Token based E-Payment System",
+                "Electronic Cash",
+                "Smart card and Electronics payment system: Credit and Debit Card",
+                "Virtual Currency",
+                "Digital wallet",
+                "Risk of Electronics payment system"
+              ]
+            },
+            {
+              "title": "Unit-4.0",
+              "hours": null,
+              "topics": [
+                "Digital Signature. E Security: Security On the Internet: Network and Website Security Risk: Denial-of-Service attack",
+                "Viruses",
+                "Unauthorized access to computer Network",
+                "Security Standards: Firewall",
+                "Cryptography",
+                "Key Management",
+                "Password Systems",
+                "Digital certificates",
+                "Digital signatures"
+              ]
+            },
+            {
+              "title": "Unit-5.0",
+              "hours": null,
+              "topics": [
+                "Enterprise Resource Planning (ERP): Introductory Concepts",
+                "Advantages & disadvantages of ERP",
+                "ERP and Related Technologies: - Business Process Reengineering",
+                "Data Warehousing",
+                "Data Mining",
+                "Supply Chain Management",
+                "ERP Implementation: ERP Implementation Life Cycle Implementation Methodology",
+                "Hidden Costs",
+                "Organizing Implementation - Contracts with Vendors",
+                "Consultants and Users",
+                "Project Management and Monitoring"
+              ]
+            },
+            {
+              "title": "Unit-6.0",
+              "hours": null,
+              "topics": [
+                "ERP Business Modules: Introduction to basic Modules of ERP System",
+                "Business Modules in an ERP Package- Finance Manufacturing Human Resource Plant Maintenance Materials Management - Quality Management - Sales and Distribution"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Ad hoc & Network Sensors Lab",
+      "code": "157602P",
+      "category": "lab",
+      "unitCount": 2,
+      "units": [
+        {
+          "title": "Topics Part 1",
+          "hours": null,
+          "topics": [
+            "Experiment 1: Introduction to Wireless Network Simulation",
+            "Overview of NS2/NS3, MATLAB, and OMNET++ for ad hoc and sensor networks",
+            "Understanding network topology setup and performance analysis metrics",
+            "Experiment 2: Simulation of Ad Hoc Routing Protocols",
+            "Implement and analyze AODV, DSR, and DSDV routing protocols",
+            "Compare throughput, end-to-end delay, and packet delivery ratio",
+            "Experiment 3: MAC Protocol Implementation for Ad Hoc Networks",
+            "Implement and analyze contention-based MAC protocols (CSMA, MACA, MACAW)",
+            "Study the impact of collision avoidance techniques in wireless communication",
+            "Experiment 4: Energy-Efficient Routing in Wireless Sensor Networks (WSN)",
+            "Implement LEACH (Low-Energy Adaptive Clustering Hierarchy) protocol",
+            "Compare energy consumption and network lifetime",
+            "Experiment 5: Localization Techniques in WSN",
+            "Implement range-based (RSSI, TOA, TDOA) and range-free (DV-Hop, Centroid) localization algorithms",
+            "Evaluate accuracy and error rates in node positioning",
+            "Experiment 6: Time Synchronization in WSN",
+            "Implement RBS (Reference Broadcast Synchronization) and TPSN (Timing-sync Protocol for Sensor Networks)",
+            "Analyze clock drift and synchronization accuracy",
+            "Experiment 7: Data Aggregation in WSN",
+            "Implement data aggregation techniques using clustering methods",
+            "Compare efficiency in terms of energy saving and data redundancy",
+            "Experiment 8: Security Attacks in Ad Hoc and Sensor Networks",
+            "Simulate wormhole, blackhole, and Sybil attacks in NS2/NS3",
+            "Implement countermeasures for secure routing",
+            "Experiment 9: QoS-Based Routing in Ad Hoc Networks",
+            "Implement QoS-aware routing using bandwidth and delay constraints",
+            "Analyze performance trade-offs between QoS metrics",
+            "Experiment 10: Performance Evaluation of Sleep-Wake Scheduling Algorithms",
+            "Implement duty-cycle-based sleep-wake scheduling algorithms",
+            "Compare energy efficiency and network lifetime improvement"
+          ]
+        },
+        {
+          "title": "Prescribed Experiments",
+          "hours": null,
+          "topics": []
+        }
+      ]
+    },
+    {
+      "title": "Python Programming Lab",
+      "code": "157603P",
+      "category": "lab",
+      "unitCount": 2,
+      "units": [
+        {
+          "title": "Topics Part 1",
+          "hours": null,
+          "topics": [
+            "Write a program to demonstrate different number data types in Python.",
+            "Write a program to perform different Arithmetic Operations on numbers in Python.",
+            "Write a program to create, concatenate and print a string and accessing sub-string from a given string.",
+            "Create a variable \"number\" and assign an Integer to the number. Check the assigned Integer is \"Positive\" or \"Negative\".",
+            "Write a program to find the largest element among three Numbers.",
+            "Write a program to print the sum of all the even numbers in the range 150 and print the even sum.",
+            "Write a Program to display all prime numbers within an interval of 20 and 50.",
+            "Write a program to swap two numbers without using a temporary variable.",
+            "Write a program to define a function with multiple return values.",
+            "Write a python program to find factorial of a number using Recursion.",
+            "Write a python script to print the current date in the following format \"WED 09 02:26:23 IST 2020\".",
+            "Write a Python program to convert temperatures to and from Celsius, Fahrenheit [Formula: c/5=f-32/9].",
+            "Write a Python script that prints prime numbers less than 20.",
+            "Write a program to print the following patterns using loop:**********",
+            "Write a program to print multiplication tables of 8, 15, 69.",
+            "Write a program to check whether the given input is digit or lowercase character or uppercase character or a special character (use 'if-else-if ladder).",
+            "Write a python Program to print the Fibonacci sequence using while loop.",
+            "Write a program to find the length of the string without using any library functions.",
+            "Write a program to check if two strings are anagrams or not.",
+            "Write a program to check if the substring is present in a given string or not. (use regular expressions)",
+            "Write a program to perform the given operations on a list: i. add ii. Insert iii. slicing",
+            "Write a program to perform any 5 built-in functions by taking any list.",
+            "Write a program to get a list of the even numbers from a given list of numbers.(use only comprehensions).",
+            "Write a program to implement round robin. Note: This routine to take a variable number of sequences and return elements from them in round robin till each sequence is exhausted. If one of the input sequences is infinite, this is also infinite. e.g. if input is [1,2,3], (4,5) -> yield 1,4,2,5,3 one after the other. Use exception control and comprehensions to write elegant code. Hint: This requires you to understand variable arguments, lists, list copy, comprehensions, iterators, generators, exception handling, control flow etc.",
+            "Write a program to create tuples (name, age, address, college) for at least two members and concatenate the tuples and print the concatenated tuples.",
+            "Write a program to return the top 'n' most frequently occurring chars and their respective counts. e.g. aaaaabbbbcccc, 2 should return [(a 5) (b 4)]",
+            "Write a program to count the number of vowels in a string (No control flow allowed).",
+            "Write a program that displays which letters are present in both strings.",
+            "Write a program to sort given list of strings in the order of their vowel counts.",
+            "Write a program to generate a dictionary that contains numbers (between 1 and n) in the form of (X,X*X).",
+            "Write a program to check if a given key exists in a dictionary or not.",
+            "Write a program to add a new key-value pair to an existing dictionary.",
+            "Write a program to sum all the items in a given dictionary.",
+            "Write a program to sort words in a file and put them in another file. The output file should have only lower case words, so any upper case words from source must be lowered. (Handle exceptions)",
+            "Write a program to find the most frequent words in a text. (read from a text file).",
+            "Write a program to check whether a given number has an even number of 1's in its binary representation (No control flow allowed).",
+            "Write a program to implement user defined map() function.",
+            "Write a program to return a list in which duplicates are removed and the items are sorted from a given input list of strings.",
+            "Write a program to implement left binary search.",
+            "Write a program to change days to hours, hours to minutes and minutes to seconds using currying of composition of functions.",
+            "Write a program to generate an infinite number of even numbers (Use generator)",
+            "Write a program to convert a given iterable into a list. (Using iterator)",
+            "Write a program that accepts a sequence of whitespace separated words as input and prints the words after removing all duplicate words and sorting them alphanumerically."
+          ]
+        },
+        {
+          "title": "Prescribed Experiments",
+          "hours": null,
+          "topics": []
+        }
+      ]
+    },
+    {
+      "title": "NPTEL Course-II Lab",
+      "code": "157607P",
+      "category": "lab",
+      "unitCount": 0,
+      "units": []
+    }
+  ]
+}

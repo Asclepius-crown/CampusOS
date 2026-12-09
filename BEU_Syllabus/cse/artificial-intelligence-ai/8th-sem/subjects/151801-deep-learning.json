@@ -1,0 +1,84 @@
+{
+  "title": "Deep Learning",
+  "code": "151801",
+  "category": "theory",
+  "unitCount": 6,
+  "units": [
+    {
+      "title": "Unit 1.0: Introduction",
+      "hours": null,
+      "topics": [
+        "Brief Introduction of Big Data Problem",
+        "Overview of Linear Algebra",
+        "Probability",
+        "Numerical Computation",
+        "Basics of Machine Learning/Feature Engineering"
+      ]
+    },
+    {
+      "title": "Unit 2.0: Basics of Neural Networks",
+      "hours": null,
+      "topics": [
+        "Neural Networks",
+        "Tools for Deep Learning Network - Shallow vs Deep Network"
+      ]
+    },
+    {
+      "title": "Unit 3.0: Feed Forward Networks",
+      "hours": null,
+      "topics": [
+        "Multilayer Perceptron",
+        "Gradient",
+        "Loss Function",
+        "Gradient Descent",
+        "Stochastic Gradient Descent (SDD)",
+        "Backpropagation Algorithm",
+        "Empirical Risk Minimization",
+        "Regularization",
+        "Gradient Based Learning - Cost Function",
+        "Learning Rate",
+        "Soft Max",
+        "Sigmoid Function",
+        "Hidden Unit - ReLU",
+        "Logistic Sigmoid",
+        "Hyperbolic Tangent Architecture Design",
+        "Heuristics for Faster Training"
+      ]
+    },
+    {
+      "title": "Unit 4.0: Unsupervised Learning",
+      "hours": null,
+      "topics": [
+        "Deep Belief Network",
+        "Deep Boltzmann Machine (DBM)",
+        "Factor Analysis",
+        "Auto-Encoders (Standard, Sparse, Denoising, Contractive, Etc)",
+        "Variational Auto-Encoders",
+        "Adversarial Generative Networks",
+        "Auto-Encoder",
+        "Regularization Optimization for Training Deep Model"
+      ]
+    },
+    {
+      "title": "Unit 5.0: Advanced Topics",
+      "hours": null,
+      "topics": [
+        "Convolutional Neural Network (CNN): Architectures",
+        "Convolution / Pooling Layers",
+        "Recurrent Neural Network (RNN)/ Sequence Modeling: Long Short Term Memory Networks (LSTM)",
+        "GRU",
+        "Encoder Decoder Architectures Reinforcement Learning"
+      ]
+    },
+    {
+      "title": "Unit 6.0: Practical Applications",
+      "hours": null,
+      "topics": [
+        "Application of Deep Learning to Computer Vision",
+        "Speech Recognition",
+        "Natural Language Processing",
+        "Etc"
+      ]
+    }
+  ]
+}

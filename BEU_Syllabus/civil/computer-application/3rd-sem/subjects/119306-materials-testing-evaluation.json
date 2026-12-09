@@ -1,0 +1,84 @@
+{
+  "title": "Materials, Testing & Evaluation",
+  "code": "119306",
+  "category": "theory",
+  "unitCount": 6,
+  "units": [
+    {
+      "title": "Unit-1.0 Introduction to Engineering Materials",
+      "hours": null,
+      "topics": [
+        "Cements",
+        "M-Sand",
+        "Concrete (plain, reinforced and steel fibre/ glass fibre- reinforced, light- weight concrete, High Performance Concrete, Polymer Concrete)",
+        "Ceramics",
+        "Refractories",
+        "Bitumen and asphaltic materials",
+        "Timbers",
+        "Glass and Plastics",
+        "Structural Steel and other Metals"
+      ]
+    },
+    {
+      "title": "Unit-2.0 Paints, Varnishes and Advanced Materials",
+      "hours": null,
+      "topics": [
+        "Paints and Varnishes",
+        "Acoustical material and geo-textiles",
+        "Rubber and asbestos",
+        "Laminates and adhesives",
+        "Graphene",
+        "Carbon composites and other engineering materials including properties and uses"
+      ]
+    },
+    {
+      "title": "Unit-3.0 Introduction to Material Testing",
+      "hours": null,
+      "topics": [
+        "What is “Material Engineering”?",
+        "Mechanical behavior and mechanical characteristics",
+        "Elasticity – principle and characteristics",
+        "Plastic deformation of metals",
+        "Tensile test – standards for different material (brittle, quasi-brittle, elastic and so on)",
+        "True stress – strain interpretation of tensile test"
+      ]
+    },
+    {
+      "title": "Unit-4.0 Hardness, Fracture, Creep",
+      "hours": null,
+      "topics": [
+        "Hardness tests",
+        "Bending and torsion test",
+        "Strength of ceramic",
+        "Internal friction, creep – fundamentals and characteristics",
+        "Brittle fracture of steel – temperature transition approach",
+        "Background of fracture mechanics",
+        "Discussion of fracture toughness testing – different materials",
+        "Concept of fatigue of materials",
+        "Structural integrity assessment procedure and fracture mechanics"
+      ]
+    },
+    {
+      "title": "Unit-5.0 Standard Testing & Evaluation Procedures",
+      "hours": null,
+      "topics": [
+        "Laboratory for mechanical testing",
+        "Discussion about mechanical testing",
+        "Naming systems for various irons, steels and nonferrous metals",
+        "Discussion about elastic deformation",
+        "Plastic deformation",
+        "Impact test and transition temperatures"
+      ]
+    },
+    {
+      "title": "Unit-6.0 Fracture Mechanics, Fatigue, Creep",
+      "hours": null,
+      "topics": [
+        "Fracture mechanics – background",
+        "Fracture toughness – different materials",
+        "Fatigue of material",
+        "Creep"
+      ]
+    }
+  ]
+}

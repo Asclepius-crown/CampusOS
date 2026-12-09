@@ -1,0 +1,26 @@
+{
+  "title": "Internal Combustion Engines LAB",
+  "code": "102701L",
+  "category": "lab",
+  "unitCount": 2,
+  "units": [
+    {
+      "title": "Topics Part 1",
+      "hours": null,
+      "topics": [
+        "To Study The Cross-sectional View Of I.c. Engine",
+        "Determination Of The Calorific Value Of A Given Fuel And Its Flash & Fire Points",
+        "To Study The Actual Valve Timing Diagram Of A 4-stroke Engine",
+        "To Prepare The Heat Balance Sheet By Conducting A Performance Test On A Single Cylinder 4-stroke Diesel Engine",
+        "To Prepare The Heat Balance Sheet By Conducting A Performance Test On A Single Cylinder 4-stroke Petrol Engine",
+        "Performance Evaluation Of Multi Cylinder Diesel Engine",
+        "Conduct The Morse Test On A Multi Cylinder Petrol Engine And Find Out The Friction Power"
+      ]
+    },
+    {
+      "title": "Prescribed Experiments",
+      "hours": null,
+      "topics": []
+    }
+  ]
+}

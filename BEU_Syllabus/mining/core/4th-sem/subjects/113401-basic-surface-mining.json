@@ -1,0 +1,84 @@
+{
+  "title": "Basic Surface Mining",
+  "code": "113401",
+  "category": "theory",
+  "unitCount": 6,
+  "units": [
+    {
+      "title": "Unit-1.0 - Introduction",
+      "hours": null,
+      "topics": [
+        "Status of Surface Mining in India",
+        "Selection Between Surface Mining and Underground Mining",
+        "Preliminary Evaluation of Surface Mining Prospects",
+        "Different Stripping Ratios - Concepts and Significance",
+        "Surface Mining Equipment Systems - Classification",
+        "Applicability",
+        "Advantages and Disadvantages"
+      ]
+    },
+    {
+      "title": "Unit-2.0 - Unit Operations of Surface",
+      "hours": null,
+      "topics": [
+        "Drill and Blast Operations - Concept",
+        "Application",
+        "Selection",
+        "Limitation",
+        "Types of Loading Equipment",
+        "Their Selection and Limitations Such as - Shovels",
+        "Draglines",
+        "Bucket Wheel Excavators",
+        "Continuous Surface Miners",
+        "Front End Loaders",
+        "Scrappers",
+        "Etc"
+      ]
+    },
+    {
+      "title": "Unit-3.0 - Mode of Transport",
+      "hours": null,
+      "topics": [
+        "Type and Mode of Transport and Their Selection Criteria - Dumpers",
+        "Conveyors",
+        "Pipe Line Transport System",
+        "Operation",
+        "Application",
+        "Limitations",
+        "Types of Dumps and Their Formation - Internal and External Dumps",
+        "Design of Dumps"
+      ]
+    },
+    {
+      "title": "Unit-4.0 - Mine Development and Mine Expansion",
+      "hours": null,
+      "topics": [
+        "Opening up of Mine - Ore Access and Box Cut Operation (Location, Geometry, Design etc of Box Cut)",
+        "Pit Expansion and Push Back Operation",
+        "Types of Push Back Operation and Factors Affecting the Push Back Operation"
+      ]
+    },
+    {
+      "title": "Unit-5.0 - Production Benches",
+      "hours": null,
+      "topics": [
+        "Geometrical Parameters of the Benches",
+        "Bench Height",
+        "Bench Slope",
+        "Bench Width etc With Regard to the Geometry of the Deposits and Overlying Rocks",
+        "Formation Parameters and Factors Affecting Their Selection"
+      ]
+    },
+    {
+      "title": "Unit-6.0 - Selective Mining Technique",
+      "hours": null,
+      "topics": [
+        "Application of Continuous Surface Miner",
+        "Economics of Surface Miner Technology",
+        "Mining Methods and Equipment System for Nonstratified Deposit",
+        "High-Wall Mining Operations in Surface Mine",
+        "Mining of Dimension Stones - Mining Methods and Equipment System"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "title": "Hydraulic Engineering Lab",
+  "code": "101404P",
+  "category": "lab",
+  "unitCount": 2,
+  "units": [
+    {
+      "title": "Topics Part 1",
+      "hours": null,
+      "topics": [
+        "Flow Visualization",
+        "Studies in Wind Tunnel",
+        "Boundary Layer",
+        "Flow around an Aerofoil / circular cylinder",
+        "Uniform Flow",
+        "Velocity Distribution in Open channel flow",
+        "Venturi Flume",
+        "Standing Wave Flume",
+        "Gradually Varied Flow",
+        "Hydraulic Jump",
+        "Flow under Sluice Gate",
+        "Flow through pipes",
+        "Turbulent flow through pipes",
+        "Flow visualization",
+        "Laminar flow through pipes",
+        "Major losses / Minor losses in pipe."
+      ]
+    },
+    {
+      "title": "Prescribed Experiments",
+      "hours": null,
+      "topics": []
+    }
+  ]
+}

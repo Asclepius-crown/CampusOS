@@ -1,0 +1,41 @@
+{
+  "title": "CMOS Integrated Circuits Lab",
+  "code": "159504P",
+  "category": "lab",
+  "unitCount": 3,
+  "units": [
+    {
+      "title": "Topics Part 1",
+      "hours": null,
+      "topics": [
+        "Measurement of parameters of Op-Amp. Voltage Follower, Inverting and Non Inverting Amplifiers, Level Translators using Op-Amp.",
+        "Arithmetic Circuits: Summer, Integrator Differentiator Op-Amp.",
+        "Active filters: LP, HP and BP using Op-Amp.",
+        "Op-Amp Oscillators: Astable, Monostable.",
+        "Triangle and Square wave Generators. Schmitt Trigger using Op-Amp.",
+        "Voltage Controlled Oscillator Using LM 566.",
+        "IC Regulators and current boosting.",
+        "Applications of 555 Timer."
+      ]
+    },
+    {
+      "title": "Topics Part 2",
+      "hours": null,
+      "topics": [
+        "Measurement of propagation delay, fan-out, Noise margin and transfer Characteristics of TTL and CMOS IC gates and open collector / drain gates.",
+        "Designing code converters using logic gates and standard code converters. Parity generator and checker circuit.",
+        "Flip-Flop conversions and latches using gates and ICs.",
+        "Designing Synchronous, Asynchronous up/down counters",
+        "Shift registers and ring counters using IC Flip-Flops & Standards IC counters.",
+        "Full adders, subtractors using logic gates and multiple bits IC Adder/Subtractor and arithmetic Circuits.",
+        "Mux - Demux applications.",
+        "Interfacing counters with 7-segment LED/LCD display units."
+      ]
+    },
+    {
+      "title": "Prescribed Experiments",
+      "hours": null,
+      "topics": []
+    }
+  ]
+}

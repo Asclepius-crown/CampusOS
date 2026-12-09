@@ -1,0 +1,61 @@
+{
+  "title": "Digital Signal Processing",
+  "code": "159501",
+  "category": "theory",
+  "unitCount": 6,
+  "units": [
+    {
+      "title": "Unit 1.0: Overview of DSP",
+      "hours": null,
+      "topics": [
+        "Basic Elements of DSP system",
+        "Advantages of DSP over Analog",
+        "Classification of signals",
+        "Concept of frequency in continuous time and discrete time",
+        "Continuous time and Discrete time sinusoidal signals"
+      ]
+    },
+    {
+      "title": "Unit 2.0: Discrete time systems",
+      "hours": null,
+      "topics": [
+        "Linear time invariant",
+        "Response of LTI system convolution sum",
+        "Description of discrete time system by difference equation",
+        "Complete solution of difference equation",
+        "Implementation of discrete time systems",
+        "Correlation of discrete time signals"
+      ]
+    },
+    {
+      "title": "Unit 3.0: Transform and its applications to the analysis of LTI Systems",
+      "hours": null,
+      "topics": [
+        "Discrete Time Fourier Transform",
+        "Properties of DTFT"
+      ]
+    },
+    {
+      "title": "Unit 4.0: Frequency domain representation of LTI Systems",
+      "hours": null,
+      "topics": [
+        "Sampling and reconstruction of Analog signals"
+      ]
+    },
+    {
+      "title": "Unit 5.0: Discrete Fourier series, Discrete Fourier transform",
+      "hours": null,
+      "topics": [
+        "Properties of DFT",
+        "FFT"
+      ]
+    },
+    {
+      "title": "Unit 6.0: Digital filter structure",
+      "hours": null,
+      "topics": [
+        "FIR and IIR designs"
+      ]
+    }
+  ]
+}

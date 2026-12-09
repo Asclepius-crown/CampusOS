@@ -1,0 +1,31 @@
+{
+  "title": "Fluid Mechanics Lab",
+  "code": "119304P",
+  "category": "lab",
+  "unitCount": 2,
+  "units": [
+    {
+      "title": "Topics Part 1",
+      "hours": null,
+      "topics": [
+        "Measurement of viscosity",
+        "Study of Pressure Measuring Devices",
+        "Stability of Floating Body",
+        "Hydrostatics Force on Flat Surfaces/Curved Surfaces",
+        "Verification of Bernoulli's Theorem",
+        "Ventrimeter",
+        "Orifice meter",
+        "Impacts of jets",
+        "Flow Visualisation -Ideal Flow",
+        "Length of establishment of flow",
+        "Velocity distribution in pipes",
+        "Laminar Flow"
+      ]
+    },
+    {
+      "title": "Prescribed Experiments",
+      "hours": null,
+      "topics": []
+    }
+  ]
+}

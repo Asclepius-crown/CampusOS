@@ -1,0 +1,107 @@
+{
+  "title": "Electronics Materials and Instrumentation",
+  "code": "104405",
+  "category": "theory",
+  "unitCount": 6,
+  "units": [
+    {
+      "title": "Unit 1.0: Electronic Materials",
+      "hours": null,
+      "topics": [
+        "Atomic structure and bonding in materials",
+        "Crystal structure of materials",
+        "Crystal systems",
+        "Determination of structures of simple crystals by X-ray diffraction",
+        "Miller indices of planes and directions",
+        "Packing geometry in Metallic",
+        "Ionic and Covalent solids",
+        "Concept of amorphous",
+        "Single and polycrystalline structures and their effect on properties of materials",
+        "Insulator",
+        "Semiconductor",
+        "And conductor"
+      ]
+    },
+    {
+      "title": "Unit 2.0: Electronic Material Properties",
+      "hours": null,
+      "topics": [
+        "Polarization",
+        "Dielectric constant at low frequency & high frequency",
+        "Dielectric loss",
+        "Piezoelectricity & Ferroelectricity",
+        "Origin of magnetism in metallic and ceramic materials",
+        "Para magnetism",
+        "Diamagnetism",
+        "Antiferromagnetism",
+        "Ferromagnetism",
+        "Ferrimagnetism",
+        "Magnetic hysteresis",
+        "Influence of temperature on magnetic behavior",
+        "Domains and Hysteresis",
+        "Superconductors",
+        "Meissner effect",
+        "Applications"
+      ]
+    },
+    {
+      "title": "Unit 3.0: Measurement and Error",
+      "hours": null,
+      "topics": [
+        "Sensitivity",
+        "Resolution",
+        "Accuracy and Precision",
+        "Absolute and Relative types of errors",
+        "Statistical analysis",
+        "Probability of Limiting errors",
+        "Linearity",
+        "Instruments: Current and Resistance in instruments",
+        "Analog and Digital Multimeters",
+        "Measurement of time and Frequency - Digital Frequency Meter and applications"
+      ]
+    },
+    {
+      "title": "Unit 4.0: Impedance Measurement",
+      "hours": null,
+      "topics": [
+        "Kelvin Bridge",
+        "Megger",
+        "Maxwell",
+        "Hay and Sheering Bridges",
+        "Q-meter",
+        "Noise and Interference reduction techniques in Measurement Systems",
+        "Wave Analyzer",
+        "Spectrum Analyzer",
+        "FFT Analyzer",
+        "Oscilloscopes: Pulse Measurements",
+        "Delayed Time Base",
+        "Analog Storage",
+        "Sampling and Digital Storage Oscilloscopes"
+      ]
+    },
+    {
+      "title": "Unit 5.0: Transducers",
+      "hours": null,
+      "topics": [
+        "Classification and selection of Transducers",
+        "Introduction to Strain",
+        "Load",
+        "Force",
+        "Displacement",
+        "Velocity",
+        "Acceleration",
+        "Pressure and Temperature Measurements",
+        "Introduction to Smart sensors and MEMS"
+      ]
+    },
+    {
+      "title": "Unit 6.0: Introduction to Data Acquisition Systems (DAS)",
+      "hours": null,
+      "topics": [
+        "Block Diagram",
+        "Specifications and various components of DAS",
+        "Applications of DAS in various fields"
+      ]
+    }
+  ]
+}

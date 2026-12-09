@@ -1,0 +1,676 @@
+{
+  "branch": "Computer Science & Eng. (CSE)",
+  "branchSlug": "cse",
+  "track": "Artificial Intelligence (AI)",
+  "trackSlug": "artificial-intelligence-ai",
+  "semester": "5th Semester",
+  "semesterSlug": "5th-sem",
+  "url": "https://www.beuconnect.in/syllabus/cse/5th-sem?track=Artificial%20Intelligence%20(AI)",
+  "scrapedAt": "2026-12-09T10:31:25.833Z",
+  "creditsTable": [
+    {
+      "title": "Emerging Web Technology",
+      "code": "151501",
+      "l": "3",
+      "t": "0",
+      "p": "0",
+      "credits": "3"
+    },
+    {
+      "title": "Database Management System",
+      "code": "151502",
+      "l": "3",
+      "t": "0",
+      "p": "0",
+      "credits": "3"
+    },
+    {
+      "title": "Artificial Intelligence",
+      "code": "151503",
+      "l": "3",
+      "t": "0",
+      "p": "0",
+      "credits": "3"
+    },
+    {
+      "title": "Artificial Neural Network",
+      "code": "151504",
+      "l": "3",
+      "t": "0",
+      "p": "0",
+      "credits": "3"
+    },
+    {
+      "title": "Seminar",
+      "code": "151505",
+      "l": "1",
+      "t": "0",
+      "p": "0",
+      "credits": "1"
+    },
+    {
+      "title": "Program Elective-I",
+      "code": "1515XX",
+      "l": "3",
+      "t": "0",
+      "p": "0",
+      "credits": "3"
+    },
+    {
+      "title": "Professional Practice, Law & Ethics",
+      "code": "-",
+      "l": "3",
+      "t": "0",
+      "p": "0",
+      "credits": "0"
+    },
+    {
+      "title": "Summer Entrepreneurship-II",
+      "code": "151511P",
+      "l": "0",
+      "t": "0",
+      "p": "0",
+      "credits": "6"
+    },
+    {
+      "title": "NPTEL Course",
+      "code": "151512P",
+      "l": "0",
+      "t": "0",
+      "p": "4",
+      "credits": "2"
+    },
+    {
+      "title": "Emerging Web Technology Lab",
+      "code": "151501P",
+      "l": "0",
+      "t": "0",
+      "p": "2",
+      "credits": "1"
+    },
+    {
+      "title": "Database Management System Lab",
+      "code": "151502P",
+      "l": "0",
+      "t": "0",
+      "p": "4",
+      "credits": "2"
+    }
+  ],
+  "totalCredits": 27,
+  "courses": [
+    {
+      "title": "Emerging Web Technology",
+      "code": "151501",
+      "category": "theory",
+      "unitCount": 6,
+      "units": [
+        {
+          "title": "Unit 1.0: Introduction to Web Development and AI (8 hrs)",
+          "hours": "8 hrs",
+          "topics": [
+            "Overview Of Web Programming: Understanding The Fundamentals Of Web Development - Including Client-Side And Server-Side Scripting Languages",
+            "Introduction To Artificial Intelligence (AI): Definition, Scope And Applications Of AI In Various Fields",
+            "Intersection Of Web Development And AI: Exploring How AI Technologies Enhance Web Applications And User Experiences",
+            "Tools And Technologies: Introduction To Essential Tools And Technologies For Web Development And AI Integration"
+          ]
+        },
+        {
+          "title": "Unit 2.0: Front End Development and AI Integration (8 hrs)",
+          "hours": "8 hrs",
+          "topics": [
+            "What Is HTML: History, HTML Documents - Basic Structure - Creating An HTML Document - Features And Limitations - Mark Up Tags - Heading- Paragraphs - Line Breaks - HTML Tags - Formatting Tags",
+            "Introduction To Elements Of HTML - Working With Text. Working With Lists, Tables And Frames - Working With Hyperlinks - Images - Image Format (Quality, Size, Type) - Importing Images (Scanners) - Working With Forms And Controls",
+            "Responsive Web Design: Techniques For Creating Web Applications That Adapt To Different Screen Sizes And Devices",
+            "Introduction To AI Libraries And APIs: Overview Of Popular AI Libraries And APIs For Frontend Integration"
+          ]
+        },
+        {
+          "title": "Unit 3.0: Introduction to Cascading Style Sheets (8 hrs)",
+          "hours": "8 hrs",
+          "topics": [
+            "Concept Of CSS - Creating Style Sheet, CSS Properties - CSS Styling (Background, Text Format, Controlling Fonts) - Working With Block Elements And Objects - Working With Lists And Tables - CSS Id And Class Box Model (Introduction, Border Properties, Padding Properties, Margin Properties)",
+            "CSS Advanced (Grouping, Dimension, Display, Positioning - Floating, Align, Pseudo Class - Navigation Bar - Image Sprites - Attribute Sector)",
+            "CSS Color - Creating Page Layout And Site Designs"
+          ]
+        },
+        {
+          "title": "Unit 4.0: Introduction to Web Publishing, Multimedia and Hosting (6 hrs)",
+          "hours": "6 hrs",
+          "topics": [
+            "Creating The Web Site - Saving The Site Working On The Web Site - Creating Web Site Structure - Creating Titles For Web Pages Themes - Publishing Web Sites",
+            "Inserting Audio Files - Video Files And Acceptable Formats (MPEG, Quick Time - Video For Windows). Inserting Video Files - Screen Control Attributes (WIDTH, HEIGHT, ALIGN) - Start Control Attributes (START, FILEOPEN, LOOP, LOOPDELAY, And MOUSEOVER)",
+            "Basic Concepts Of Images: Digital Images And Digital Image Representation - Image Formats: TIFF, BMP, JPG/JPEG, GIF, And PIC.PDF",
+            "Hosting Basics - Types Of Hosting"
+          ]
+        },
+        {
+          "title": "Unit 5.0: Introduction to React and Core Concept (6 hrs)",
+          "hours": "6 hrs",
+          "topics": [
+            "Overview, JSX, And React Components. Props, State, And Component Lifecycle Methods"
+          ]
+        },
+        {
+          "title": "Unit 6.0: React Router, State Management, Hooks (6 hrs)",
+          "hours": "6 hrs",
+          "topics": [
+            "Navigation And Routing In Single-Page Applications, Context API And Redux For Global State. Use State, Use Effect, And Custom Hooks"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Database Management System",
+      "code": "151502",
+      "category": "theory",
+      "unitCount": 6,
+      "units": [
+        {
+          "title": "Unit 1.0: Database System Architecture (8 hrs)",
+          "hours": "8 hrs",
+          "topics": [
+            "Data Abstraction, Data Independence, Data Definition Language (DDL), Data Manipulation Language (DML)",
+            "Data Models: Entity-Relationship Model, Network Model, Relational And Object Oriented Data Models, Integrity Constraints, Data Manipulation Operations"
+          ]
+        },
+        {
+          "title": "Unit 2.0: Relational Query Languages (10 hrs)",
+          "hours": "10 hrs",
+          "topics": [
+            "Relational Algebra, Tuple And Domain Relational Calculus, SQL3, DDL And DML Constructs, Open Source And Commercial DBMS - MYSQL, ORACLE, DB2, SQL Server",
+            "Relational Database Design: Domain And Data Dependency, Armstrong's Axioms, Normal Forms, Dependency Preservation, Lossless Design",
+            "Query Processing And Optimization: Evaluation Of Relational Algebra Expressions, Query Equivalence, Join Strategies, Query Optimization Algorithms"
+          ]
+        },
+        {
+          "title": "Unit 3.0: Storage Strategies (4 hrs)",
+          "hours": "4 hrs",
+          "topics": [
+            "Indices, B- Trees, Hashing"
+          ]
+        },
+        {
+          "title": "Unit 4.0: Transaction Processing (8 hrs)",
+          "hours": "8 hrs",
+          "topics": [
+            "Concurrency Control, ACID Property, Serializability Of Scheduling, Locking And Timestamp Based Schedulers, Multi-Version And Optimistic Concurrency Control Schemes, Database Recovery"
+          ]
+        },
+        {
+          "title": "Unit 5.0: Database Security (6 hrs)",
+          "hours": "6 hrs",
+          "topics": [
+            "Authentication, Authorization And Access Control, DAC, MAC And RBAC Models, Intrusion Detection, SQL Injection"
+          ]
+        },
+        {
+          "title": "Unit 6.0: Advanced Topics (6 hrs)",
+          "hours": "6 hrs",
+          "topics": [
+            "Object Oriented And Object Relational Databases, Logical Databases, Web Databases, Distributed Databases, Data Warehousing And Data Mining"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Artificial Intelligence",
+      "code": "151503",
+      "category": "theory",
+      "unitCount": 6,
+      "units": [
+        {
+          "title": "Unit 1.0: Introduction (7 hrs)",
+          "hours": "7 hrs",
+          "topics": [
+            "Overview, Turing Test, Intelligent Agents"
+          ]
+        },
+        {
+          "title": "Unit 2.0: Problem Solving (7 hrs)",
+          "hours": "7 hrs",
+          "topics": [
+            "Solving Problems By Searching: Uninformed Search - Depth First Search, Breadth First Search, DFID",
+            "Heuristic Search - Generate And Test, Best First Search, Beam Search, Hill Climbing, A*"
+          ]
+        },
+        {
+          "title": "Unit 3.0: Advanced Search and Game Playing (7 hrs)",
+          "hours": "7 hrs",
+          "topics": [
+            "Problem Reduction Search - AND/OR Graphs, AO*, Constraint Satisfaction, Means-Ends Analysis",
+            "Stochastic Search Methods - Simulated Annealing, Particle Swarm Optimization",
+            "Game Playing - Minimax Algorithm, Alpha-Beta Pruning"
+          ]
+        },
+        {
+          "title": "Unit 4.0: Knowledge and Reasoning (7 hrs)",
+          "hours": "7 hrs",
+          "topics": [
+            "Building A Knowledge Base - Propositional Logic, First Order Logic",
+            "Inference In First Order Logic, Resolution - Refutation Proofs, Theorem Proving In First Order Logic; Planning, Partial Order Planning, Uncertain Knowledge And Reasoning, Probabilities, Bayesian Networks"
+          ]
+        },
+        {
+          "title": "Unit 5.0: Learning (7 hrs)",
+          "hours": "7 hrs",
+          "topics": [
+            "Overview Of Different Forms Of Learning: Unsupervised, Supervised, Semi-Supervised",
+            "K-Means Clustering Algorithm, Decision Trees, Neural Networks, Deep Learning"
+          ]
+        },
+        {
+          "title": "Unit 6.0: Advanced Topics (7 hrs)",
+          "hours": "7 hrs",
+          "topics": [
+            "Introduction To Computer Vision, Natural Language Processing, Expert Systems, Robotics, Genetic Algorithm"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Artificial Neural Network",
+      "code": "151504",
+      "category": "theory",
+      "unitCount": 6,
+      "units": [
+        {
+          "title": "Unit 1.0: Introduction (7 hrs)",
+          "hours": "7 hrs",
+          "topics": [
+            "Introduction, Artificial Neural Networks, Historical Development Of Neural Networks, Biological Neural Networks, Comparison Between Them And The Computer, Comparison Between Artificial And Biological Neural Network Basic Building Blocks Of Artificial Neural Networks, Artificial Neural Network (ANN) Terminologies"
+          ]
+        },
+        {
+          "title": "Unit 2.0: Fundamental Models of Artificial Neural Networks (9 hrs)",
+          "hours": "9 hrs",
+          "topics": [
+            "Introduction, McCulloch - Pitts Neuron Model, Learning Rules, Hebbian Learning Rule Perceptron Learning Rule, Delta Learning Rule (Widrow-Hoff Rule Or Least Mean Square (LMS)Rule, Competitive Learning Rule, Out Star Learning, Boltzmann Based Learning, Hebb Net",
+            "Perceptron Networks: Introduction, Single Layer Perceptron, Brief Introduction To Multilayer Perceptron Networks"
+          ]
+        },
+        {
+          "title": "Unit 3.0: Adaline and Madaline Networks (7 hrs)",
+          "hours": "7 hrs",
+          "topics": [
+            "Introduction, Adaline, Madaline. Associative Memory Networks: Introduction, Algorithms For Pattern Association, Hetero Associative Memory Neural Networks, Auto Associative Memory Network, Bi-Directional Associative Memory"
+          ]
+        },
+        {
+          "title": "Unit 4.0: Feedback and Feed Forward Networks (6 hrs)",
+          "hours": "6 hrs",
+          "topics": [
+            "Feedback Networks: Introduction, Discrete Hopfield Net, Continuous Hopfield Net, Relation Between BAM And Hopfield Nets",
+            "Feed Forward Networks: Introduction, Back Propagation Network (BPN), Radial Basis Function Network (RBFN)"
+          ]
+        },
+        {
+          "title": "Unit 5.0: Applications of Neural Network (6 hrs)",
+          "hours": "6 hrs",
+          "topics": [
+            "Computer Vision: Image Recognition, Object Detection, And Segmentation",
+            "Natural Language Processing (NLP): Text Generation, Sentiment Analysis, And Language Translation"
+          ]
+        },
+        {
+          "title": "Unit 6.0: Practical Implementation and Case Studies (7 hrs)",
+          "hours": "7 hrs",
+          "topics": [
+            "Model Deployment: Strategies For Deploying Neural Network Models In Production Environments",
+            "Ethical Considerations: Discussing The Ethical Implications And Challenges In Neural Network Applications",
+            "Case Studies: Analyzing Real-World Applications And Success Stories Of Neural Networks"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Program Elective-I",
+      "code": "1515XX",
+      "category": "elective",
+      "unitCount": 5,
+      "units": [],
+      "electiveOptions": [
+        {
+          "title": "Program Elective: Pattern Recognition",
+          "code": "151506",
+          "modules": [
+            {
+              "title": "Unit 1.0: Introduction to Pattern Recognition (7 hrs)",
+              "hours": "7 hrs",
+              "topics": [
+                "Definition, Applications Of Pattern Recognition, Supervised Vs. Unsupervised Learning, Statistical Vs. Structural Pattern Recognition, Pattern Recognition System Design, Overview Of Feature Extraction And Selection"
+              ]
+            },
+            {
+              "title": "Unit 2.0: Statistical Pattern Recognition (7 hrs)",
+              "hours": "7 hrs",
+              "topics": [
+                "Bayes Decision Theory, Maximum Likelihood Estimation, Bayesian Classifier, Naive Bayes Classifier, Parametric And Non-Parametric Approaches, K-Nearest Neighbors (KNN), Probabilistic Graphical Models"
+              ]
+            },
+            {
+              "title": "Unit 3.0: Feature Extraction and Dimensionality Reduction (7 hrs)",
+              "hours": "7 hrs",
+              "topics": [
+                "Feature Selection Techniques, Principal Component Analysis (PCA), Linear Discriminant Analysis (LDA), Independent Component Analysis (ICA), Singular Value Decomposition (SVD), Feature Engineering For Pattern Recognition"
+              ]
+            },
+            {
+              "title": "Unit 4.0: Machine Learning for Pattern Recognition (7 hrs)",
+              "hours": "7 hrs",
+              "topics": [
+                "Support Vector Machines (SVM), Decision Trees, Random Forest, Neural Networks (MLP, CNNs), Deep Learning Approaches, Autoencoders, Performance Evaluation Metrics (Precision, Recall, F1-Score, ROC Curve)"
+              ]
+            },
+            {
+              "title": "Unit 5.0: Clustering and Unsupervised Learning (7 hrs)",
+              "hours": "7 hrs",
+              "topics": [
+                "K-Means Clustering, Hierarchical Clustering, DBSCAN, Gaussian Mixture Models (GMM), Self-Organizing Maps (SOM), Hidden Markov Models (HMM), Applications Of Clustering In Pattern Recognition"
+              ]
+            },
+            {
+              "title": "Unit 6.0: Applications and Emerging Trends (7 hrs)",
+              "hours": "7 hrs",
+              "topics": [
+                "Pattern Recognition In Image Processing, Speech Recognition, Biometrics, Natural Language Processing (NLP), Object Detection And Recognition, AI-Driven Pattern Recognition, Ethical Considerations In Pattern Recognition"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Program Elective: Software Engineering",
+          "code": "151507",
+          "modules": [
+            {
+              "title": "Unit 1.0: Introduction (8 hrs)",
+              "hours": "8 hrs",
+              "topics": [
+                "What Is Software Engineering And Its History, Software Crisis, Evolution Of A Programming System Product, Characteristics Of Software, Brooks' No Silver Bullet, And Software Myths",
+                "Software Development Life Cycles: Software Development Process, The Code-And-Fix Model, The Waterfall Model, The Evolutionary Model, The Incremental Implementation, Prototyping, The Spiral Model, Software Reuse, Critical Comparisons Of SDLC Models",
+                "An Introduction To Non-Traditional Software Development Process: Rational Unified Process, Rapid Application Development, Agile Development Process"
+              ]
+            },
+            {
+              "title": "Unit 2.0: Requirements (8 hrs)",
+              "hours": "8 hrs",
+              "topics": [
+                "Importance Of Requirement Analysis, User Needs, Software Features And Software Requirements, Classes Of User Requirements: Enduring And Volatile, Sub Phases Of Requirement Analysis, Functional And Nonfunctional Requirements, Barriers To Eliciting User Requirements, The Software Requirements Document And SRS Standards, Requirements Engineering, Case Study Of SRS For A Real Time System",
+                "Tools For Requirements Gathering: Document Flow Chart, Decision Table, Decision Tree, Introduction To Nontraditional Requirements"
+              ]
+            },
+            {
+              "title": "Unit 3.0: Software Design (6 hrs)",
+              "hours": "6 hrs",
+              "topics": [
+                "Goals Of Good Software Design, Design Strategies And Methodologies, Data Oriented Software Design, Coupling, Cohesion, Modular Structure, Packaging",
+                "Structured Analysis: DFD, Data Dictionary, Structured Design: Structure Chart, Object Oriented Design, Top-Down And Bottom-Up Approach, UML, UML Diagrams, Design Patterns"
+              ]
+            },
+            {
+              "title": "Unit 4.0: Software Project Management (6 hrs)",
+              "hours": "6 hrs",
+              "topics": [
+                "Overview Of Project Manager Responsibilities & Project Planning, Software Measurement And Metrics: Line Of Code (LOC), Function Point (FP) Based Measures, Various Size Oriented Measures: Halstead's Software Science, Project Size Estimation Metrics Project Estimation, Techniques, COCOMO, Staffing Level Estimation, Scheduling, Organization & Team Structures Staffing, Risk Management"
+              ]
+            },
+            {
+              "title": "Unit 5.0: Software Coding & Testing (7 hrs)",
+              "hours": "7 hrs",
+              "topics": [
+                "Development: Selecting A Language, Coding Guidelines, Writing Code, Code Documentation",
+                "Testing Process, Design Of Test Cases, Functional Testing: Boundary Value Analysis, Equivalence Class Testing, Decision Table Testing, Cause Effect Graphing, Structural Testing, Cyclomatic Complexity Measures: Control Flow Graphs, Path Testing, Data Flow And Mutation Testing, Unit Testing, Integration And System Testing, Debugging, Alpha & Beta Testing, Testing Tools & Standards"
+              ]
+            },
+            {
+              "title": "Unit 6.0: Software Maintenance (7 hrs)",
+              "hours": "7 hrs",
+              "topics": [
+                "Management Of Maintenance, Maintenance Process, Maintenance Models, Regression Testing, Reverse Engineering, Software Reengineering, Configuration Management, Documentation",
+                "Software Reliability & Quality Management: Introduction To Reliability And Metrics To Reliability Measure, Overview Of S/W Quality Management System ISO 9000, SEI CMM"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Program Elective: Cryptography and Network Security",
+          "code": "151508",
+          "modules": [
+            {
+              "title": "Unit 1.0: Classical Encryption Techniques and Security Concepts (7 hrs)",
+              "hours": "7 hrs",
+              "topics": [
+                "Security Concepts: Introduction, The Need For Security, Security Approaches, Principles Of Security, Types Of Security Attacks, Security Services, Security Mechanisms, A Model For Network Security",
+                "Cryptography Concepts And Techniques: Introduction, Plain Text And Cipher Text, Substitution Techniques, Transposition Techniques, Encryption And Decryption, Symmetric And Asymmetric Key Cryptography, Stenography, Key Range And Key Size, Possible Types Of Attacks"
+              ]
+            },
+            {
+              "title": "Unit 2.0: Block Ciphers and Symmetric Key Cryptography (7 hrs)",
+              "hours": "7 hrs",
+              "topics": [
+                "Symmetric Key Ciphers: Block Cipher Principles- DES, AES, Blowfish, RC5, International Data Encryption Algorithm (IDEA), Block Cipher Operation Modes, Stream Ciphers - RC4"
+              ]
+            },
+            {
+              "title": "Unit 3.0: Number Theory and Asymmetric Key Cryptography (8 hrs)",
+              "hours": "8 hrs",
+              "topics": [
+                "Number Theory: Prime And Relatively Prime Numbers, Modular Arithmetic, Fermat's And Euler's Theorems, Testing For Primality, The Chinese Remainder Theorem, Discrete Logarithms",
+                "Asymmetric Key Ciphers: Principles Of Public Key Cryptosystems, The RSA Algorithm, Diffie Hellman Key Exchange, Elgamal Encryption & Decryption, Knapsack Algorithm"
+              ]
+            },
+            {
+              "title": "Unit 4.0: Cryptographic Hash Functions, Authentication, and Digital Signatures (7 hrs)",
+              "hours": "7 hrs",
+              "topics": [
+                "Cryptographic Hash Functions: Message Authentication, Secure Hash Algorithm (SHA-512)",
+                "Message Authentication Codes: Authentication Requirements, HMAC, CMAC, Digital Signatures, Elgamal Digital Signature Scheme",
+                "Key Management And Distribution: Symmetric Key Distribution Using Symmetric & Asymmetric Encryption, Distribution Of Public Keys, Kerberos, X.509 Authentication Service, Public - Key Infrastructure"
+              ]
+            },
+            {
+              "title": "Unit 5.0: Transport Layer Security and Wireless Network Security (6 hrs)",
+              "hours": "6 hrs",
+              "topics": [
+                "Transport-Level Security: Web Security Considerations, Secure Socket Layer And Transport Layer Security, HTTPS, Secure Shell (SSH)",
+                "Wireless Network Security: Wireless Security, Mobile Device Security, IEEE 802.11 Wireless LAN, IEEE 802.11I Wireless LAN Security"
+              ]
+            },
+            {
+              "title": "Unit 6.0: E-Mail and IP Security: Concepts and Applications (7 hrs)",
+              "hours": "7 hrs",
+              "topics": [
+                "E-Mail Security: Pretty Good Privacy, S/MIME",
+                "IP Security: IP Security Overview, IP Security Architecture, Authentication Header, Encapsulating Security Payload, Combining Security Associations, Internet Key Exchange",
+                "Case Studies On Cryptography And Security: Secure Multiparty Calculation, Virtual Elections, Single Sign On, Secure Inter-Branch Payment Transactions, Cross Site Scripting Vulnerability"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Program Elective: Computer Network",
+          "code": "151509",
+          "modules": [
+            {
+              "title": "Unit 1.0: Overview of Data Communication and Networking (4 hrs)",
+              "hours": "4 hrs",
+              "topics": [
+                "OSI Reference Model, TCP/IP Protocol Suite; Network Architecture And Physical Topology"
+              ]
+            },
+            {
+              "title": "Unit 2.0: Physical Layer (10 hrs)",
+              "hours": "10 hrs",
+              "topics": [
+                "Analog And Digital Signals, Transmission Impairment, Data Rate Limits, Performance Analysis Of A Network; Representation And Synchronization Of Bits, Analog And Digital Transmission; Multiplexing And Spreading Techniques; Guided Transmission Media; Circuit, Packet And Virtual Circuit Switching"
+              ]
+            },
+            {
+              "title": "Unit 3.0: Data Link Layer (10 hrs)",
+              "hours": "10 hrs",
+              "topics": [
+                "Framing, Flow And Error Control (Noiseless And Noisy Channels Protocols), PointToPoint Protocol; Random Access Protocols (Pure/Slotted ALOHA, CSMA/CD, CSMA/CA), Controlled Access Protocol (Bit-Map, Polling And Token Passing), Channelization (TDMA, FDMA, CDMA); Physical Addressing And Ethernet; Connecting LANs And Virtual LANs"
+              ]
+            },
+            {
+              "title": "Unit 4.0: Network Layer (7 hrs)",
+              "hours": "7 hrs",
+              "topics": [
+                "Internet Protocol Version 4 And 6; Address Mapping (ARP, RARP, BOOTP And DHCP), ICMP And IGMP, Routing Algorithms"
+              ]
+            },
+            {
+              "title": "Unit 5.0: Transport Layer (7 hrs)",
+              "hours": "7 hrs",
+              "topics": [
+                "UDP, TCP; Congestion Control And QoS; Client-Server Model And Socket Interface"
+              ]
+            },
+            {
+              "title": "Unit 6.0: Application Layer (4 hrs)",
+              "hours": "4 hrs",
+              "topics": [
+                "DNS, Remote Logging, Electronic Mail (SMTP, POP), FTP, Introduction To WWW And HTTP"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Program Elective: Digital Signal Processing",
+          "code": "151510",
+          "modules": [
+            {
+              "title": "Unit 1.0: Discrete Fourier Transform (DFT) (7 hrs)",
+              "hours": "7 hrs",
+              "topics": [
+                "Z-Transform And DTFT, Frequency Domain Sampling (Sampling Of DTFT), DT And Its Inverse, Zero Padding, DT As A Linear Transformation (Matrix Method), Properties. Spectrum Analysis Using DTFT. Filtering Of Long Data Sequences Using DTFT: Overlap Save Method, Overlap Add Method"
+              ]
+            },
+            {
+              "title": "Unit 2.0: Fast Fourier Transform (FFT)-Radix-2 FFT Algorithms (8 hrs)",
+              "hours": "8 hrs",
+              "topics": [
+                "Decimation-In-Time (DIT-FFT) Algorithm, Decimation-In-Frequency (DIF-FFT) Algorithm. Inverse DT Using FFT Algorithms. Goertzel Algorithm, Chirp-Z Transform Algorithm"
+              ]
+            },
+            {
+              "title": "Unit 3.0: Filter Concepts (8 hrs)",
+              "hours": "8 hrs",
+              "topics": [
+                "Frequency Response And Filter Characteristics, Phase Delay And Group Delay, Zero-Phase Filter, Linear-Phase Filter, Simple FIR Filters, Simple IIR Filters, All Pass Filter, Minimum-Phase System, Averaging Filter, Comb Filter, Digital Resonator, Notch Filter, Digital Sinusoidal Oscillator"
+              ]
+            },
+            {
+              "title": "Unit 4.0: FIR and IIR Digital Filter (5 hrs)",
+              "hours": "5 hrs",
+              "topics": [
+                "Desirability Of Linear-Phase Filters, Frequency Response Of Linear Phase FIR Filters, Filter Specifications: Absolute Specifications, Relative Specifications, Analog Filter Specifications. Design Techniques: Windowing, Frequency Sampling Method, Digital Hilbert Transformer. Analog Filters, Butterworth And Chebyshev Approximation. Bilinear Transformation Method, Warping Effect. Spectral Transformation. Design Of Low Pass, High Pass, Band Pass And Band Elimination Filter"
+              ]
+            },
+            {
+              "title": "Unit 5.0: Realizations of Digital Filters (7 hrs)",
+              "hours": "7 hrs",
+              "topics": [
+                "FIR Filter Structures: Direct Form, Cascade Form, Linear-Phase Form, FIR Lattice Structure. IIR Filter Structures: Direct Form-I, Direct Form-II, Cascade Form, Parallel Form, All Pole Lattice Structure, Lattice-Ladder (Pole-Zero) Lattice Structure"
+              ]
+            },
+            {
+              "title": "Unit 6.0: Multirate Signal Processing (7 hrs)",
+              "hours": "7 hrs",
+              "topics": [
+                "Decimation, Interpolation, The Polyphase Decomposition, Digital Filter Banks, Nyquist Filters, Two-Channel QMF"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Seminar",
+      "code": "151505",
+      "category": "theory",
+      "unitCount": 0,
+      "units": []
+    },
+    {
+      "title": "Professional Practice, Law & Ethics",
+      "code": "151513",
+      "category": "theory",
+      "unitCount": 0,
+      "units": []
+    },
+    {
+      "title": "Emerging Web Technology Lab",
+      "code": "151501P",
+      "category": "lab",
+      "unitCount": 2,
+      "units": [
+        {
+          "title": "Topics Part 1",
+          "hours": null,
+          "topics": [
+            "Create your own Resume using HTML 5 Tags, add Styles to your Resume using CSS 3 Properties, Add External CSS styles, Internal and Inline CSS styles to know the priority, add functionalities that use any 2 of HTML 5 API's.",
+            "Create a student Registration form for Job Application and validate the form fields using JavaScript.",
+            "Create a CGPA Calculator in Web Browser using HTML, CSS and JavaScript. Use functions in JavaScript.",
+            "Create a Quiz Program with adaptive questions using JavaScript.",
+            "Create a Pan Card Validation form using Object Oriented JavaScript, i. consider the 10th character to be an alphabet. ii. Get the user's First Name, Last Name and other required fields as input iii. Assume the last digit of the Pan Number to be an alphabet.",
+            "Write a program to demonstrate various JQuery traversing methods.",
+            "Create an online Event Registration form and validate using JQuery Construct a JSON Structure for a bookstore and validate it using JSON Validator such as http://jsonlint.com/ and parse the Json file to list the books under the category \"Fiction\". Use JavaScript or JQuery for parsing.",
+            "Write a program to create an array of employees using JSON.Write a program to create an HTML table from the JSON data.",
+            "Write a program to parse a JSON string and convert it to a JavaScript object.",
+            "Build a multi-page application using React Router (e.g., a blog with a home page, about page, and contact page).",
+            "Create a component that accepts props and uses state to manage data."
+          ]
+        },
+        {
+          "title": "Prescribed Experiments",
+          "hours": null,
+          "topics": []
+        }
+      ]
+    },
+    {
+      "title": "Database Management System Lab",
+      "code": "151502P",
+      "category": "lab",
+      "unitCount": 2,
+      "units": [
+        {
+          "title": "Topics Part 1",
+          "hours": null,
+          "topics": [
+            "Student should decide on a case study and formulate the problem statement.",
+            "Conceptual Designing using ER Diagrams (Identifying entities, attributes, keys and relationships between entities, cardinalities, generalization, specialization etc.) Note: Student is required to submit a document by drawing ER Diagram to the Lab teacher.",
+            "Converting ER Model to Relational Model (Represent entities and relationships in Tabular form, Represent attributes as columns, identifying keys) Note: Student is required to submit a document showing the database tables created from ER Model.",
+            "Normalization - To remove the redundancies and anomalies in the above relational tables, Normalize up to Third Normal Form.",
+            "Creation of Tables using SQL- Overview of using SQL tool, Data types in SQL, Creating Tables (along with Primary and Foreign keys), Altering Tables and Dropping Tables.",
+            "Practicing DML commands- Insert, Select, Update, Delete.",
+            "Practicing Queries using ANY, ALL, IN, EXISTS, NOT EXISTS, UNION, INTERSECT, CONSTRAINTS etc.",
+            "Practicing Sub queries (Nested, Correlated) and Joins (Inner, Outer and Equi).",
+            "Practice Queries using COUNT, SUM, AVG, MAX, MIN, GROUP BY, HAVING, VIEWS Creation and Dropping.",
+            "Practicing on Triggers - creation of trigger, Insertion using trigger, Deletion using trigger, Updating using trigger."
+          ]
+        },
+        {
+          "title": "Prescribed Experiments",
+          "hours": null,
+          "topics": []
+        }
+      ]
+    },
+    {
+      "title": "NPTEL Course",
+      "code": "151512P",
+      "category": "lab",
+      "unitCount": 0,
+      "units": []
+    },
+    {
+      "title": "Summer Entrepreneurship-II",
+      "code": "151511P",
+      "category": "lab",
+      "unitCount": 0,
+      "units": []
+    }
+  ]
+}

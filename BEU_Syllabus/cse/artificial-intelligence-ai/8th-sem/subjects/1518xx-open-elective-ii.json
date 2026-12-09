@@ -1,0 +1,376 @@
+{
+  "title": "Open Elective-II",
+  "code": "1518XX",
+  "category": "elective",
+  "unitCount": 4,
+  "units": [],
+  "electiveOptions": [
+    {
+      "title": "Open Elective-II: Digital Image Processing",
+      "code": "100815",
+      "modules": [
+        {
+          "title": "Unit 1.0: Introduction and Fundamentals",
+          "hours": null,
+          "topics": [
+            "Introduction: Background",
+            "Digital Image Representation",
+            "Fundamental Steps in Image Processing",
+            "Elements of a Digital Image Processing System",
+            "Digital Image Fundamentals: Elements of Visual Perception",
+            "A Simple Image Model",
+            "Sampling and Quantization",
+            "Some Basic Relationships Between Pixels",
+            "Imagining Geometry"
+          ]
+        },
+        {
+          "title": "Unit 2.0: Image Transforms",
+          "hours": null,
+          "topics": [
+            "Image Transforms: Introduction to the Fourier Transform",
+            "The Discrete Fourier Transform",
+            "Some Properties of the Two-Dimensional Fourier Transform",
+            "Other Separable Image Transforms"
+          ]
+        },
+        {
+          "title": "Unit 3.0: Image Enhancement (Part 1 - Spatial Domain)",
+          "hours": null,
+          "topics": [
+            "Image Enhancement: Spatial Domain Methods",
+            "Some Simple Intensity Transformations",
+            "Histogram Processing",
+            "Image Subtraction",
+            "Image Averaging",
+            "Background",
+            "Smoothing Filters",
+            "Sharpening Filters"
+          ]
+        },
+        {
+          "title": "Unit 4.0: Image Enhancement (Part 2 - Frequency Domain)",
+          "hours": null,
+          "topics": [
+            "Image Enhancement: Frequency Domain Methods",
+            "Lowpass Filtering",
+            "Highpass Filtering",
+            "Generation of Spatial Masks from Frequency Domain Specifications"
+          ]
+        },
+        {
+          "title": "Unit 5.0: Image Restoration",
+          "hours": null,
+          "topics": [
+            "Image Restoring: Degradations Model Definitions",
+            "Degradation Model for Continuous Functions",
+            "Diagonalization of Circulant and Block-Circulant Matrices",
+            "Circulant Matrices",
+            "Block Circulant Matrices",
+            "Effects of Diagonalization on the Degradation Model",
+            "Algebraic Approach to Restoration",
+            "Unconstrained Restoration",
+            "Constrained Restoration",
+            "Inverse Filtering- Formulation",
+            "Removal of Blur Caused by Uniform Linear Motion",
+            "Restoration in the Spatial Domain",
+            "Geometric Transformation"
+          ]
+        },
+        {
+          "title": "Unit 6.0: Image Compression",
+          "hours": null,
+          "topics": [
+            "Image Compression: Fundamentals Coding Redundancy",
+            "Interpixel Redundancy",
+            "Psychovisual Redundancy",
+            "Fidelity Criteria",
+            "Image Compression Models Encoder and Decoder",
+            "The Channel Encoder and Decoder",
+            "Elements of Information Theory - Measuring Information",
+            "The Information Channel",
+            "Fundamental Coding Theorems",
+            "Using Information Theory",
+            "Error-Free Compression- Variable-Length Coding",
+            "Bit-Plane Coding",
+            "Lossless Predictive Coding",
+            "Lossy Compression Lossy Predictive Coding",
+            "Transform Coding"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Open Elective-II: Control Systems",
+      "code": "100821",
+      "modules": [
+        {
+          "title": "Unit 1.0: Introduction to Control Problem",
+          "hours": null,
+          "topics": [
+            "Industrial Control Examples",
+            "Mathematical Models of Physical Systems",
+            "Control Hardware and Their Models",
+            "Transfer Function Models of Linear Time-Invariant Systems",
+            "Feedback Control: Open-Loop and Closed-Loop Systems",
+            "Benefits of Feedback",
+            "Block Diagram Algebra",
+            "Signal Flow Graph"
+          ]
+        },
+        {
+          "title": "Unit 2.0: Time Response Analysis",
+          "hours": null,
+          "topics": [
+            "Standard Test Signals",
+            "Time Response of First and Second Order Systems for Standard Test Inputs",
+            "Application of Initial and Final Value Theorem",
+            "Design Specifications for Second-Order Systems Based on the Time-Response",
+            "Concept of Stability",
+            "Routh-Hurwitz Criteria",
+            "Relative Stability Analysis",
+            "Root-Locus Technique",
+            "Construction of Root-Loci"
+          ]
+        },
+        {
+          "title": "Unit 3.0: Frequency-Response Analysis",
+          "hours": null,
+          "topics": [
+            "Relationship Between Time and Frequency Response",
+            "Polar Plots",
+            "Bode Plots",
+            "Nyquist Stability Criterion",
+            "Relative Stability Using Nyquist Criterion Gain and Phase Margin",
+            "Closed-Loop Frequency Response"
+          ]
+        },
+        {
+          "title": "Unit 4.0: Introduction to Controller Design",
+          "hours": null,
+          "topics": [
+            "Stability",
+            "Steady-State Accuracy",
+            "Transient Accuracy",
+            "Disturbance Rejection",
+            "Insensitivity and Robustness of Control Systems",
+            "Root-Loci Method of Feedback Controller Design",
+            "Design Specifications in Frequency-Domain",
+            "Frequency-Domain Methods of Design",
+            "Application of Proportional",
+            "Integral and Derivative Controllers",
+            "Lead and Lag Compensation in Designs",
+            "Analog and Digital Implementation of Controllers"
+          ]
+        },
+        {
+          "title": "Unit 5.0: State Variable Analysis",
+          "hours": null,
+          "topics": [
+            "Concepts of State Variables",
+            "State Space Model",
+            "Diagonalization of State Matrix",
+            "Solution of State Equations",
+            "Eigenvalues and Stability Analysis",
+            "Concept of Controllability and Observability",
+            "Pole-Placement by State Feedback",
+            "Discrete-Time Systems",
+            "Difference Equations",
+            "State-Space Models of Linear Discrete-Time Systems",
+            "Stability of Linear Discrete-Time Systems"
+          ]
+        },
+        {
+          "title": "Unit 6.0: Introduction to Optimal Control and Nonlinear Control",
+          "hours": null,
+          "topics": [
+            "Performance Indices",
+            "Regulator Problem",
+            "Tracking Problem",
+            "Nonlinear System-Basic Concepts and Analysis"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Open Elective-II: Simulation and Modelling",
+      "code": "100856",
+      "modules": [
+        {
+          "title": "Unit 1.0: Introduction",
+          "hours": null,
+          "topics": [
+            "System",
+            "Environment",
+            "Input and Output Variables",
+            "State Variables",
+            "Static and Dynamic Systems",
+            "Hierarchy of Knowledge About a System and Modelling Strategy"
+          ]
+        },
+        {
+          "title": "Unit 2.0: Physical Modelling",
+          "hours": null,
+          "topics": [
+            "Dimensions Analysis",
+            "Dimensionless Grouping of Input and Output Variables of Find Empirical Relations",
+            "Similarity Criteria and Their Application to Physical Models"
+          ]
+        },
+        {
+          "title": "Unit 3.0: Modeling of System with Known Structure",
+          "hours": null,
+          "topics": [
+            "Review of Conservation Laws and the Governing Equation for Heat",
+            "Mass and Momentum Transfer",
+            "Deterministic Model-(A) Distributed Parameter Models in Terms of Partial Identification and Their Solutions and (B) Lumped Parameter Models in Terms of Differential and Difference Equations",
+            "State Space Model",
+            "Transfer Functions Block Diagram and Sub Systems",
+            "Stability of Transfer Functions",
+            "Modelling for Control"
+          ]
+        },
+        {
+          "title": "Unit 4.0: Optimizations and Design of Systems",
+          "hours": null,
+          "topics": [
+            "Summary of Gradient Based Techniques: Nontraditional Optimizations Techniques (1) Genetic Algorithm (GA)- Coding",
+            "GA Operations Elitism",
+            "Application Using MATLAB:(Ii) Simulated Annealing"
+          ]
+        },
+        {
+          "title": "Unit 5.0: Neural Network Modelling of Systems Only with Input-Output Database",
+          "hours": null,
+          "topics": [
+            "Neurons",
+            "Architecture of Neural Networks",
+            "Knowledge Representation",
+            "Learning Algorithm",
+            "Multilayer Feed Forward Network and Its Back Propagation Learning Algorithm",
+            "Application to Complex Engineering Systems and Strategy for Optimum Output"
+          ]
+        },
+        {
+          "title": "Unit 6.0: Modelling Based on Expert Knowledge",
+          "hours": null,
+          "topics": [
+            "Fuzzy Sets",
+            "Membership Functions",
+            "Fuzzy Inference Systems",
+            "Expert Knowledge and Fuzzy Models",
+            "Design of Fuzzy Controllers",
+            "Simulation of Engineering Systems",
+            "Monte-Carlo Simulation",
+            "Simulation of Continuous and Discrete Processes with Suitable Examples from Engineering Problems"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Open Elective-II: Microprocessor",
+      "code": "100842",
+      "modules": [
+        {
+          "title": "Unit 1.0: Fundamentals of Microprocessors",
+          "hours": null,
+          "topics": [
+            "Fundamentals of Microprocessor Architecture",
+            "8-BitMicroprocessor and Microcontroller Architecture",
+            "Comparison of 8-Bit Microcontrollers",
+            "16-Bit and 32-Bit Microcontrollers",
+            "Definition of Embedded System and Its Characteristics",
+            "Role of Microcontroller sin Embedded Systems",
+            "Overview of the 8051 Family"
+          ]
+        },
+        {
+          "title": "Unit 2.0: The 8051 Architecture",
+          "hours": null,
+          "topics": [
+            "Internal BlockDiagram",
+            "CPU",
+            "ALU",
+            "Address",
+            "Data and Control Bus",
+            "Working Registers",
+            "SFRs",
+            "Clock and RESET Circuits",
+            "Stack and Stack Pointer",
+            "Program Counter",
+            "I/O Ports",
+            "Memory Structures",
+            "Data and Program Memory",
+            "Timing Diagrams and Execution Cycles"
+          ]
+        },
+        {
+          "title": "Unit 3.0: Instruction Set and Programming",
+          "hours": null,
+          "topics": [
+            "Addressing Modes: Introduction",
+            "Instruction Syntax",
+            "Data Types",
+            "Subroutines Immediate Addressing",
+            "Register Addressing",
+            "Direct Addressing",
+            "Indirect Addressing",
+            "Relative Addressing",
+            "Indexed Addressing",
+            "Bit Inherent Addressing",
+            "Bit Direct Addressing",
+            "8051 Instruction Set",
+            "Instruction Timings",
+            "Data Transfer Instructions",
+            "Arithmetic Instructions",
+            "Logical Instructions",
+            "Branch Instructions",
+            "Subroutine Instructions",
+            "Bit Manipulation Instruction",
+            "Assembly Language Programs",
+            "C Language Programs",
+            "Assemblers and Compilers",
+            "Programming and Debugging Tools"
+          ]
+        },
+        {
+          "title": "Unit 4.0: Memory and I/O Interfacing",
+          "hours": null,
+          "topics": [
+            "Memory and I/O Expansion Buses",
+            "Control Signals",
+            "Memory Wait States",
+            "Interfacing of Peripheral Devices Such as General Purpose I/O",
+            "ADC",
+            "DAC",
+            "Timers",
+            "Counters",
+            "Memory Devices"
+          ]
+        },
+        {
+          "title": "Unit 5.0: External Communication Interface",
+          "hours": null,
+          "topics": [
+            "Synchronous and Asynchronous Communication",
+            "RS232",
+            "SPI",
+            "I2C",
+            "Introduction and Interfacing to Protocols Like Blue-Tooth and Zig-Bee"
+          ]
+        },
+        {
+          "title": "Unit 6.0: Applications",
+          "hours": null,
+          "topics": [
+            "LED",
+            "LCD and Keyboard Interfacing",
+            "Stepper Motor Interfacing",
+            "DC Motor Interfacing",
+            "Sensor Interfacing"
+          ]
+        }
+      ]
+    }
+  ]
+}

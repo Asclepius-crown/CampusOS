@@ -1,0 +1,98 @@
+{
+  "title": "Network Theory",
+  "code": "104303",
+  "category": "theory",
+  "unitCount": 6,
+  "units": [
+    {
+      "title": "Unit 1.0: Node, Mesh Analysis & Theorems",
+      "hours": null,
+      "topics": [
+        "Super Node and Super Mesh analysis",
+        "Superposition theorem",
+        "Thevenin theorem",
+        "Norton theorem",
+        "Maximum power transfer theorem",
+        "Reciprocity theorem",
+        "Substitution theorem",
+        "Tellegen's theorem",
+        "Millman's theorem",
+        "Duality principle"
+      ]
+    },
+    {
+      "title": "Unit 2.0: Sinusoidal Steady State Analysis",
+      "hours": null,
+      "topics": [
+        "Sinusoidal Steady-State analysis",
+        "Characteristics of Sinusoids",
+        "The Complex Forcing Function",
+        "The Phasor",
+        "Phasor relationship for R, L, and C",
+        "Impedance and Admittance",
+        "Phasor Diagrams",
+        "AC Circuit Power Analysis",
+        "Instantaneous Power",
+        "Average Power",
+        "Apparent Power and Power Factor",
+        "Complex Power"
+      ]
+    },
+    {
+      "title": "Unit 3.0: Transients and Resonance in RLC Circuits",
+      "hours": null,
+      "topics": [
+        "Basic RL and RC Circuits",
+        "The Source-Free RL Circuit",
+        "The Source-Free RC Circuit",
+        "The Unit-Step Function",
+        "Driven RL Circuits",
+        "Driven RC Circuits",
+        "RLC Circuits",
+        "Frequency Response",
+        "Parallel Resonance",
+        "Series Resonance",
+        "Quality Factor"
+      ]
+    },
+    {
+      "title": "Unit 4.0: Topology & Coupled Circuits",
+      "hours": null,
+      "topics": [
+        "Graph of a network",
+        "Trees, Co-trees, Loops",
+        "Incidence matrix",
+        "Tie-set matrix",
+        "Cut-set matrix",
+        "Mutual Inductance",
+        "Coupling Coefficient",
+        "Series and Parallel connections of coupled inductors",
+        "Ideal transformers"
+      ]
+    },
+    {
+      "title": "Unit 5.0: Two Port Networks",
+      "hours": null,
+      "topics": [
+        "Z parameter",
+        "Y Parameter",
+        "ABCD Parameter",
+        "Inverse ABCD Parameter",
+        "Hybrid Parameter",
+        "Inverse Hybrid Parameter",
+        "Condition of Reciprocity and Symmetry",
+        "Interrelationship of different parameter",
+        "Interconnection of two-port network"
+      ]
+    },
+    {
+      "title": "Unit 6.0: Network Function",
+      "hours": null,
+      "topics": [
+        "Network functions, their properties and concept of transfer impedance",
+        "Hurwitz polynomial",
+        "Positive real function and synthesis of LC, RC, RL Networks in Foster's I and II, Cauer's I and II forms"
+      ]
+    }
+  ]
+}

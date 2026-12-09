@@ -1,0 +1,696 @@
+{
+  "branch": "Fire Tech. & Safety (FIRE)",
+  "branchSlug": "fire",
+  "track": "Core / Standard Curriculum",
+  "trackSlug": "core",
+  "semester": "3rd Semester",
+  "semesterSlug": "3rd-sem",
+  "url": "https://www.beuconnect.in/syllabus/fire/3rd-sem",
+  "scrapedAt": "2026-12-09T09:58:43.785Z",
+  "creditsTable": [
+    {
+      "title": "Engineering Mathematics - III (PDE, Prob/Stat)",
+      "code": "112301",
+      "l": "3",
+      "t": "1",
+      "p": "0",
+      "credits": "4"
+    },
+    {
+      "title": "Occupation Health & Hygiene",
+      "code": "112302",
+      "l": "3",
+      "t": "0",
+      "p": "0",
+      "credits": "3"
+    },
+    {
+      "title": "Safety Engineering & Fire Technology",
+      "code": "112303",
+      "l": "3",
+      "t": "0",
+      "p": "0",
+      "credits": "3"
+    },
+    {
+      "title": "Building Drawing and Design Aspect",
+      "code": "112304",
+      "l": "3",
+      "t": "0",
+      "p": "0",
+      "credits": "3"
+    },
+    {
+      "title": "Strength of Materials",
+      "code": "112305",
+      "l": "3",
+      "t": "0",
+      "p": "0",
+      "credits": "3"
+    },
+    {
+      "title": "Universal Human Values",
+      "code": "112306",
+      "l": "3",
+      "t": "0",
+      "p": "0",
+      "credits": "3"
+    },
+    {
+      "title": "Indian Knowledge System",
+      "code": "112307",
+      "l": "3",
+      "t": "0",
+      "p": "0",
+      "credits": "0"
+    },
+    {
+      "title": "Occupation Health & Hygiene Lab",
+      "code": "112302P",
+      "l": "0",
+      "t": "0",
+      "p": "2",
+      "credits": "1"
+    },
+    {
+      "title": "Building Drawing and Design Aspect Lab",
+      "code": "112304P",
+      "l": "0",
+      "t": "0",
+      "p": "2",
+      "credits": "1"
+    },
+    {
+      "title": "Strength of Materials Lab",
+      "code": "112305P",
+      "l": "0",
+      "t": "0",
+      "p": "2",
+      "credits": "1"
+    },
+    {
+      "title": "Internship-I",
+      "code": "112308",
+      "l": "-",
+      "t": "-",
+      "p": "-",
+      "credits": "2"
+    }
+  ],
+  "totalCredits": 24,
+  "courses": [
+    {
+      "title": "Engineering Mathematics-III (PDE, Prob/stat)",
+      "code": "112301",
+      "category": "theory",
+      "unitCount": 6,
+      "units": [
+        {
+          "title": "Unit 1.0",
+          "hours": null,
+          "topics": [
+            "Definition of Partial Differential Equations",
+            "First order partial differential equations",
+            "Solutions of first order linear PDEs",
+            "Solution to homogenous and non-homogenous linear partial differential equations of second order by complimentary function and particular integral method"
+          ]
+        },
+        {
+          "title": "Unit 2.0",
+          "hours": null,
+          "topics": [
+            "Second-order linear equations and their classification",
+            "Initial and boundary conditions",
+            "D'Alembert's solution of the wave equation",
+            "Duhamel's principle for one dimensional wave equation",
+            "Heat diffusion and vibration problems",
+            "Separation of variables method to simple problems in Cartesian coordinates",
+            "The Laplacian in plane, cylindrical and spherical polar coordinates",
+            "Solutions with Bessel functions and Legendre functions",
+            "One dimensional diffusion equation and its solution by separation of variables"
+          ]
+        },
+        {
+          "title": "Unit 3.0",
+          "hours": null,
+          "topics": [
+            "Probability spaces",
+            "Conditional probability",
+            "Independence",
+            "Discrete random variables",
+            "Independent random variables",
+            "The multinomial distribution",
+            "Poisson approximation to the binomial distribution",
+            "Infinite sequences of Bernoulli trials",
+            "Sums of independent random variables",
+            "Expectation of Discrete Random Variables",
+            "Moments",
+            "Variance of a sum",
+            "Correlation coefficient",
+            "Chebyshev's Inequality"
+          ]
+        },
+        {
+          "title": "Unit 4.0",
+          "hours": null,
+          "topics": [
+            "Continuous random variables and their properties",
+            "Distribution functions and densities",
+            "Normal, exponential and gamma densities",
+            "Bivariate distributions and their properties",
+            "Distribution of sums and quotients",
+            "Conditional densities",
+            "Bayes' rule"
+          ]
+        },
+        {
+          "title": "Unit 5.0",
+          "hours": null,
+          "topics": [
+            "Basic Statistics",
+            "Measures of Central tendency: Moments, skewness and Kurtosis",
+            "Probability distributions: Binomial, Poisson and Normal - evaluation of statistical parameters for these three distributions",
+            "Correlation and regression - Rank correlation",
+            "Curve fitting by the method of least squares- fitting of straight lines, second degree parabolas and more general curves"
+          ]
+        },
+        {
+          "title": "Unit 6.0",
+          "hours": null,
+          "topics": [
+            "Test of significance: Large sample test for single proportion, difference of proportions",
+            "Tests for single mean, difference of means, and difference of standard deviations",
+            "Test for ratio of variances",
+            "Chi-square test for goodness of fit and independence of attributes"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Occupational Health, Hygiene & Safety",
+      "code": "112302",
+      "category": "theory",
+      "unitCount": 6,
+      "units": [
+        {
+          "title": "Unit 1.0: Occupational Health & Hygiene at Workplace",
+          "hours": null,
+          "topics": [
+            "Common occupational & Job-related diseases such as silicosis, asbestosis",
+            "Occupational hygiene parameters",
+            "Methods of prevention of occupational diseases",
+            "Compensation of occupational diseases",
+            "Occupational dermatitis",
+            "Medical examination of workers, occupational health center, health records",
+            "Difference between industrial hygiene and occupational health",
+            "Hygiene Health hazards, control and preventions"
+          ]
+        },
+        {
+          "title": "Unit 2.0: Health Safety and Occupation",
+          "hours": null,
+          "topics": [
+            "Scope of occupational health and safety (OHS)",
+            "Physical, mental and social well-being of workers in all occupations",
+            "Unhealthy or unsafe working conditions in industries/factories health associated risk factors"
+          ]
+        },
+        {
+          "title": "Unit 3.0: Occupational Hygiene",
+          "hours": null,
+          "topics": [
+            "Prevention and control methods",
+            "Types of PPE"
+          ]
+        },
+        {
+          "title": "Unit 4.0: Safety Hazards Prevention & Control",
+          "hours": null,
+          "topics": [
+            "Safety committee roles and functions",
+            "Emergency action plan",
+            "Level of prevention of hazards"
+          ]
+        },
+        {
+          "title": "Unit 5.0: Workplace Housekeeping and Maintenance",
+          "hours": null,
+          "topics": [
+            "Hose keeping principles and procedures",
+            "Physiology and comfort level",
+            "Ventilation systems"
+          ]
+        },
+        {
+          "title": "Unit 6.0: Safety, Health and Welfare Act & Regulations",
+          "hours": null,
+          "topics": [
+            "General Safety Provision",
+            "Community Health maintenance act",
+            "Fire safety regulation",
+            "Normal safety and health maintenance at construction site"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Safety Engineering & Fire Technology",
+      "code": "112303",
+      "category": "theory",
+      "unitCount": 6,
+      "units": [
+        {
+          "title": "Unit 1.0: Safety Engineering Introduction",
+          "hours": null,
+          "topics": [
+            "Need for safety",
+            "Safety and productivity, advantages",
+            "Definitions- Accident, Injury, Unsafe act, Unsafe Condition, Dangerous Occurrence, Reportable accidents",
+            "History of safety movement",
+            "The orgies of accident causation",
+            "Safety organization- objectives, types, functions",
+            "Role of Safety supervisors, workmen, government and voluntary agencies in safety",
+            "Safety committee-need, types, advantages, policy",
+            "Safety Officer-responsibilities, authority"
+          ]
+        },
+        {
+          "title": "Unit 2.0: Accident Prevention and Safety Training",
+          "hours": null,
+          "topics": [
+            "Accident prevention Methods-Engineering aspects",
+            "Safety Education & Training-Importance",
+            "Training methods",
+            "Effectiveness of training",
+            "Behavior oriented training",
+            "Monitoring Safety Performance: Frequency rate, severity rate, incidence rate, activity rate",
+            "Safety surveys, Safety audits and its Technique"
+          ]
+        },
+        {
+          "title": "Unit 3.0: Fire Behavior and Combustion",
+          "hours": null,
+          "topics": [
+            "Fire, combustion and flame behavior & characteristics",
+            "Fire propagation linear and three-dimensional",
+            "Fundamentals of flame and smoke",
+            "Toxicity of smoke its controls using different techniques"
+          ]
+        },
+        {
+          "title": "Unit 4.0: Fire Service Technology, Equipment and Accessories",
+          "hours": null,
+          "topics": [
+            "Operation Handling and Maintenance of fire service equipment",
+            "Use, operation and maintenance of fire service accessories and extinguishing agents",
+            "Fire protection techniques and systems fire fighting vehicles and appliances",
+            "Uses and maintenance of small gear and miscellaneous equipment"
+          ]
+        },
+        {
+          "title": "Unit 5.0: Fire Suppression I",
+          "hours": null,
+          "topics": [
+            "Introduction, definitions and basic components of fire protection system",
+            "Fire ground operations preplanning",
+            "Action on arrival and control"
+          ]
+        },
+        {
+          "title": "Unit 6.0: Fire Suppression II",
+          "hours": null,
+          "topics": [
+            "Estimation of fire protection relating to fire hydraulics",
+            "Fire water supply systems-Types and Design",
+            "Classification of fire protection systems-Active & Passive"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Building Drawing and Design Aspect",
+      "code": "112304",
+      "category": "theory",
+      "unitCount": 6,
+      "units": [
+        {
+          "title": "Unit 1.0: Drawing of Building Elements",
+          "hours": null,
+          "topics": [
+            "Drawing of various elements of buildings like various types of footing, open foundation, raft, grillage, pile and well foundation",
+            "Drawing of frames of doors, window",
+            "Various types of door, window and ventilator",
+            "Lintels and arches",
+            "Stairs and staircase",
+            "Trusses, flooring, roofs etc."
+          ]
+        },
+        {
+          "title": "Unit 2.0: Building Planning",
+          "hours": null,
+          "topics": [
+            "Provisions of National Building Code",
+            "Building bye-laws",
+            "Open area, setbacks, FAR terminology",
+            "Principle of architectural composition (i.e. unity, contrast, etc.)",
+            "Principles of planning, orientation"
+          ]
+        },
+        {
+          "title": "Unit 3.0: Building Services",
+          "hours": null,
+          "topics": [
+            "Introduction of Building Services like water supply and drainage",
+            "Electrification",
+            "Ventilation and lightening and staircases",
+            "Fire safety",
+            "Thermal insulation",
+            "Acoustics of buildings"
+          ]
+        },
+        {
+          "title": "Unit 4.0: Design and Drawing of Buildings I",
+          "hours": null,
+          "topics": [
+            "Design and preparation of detailed drawings of various types of buildings like residential building"
+          ]
+        },
+        {
+          "title": "Unit 5.0: Design and Drawing of Buildings II",
+          "hours": null,
+          "topics": [
+            "Structural drawings of institutional buildings and commercial buildings",
+            "Drawing detailing of doors, windows, ventilators and staircases etc."
+          ]
+        },
+        {
+          "title": "Unit 6.0: Perspective Drawing",
+          "hours": null,
+          "topics": [
+            "Elements of perspective drawing involving simple problems",
+            "One point and two point perspectives",
+            "Energy efficient buildings"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Strength of Materials",
+      "code": "112305",
+      "category": "theory",
+      "unitCount": 6,
+      "units": [
+        {
+          "title": "Unit 1.0",
+          "hours": null,
+          "topics": [
+            "Deformation in solids- Hooke's law",
+            "Stress and strain- tension, compression and shear stresses",
+            "Elastic constants and their relations",
+            "Volumetric, linear and shear strains",
+            "Principal stresses and principal planes",
+            "Mohr's circle, theories of failure"
+          ]
+        },
+        {
+          "title": "Unit 2.0",
+          "hours": null,
+          "topics": [
+            "Beams and types transverse loading on beans",
+            "Shear force and bending moment diagrams",
+            "Types of beam supports",
+            "Simply supported and over-hanging beams"
+          ]
+        },
+        {
+          "title": "Unit 3.0",
+          "hours": null,
+          "topics": [
+            "Cantilevers",
+            "Theory of bending of beams",
+            "Bending stress distribution and neutral axis",
+            "Shear stress distribution",
+            "Point and distributed loads"
+          ]
+        },
+        {
+          "title": "Unit 4.0",
+          "hours": null,
+          "topics": [
+            "Moment of inertia about an axis and polar moment of inertia",
+            "Deflection of a beam using double integration method",
+            "Computation of slopes and deflection in beams",
+            "Maxwell's reciprocal theorems"
+          ]
+        },
+        {
+          "title": "Unit 5.0",
+          "hours": null,
+          "topics": [
+            "Torsion",
+            "Stresses and deformation in circular and hollow shafts",
+            "Stepped shafts",
+            "Deflection of shafts fixed at both ends",
+            "Stresses and deflection of helical springs"
+          ]
+        },
+        {
+          "title": "Unit 6.0",
+          "hours": null,
+          "topics": [
+            "Axial and hoop stresses in cylinders subjected to internal pressure",
+            "Deformation of thick and thin cylinders",
+            "Deformation in spherical shells subjected to internal pressure"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Universal Human Values",
+      "code": "112306",
+      "category": "theory",
+      "unitCount": 6,
+      "units": [
+        {
+          "title": "Unit 1.0: Introduction to Value Education",
+          "hours": null,
+          "topics": [
+            "Right Understanding, Relationship and Physical Facility (Holistic Development and the Role of Education)",
+            "Understanding Value Education Sharing about Oneself",
+            "Self-exploration as the Process for Value Education",
+            "Continuous Happiness and Prosperity the Basic Human Aspirations",
+            "Exploring Human Consciousness",
+            "Happiness and Prosperity - Current Scenario",
+            "Method to Fulfill the Basic Human Aspirations"
+          ]
+        },
+        {
+          "title": "Unit 2.0: Harmony in the Human Being",
+          "hours": null,
+          "topics": [
+            "Understanding Human being as the Co-existence of the Self and the Body",
+            "Distinguishing between the Needs of the Self and the Body",
+            "The Body as an Instrument of the Self",
+            "Understanding Harmony in the Self",
+            "Harmony of the Self with the Body",
+            "Programme to ensure self-regulation and Health"
+          ]
+        },
+        {
+          "title": "Unit 3.0: Harmony in the Family and Society",
+          "hours": null,
+          "topics": [
+            "Harmony in the Family - the Basic Unit of Human Interaction",
+            "'Trust' - the Foundational Value in Relationship",
+            "'Respect' as the Right Evaluation",
+            "Other Feelings",
+            "Justice in Human-to-Human Relationship",
+            "Understanding Harmony in the Society",
+            "Vision for the Universal Human Order"
+          ]
+        },
+        {
+          "title": "Unit 4.0: Harmony in the Nature/Existence",
+          "hours": null,
+          "topics": [
+            "Understanding Harmony in the Nature",
+            "Interconnectedness, self-regulation and Mutual Fulfilment among the Four Orders of Nature",
+            "Realizing Existence as Co-existence at All Levels",
+            "The Holistic Perception of Harmony in Existence"
+          ]
+        },
+        {
+          "title": "Unit 5.0: Implications of the Holistic Understanding - a Look at Professional",
+          "hours": null,
+          "topics": [
+            "Natural Acceptance of Human Values",
+            "Definitiveness of (Ethical) Human Conduct",
+            "A Basis for Humanistic Education",
+            "Humanistic Constitution and Universal Human Order",
+            "Competence in Professional Ethics",
+            "Holistic Technologies, Production Systems and Management Models-Typical Case Studies",
+            "Strategies for Transition towards Value-based Life and Profession"
+          ]
+        },
+        {
+          "title": "Unit 6.0: Professional Ethics and Applications",
+          "hours": null,
+          "topics": [
+            "Competence in Professional Ethics",
+            "Holistic Technologies, Production Systems and Management Models-Typical Case Studies",
+            "Strategies for Transition towards Value-based Life and Profession"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Indian Knowledge System",
+      "code": "112307",
+      "category": "theory",
+      "unitCount": 6,
+      "units": [
+        {
+          "title": "Unit 1.0: Introduction to Indian Knowledge Systems",
+          "hours": null,
+          "topics": [
+            "Overview of IKS",
+            "Organization of IKS",
+            "Conception and constitution of knowledge in indian tradition",
+            "The oral tradition",
+            "Models and Strategies of IKS"
+          ]
+        },
+        {
+          "title": "Unit 2.0: Overview of IKS Domains",
+          "hours": null,
+          "topics": [
+            "The vedasas the basis of IKS",
+            "Overview of all the six vedängas"
+          ]
+        },
+        {
+          "title": "Unit 3.0: Relevance in Current Technical Education System I",
+          "hours": null,
+          "topics": [
+            "Relevance of following IKS domains in present technical education system: Arthashastra (Indian economics and political systems)",
+            "Ganitaand Jyamiti (indian mathematics, astronomy and geometry)",
+            "Rasayana (indian chemical Sciences)"
+          ]
+        },
+        {
+          "title": "Unit 4.0: Relevance in Current Technical Education System II",
+          "hours": null,
+          "topics": [
+            "Ayurveda (Indian Biological Sciences / Diet & Nutrition)",
+            "JyotishVidya (observational astronomy and calendar systems)",
+            "Prakriti Vidya (indian system of terrestrial/ material sciences/ecology and atmospheric sciences)"
+          ]
+        },
+        {
+          "title": "Unit 5.0: Relevance in Current Technical Education System III",
+          "hours": null,
+          "topics": [
+            "Vastu Vidya (indian system of aesthetics-iconography and built-environment /architecture)",
+            "NyayaShastra (indian systems of social ethics, logic and law)"
+          ]
+        },
+        {
+          "title": "Unit 6.0: Advanced IKS Domains",
+          "hours": null,
+          "topics": [
+            "Shilpa and NatyaShastra (indian classical arts: performing and fine arts)",
+            "Sankhyaand Yoga Darshna (indian psychology, yoga and consciousness studies)",
+            "Vrikshayurveda (plant science/sustainable agriculture/food preservation methods)"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Occupational Health & Hygiene Lab",
+      "code": "112302P",
+      "category": "lab",
+      "unitCount": 2,
+      "units": [
+        {
+          "title": "Topics Part 1",
+          "hours": null,
+          "topics": [
+            "Diagnose Common occupational & Job-related diseases",
+            "Measure health associated risk factors",
+            "Carryout Medical examination of workers, occupational health center, health records",
+            "Perform demonstration of use PPE used in fire safety",
+            "Demonstrate Good housekeeping at work place",
+            "Prepare a flow chart on safety at a workplace",
+            "Develop emergency exit plan for fire safety",
+            "Carry out drill for safety against fire as standard/regulation"
+          ]
+        },
+        {
+          "title": "Prescribed Experiments",
+          "hours": null,
+          "topics": []
+        }
+      ]
+    },
+    {
+      "title": "Building Drawing and Design Aspect Lab",
+      "code": "112304P",
+      "category": "lab",
+      "unitCount": 2,
+      "units": [
+        {
+          "title": "Topics Part 1",
+          "hours": null,
+          "topics": [
+            "Draw various entity such as Lines, Ray, Construction Line, Multiline and Polylines, Rectangles, Arc, Circle and Ellipse, Polygon, Spline, Co-Ordinate Input Methods, (Directive, And Absolute, Relative And Polar)",
+            "Modify Commands: Erase, Trim, Move, Copy, Mirror, Offset, Fillet and Chamfer, Array, Extend, Stretch, Rotate, Break, Scale And Explode",
+            "Develop drawing of a two storied residential building as per local bye- laws and FAR",
+            "Prepare building services drawings for a commercial building",
+            "Prepare structural drawing of a shopping complex of two storied",
+            "Prepare perspective drawings of a two storied residential building"
+          ]
+        },
+        {
+          "title": "Prescribed Experiments",
+          "hours": null,
+          "topics": []
+        }
+      ]
+    },
+    {
+      "title": "Strength of Materials Lab",
+      "code": "112305P",
+      "category": "lab",
+      "unitCount": 2,
+      "units": [
+        {
+          "title": "Topics Part 1",
+          "hours": null,
+          "topics": [
+            "Plot Stress-Strain Curve for ductile materials like Mild Steel, Aluminium under tensile loading as per IS 1608",
+            "Determine Young's Modulus of Elasticity of different materials' beam simply supported at ends",
+            "Calculate Impact Value/toughness of Mild Steel using IZOD Impact Test Apparatus as per IS 1757",
+            "Determine energy absorption capacity of Ductile and Brittle materials such as MS, Al, Br and Cu, by conducting Charpy Impact test as per IS 1598",
+            "Estimate Maximum Bending moment and shear force for simply supported and cantilever beam under point load and UDL using Combined Shear Force and Bending Moment apparatus",
+            "Measure flexural rigidity (EI) for a given beam using 'Slope and Deflection' apparatus and compare it with theoretical value",
+            "Measure principal stresses and strains in a beam made of aluminum and loaded as a cantilever, and compare them with theoretical values using 'Principal stress and strain Apparatus",
+            "Investigate the effect of beam length and width on deflection of beam and compare it with theoretical value using 'Slope and Deflection' apparatus",
+            "Measure the buckling load of three different slenderness ratio long columns of same lengths using 'Behaviour of column and struts' apparatus"
+          ]
+        },
+        {
+          "title": "Prescribed Experiments",
+          "hours": null,
+          "topics": []
+        }
+      ]
+    },
+    {
+      "title": "Internship - I",
+      "code": "112308",
+      "category": "lab",
+      "unitCount": 0,
+      "units": []
+    }
+  ]
+}

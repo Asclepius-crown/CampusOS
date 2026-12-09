@@ -1,0 +1,53 @@
+{
+  "title": "Energy, Environment and Sustainability",
+  "code": "116406",
+  "category": "theory",
+  "unitCount": 6,
+  "units": [
+    {
+      "title": "Unit-1.0: Ecosystem and Biodiversity",
+      "hours": null,
+      "topics": [
+        "Ecosystem Types: Aquatic And Terrestrial, Food Chain, Food Web, Cycles (Water, Carbon, Nitrogen, Sulphur, Phosphorus)",
+        "Biodiversity: Genetic, Species, Ecosystem, Threats: Habitat Loss, Poaching, Man-Wildlife Conflicts, Endangered Species, Conservation"
+      ]
+    },
+    {
+      "title": "Unit-2.0: Sustainable Energy Sources",
+      "hours": null,
+      "topics": [
+        "Renewable Energy: Solar, Wind, Small Hydro, Bioenergy, Geothermal, Hydrogen, Ocean, Tidal",
+        "Solar Thermal And PV Systems, Solar Water Heater, Cooker, Still, Ponds, Wind Plant Types, Biogas Plants, Mini/Micro Hydro"
+      ]
+    },
+    {
+      "title": "Unit-3.0: Environmental Pollution",
+      "hours": null,
+      "topics": [
+        "Air Pollution: Sources, Primary/Secondary Pollutants, Greenhouse Effect, Ozone Depletion, Acid Rain, Control Measures",
+        "Water Pollution, Control, Sound Pollution, Soil Pollution, Decibel Measurement, Indian Standards"
+      ]
+    },
+    {
+      "title": "Unit-4.0: Climate Change",
+      "hours": null,
+      "topics": [
+        "Impact Of Climate Change, Global Warming, Causes And Effects, Action Plan In India"
+      ]
+    },
+    {
+      "title": "Unit-5.0: Sustainable Development",
+      "hours": null,
+      "topics": [
+        "Concept Of Sustainability, Social/Environmental/Economic Aspects, Brundtland Report, Sustainable Development Goals (SDGs)"
+      ]
+    },
+    {
+      "title": "Unit-6.0: Sustainability Practices",
+      "hours": null,
+      "topics": [
+        "Environmental Management Systems, ISO 14000, Life Cycle Assessment (LCA), Circular Economy, Zero Waste, EIA Procedures, Green Buildings, Sustainable Transports, Carbon Footprint"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,299 @@
+{
+  "title": "Program Elective-IV",
+  "code": "1557XX",
+  "category": "elective",
+  "unitCount": 5,
+  "units": [],
+  "electiveOptions": [
+    {
+      "title": "Program Elective: Privacy and Security in IoT",
+      "code": "155702",
+      "modules": [
+        {
+          "title": "Unit 1.0: Security in IoT",
+          "hours": null,
+          "topics": [
+            "IoT security: Vulnerabilities, Attacks and Countermeasures",
+            "Security Engineering for IoT development",
+            "IoT security lifecycle"
+          ]
+        },
+        {
+          "title": "Unit 2.0: Network Robustness and Malware Propagation Control in IoT",
+          "hours": null,
+          "topics": [
+            "Network Robustness",
+            "Fusion Based Defense Scheme",
+            "Sequential Defense Scheme",
+            "Location Certificate Based Scheme",
+            "Sybil node detection scheme",
+            "Formal Modeling and Verification",
+            "Sybil Attack Detection in Vehicular Networks",
+            "Performance evaluation of various Malware Dynamics Models",
+            "Analysis of Attack Vectors on Smart Home Systems"
+          ]
+        },
+        {
+          "title": "Unit 3.0: Crypto Foundations",
+          "hours": null,
+          "topics": [
+            "Block ciphers, message integrity, authenticated encryption, hash functions, Merkle trees, elliptic curves",
+            "Public-key crypto (PKI), signature algorithms"
+          ]
+        },
+        {
+          "title": "Unit 4.0: Privacy Preservation in IoT",
+          "hours": null,
+          "topics": [
+            "Privacy Preservation Data Dissemination: Network Model, Threat Model - Problem formulation and definition - Baseline data dissemination - Spatial Privacy Graph based data dissemination - Experiment Validation",
+            "Smart building concept- Privacy Threats in Smart Building - Privacy Preserving Approaches in Smart Building - Smart Meter Privacy Preserving Approaches"
+          ]
+        },
+        {
+          "title": "Unit 5.0: Trust Models for IoT",
+          "hours": null,
+          "topics": [
+            "Trust Model Concepts - Public Key Infrastructures Architecture Components - Public Key Certificate Formats - Design Considerations for Digital Certificates - Public Key Reference Infrastructure for the IoT",
+            "Authentication in IoT - Computational Security for IoT"
+          ]
+        },
+        {
+          "title": "Unit 6.0: Security Protocols for IoT Access Networks",
+          "hours": null,
+          "topics": [
+            "Time Based Secure Key Generation - Security Access Algorithm: Unidirectional, Bidirectional Transmission - Cognitive Security - IoT Security Framework - Secure IoT Layers - Secure Communication Links in IoT - Secure Resource Management, Secure IoT Databases"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Program Elective: Application of IoT in Robotics",
+      "code": "155703",
+      "modules": [
+        {
+          "title": "Unit 1.0: Introduction To Robotics and IoT",
+          "hours": null,
+          "topics": [
+            "Introduction of Robotics: Definition, history, and application of robotics",
+            "Types of robots: mobile robots, autonomous robots, industrial robots",
+            "Introduction to IoT: Definition, components, and architecture",
+            "Evolution of IoT & enabling technologies (RFID, WSN, Cloud, Big Data)"
+          ]
+        },
+        {
+          "title": "Unit 2.0: IoT Sensors and Actuators",
+          "hours": null,
+          "topics": [
+            "Types of IoT Sensors: Temperature, humidity, pressure, proximity",
+            "Actuators in IoT: DC motors, servo motors, stepper motors, solenoids",
+            "Selection criteria of sensors and actuators into robotic systems",
+            "Robotic perception enhancement using IoT sensors",
+            "Integration of cameras, LiDAR, ultrasonic sensors with IoT",
+            "Real-time control of robotic actuators using IoT data",
+            "Interfacing sensors/actuators with microcontrollers (Arduino/RPi/NodeMCU)"
+          ]
+        },
+        {
+          "title": "Unit 3.0: Design Principles for Connected Devices",
+          "hours": null,
+          "topics": [
+            "IoT/M2M System Layers and Design Standardization",
+            "Communication technologies: Wi-Fi, BLE, ZigBee, LoRa, RFID",
+            "Data Enrichment, Data Consolidation and Device Management at Gateway",
+            "Web communication protocols (HTTP, MQTT, CoAP, WebSockets)",
+            "Message Communication Protocols; Internet Connectivity; Internet connectivity and IP addressing in IoT devices"
+          ]
+        },
+        {
+          "title": "Unit 4.0: IoT Platforms and Middleware",
+          "hours": null,
+          "topics": [
+            "Overview of IoT platforms: AWS IoT, Azure IoT, Google Cloud IoT",
+            "Middleware for integrating IoT devices and robotics",
+            "Hands-on experience with setting up and using IoT platforms for robotics applications",
+            "Introduction to edge computing and its relevance in robotics"
+          ]
+        },
+        {
+          "title": "Unit 5.0: Data Acquisition and Processing",
+          "hours": null,
+          "topics": [
+            "Data acquisition from IoT sensors and actuators in robotic systems",
+            "Data logging formats: JSON, CSV, MQTT payloads",
+            "Data processing techniques: Filtering, aggregation, normalization",
+            "Real-time data analysis in robotics applications"
+          ]
+        },
+        {
+          "title": "Unit 6.0: IoT-Enabled Robotic Applications & Case Studies",
+          "hours": null,
+          "topics": [
+            "Robotic Applications: Smart robotic systems using IoT; IoT-based mobile robots; Industrial IoT (IIoT) robotics applications; Healthcare & service robots with IoT; Autonomous delivery robots",
+            "Case studies: Drones, warehouse robots, smart agriculture robots; Mini-project discussion: IoT-controlled robot"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Program Elective: Programming for IoT Boards",
+      "code": "155704",
+      "modules": [
+        {
+          "title": "Unit 1.0: IoT Ecosystem and Enabling Technologies",
+          "hours": null,
+          "topics": [
+            "IoT Ecosystem, Challenges and Levels of Implementation, Enabling Technologies",
+            "Overview of Processing Elements and Peripherals"
+          ]
+        },
+        {
+          "title": "Unit 2.0: Programming for Prototyping Boards",
+          "hours": null,
+          "topics": [
+            "Environment: Board, IDE, shields",
+            "Programming: syntax, variables, types, operators, constructs and functions",
+            "Sketch: skeleton, compile and upload, accessing pins",
+            "Debugging: UART communication protocol and serial library"
+          ]
+        },
+        {
+          "title": "Unit 3.0: Interfacing with Prototyping Boards",
+          "hours": null,
+          "topics": [
+            "Circuits: design, wiring, passive components",
+            "Sensors and Actuators: Interfacing, Read/Write",
+            "Software libraries; Shields - interfacing and libraries"
+          ]
+        },
+        {
+          "title": "Unit 4.0: Single Board Computers: Programming & Interfacing",
+          "hours": null,
+          "topics": [
+            "SBC Architecture & Schematic Board schematic",
+            "Setup, Configure & Use, OS implications: Linux - basics, file system and processes, Shell CLI & GUI",
+            "Programming APIs - RPi. GPIO - PWM library to access pins - Tkinter GUI"
+          ]
+        },
+        {
+          "title": "Unit 5.0: IoT Networking, Protocols & Cloud Integration",
+          "hours": null,
+          "topics": [
+            "Networking & Internet Connectivity, Standard Internet Protocols - MQTT & CoAP",
+            "Networking Socket Interface - Cloud - Public APIs and SDK's for accessing cloud services",
+            "Social Network APIs - Interfacing - sensors and actuators - Pi Camera, Servo - APIs for data conversion"
+          ]
+        },
+        {
+          "title": "Unit 6.0: Embedded Programming and RTOS",
+          "hours": null,
+          "topics": [
+            "Embedded Programming: MCU, GPIO, WDT, timers/counters - I/O - A/D - D/A, PWM, Interrupts, Memory; serial communication UART - I2C - SPI, Peripheral Interfacing",
+            "OS - basics - types - tasks - process - threads (POSIX Threads), thread preemption - Preemptive Task Scheduling Policies - Priority Inversion - Task communication - Task Synchronization issues - racing and deadlock - binary and counting semaphores (Mutex example) - choosing RTOS",
+            "Real World Projects: IoT Integrated Primary Health Care, Face Detection by AI, Cloud IoT Systems for Smart Agriculture, Smart Home Gadgets, Autonomous Car Features, Speed and horn intensity control"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Program Elective: Pattern Recognition",
+      "code": "155705",
+      "modules": [
+        {
+          "title": "Unit 1.0: Introduction",
+          "hours": null,
+          "topics": [
+            "Introduction fundamentals and definitions, Feature vectors, Classifiers, Supervised and Unsupervised learning, Bayesian decision theory"
+          ]
+        },
+        {
+          "title": "Unit 2.0: Features",
+          "hours": null,
+          "topics": [
+            "Types and traits, scaling ordering, measurements, normalization, invariance, feature properties",
+            "Dimensionality reduction of feature space, dimensionality reduction by feature selection, PCA, KPCA, ICA"
+          ]
+        },
+        {
+          "title": "Unit 3.0: Parameter estimation",
+          "hours": null,
+          "topics": [
+            "Maximum likelihood estimation (MLE), least squares estimation (LSE), Method of minimum variance & unbiased Estimation (MVUE); parameter free methods: KNN, Clustering",
+            "Special classifiers: linear regression, LDA, SVM, CNN"
+          ]
+        },
+        {
+          "title": "Unit 4.0: Classifiers and learning",
+          "hours": null,
+          "topics": [
+            "Fundamentals of classifiers, Linear Classifiers, Nonlinear Classifiers. Unsupervised and semi supervised learning: Learning from unclassified data, Characteristics analysis of different classifiers"
+          ]
+        },
+        {
+          "title": "Unit 5.0: Clustering",
+          "hours": null,
+          "topics": [
+            "Basic Concepts of clustering, Hierarchical agglomerative clustering, K-means partitional clustering, semi supervised learning with expectation maximization using labelled and unlabelled data"
+          ]
+        },
+        {
+          "title": "Unit 6.0: Classification and Ensemble Learning Techniques",
+          "hours": null,
+          "topics": [
+            "Classification with nominal features : decision tree, random forest; classifier independent concepts, Combinations of classifiers: boosting, voting, stacking"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Program Elective: Sensors and Actuator Devices for IoT",
+      "code": "155706",
+      "modules": [
+        {
+          "title": "Unit 1.0: Introduction to Sensors",
+          "hours": null,
+          "topics": [
+            "Principles of sensing, classification and characteristics, Static and dynamic parameters, Environmental Parameters (EP), Sensor Characterization",
+            "Electromechanical Sensors: Introduction, Resistive Potentiometer, Strain Gauge, Resistance Strain Gauge, Semiconductor Strain Gauges",
+            "Inductive Sensors: Sensitivity and Linearity of the Sensor, Types; Capacitive Sensors: Electrostatic Transducer, Force/Stress Sensors Using Quartz Resonators, Ultrasonic Sensors"
+          ]
+        },
+        {
+          "title": "Unit 2.0: Thermal and Magnetic Sensors",
+          "hours": null,
+          "topics": [
+            "Thermal Sensors: Gas Thermometric Sensors, Thermal Expansion Type Thermometric Sensors, Acoustic Temperature Sensor, Dielectric Constant and Refractive Index Thermosensors, Helium Low Temperature Thermometer, Nuclear and Magnetic Thermometer, Resistance Change Type Thermometric Sensors, Junction Semiconductor Types",
+            "Magnetic Sensors: Working Principles, Types and Characteristics, Force & displacement Sensors"
+          ]
+        },
+        {
+          "title": "Unit 3.0: Radiation Sensors",
+          "hours": null,
+          "topics": [
+            "Radiation Sensors: Introduction, Basic Characteristics, Types of Photoresistors /Photodetectors, X-ray and Nuclear Radiation Sensors, Fiber Optic Sensors"
+          ]
+        },
+        {
+          "title": "Unit 4.0: Smart Sensors & Interfacing",
+          "hours": null,
+          "topics": [
+            "Introduction, Primary Sensors, Excitation, Amplification, Filters, Converters (ADC/DAC), Compensation, Information Coding and Processing, Data Communication, Standards for Smart Sensor Interface, Sensor Nodes & Automation Interfaces"
+          ]
+        },
+        {
+          "title": "Unit 5.0: Sensors Applications",
+          "hours": null,
+          "topics": [
+            "On-board Automobile Sensors, Home Appliance Sensors, Medical Diagnostic Sensors, Sensors for Manufacturing, Environmental Monitoring Sensors"
+          ]
+        },
+        {
+          "title": "Unit 6.0: Actuators",
+          "hours": null,
+          "topics": [
+            "Pneumatic and Hydraulic Actuation Systems, Valves and Rotary actuators, Mechanical Actuation Systems, Electrical Actuation Systems (Solenoids, Motors, Relays)"
+          ]
+        }
+      ]
+    }
+  ]
+}

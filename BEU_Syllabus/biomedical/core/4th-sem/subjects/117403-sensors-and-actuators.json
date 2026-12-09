@@ -1,0 +1,64 @@
+{
+  "title": "Sensors and Actuators",
+  "code": "117403",
+  "category": "theory",
+  "unitCount": 6,
+  "units": [
+    {
+      "title": "Unit 1.0: Sensor Classifications and Characteristics",
+      "hours": null,
+      "topics": [
+        "Sensor classifications and characteristics",
+        "Overview and their working",
+        "Touch and proximity sensors: IR, Photodiodes, Tactile sensors, Collision sensors, Interaction sensors, Proximity/distance sensors"
+      ]
+    },
+    {
+      "title": "Unit 2.0: Position and Velocity Measurement",
+      "hours": null,
+      "topics": [
+        "Optical encoder",
+        "Potentiometer",
+        "2D and 3D cameras velocity measurement",
+        "Inertia sensors: Gyroscopes, Accelerometer"
+      ]
+    },
+    {
+      "title": "Unit 3.0: Force and Torque Measurement",
+      "hours": null,
+      "topics": [
+        "Force sensors: definition, types, application, advantage and disadvantage",
+        "Torque sensors: definition, types, application, advantage and disadvantage",
+        "Range sensors: IR, Ultrasonic sensors, laser ranger finder: definition, types, application, advantage and disadvantage"
+      ]
+    },
+    {
+      "title": "Unit 4.0: Robotic Actuators",
+      "hours": null,
+      "topics": [
+        "Hydraulic actuators: operating principle, advantage and disadvantage",
+        "Pneumatic actuators: operating principle, advantage and disadvantage",
+        "Electrical actuators: operating principle, advantage and disadvantage"
+      ]
+    },
+    {
+      "title": "Unit 5.0: Introduction to Motors",
+      "hours": null,
+      "topics": [
+        "DC motors: Component, types, application, advantage and disadvantage",
+        "AC motors: Component, types, application, advantage and disadvantage",
+        "Stepping motors: Component, types, application, advantage and disadvantage",
+        "Servo motors: Component, types, application, advantage and disadvantage"
+      ]
+    },
+    {
+      "title": "Unit 6.0: Motion Transmission",
+      "hours": null,
+      "topics": [
+        "Gear transmission: Component, application, advantage and disadvantage",
+        "Belt transmission: Component, application, advantage and disadvantage",
+        "Hydraulic drive: Component, application, advantage and disadvantage"
+      ]
+    }
+  ]
+}

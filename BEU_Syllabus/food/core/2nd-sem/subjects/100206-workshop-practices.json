@@ -1,0 +1,153 @@
+{
+  "title": "Workshop Practices",
+  "code": "100206",
+  "category": "theory",
+  "unitCount": 6,
+  "units": [
+    {
+      "title": "Unit 1.0: Sheet Metal Working",
+      "hours": null,
+      "topics": [
+        "Sheet material: GI sheets",
+        "Aluminium",
+        "Tin plate",
+        "Copper",
+        "Brass etc",
+        "Tools: steel rule",
+        "Vernier callipers",
+        "Micrometer",
+        "Sheet metal gauge",
+        "Scriber",
+        "Divider",
+        "Punches",
+        "Chisels",
+        "Hammers",
+        "Snips",
+        "Pliers",
+        "Stakes etc",
+        "Operations: scribing",
+        "Bending",
+        "Shearing",
+        "Punching etc",
+        "Product development: hexagonal box with cap",
+        "Funnel etc"
+      ]
+    },
+    {
+      "title": "Unit 2.0: Joining",
+      "hours": null,
+      "topics": [
+        "Classifications of joining processes",
+        "Brazing",
+        "Soldering",
+        "Mechanical Joints",
+        "Arc welding",
+        "Gas welding etc"
+      ]
+    },
+    {
+      "title": "Unit 3.0: Pattern Making and Foundry Practice",
+      "hours": null,
+      "topics": [
+        "Pattern material: wood",
+        "Cast iron",
+        "Brass",
+        "Aluminium",
+        "Waxes etc",
+        "Types of patterns: split",
+        "Single piece",
+        "Match plate etc",
+        "Tools: cope",
+        "Drag",
+        "Core",
+        "Core prints",
+        "Shovel",
+        "Riddle",
+        "Rammer",
+        "Trowel",
+        "Slick",
+        "Lifter",
+        "Sprue pin",
+        "Bellow",
+        "Mallet",
+        "Vent rod",
+        "Furnace etc",
+        "Moulding sands: green sand",
+        "Dry sand",
+        "Loam sand",
+        "Facing sand etc",
+        "Sand casting: Sand preparation",
+        "Mould making",
+        "Melting",
+        "Pouring",
+        "Cleaning"
+      ]
+    },
+    {
+      "title": "Unit 4.0: Fitting Shop",
+      "hours": null,
+      "topics": [
+        "Introduction to Fitting",
+        "Fitting Tools: Files and their classification",
+        "Holding Tools",
+        "Cutting Tools",
+        "Measuring and Marking Tools",
+        "Thread Making Tools",
+        "Various Fitting Power Tools",
+        "Methods Of Filing: Cross Filling and Draw Filing",
+        "Other associated operations Marking",
+        "Sawing and Chipping",
+        "Safety and Precautions in Fitting Shop"
+      ]
+    },
+    {
+      "title": "Unit 5.0: Carpentry Shop",
+      "hours": null,
+      "topics": [
+        "Introduction to Carpentry Shop",
+        "Types of Wood",
+        "Seasoning of Wood: Types of Seasoning Methods",
+        "Defects in wood",
+        "Structure of Wood",
+        "Carpentry Tools",
+        "Measuring Tools",
+        "Marking Tools",
+        "Cutting Tools",
+        "Planning Tools",
+        "Drilling and Boring Tools",
+        "Holding Tools",
+        "Striking Tools",
+        "Auxiliary tools and materials used in Carpentry",
+        "Wood working Processes",
+        "Carpentry joints",
+        "Wood Working Machines: Wood Working Lathe",
+        "Circular Saw",
+        "Thickness Planer",
+        "Band saw",
+        "Safety and precautions in Carpentry Shop"
+      ]
+    },
+    {
+      "title": "Unit 6.0: Smithy Shop",
+      "hours": null,
+      "topics": [
+        "Introduction to Smithy Shop",
+        "Forging Tools and Equipment",
+        "Forging Operations: Drawing",
+        "Upsetting",
+        "Swaging",
+        "Punching",
+        "Drifting",
+        "Fullering",
+        "Bending",
+        "Hot Working Processes: Rolling",
+        "Drop Forging",
+        "Press Forging",
+        "Hot Extrusion",
+        "Hot Drawing",
+        "Cold Working Process",
+        "Safety and Precautions in Smithy Shop"
+      ]
+    }
+  ]
+}

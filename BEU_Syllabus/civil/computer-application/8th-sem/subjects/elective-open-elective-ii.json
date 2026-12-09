@@ -1,0 +1,162 @@
+{
+  "title": "Open Elective- II",
+  "code": "ELECTIVE",
+  "category": "elective",
+  "unitCount": 2,
+  "units": [],
+  "electiveOptions": [
+    {
+      "title": "Open Elective: Economic Policies in India",
+      "code": "100830",
+      "modules": [
+        {
+          "title": "Unit-1.0: (10 hrs)",
+          "hours": "10 hrs",
+          "topics": [
+            "Framework Of Indian Economy: National Income - Trends And Structure Of National Income",
+            "Demographic Features And Indicators Of Economic Growth",
+            "Development Rural-Urban Migration And Issues Related To Urbanization",
+            "Poverty Debate And Inequality",
+            "Nature",
+            "Policy And Implications",
+            "Unemployment-Nature",
+            "Central And State Government's Policies",
+            "Policy Implications",
+            "Employment Trends In Organized And Unorganized Sector"
+          ]
+        },
+        {
+          "title": "Unit-2.0: (5 hrs)",
+          "hours": "5 hrs",
+          "topics": [
+            "Development Strategies In India: Agricultural- Pricing",
+            "Marketing And Financing Of Primary Sector",
+            "Economic Reforms- Rationale Of Economic Reforms",
+            "Liberalization",
+            "Privatization And Globalization Of The Economy",
+            "Changing Structure Of India's Foreign Trade"
+          ]
+        },
+        {
+          "title": "Unit-3.0: (6 hrs)",
+          "hours": "6 hrs",
+          "topics": [
+            "Role Of Public Sector- Redefining The Role Of Public Sector",
+            "Government Policy Towards Public Sector",
+            "Problems Associated With Privatization",
+            "Issues Regarding Deregulation- Disinvestment And Future Of Economic Reforms"
+          ]
+        },
+        {
+          "title": "Unit-4.0: (6 hrs)",
+          "hours": "6 hrs",
+          "topics": [
+            "The Economic Policy And Infrastructure Development: Energy And Transport",
+            "Social Infrastructure- Education",
+            "Health And Gender Related Issues",
+            "Social Inclusion",
+            "Issues And Policies In Financing Infrastructure Development"
+          ]
+        },
+        {
+          "title": "Unit-5.0: (5 hrs)",
+          "hours": "5 hrs",
+          "topics": [
+            "Indian Financial System- Issues Of Financial Inclusion",
+            "Financial Sector Reforms-Review Of Monetary Policy Of R.B.I. Capital Market In India"
+          ]
+        },
+        {
+          "title": "Unit-6.0: (10 hrs)",
+          "hours": "10 hrs",
+          "topics": [
+            "The Economic Policy And Industrial Sector: Industrial Sector In Pre-Reforms Period",
+            "Growth And Pattern Of Industrialization",
+            "Industrial Sector In Post-Reform Period- Growth And Pattern Of Micro",
+            "Small",
+            "Medium Enterprises S",
+            "Problems Of India's Industrial Exports",
+            "Labor Market- Issues In Labor Market Reforms And Approaches To Employment Generation"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Open Elective: Metro Systems and Engineering",
+      "code": "100831",
+      "modules": [
+        {
+          "title": "Unit-1.0: (5 hrs)",
+          "hours": "5 hrs",
+          "topics": [
+            "GENERAL: Overview Of Metro Systems",
+            "Need For Metros",
+            "Routing Studies",
+            "Basic Planning And Financials"
+          ]
+        },
+        {
+          "title": "Unit-2.0: (9 hrs)",
+          "hours": "9 hrs",
+          "topics": [
+            "CIVIL ENGINEERING-Overview And Construction Methods For: Elevated And Underground Stations",
+            "Viaduct Spans And Bridges",
+            "Underground Tunnels",
+            "Depots",
+            "Commercial And Service Buildings"
+          ]
+        },
+        {
+          "title": "Unit-3.0: (8 hrs)",
+          "hours": "8 hrs",
+          "topics": [
+            "Initial Surveys & Investigations",
+            "Basics Of Construction Planning & Management",
+            "Construction Quality & Safety Systems",
+            "Traffic Integration",
+            "Multimodal Transfers And Pedestrian Facilities",
+            "Environmental And Social Safeguards",
+            "Track Systems-Permanent Way",
+            "Facilities Management"
+          ]
+        },
+        {
+          "title": "Unit-4.0: (9 hrs)",
+          "hours": "9 hrs",
+          "topics": [
+            "ELECTRONICS AND COMMUNICATION ENGINEERING- Signaling Systems",
+            "Automatic Fare Collection",
+            "Operation Control Centre (OCC And BCC)",
+            "SCADA And Other Control Systems",
+            "Platform Screen Doors"
+          ]
+        },
+        {
+          "title": "Unit-5.0: (6 hrs)",
+          "hours": "6 hrs",
+          "topics": [
+            "MECHANICAL & TV + AC: Rolling Stock",
+            "Vehicle Dynamics And Structure",
+            "Tunnel Ventilation Systems",
+            "Air Conditioning For Stations And Buildings",
+            "Fire Control Systems",
+            "Lifts And Escalators"
+          ]
+        },
+        {
+          "title": "Unit-6.0: (5 hrs)",
+          "hours": "5 hrs",
+          "topics": [
+            "ELECTRICAL: OHE",
+            "Traction Power",
+            "Substations- TSS And ASS",
+            "Power SCADA",
+            "Standby And Back-Up Systems",
+            "Green Buildings",
+            "Carbon Credits And Clear Air Mechanics"
+          ]
+        }
+      ]
+    }
+  ]
+}

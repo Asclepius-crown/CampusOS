@@ -1,0 +1,90 @@
+{
+  "title": "Microprocessors and Microcontrollers",
+  "code": "159503",
+  "category": "theory",
+  "unitCount": 6,
+  "units": [
+    {
+      "title": "Unit 1.0: Introduction to Microprocessor Systems",
+      "hours": null,
+      "topics": [
+        "Architecture and Pin diagram of 8085",
+        "Timing Diagram",
+        "Memory organization",
+        "Addressing modes",
+        "Interrupts",
+        "Assembly Language Programming",
+        "8085 interrupts",
+        "Additional I/O concepts and processes"
+      ]
+    },
+    {
+      "title": "Unit 2.0: Interfacing of 8085 with 8255, 8254/8253, 8251, 8259",
+      "hours": null,
+      "topics": [
+        "Introduction",
+        "Generation of I/O Ports",
+        "Programmable Peripheral Interface (PPI)"
+      ]
+    },
+    {
+      "title": "Unit 3.0: Intel 8255, Sample-and-Hold Circuit and Multiplexer, Keyboard and Display Interface",
+      "hours": null,
+      "topics": [
+        "Keyboard and Display Controller (8279)",
+        "Programmable Interval timers (Intel 8253/8254)",
+        "USART (8251)",
+        "PIC (8259)",
+        "DAC, ADC, LCD, Stepper Motor"
+      ]
+    },
+    {
+      "title": "Unit 4.0: Introduction to 8086, 80286, 80386 and 80486 Microprocessor",
+      "hours": null,
+      "topics": [
+        "8086 Architecture",
+        "Generation of physical address",
+        "Pin diagram of 8086",
+        "Minimum Mode and Maximum mode",
+        "Bus cycle",
+        "Memory Organization",
+        "Memory Interfacing",
+        "Addressing Modes",
+        "Assembler Directives"
+      ]
+    },
+    {
+      "title": "Unit 5.0: Instruction set of 8086",
+      "hours": null,
+      "topics": [
+        "Assembly Language Programming",
+        "Hardware and Software Interrupts",
+        "Introduction of 80286, 80386, and 80486 microprocessor"
+      ]
+    },
+    {
+      "title": "Unit 6.0: Overview of Microcontroller 8051",
+      "hours": null,
+      "topics": [
+        "Introduction to 8051 Microcontroller",
+        "Architecture",
+        "Memory organization",
+        "Special function registers",
+        "Port Operation",
+        "Memory Interfacing",
+        "I/O Interfacing",
+        "Programming 8051 resources",
+        "Interrupts",
+        "Programmer's model of 8051",
+        "Operand types",
+        "Operand addressing",
+        "Data transfer instructions",
+        "Arithmetic instructions",
+        "Logic instructions",
+        "Control transfer instructions",
+        "Timer and Counter Programming",
+        "Interrupt Programming"
+      ]
+    }
+  ]
+}

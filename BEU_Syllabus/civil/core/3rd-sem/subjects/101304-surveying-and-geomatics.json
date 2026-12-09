@@ -1,0 +1,101 @@
+{
+  "title": "Surveying and Geomatics",
+  "code": "101304",
+  "category": "theory",
+  "unitCount": 6,
+  "units": [
+    {
+      "title": "Unit 1.0: Introduction to Surveying",
+      "hours": null,
+      "topics": [
+        "Principles of Surveying",
+        "Linear, angular and graphical methods",
+        "Survey stations",
+        "Survey lines-ranging",
+        "Bearing of survey lines",
+        "Levelling: Plane table surveying",
+        "Principles of levelling: booking and reducing levels",
+        "Differential, reciprocal levelling",
+        "Profile levelling and cross sectioning",
+        "Digital and Auto Level",
+        "Errors in levelling",
+        "Contouring: Characteristics, methods, uses",
+        "Areas and volumes"
+      ]
+    },
+    {
+      "title": "Unit 2.0: Triangulation and Trilateration",
+      "hours": null,
+      "topics": [
+        "Theodolite survey: Instruments",
+        "Measurement of horizontal and vertical angle",
+        "Horizontal and vertical control: methods",
+        "Triangulation network: Signals",
+        "Baseline: choices, instruments and accessories",
+        "Extension of base lines corrections",
+        "Satellite station: reduction to centre",
+        "Intervisibility of height and distances",
+        "Trigonometric leveling: Axis single corrections"
+      ]
+    },
+    {
+      "title": "Unit 3.0: Curves",
+      "hours": null,
+      "topics": [
+        "Elements of simple and compound curves",
+        "Method of setting out",
+        "Elements of Reverse curve",
+        "Transition curve: length of curve",
+        "Elements of transition curve",
+        "Vertical curves"
+      ]
+    },
+    {
+      "title": "Unit 4.0: Modern Field Survey Systems",
+      "hours": null,
+      "topics": [
+        "Principle of Electronic Distance Measurement",
+        "Modulation",
+        "Types of EDM instruments",
+        "Distomat",
+        "Total Station: Parts of a Total Station, Accessories, Advantages and Applications",
+        "Field Procedure for total station survey",
+        "Errors in Total Station Survey",
+        "Global Positioning Systems: Segments",
+        "GPS measurements, errors and biases",
+        "Surveying with GPS",
+        "Co-ordinate transformation",
+        "Accuracy considerations"
+      ]
+    },
+    {
+      "title": "Unit 5.0: Photogrammetry Surveying",
+      "hours": null,
+      "topics": [
+        "Introduction to Photogrammetry",
+        "Basic concepts",
+        "Perspective geometry of aerial photograph",
+        "Relief and tilt displacements",
+        "Terrestrial photogrammetry",
+        "Flight planning",
+        "Stereoscopy",
+        "Ground control extension for photographic mapping: aerial triangulation, radial triangulation, methods",
+        "Photographic mapping: mapping using paper prints, mapping using stereoplotting instruments",
+        "Mosaics",
+        "Map substitutes"
+      ]
+    },
+    {
+      "title": "Unit 6.0: Remote Sensing",
+      "hours": null,
+      "topics": [
+        "Introduction to Remote Sensing",
+        "Electromagnetic Spectrum",
+        "Interaction of electromagnetic radiation with the atmosphere and earth surface",
+        "Remote sensing data acquisition: platforms and sensors",
+        "Visual image interpretation",
+        "Digital image processing"
+      ]
+    }
+  ]
+}

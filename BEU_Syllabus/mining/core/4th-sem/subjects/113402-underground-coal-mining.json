@@ -1,0 +1,91 @@
+{
+  "title": "Underground Coal Mining",
+  "code": "113402",
+  "category": "theory",
+  "unitCount": 6,
+  "units": [
+    {
+      "title": "Unit-1.0 - Applicability of Mining Method",
+      "hours": null,
+      "topics": [
+        "Introduction - Coal and Characteristics of Coal Deposits",
+        "Choice of Methods of Mining Coal Seams",
+        "Factors Affecting Choice of Mining Methods",
+        "In-Seam and Horizon Mining",
+        "Underground Coal Mining Methods",
+        "Comparison of Underground Mining Methods"
+      ]
+    },
+    {
+      "title": "Unit-2.0 - Opening of Coal Seams",
+      "hours": null,
+      "topics": [
+        "Types of Mine Entries (Shaft, Incline, Adit)",
+        "Relative Advantages and Disadvantages",
+        "Location of Entries"
+      ]
+    },
+    {
+      "title": "Unit-3.0 - Operations of Shaft Sinking",
+      "hours": null,
+      "topics": [
+        "Shaft Sinking Operations: Ground Breaking and Muck Disposal Tools and Equipment",
+        "Lining",
+        "Ventilation",
+        "Sinking in Difficult and Water-Bearing Ground",
+        "An Overview of Mechanized Shaft Sinking"
+      ]
+    },
+    {
+      "title": "Unit-4.0 - Bord & Pillar Development",
+      "hours": null,
+      "topics": [
+        "General Principle of Bord & Pillar Development",
+        "Their Choice",
+        "Suitability",
+        "Advantages and Disadvantages",
+        "Open and Panel Systems",
+        "Layout of Bord & Pillar Panel",
+        "Size of Panel and Statutory Provisions",
+        "Concurrent Development Activities Like Support",
+        "Track Laying",
+        "Lighting",
+        "Transportation of Materials and Minerals in and out of the Mine etc"
+      ]
+    },
+    {
+      "title": "Unit-5.0 - Pillar Extraction",
+      "hours": null,
+      "topics": [
+        "Preparatory Arrangement for Depillaring Operation",
+        "Statutory Provision for Depillaring",
+        "Principle and Designing of Pillar Extraction",
+        "Size of a District",
+        "Factors Affecting Choice of Pillar Extraction",
+        "Depillaring with Caving",
+        "Stowing",
+        "Mechanized Depillaring Operation",
+        "Organization and Safety"
+      ]
+    },
+    {
+      "title": "Unit-6.0 - Longwall Method of Mining",
+      "hours": null,
+      "topics": [
+        "Longwall Methods of Working",
+        "Their Choice",
+        "Suitability",
+        "Advantages and Disadvantages",
+        "Shape & Size of Development Roadways and Gate Roads and Their Maintenance",
+        "Support Systems of Longwall Face and Gate Roads",
+        "Layout of the Workings for the Required Output",
+        "Length and Orientation of Longwall Faces",
+        "Advancing and Retreating Longwall Faces",
+        "Longwall Face and Gate Road Machineries",
+        "Mechanized Longwall Faces with Shearers",
+        "AFC",
+        "Power Support and Gate Road Machineries"
+      ]
+    }
+  ]
+}

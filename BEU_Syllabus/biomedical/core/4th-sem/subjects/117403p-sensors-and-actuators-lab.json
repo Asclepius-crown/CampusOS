@@ -1,0 +1,31 @@
+{
+  "title": "Sensors and Actuators Lab",
+  "code": "117403P",
+  "category": "lab",
+  "unitCount": 2,
+  "units": [
+    {
+      "title": "Topics Part 1",
+      "hours": null,
+      "topics": [
+        "To evaluate the performance and effectiveness of an IR proximity sensor",
+        "To understand and calibrate the sensitivity of Use a capacitive touch sensor",
+        "Learn how to control the position of a servomotor",
+        "Understand the basic operation of a stepping motor",
+        "To investigate how different gear ratios affect the speed and torque of a gear transmission system",
+        "To evaluate the performance of hydraulic actuators under various operating conditions",
+        "To analyze the performance of pneumatic cylinders under various conditions",
+        "To calibrate a force sensor and determine its accuracy",
+        "To evaluate how temperature variations affect the performance of a force sensor",
+        "To calibrate a torque sensor and determine its accuracy",
+        "To study the performance of servomotor control for open & closed loop system",
+        "To study the PLC control process of bottle filling Module"
+      ]
+    },
+    {
+      "title": "Prescribed Experiments",
+      "hours": null,
+      "topics": []
+    }
+  ]
+}

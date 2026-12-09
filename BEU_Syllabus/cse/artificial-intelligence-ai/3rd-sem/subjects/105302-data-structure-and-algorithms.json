@@ -1,0 +1,72 @@
+{
+  "title": "Data Structure and Algorithms",
+  "code": "105302",
+  "category": "theory",
+  "unitCount": 6,
+  "units": [
+    {
+      "title": "Unit 1.0: Introduction",
+      "hours": null,
+      "topics": [
+        "Basic Terminologies: Elementary Data Organizations",
+        "Data Structure Operations: insertion, deletion, traversal etc.",
+        "Analysis of an Algorithm",
+        "Asymptotic Notations",
+        "Time-Space trade off"
+      ]
+    },
+    {
+      "title": "Unit 2.0: Stacks and Queues",
+      "hours": null,
+      "topics": [
+        "ADT Stack and its operations: Algorithms and their complexity analysis",
+        "Applications of Stacks: Expression Conversion and evaluation",
+        "Corresponding algorithms and complexity analysis",
+        "ADT queue, Types of Queue: Simple Queue, Circular Queue, Priority Queue",
+        "Operations on each Type of Queues: Algorithms and their analysis"
+      ]
+    },
+    {
+      "title": "Unit 3.0: Linked Lists",
+      "hours": null,
+      "topics": [
+        "Singly linked lists: Representation in memory",
+        "Algorithms of several operations: Traversing, Searching, Insertion, Deletion",
+        "Linked representation of Stack and Queue",
+        "Header nodes, doubly linked list: operations and algorithmic analysis",
+        "Circular Linked Lists: all operations and complexity analysis"
+      ]
+    },
+    {
+      "title": "Unit 4.0: Searching, Sorting and Hashing",
+      "hours": null,
+      "topics": [
+        "Linear Search and Binary Search Techniques and complexity analysis",
+        "Objective and properties of different sorting algorithms",
+        "Selection Sort, Bubble Sort, Insertion Sort, Quick Sort, Merge Sort, Heap Sort",
+        "Performance and Comparison among all methods",
+        "Hashing"
+      ]
+    },
+    {
+      "title": "Unit 5.0: Trees",
+      "hours": null,
+      "topics": [
+        "Basic Tree Terminologies",
+        "Different types of Trees: Binary Tree, Threaded Binary Tree, Binary Search Tree, AVL Tree",
+        "Tree operations and algorithms with complexity analysis",
+        "Applications of Binary Trees",
+        "B Tree, B+ Tree: definitions, algorithms and analysis"
+      ]
+    },
+    {
+      "title": "Unit 6.0: Graph",
+      "hours": null,
+      "topics": [
+        "Basic Terminologies and Representations",
+        "Graph search and traversal algorithms",
+        "Complexity analysis"
+      ]
+    }
+  ]
+}

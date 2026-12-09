@@ -1,0 +1,29 @@
+{
+  "title": "Electrical Machine-II Lab",
+  "code": "103403P",
+  "category": "lab",
+  "unitCount": 2,
+  "units": [
+    {
+      "title": "Topics Part 1",
+      "hours": null,
+      "topics": [
+        "Study of the three-phase Induction motor starting methods",
+        "Determination of equivalent circuit parameters of a three-phase induction Motor",
+        "To perform a load test on a single-phase squirrel-cage Induction motor",
+        "To perform a load test on a three-phase squirrel-cage Induction motor",
+        "To perform a load test on a three-phase slip ring induction motor",
+        "To perform the speed control on a three-phase squirrel cage Induction motor",
+        "To perform the operation of a three-phase synchronous motor by varying the field excitation at different mechanical loading",
+        "Determination of OCC, SCC, and ZPF characteristics of a 3-phase Synchronous Machine",
+        "Determining the V-curve of a Synchronous Machine",
+        "To study the operation of a synchronous generator at NO load and Full load"
+      ]
+    },
+    {
+      "title": "Prescribed Experiments",
+      "hours": null,
+      "topics": []
+    }
+  ]
+}

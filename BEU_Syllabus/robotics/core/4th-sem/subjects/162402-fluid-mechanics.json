@@ -1,0 +1,89 @@
+{
+  "title": "Fluid Mechanics",
+  "code": "162402",
+  "category": "theory",
+  "unitCount": 6,
+  "units": [
+    {
+      "title": "Unit-1.0",
+      "hours": null,
+      "topics": [
+        "Definition of fluid",
+        "Units and dimensions",
+        "Newton's law of viscosity",
+        "Properties of fluids",
+        "Mass",
+        "Density",
+        "Specific volume",
+        "Specific gravity",
+        "Viscosity",
+        "Surface tension and capillarity",
+        "Vapor pressure",
+        "Compressibility and bulk modulus",
+        "Hydrostatics",
+        "Fluid force on plane and curved surfaces",
+        "Manometers",
+        "Buoyancy",
+        "Uniformly accelerated motion"
+      ]
+    },
+    {
+      "title": "Unit-2.0",
+      "hours": null,
+      "topics": [
+        "Kinematics of fluid flow: Generalized continuity equation",
+        "Irrotational motion and solution to Laplace equation",
+        "Concept of stream lines",
+        "Equipotential Lines",
+        "Flow Nets"
+      ]
+    },
+    {
+      "title": "Unit-3.0",
+      "hours": null,
+      "topics": [
+        "Dynamics of fluid flow: Control volume and control surface",
+        "Application of continuity equation and momentum equation",
+        "Bernoulli's equation and its applications",
+        "Forces on immersed bodies",
+        "Concepts of separation",
+        "Drag force",
+        "Circulation and lift force"
+      ]
+    },
+    {
+      "title": "Unit-4.0",
+      "hours": null,
+      "topics": [
+        "Concept of boundary layer",
+        "Boundary layer thickness",
+        "Displacement thickness",
+        "Momentum thickness",
+        "Energy thickness"
+      ]
+    },
+    {
+      "title": "Unit-5.0",
+      "hours": null,
+      "topics": [
+        "Laminar viscous flow through circular conduits",
+        "Couette and Poisuielle flow",
+        "Turbulent flow through pipes",
+        "Darcy Weisbach equation",
+        "Friction factor for smooth and rough pipes",
+        "Moody's diagram"
+      ]
+    },
+    {
+      "title": "Unit-6.0",
+      "hours": null,
+      "topics": [
+        "Need for dimensional analysis",
+        "Methods of dimension analysis",
+        "Similitude and types of similitude",
+        "Dimensionless parameters",
+        "Application of dimensionless parameters Model analysis"
+      ]
+    }
+  ]
+}

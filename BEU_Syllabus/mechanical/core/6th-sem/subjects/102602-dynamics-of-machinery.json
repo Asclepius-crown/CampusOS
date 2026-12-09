@@ -1,0 +1,73 @@
+{
+  "title": "Dynamics of Machinery",
+  "code": "102602",
+  "category": "theory",
+  "unitCount": 6,
+  "units": [
+    {
+      "title": "Unit 1: Force analysis of mechanism (4 hrs)",
+      "hours": "4 hrs",
+      "topics": [
+        "Dynamics of plane motion of a rigid body",
+        "Dynamically equivalent two mass system",
+        "Correction torque",
+        "Forced in mechanism and machines"
+      ]
+    },
+    {
+      "title": "Unit 2: Turning moment diagram (6 hrs)",
+      "hours": "6 hrs",
+      "topics": [
+        "Fluctuations of crankshaft speed and energy in a direct acting engine mechanism",
+        "Flywheels"
+      ]
+    },
+    {
+      "title": "Unit 3: Cams (8 hrs)",
+      "hours": "8 hrs",
+      "topics": [
+        "Classification of cams and followers",
+        "Types of follower and retardation",
+        "Cam profile and generation of concentric and offset radial cam profiles by graphical method",
+        "Cams with specified contours tangent cam with roller follower",
+        "Circular arc cam with flat follower"
+      ]
+    },
+    {
+      "title": "Unit 4: Analysis of gyroscopic motion (8 hrs)",
+      "hours": "8 hrs",
+      "topics": [
+        "Principle of gyroscope",
+        "Gyroscopic couple and gyroscopic reaction couple",
+        "Gyroscopic effects on the movement of ships, aeroplanes, two wheeled and four wheeled vehicles",
+        "Gyro stabilizers"
+      ]
+    },
+    {
+      "title": "Unit 5: Effects of inertia of reciprocating masses on engine frame (7 hrs)",
+      "hours": "7 hrs",
+      "topics": [
+        "Unbalanced primary and secondary forces and couples",
+        "Balancing of primary and secondary forces",
+        "Partial balancing of locomotives",
+        "Balancing of multicylinder in line and radial engines",
+        "Direct and reverse cranks methods for balancing of radial engines"
+      ]
+    },
+    {
+      "title": "Unit 6: Mechanical vibrations (9 hrs)",
+      "hours": "9 hrs",
+      "topics": [
+        "Basic concepts degree of freedom",
+        "Types of damping and viscous damping",
+        "Natural free, damped free and damped forced vibrations of a single degree of freedom spring mass system",
+        "Reciprocating and rotating unbalance",
+        "Vibration isolation and transmissibility",
+        "Whirling of shaft",
+        "Elementary treatment of two degree of freedom systems torsional vibrations of single rotor and two rotor systems",
+        "Transverse vibration of simply supported beam energy method",
+        "Rayleigh's and Dankerley method"
+      ]
+    }
+  ]
+}

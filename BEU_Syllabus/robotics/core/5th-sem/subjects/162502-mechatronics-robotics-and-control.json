@@ -1,0 +1,117 @@
+{
+  "title": "Mechatronics, Robotics and Control",
+  "code": "162502",
+  "category": "theory",
+  "unitCount": 7,
+  "units": [
+    {
+      "title": "Unit 1.0: Introduction",
+      "hours": null,
+      "topics": [
+        "Electro-mechanical systems",
+        "Typical applications",
+        "Examples automobiles",
+        "Home appliances",
+        "Medical instruments",
+        "Etc."
+      ]
+    },
+    {
+      "title": "Unit 2.0: Sensors",
+      "hours": null,
+      "topics": [
+        "Transduction principles",
+        "Sensitivity",
+        "Accuracy",
+        "Range",
+        "Resolution",
+        "Noise sources",
+        "Sensors for common engineering measurements proximity",
+        "Force",
+        "Velocity",
+        "Temperature",
+        "Etc.",
+        "Signal processing and conditioning",
+        "Selection of sensors"
+      ]
+    },
+    {
+      "title": "Unit 3.0: Actuators",
+      "hours": null,
+      "topics": [
+        "Pneumatic and hydraulic actuators",
+        "Electric motors including DC",
+        "BLDC",
+        "Servo and stepper motors",
+        "Solenoids and relays",
+        "Active materials piezoelectric and shape memory alloys"
+      ]
+    },
+    {
+      "title": "Unit 4.0: Machine Controls",
+      "hours": null,
+      "topics": [
+        "Microprocessors and their architecture",
+        "Memory and peripheral interfacing",
+        "Programming",
+        "Microcontrollers",
+        "Programmable Logic Controllers",
+        "PLC principle and operation",
+        "Analog and digital input/output Unit-s",
+        "Memory Unit-",
+        "Timers",
+        "Internal relays",
+        "Counters and data handling",
+        "Industrial automation systems",
+        "Basic PLC programming",
+        "Industry kits (Arduino, Raspberry Pi, Etc.)"
+      ]
+    },
+    {
+      "title": "Unit 5.0: Robotics",
+      "hours": null,
+      "topics": [
+        "Robot configurations: serial and parallel",
+        "Denavit-Hartenberg parameters",
+        "Manipulators kinematics",
+        "Rotation matrix",
+        "Homogenous transformation matrix",
+        "Direct and inverse Kinematics for robot position and orientation",
+        "Workspace estimation and path planning",
+        "Robot vision",
+        "Motion tracking",
+        "Robot programming and control",
+        "Industrial robots - Pick and place robots",
+        "Sorting",
+        "Assembly",
+        "Welding",
+        "Inspection",
+        "Etc."
+      ]
+    },
+    {
+      "title": "Unit 6.0: Control Theory and Systems",
+      "hours": null,
+      "topics": [
+        "Basic control concepts",
+        "Feedback",
+        "Open and closed loop control",
+        "Concept of block diagrams",
+        "PI and PID controllers",
+        "Tuning the gain of controllers",
+        "System models",
+        "Transfer functions",
+        "System response",
+        "Frequency response",
+        "Root Locus method and Bode plots"
+      ]
+    },
+    {
+      "title": "Computational Tools",
+      "hours": null,
+      "topics": [
+        "Demonstration and projects using simulation software (e.g., MATLAB, Scilab, ROBODK) for control systems and robotics."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,105 @@
+{
+  "title": "Flight Vehicle Design",
+  "code": "116701",
+  "category": "theory",
+  "unitCount": 6,
+  "units": [
+    {
+      "title": "Unit 1.0: Introduction to Flight Vehicle Design",
+      "hours": null,
+      "topics": [
+        "Overview of aircraft design process",
+        "Conceptual",
+        "Preliminary",
+        "And detail design phases",
+        "Mission definition: payload",
+        "Range",
+        "Endurance",
+        "Altitude",
+        "Maneuver requirements",
+        "Review of aircraft configurations: conventional",
+        "Canard",
+        "Blended wing",
+        "UAV configurations",
+        "Design drivers and constraints (regulations",
+        "Cost",
+        "Manufacturability)",
+        "Technology trends influencing aircraft design"
+      ]
+    },
+    {
+      "title": "Unit 2.0: Weight Estimation and Aerodynamic Sizing",
+      "hours": null,
+      "topics": [
+        "Statistical and empirical weight estimation",
+        "Take-off gross weight estimation",
+        "Fuel fraction determination",
+        "Wing loading (W/S) and power/thrust loading (T/W)",
+        "Aerodynamic sizing of wing",
+        "Tail",
+        "Fuselage",
+        "Airfoil selection",
+        "Constraint analysis for climb",
+        "Cruise",
+        "Take-off",
+        "Landing",
+        "Sensitivity analysis of design parameters"
+      ]
+    },
+    {
+      "title": "Unit 3.0: Aircraft Performance Analysis",
+      "hours": null,
+      "topics": [
+        "Take-off and landing performance calculations",
+        "Climb performance",
+        "Service ceiling",
+        "Drift-down analysis",
+        "Cruise performance: range and endurance (piston/jet)",
+        "Turning performance",
+        "Maneuver envelopes",
+        "Payload-range diagram development",
+        "Energy methods in performance analysis"
+      ]
+    },
+    {
+      "title": "Unit 4.0: Stability",
+      "hours": null,
+      "topics": [
+        "Static stability: longitudinal",
+        "Lateral",
+        "And directional",
+        "Neutral point",
+        "Static margin",
+        "CG limits",
+        "Tail volume coefficients",
+        "Tail sizing",
+        "High-lift devices"
+      ]
+    },
+    {
+      "title": "Unit 5.0: Control Design",
+      "hours": null,
+      "topics": [
+        "Control derivatives and control surface sizing",
+        "Flying qualities (MIL-F-8785 standards)",
+        "Trim and control analysis"
+      ]
+    },
+    {
+      "title": "Unit 6.0: Conceptual Design Integration",
+      "hours": null,
+      "topics": [
+        "Structuring and laying out a flight vehicle model",
+        "Structural design considerations: loads",
+        "Material selection",
+        "Propulsion system integration: engine selection and placement",
+        "Systems integration: landing gear layout",
+        "Fuel system",
+        "Avionics",
+        "Subsystem",
+        "Cost estimation and manufacturability",
+        "Preparation of a conceptual design report and configuration drawing"
+      ]
+    }
+  ]
+}

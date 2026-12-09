@@ -1,0 +1,66 @@
+{
+  "title": "Introduction to VLSI Life Cycle",
+  "code": "159505",
+  "category": "theory",
+  "unitCount": 6,
+  "units": [
+    {
+      "title": "Unit 1.0: System & Architectural Design",
+      "hours": null,
+      "topics": [
+        "Defining a system specification",
+        "Performance analysis",
+        "Cost analysis",
+        "Identifying various functional blocks/modules",
+        "Categorizing them in terms of digital, analog, RF and mixed signal blocks"
+      ]
+    },
+    {
+      "title": "Unit 2.0: Functional verification, logic design",
+      "hours": null,
+      "topics": [
+        "Verifying the functionality of blocks",
+        "Behavioral description",
+        "Logic minimization",
+        "Synthesis",
+        "Verification and testing"
+      ]
+    },
+    {
+      "title": "Unit 3.0: Circuit Optimization and Physical Design",
+      "hours": null,
+      "topics": [
+        "Optimization of synthesized blocks for various performance metric"
+      ]
+    },
+    {
+      "title": "Unit 4.0: Introduction to placement and route",
+      "hours": null,
+      "topics": [
+        "Layout Vs Schematic (LVS) verification",
+        "Design for Manufacturability"
+      ]
+    },
+    {
+      "title": "Unit 5.0: Tape Out",
+      "hours": null,
+      "topics": [
+        "Post layout simulations",
+        "Process Voltage Testing",
+        "Process Design Kit",
+        "Design Rule Check",
+        "GDSII Metalorganic CVD (MOCVD)",
+        "Plasma Enhanced CVD etc."
+      ]
+    },
+    {
+      "title": "Unit 6.0: Fabrication and Packaging",
+      "hours": null,
+      "topics": [
+        "CMOS process flow",
+        "Dicing",
+        "Various types of packaging"
+      ]
+    }
+  ]
+}

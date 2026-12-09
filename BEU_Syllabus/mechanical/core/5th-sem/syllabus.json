@@ -1,0 +1,709 @@
+{
+  "branch": "Mechanical Engineering (MECHANICAL)",
+  "branchSlug": "mechanical",
+  "track": "Core / Standard Curriculum",
+  "trackSlug": "core",
+  "semester": "5th Semester",
+  "semesterSlug": "5th-sem",
+  "url": "https://www.beuconnect.in/syllabus/mechanical/5th-sem",
+  "scrapedAt": "2026-12-09T09:55:49.000Z",
+  "creditsTable": [
+    {
+      "title": "Heat and Mass Transfer",
+      "code": "102501",
+      "l": "3",
+      "t": "1",
+      "p": "0",
+      "credits": "4"
+    },
+    {
+      "title": "Manufacturing Processes",
+      "code": "102502",
+      "l": "3",
+      "t": "0",
+      "p": "0",
+      "credits": "3"
+    },
+    {
+      "title": "Machine Element & System Design",
+      "code": "102503",
+      "l": "3",
+      "t": "1",
+      "p": "0",
+      "credits": "4"
+    },
+    {
+      "title": "Mechatronics, Robotics & Control",
+      "code": "102504",
+      "l": "3",
+      "t": "0",
+      "p": "0",
+      "credits": "3"
+    },
+    {
+      "title": "Open Elective-I",
+      "code": "1025XX",
+      "l": "3",
+      "t": "0",
+      "p": "0",
+      "credits": "3"
+    },
+    {
+      "title": "Professional Practice, Law & Ethics",
+      "code": "102509",
+      "l": "3",
+      "t": "0",
+      "p": "0",
+      "credits": "0"
+    },
+    {
+      "title": "Heat Transfer and Thermal Machines Lab",
+      "code": "102501P",
+      "l": "0",
+      "t": "0",
+      "p": "2",
+      "credits": "1"
+    },
+    {
+      "title": "Manufacturing Processes Lab",
+      "code": "102502P",
+      "l": "0",
+      "t": "0",
+      "p": "2",
+      "credits": "1"
+    },
+    {
+      "title": "Mechatronics, Robotics & Control Lab",
+      "code": "102504P",
+      "l": "0",
+      "t": "0",
+      "p": "2",
+      "credits": "1"
+    },
+    {
+      "title": "Internship-II",
+      "code": "102510",
+      "l": "0",
+      "t": "0",
+      "p": "0",
+      "credits": "4"
+    }
+  ],
+  "totalCredits": 24,
+  "courses": [
+    {
+      "title": "Heat and Mass Transfer",
+      "code": "102501",
+      "category": "theory",
+      "unitCount": 6,
+      "units": [
+        {
+          "title": "Unit 1.0: Introduction",
+          "hours": null,
+          "topics": [
+            "Three modes of heat transfer",
+            "Examples of equipment (like air conditioner and air cooler) involving heat transfer",
+            "Derivation of heat balance equation."
+          ]
+        },
+        {
+          "title": "Unit 2.0: Conduction Heat Transfer",
+          "hours": null,
+          "topics": [
+            "Steady 1D solution for conduction heat transfer in Cartesian, cylindrical and spherical geometry",
+            "Concept of conduction and film resistances",
+            "Critical insulation thickness",
+            "Lumped system approximation and Biot number",
+            "Heat transfer through pin fins",
+            "2D conduction solutions for steady and unsteady heat transfer."
+          ]
+        },
+        {
+          "title": "Unit 3.0: Convection Heat Transfer",
+          "hours": null,
+          "topics": [
+            "Basic equations",
+            "Boundary layers",
+            "Forced convection",
+            "External and internal flows",
+            "Natural convective heat transfer",
+            "Dimensionless parameters for forced and free convection heat transfer",
+            "Correlations for forced and free convection",
+            "Approximate solutions to laminar boundary layer equations for internal and external flow",
+            "Estimating heat transfer rates in laminar and turbulent flow situations using appropriate correlations for free and forced convection."
+          ]
+        },
+        {
+          "title": "Unit 4.0: Radiation Heat Transfer",
+          "hours": null,
+          "topics": [
+            "Interaction of radiation with materials",
+            "Definitions of radiative properties",
+            "Stefan Boltzmann’s law",
+            "Black and grey body radiation",
+            "Calculation of radiation heat transfer between surfaces using radiative properties",
+            "View factors and the radiosity method",
+            "Examples for two-body enclosures",
+            "Radiation shield."
+          ]
+        },
+        {
+          "title": "Unit 5.0: Heat Exchanger Design",
+          "hours": null,
+          "topics": [
+            "Function, classification and configuration of heat exchangers",
+            "Evaluation of mean temperature difference",
+            "Heat exchanger effectiveness",
+            "Analysis, design and selection of heat exchangers."
+          ]
+        },
+        {
+          "title": "Unit 6.0: Boiling and Condensation Heat Transfer; Introduction to Mass Transfer",
+          "hours": null,
+          "topics": [
+            "Pool boiling",
+            "Flow boiling",
+            "Film and drop wise condensation",
+            "Analogy between heat and mass transfer",
+            "Mass diffusion",
+            "Fick’s Law",
+            "Steady and transient mass diffusion",
+            "Simultaneous heat and mass transfer."
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Manufacturing Processes",
+      "code": "102502",
+      "category": "theory",
+      "unitCount": 6,
+      "units": [
+        {
+          "title": "Unit 1.0: Manufacturing Processes and Classification",
+          "hours": null,
+          "topics": [
+            "Additive, subtractive and shaping processes",
+            "Relative advantages and limitations",
+            "Inter-dependency of geometry, material and process",
+            "Effect on product quality and cost",
+            "Part design for manufacturability",
+            "Process selection criteria."
+          ]
+        },
+        {
+          "title": "Unit 2.0: Material Shaping Processes",
+          "hours": null,
+          "topics": [
+            "Metal casting (sand, die and investment casting), Bulk forming (forging, rolling, extrusion, drawing) and sheet forming (shearing, deep drawing, bending)",
+            "Thermoplastic and thermoset plastic processes (ex. Injection and blow molding)",
+            "Powder metallurgy",
+            "Metal injection molding",
+            "Glass and composite processes (layup)."
+          ]
+        },
+        {
+          "title": "Unit 3.0: Material Removal Processes",
+          "hours": null,
+          "topics": [
+            "Mechanics of chip formation, orthogonal and oblique cutting, velocity relationship, Merchant’s analysis of cutting forces, cutting power estimation",
+            "Tool nomenclatures, Cutting tool materials, inserts, Effect of cutting variables on forces, Tool failure analysis, Theories and measurement of tool wear",
+            "Thermal aspects of machining, Tool life and economics of machining. Turning, Drilling, Milling, Grinding and other finishing processes."
+          ]
+        },
+        {
+          "title": "Unit 4.0: Other (Unconventional) Manufacturing Processes",
+          "hours": null,
+          "topics": [
+            "Abrasive Jet Machining, Water Jet Machining",
+            "Ultrasonic Machining",
+            "Electrical Discharge Machining, Wire EDM",
+            "ElectroChemical Machining",
+            "Laser Beam Machining, Plasma Arc Machining and Electron Beam Machining",
+            "Micro and nano manufacturing."
+          ]
+        },
+        {
+          "title": "Unit 5.0: Additive Manufacturing Processes; Joining and Fastening Processes",
+          "hours": null,
+          "topics": [
+            "Extrusion",
+            "vat polymerization, powder bed fusion",
+            "material jetting, binder jetting",
+            "direct energy deposition and lamination processes",
+            "Arc welding, gas welding, shielded metal arc welding",
+            "GMAW (MIG) and GTAW (TIG)",
+            "Brazing and soldering",
+            "Solid state joining",
+            "Adhesive bonding."
+          ]
+        },
+        {
+          "title": "Unit 6.0: Manufacturing Process Modeling",
+          "hours": null,
+          "topics": [
+            "For any one process, including simulation and industrial case study: Casting – metal flow, solidification and cooling",
+            "application to design of gating and feeding systems for quality and yield optimization",
+            "OR Forming – Plastic deformation and yield criteria",
+            "load estimation",
+            "OR Machining – Orthogonal cutting, various force components",
+            "Chip formation, Tool wear and tool life."
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Machine Element & System Design",
+      "code": "102503",
+      "category": "theory",
+      "unitCount": 6,
+      "units": [
+        {
+          "title": "Unit 1.0: Introduction to Design",
+          "hours": null,
+          "topics": [
+            "Steps in design process, design factors, practical considerations in design, selection of materials, strength of mechanical elements, theories of failure, impact load, shock load, fatigue loading, effects of surface, size, temperature and stress concentration, consideration of creep and thermal stress in design."
+          ]
+        },
+        {
+          "title": "Unit 2.0: Detachable Joints",
+          "hours": null,
+          "topics": [
+            "Design of screws, standards, thread stresses, preloading of bolts, fatigue and shock load, eccentric loading",
+            "Power screws, mechanism of power screws, thread stresses, efficiency of power screws, types of keys, stresses in keys, design of socket and spigot joint, Gib and cotter, knuckle joints, design of rigid couplings and flexible couplings."
+          ]
+        },
+        {
+          "title": "Unit 3.0: Riveted Joints and Springs",
+          "hours": null,
+          "topics": [
+            "Stresses in riveted joint, design of riveted joints with central and eccentric loads, boiler and tank joints, structural joints",
+            "Stresses in helical springs, deflection of helical compression and tension springs, springs subjected to fatigue loading, concentric and helical torsion spring, critical frequency of springs, leaf springs, design of automotive leaf springs."
+          ]
+        },
+        {
+          "title": "Unit 4.0: Welded Joints and Power Shafts",
+          "hours": null,
+          "topics": [
+            "Types of welded joints, stresses, design of welded joints subjected to axial, torsional and bending loads, welds subjected to fluctuating loads",
+            "Stresses in shafts, design of static loads, combined stresses, reversed bending and steady loads, design of shafts based on deflection and strength, critical speed of shafts."
+          ]
+        },
+        {
+          "title": "Unit 5.0: Bearings and Lubrication",
+          "hours": null,
+          "topics": [
+            "Types of lubrication, viscosity, journal bearing with perfect lubrication, hydrodynamic theory, design factors, bearing load, bearing dimensions, journal bearing design",
+            "Ball and roller bearings- bearing life, static and dynamic capacity, selection of bearings with axial and radial loads."
+          ]
+        },
+        {
+          "title": "Unit 6.0: Mechanical Systems",
+          "hours": null,
+          "topics": [
+            "Case studies on automobile suspensions, automatic transmissions, material conveyor systems, construction machinery, etc."
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Mechatronics, Robotics & Control",
+      "code": "102504",
+      "category": "theory",
+      "unitCount": 6,
+      "units": [
+        {
+          "title": "Unit 1.0: Introduction",
+          "hours": null,
+          "topics": [
+            "Electro-mechanical systems",
+            "Typical applications",
+            "Examples – automobiles, home appliances, medical instruments, etc."
+          ]
+        },
+        {
+          "title": "Unit 2.0: Sensors",
+          "hours": null,
+          "topics": [
+            "Transduction principles",
+            "Sensitivity, accuracy, range, resolution, noise sources",
+            "Sensors for common engineering measurements – proximity, force, velocity, temperature, etc.",
+            "Signal processing and conditioning",
+            "Selection of sensors."
+          ]
+        },
+        {
+          "title": "Unit 3.0: Actuators",
+          "hours": null,
+          "topics": [
+            "Pneumatic and hydraulic actuators",
+            "Electric motors including DC, AC, BLDC, servo and stepper motors",
+            "Solenoids and relays",
+            "Active materials – piezoelectric and shape memory alloys."
+          ]
+        },
+        {
+          "title": "Unit 4.0: Machine Controls",
+          "hours": null,
+          "topics": [
+            "Microprocessors and their architecture",
+            "Memory and peripheral interfacing",
+            "Programming",
+            "Microcontrollers",
+            "Programmable Logic Controllers",
+            "PLC principle and operation",
+            "Analog and digital input/output modules",
+            "Memory module",
+            "Timers, internal relays, counters and data handling",
+            "Industrial automation systems",
+            "Basic PLC programming",
+            "Industry kits (Arduino, Raspberry Pi, etc.)."
+          ]
+        },
+        {
+          "title": "Unit 5.0: Robotics",
+          "hours": null,
+          "topics": [
+            "Robot configurations: serial and parallel",
+            "Denavit–Hartenberg parameters",
+            "Manipulators kinematics",
+            "Rotation matrix, Homogenous transformation matrix",
+            "Direct and inverse Kinematics for robot position and orientation",
+            "Workspace estimation and path planning",
+            "Robot vision",
+            "Motion tracking",
+            "Robot programming and control",
+            "Industrial robots – Pick and place robots, sorting, assembly, welding, inspection, etc."
+          ]
+        },
+        {
+          "title": "Unit 6.0: Control Theory and Systems; Computational Tools",
+          "hours": null,
+          "topics": [
+            "Basic control concepts",
+            "Feedback",
+            "Open and closed loop control",
+            "Concept of block diagrams",
+            "P, PI and PID controllers",
+            "Tuning the gain of controllers",
+            "System models, transfer functions, system response, frequency response",
+            "Root Locus method and Bode plots",
+            "Demonstration and projects using simulation software (e.g., Matlab, Scilab, ROBODK) for control systems and robotics."
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Open Elective-I",
+      "code": "1025XX",
+      "category": "elective",
+      "unitCount": 4,
+      "units": [],
+      "electiveOptions": [
+        {
+          "title": "Open Elective: Principle of Entrepreneurship",
+          "code": "102505",
+          "modules": [
+            {
+              "title": "Unit 1.0: Introduction to Entrepreneurship",
+              "hours": null,
+              "topics": [
+                "Definition of Entrepreneur Entrepreneurial Traits. Entrepreneur vs Manager, creating and starting the venture: sources of new ideas, method of generating ideas, creative problem solving – writing business plan, evaluating business plans. Launching formalities."
+              ]
+            },
+            {
+              "title": "Unit 2.0: Generating and Evaluating New Venture Ideas",
+              "hours": null,
+              "topics": [
+                "Sources of New Ideas, Identifying market needs, technological advancements, emerging trends",
+                "Methods of Generating Ideas: Brainstorming, mind mapping, SWOT analysis, design thinking",
+                "Creative Problem Solving: Techniques for overcoming challenges and developing innovative solutions",
+                "Opportunity Evaluation: Market analysis, competitive analysis, feasibility studies",
+                "Writing a Business Plan: Purpose, structure, key sections (executive summary, market analysis, financial projections, management team)."
+              ]
+            },
+            {
+              "title": "Unit 3.0: Financing and Managing the New Ventures",
+              "hours": null,
+              "topics": [
+                "Sources of capital, record keeping, recruitment, motivating and leading teams, financial controls. Marketing and sales controls. E commerce and Entrepreneurship, internet advertising – new venture expansion strategies and issues."
+              ]
+            },
+            {
+              "title": "Unit 4.0: Industrial Financial Support",
+              "hours": null,
+              "topics": [
+                "Schemes and functions of directorate of industries, District industries center (DICs), Industrial development corporation (IDC), State Financial corporation (SFCs), small scale industries development corporation (SSIDCs), Khadi and village industries commission (KVIC), Technical Consultancy organization (TCO), Small industries service institute (SISI), national small industries corporation (NSIC), small industries development bank of India (SIDBI)."
+              ]
+            },
+            {
+              "title": "Unit 5.0: Production and Marketing Management",
+              "hours": null,
+              "topics": [
+                "Thrust areas of production management, selection of production techniques, plant utilization and maintenance, designing the work place, inventory control, material handling and quality control. Marketing functions, market segmentation market research and channels of distribution, sales promotion and product pricing."
+              ]
+            },
+            {
+              "title": "Unit 6.0: Labour Legislation",
+              "hours": null,
+              "topics": [
+                "Salient provision of health, safety, and welfare under Indian Factories Act, Industrial dispute act, employees state insurance act, workmen’s compensation act and payment of bonus act."
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Open Elective: Internet of Things",
+          "code": "102506",
+          "modules": [
+            {
+              "title": "Unit 1.0: Introduction to IoT",
+              "hours": null,
+              "topics": [
+                "Basics of IoT and its building blocks, Concept of IR 4.0 and IoT, Structure and planning involved for making an IoT project, Introducing IoT platforms, Development boards used in IoT Projects."
+              ]
+            },
+            {
+              "title": "Unit 2.0: Sensors",
+              "hours": null,
+              "topics": [
+                "Communication protocols used in IoT, Sensors and Actuators, Choosing the sensors and develop the boards depending on the requirements, Creating custom sensors and boards (digital and analog electronics circuits), Introducing Embedded Systems."
+              ]
+            },
+            {
+              "title": "Unit 3.0: Raspberry Pi",
+              "hours": null,
+              "topics": [
+                "Introducing Raspberry pi, Setting up a Raspberry pi as our customized IoT server, Introducing ESP boards ESP8266/ESP32, Embedded C programming language."
+              ]
+            },
+            {
+              "title": "Unit 4.0: Arduino",
+              "hours": null,
+              "topics": [
+                "Arduino IDE, Setting up Arduino IDE to program other boards."
+              ]
+            },
+            {
+              "title": "Unit 5.0: IoT Web Applications",
+              "hours": null,
+              "topics": [
+                "Introducing Python Programming, Development of IoT web applications, Flask framework in Python programming, HTML, CSS and JavaScript programming languages for creating interactive GUIs, Introducing APIs and how to use them in the applications."
+              ]
+            },
+            {
+              "title": "Unit 6.0: IoT Security",
+              "hours": null,
+              "topics": [
+                "Security policies, Risk assessment, Concept of Cyber-security, Authentication techniques used in web applications, Authorization techniques used in web applications, Security in cloud computing, Securing your products from online attacks."
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Open Elective: Green Energy Technologies",
+          "code": "102507",
+          "modules": [
+            {
+              "title": "Unit 1.0: Solar Energy Technology",
+              "hours": null,
+              "topics": [
+                "Solar energy- history, Sun light- properties, Solar cell physics, dark and illuminate junctions – characteristics, PV cell architecture and fabrication, PV cell- PV Module and Array-characteristics, Estimation of solar panel requirement for the given application, Tilt angle calculation, Algorithm for maximum power point tracking."
+              ]
+            },
+            {
+              "title": "Unit 2.0: Solar Thermal Energy Technology",
+              "hours": null,
+              "topics": [
+                "Concentrating and non- Concentrating Solar thermal Collectors, Black bodies and radiation, Inclined surfaces and diffuse radiation Models, Absorber, reflection plates, and operation, Collector Efficiency, Solar collector efficiency Factor."
+              ]
+            },
+            {
+              "title": "Unit 3.0: Wind Energy Technology",
+              "hours": null,
+              "topics": [
+                "Wind energy, current status and future prospects in India, Wind resource assessment, Wind Turbines: types and components of horizontal and vertical axis wind turbines, Power extracted from wind, Betz limit, airfoil, Lift and drag force –characteristics, Stand-alone systems, Wind pumps and small wind turbine - schemes and system design."
+              ]
+            },
+            {
+              "title": "Unit 4.0: Fuel Cell",
+              "hours": null,
+              "topics": [
+                "Operating principle of fuel cell, Types of fuel cell and polarization curves, Low and high temperature fuel cells, Fuel cell stacks, Advantage of electrochemical energy Conversion."
+              ]
+            },
+            {
+              "title": "Unit 5.0: Hydrogen Energy Technology",
+              "hours": null,
+              "topics": [
+                "Hydrogen energy System- components, Concepts and working principles of electrolysers, Methodologies of hydrogen energy extraction process, monitoring, and control."
+              ]
+            },
+            {
+              "title": "Unit 6.0: Ocean Energy Technologies",
+              "hours": null,
+              "topics": [
+                "Ocean Energy: Introduction and types, Tidal Energy: General Arrangement, Components and working principle, Wave Energy: General Arrangement, Components and working principle, Marine Current: General Arrangement, Components and working principle, Ocean Thermal Energy Conversion: General Arrangement, Components and working principle."
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Open Elective: Sales and Marketing",
+          "code": "102508",
+          "modules": [
+            {
+              "title": "Unit 1.0: Introduction to Sales and Marketing",
+              "hours": null,
+              "topics": [
+                "What is Marketing? Definition, importance, and evolution of marketing concepts.",
+                "What is Sales? Definition, role of sales in a business, and the relationship between sales and marketing.",
+                "Marketing Mix (4Ps): Product, Price, Place (Distribution), and Promotion.",
+                "Consumer Behavior: Understanding consumer motivations, buying decisions, and factors influencing purchasing."
+              ]
+            },
+            {
+              "title": "Unit 2.0: Market Analysis and Strategy",
+              "hours": null,
+              "topics": [
+                "Market Segmentation, Targeting, and Positioning (STP): Identifying target markets, developing positioning strategies.",
+                "Market Research: Understanding the purpose of market research, types of research methods, and data analysis.",
+                "Competitive Analysis: Identifying competitors, analyzing their strengths and weaknesses, and developing competitive strategies.",
+                "Strategic Marketing Planning: Developing marketing plans, setting objectives, and measuring performance."
+              ]
+            },
+            {
+              "title": "Unit 3.0: Sales Management and Techniques",
+              "hours": null,
+              "topics": [
+                "Sales Processes and Strategies: Understanding different sales strategies, lead generation, and sales techniques.",
+                "Sales Force Management: Recruiting, training, motivating, and managing sales personnel.",
+                "Customer Relationship Management (CRM): Understanding the importance of CRM, managing customer interactions, and building strong relationships.",
+                "Sales Communication and Negotiation: Developing effective communication skills, negotiation techniques, and closing sales."
+              ]
+            },
+            {
+              "title": "Unit 4.0: Marketing Communication and Promotion",
+              "hours": null,
+              "topics": [
+                "Advertising: Understanding different advertising media, campaign planning, and media buying.",
+                "Sales Promotion: Understanding different types of sales promotions, couponing, and loyalty programs.",
+                "Public Relations (PR): Building positive relationships with the public, media relations, and crisis communication.",
+                "Digital Marketing: Understanding online marketing channels, social media marketing, SEO, and email marketing."
+              ]
+            },
+            {
+              "title": "Unit 5.0: Product and Brand Management",
+              "hours": null,
+              "topics": [
+                "Developing and managing product lines, branding strategies, and brand equity.",
+                "Pricing Strategies: Understanding different pricing methods, pricing objectives, and pricing policies."
+              ]
+            },
+            {
+              "title": "Unit 6.0: Distribution Channels and Ethics",
+              "hours": null,
+              "topics": [
+                "Distribution Channels: Understanding different distribution channels, logistics, and supply chain management.",
+                "Ethics in Sales and Marketing: Understanding ethical issues in sales and marketing, and responsible marketing practices."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Professional Practice, Law & Ethics",
+      "code": "102509",
+      "category": "theory",
+      "unitCount": 0,
+      "units": []
+    },
+    {
+      "title": "Heat Transfer and Thermal Machines Lab",
+      "code": "102501P",
+      "category": "lab",
+      "unitCount": 2,
+      "units": [
+        {
+          "title": "Topics Part 1",
+          "hours": null,
+          "topics": [
+            "Determination of Thermal Conductivity of a Metal Rod.",
+            "Determination of Overall Heat Transfer Coefficient of a Composite wall.",
+            "To find the effectiveness of a pin fin in a rectangular duct natural convective condition and plot temperature distribution along its length.",
+            "To find the effectiveness of a pin fin in a rectangular duct under forced convective and plot temperature distribution along its length.",
+            "Determination of Heat Transfer Coefficient in a free Convection on a vertical tube.",
+            "Determination of Heat Transfer Coefficient in a Forced Convention Flow through a Pipe.",
+            "Determination of Emissivity of a Surface.",
+            "Determination of Stefan Boltzmann’s Constant.",
+            "Determination of LMDT and Effectiveness in a Parallel Flow and Counter Flow Heat Exchangers."
+          ]
+        },
+        {
+          "title": "Prescribed Experiments",
+          "hours": null,
+          "topics": []
+        }
+      ]
+    },
+    {
+      "title": "Manufacturing Processes Lab",
+      "code": "102502P",
+      "category": "lab",
+      "unitCount": 2,
+      "units": [
+        {
+          "title": "Topics Part 1",
+          "hours": null,
+          "topics": [
+            "Metal Casting Lab: Pattern Design and making – for one casting drawing; Sand properties testing (strengths and permeability); Moulding, Melting and Casting.",
+            "Welding Lab: ARC Welding Lap & Butt Joint; Spot Welding; Gas Welding.",
+            "Mechanical Press Working: Blanking & Piercing operation and study of simple, compound and progressive press tool; Bending and other operations.",
+            "Machining Lab: Cutting operation (Orthogonal & Oblique) on lathe machine; Bolt making on lathe machine; Facing, plain turning and step turning knurling; Boring and internal thread cutting; Finishing of a surface on surface-grinding machine; Gear cutting on milling machine (Spur Gear); Machining a block on shaper machine; Drilling holes on drilling machine."
+          ]
+        },
+        {
+          "title": "Prescribed Experiments",
+          "hours": null,
+          "topics": []
+        }
+      ]
+    },
+    {
+      "title": "Mechatronics, Robotics and Control Lab",
+      "code": "102504P",
+      "category": "lab",
+      "unitCount": 2,
+      "units": [
+        {
+          "title": "Topics Part 1",
+          "hours": null,
+          "topics": [
+            "Assembly language programming of 8085 – Addition – Subtraction – Multiplication – Division – Sorting – Code Conversion.",
+            "Stepper motor interface.",
+            "Traffic light interface.",
+            "Speed control of DC motor.",
+            "Study of various types of transducers.",
+            "Study of hydraulic, pneumatic and electro-pneumatic circuits.",
+            "Modelling and analysis basic hydraulic, pneumatic and electrical circuits using software.",
+            "Study of PLC and its applications.",
+            "Study of image processing."
+          ]
+        },
+        {
+          "title": "Prescribed Experiments",
+          "hours": null,
+          "topics": []
+        }
+      ]
+    },
+    {
+      "title": "Internship-II",
+      "code": "102510",
+      "category": "lab",
+      "unitCount": 0,
+      "units": []
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "title": "Geotechnical Engineering -I Lab",
+  "code": "119403P",
+  "category": "lab",
+  "unitCount": 2,
+  "units": [
+    {
+      "title": "Topics Part 1",
+      "hours": null,
+      "topics": [
+        "Field Density using Core Cutter method.",
+        "Field Density using Sand replacement method.",
+        "Natural moisture content using Oven Drying method.",
+        "Field identification of Fine Grained soils.",
+        "Specific gravity of Soils.",
+        "Grain size distribution by Sieve Analysis.",
+        "Grain size distribution by Hydrometer Analysis.",
+        "Consistency limits by Liquid limit.",
+        "Consistency limits by Plastic limit.",
+        "Consistency limits by Shrinkage limit.",
+        "Permeability test using Constant-head test method.",
+        "Permeability test using Falling-head method.",
+        "Compaction test: Standard Proctor test.",
+        "Compaction test: Modified Proctor test.",
+        "Relative density.",
+        "Consolidation Test.",
+        "Triaxial Test (UU).",
+        "Vane shear test.",
+        "Direct Shear Test.",
+        "Unconfined Compression Strength Test."
+      ]
+    },
+    {
+      "title": "Prescribed Experiments",
+      "hours": null,
+      "topics": []
+    }
+  ]
+}

@@ -1,0 +1,85 @@
+{
+  "title": "Project Management",
+  "code": "102405",
+  "category": "theory",
+  "unitCount": 6,
+  "units": [
+    {
+      "title": "Unit 1.0",
+      "hours": null,
+      "topics": [
+        "Basics of project Management: concept",
+        "Project Environment",
+        "Types of Projects",
+        "Project life Cycle",
+        "Project proposals",
+        "Monitoring project program"
+      ]
+    },
+    {
+      "title": "Unit 2.0",
+      "hours": null,
+      "topics": [
+        "Project appraisal and project selection",
+        "Identification of investment opportunities",
+        "Source of new project ideas",
+        "Preliminary screening of projects",
+        "Feasibility studies and reports"
+      ]
+    },
+    {
+      "title": "Unit 3.0",
+      "hours": null,
+      "topics": [
+        "Market feasibility: Market survey",
+        "Categories of Market survey",
+        "Steps involved in conducting market survey",
+        "Demand forecasting techniques",
+        "Sales projections"
+      ]
+    },
+    {
+      "title": "Unit 4.0",
+      "hours": null,
+      "topics": [
+        "Technical feasibility: Production technology",
+        "Materials and inputs",
+        "Plant capacity",
+        "Site selection",
+        "Plant layout",
+        "Site preparation",
+        "Managerial Feasibility",
+        "Project organization and responsibilities",
+        "Development of program evaluation & Review Technique (PERT)",
+        "Benefits of PERT"
+      ]
+    },
+    {
+      "title": "Unit 5.0",
+      "hours": null,
+      "topics": [
+        "Capital Investment Financial Analysis: capital Expenditure criteria and Investment strategies",
+        "Appraisal Techniques (Non DCF and DCF)",
+        "Risk analysis",
+        "Cost of project and means of financing",
+        "Estimation of cash flows",
+        "Estimation of Capital costs and operating costs",
+        "Forecasting income",
+        "Preparation of detailed financial projections",
+        "Breakeven point"
+      ]
+    },
+    {
+      "title": "Unit 6.0",
+      "hours": null,
+      "topics": [
+        "Project Management: Project implementation and review",
+        "Project planning",
+        "Project control",
+        "Human aspects of project management",
+        "Prerequisites for successful project implementation",
+        "Project review"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,81 @@
+{
+  "title": "Transportation Engineering",
+  "code": "119401",
+  "category": "theory",
+  "unitCount": 6,
+  "units": [
+    {
+      "title": "Unit-1.0",
+      "hours": null,
+      "topics": [
+        "Highway development and planning-Classification of roads",
+        "Road development in India",
+        "Current road projects in India",
+        "Highway alignment and project preparation"
+      ]
+    },
+    {
+      "title": "Unit-2.0",
+      "hours": null,
+      "topics": [
+        "Geometric design of highways-: Introduction",
+        "Highway cross section elements",
+        "Sight distance",
+        "Design of horizontal alignment",
+        "Design of vertical alignment",
+        "Design of intersections",
+        "Problems"
+      ]
+    },
+    {
+      "title": "Unit-3.0",
+      "hours": null,
+      "topics": [
+        "Traffic engineering & control- Traffic Characteristics",
+        "Traffic engineering studies",
+        "Traffic flow and capacity"
+      ]
+    },
+    {
+      "title": "Unit-4.0",
+      "hours": null,
+      "topics": [
+        "Traffic regulation and control",
+        "Design of road intersections",
+        "Design of parking facilities",
+        "Highway lighting",
+        "Problems"
+      ]
+    },
+    {
+      "title": "Unit-5.0",
+      "hours": null,
+      "topics": [
+        "Pavement materials- Materials used in Highway Construction- Soils",
+        "Stone aggregates",
+        "Bituminous binders",
+        "Bituminous paving mixes",
+        "Portland cement and cement concrete: desirable properties",
+        "Tests",
+        "Requirements for different types of pavements",
+        "Problems"
+      ]
+    },
+    {
+      "title": "Unit-6.0",
+      "hours": null,
+      "topics": [
+        "Design of pavements- Introduction",
+        "Flexible pavements",
+        "Factors affecting design and performance",
+        "Stresses in flexible pavements",
+        "Design of flexible pavements as per IRC",
+        "Rigid pavements- components and functions",
+        "Factors affecting design and performance of CC pavements",
+        "Stresses in rigid pavements",
+        "Design of concrete pavements as per IRC",
+        "Problems"
+      ]
+    }
+  ]
+}
