@@ -8,3 +8,12 @@ export async function createDb(env: DatabaseConfig) {
 }
 
 export type Database = Awaited<ReturnType<typeof createDb>>;
+export {
+  ClassroomNotification,
+  ClassroomSubject,
+  ClassroomWorkspace,
+  SUBJECT_THEMES,
+  type ClassroomNotificationDoc,
+  type ClassroomSubjectDoc,
+  type SubjectTheme,
+} from "./models/classroom.model";

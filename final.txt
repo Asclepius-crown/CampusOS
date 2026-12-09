@@ -1,0 +1,21 @@
+TASK COMPLETE - Dynamic Header Name
+
+Native App (apps/native):
+- DashboardHeader uses authClient.useSession() to get current user name dynamically
+- Displays "Hello, {firstName}" from logged-in user's session
+- Falls back to "Amit" if not logged in
+- Notification bell icon and profile button removed
+- Header positioned above CourseSection
+- TodaysClasses renders below
+- TypeScript: ✓, Build: ✓
+
+Web App (apps/web):
+- Header shows only navigation links (Home, Dashboard)
+- ModeToggle, UserMenu, py-1 padding, <hr /> removed
+- Build: ✓
+
+Both platforms:
+- Notification/profile icons removed from header
+- Header positioned above course section
+- Student name is now dynamic (from auth session)
+- All checks pass

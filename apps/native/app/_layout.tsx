@@ -1,12 +1,19 @@
 import "@/global.css";
 import { QueryClientProvider } from "@tanstack/react-query";
 import { Stack } from "expo-router";
+import * as SplashScreen from "expo-splash-screen";
 import { StatusBar } from "expo-status-bar";
+import { useCallback, useState } from "react";
+import { View } from "react-native";
 import { GestureHandlerRootView } from "react-native-gesture-handler";
 import { KeyboardProvider } from "react-native-keyboard-controller";
 
+import { AnimatedSplashScreen } from "@/components/splash-screen";
 import { AppThemeProvider } from "@/contexts/app-theme-context";
 import { queryClient } from "@/utils/trpc";
+
+SplashScreen.preventAutoHideAsync().catch(() => {});
+SplashScreen.setOptions({ duration: 250, fade: true });
 
 export const unstable_settings = {
   anchor: "(tabs)",
@@ -33,13 +40,31 @@ function StackLayout() {
 }
 
 export default function Layout() {
+  const [showSplash, setShowSplash] = useState(true);
+
+  const handleSplashReady = useCallback(() => {
+    SplashScreen.hideAsync().catch(() => {});
+  }, []);
+
+  const handleSplashFinish = useCallback(() => {
+    setShowSplash(false);
+  }, []);
+
   return (
     <QueryClientProvider client={queryClient}>
       <GestureHandlerRootView style={{ flex: 1 }}>
         <KeyboardProvider>
           <AppThemeProvider>
             <StatusBar style="dark" />
-            <StackLayout />
+            <View style={{ flex: 1 }}>
+              <StackLayout />
+              {showSplash ? (
+                <AnimatedSplashScreen
+                  onReady={handleSplashReady}
+                  onFinish={handleSplashFinish}
+                />
+              ) : null}
+            </View>
           </AppThemeProvider>
         </KeyboardProvider>
       </GestureHandlerRootView>

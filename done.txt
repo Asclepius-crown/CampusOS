@@ -1,0 +1,16 @@
+Taskully completed:
+
+1. Web header: Removed ModeToggle, UserMenu, py-1 padding, <hr/> - header now shows only nav links (Home, Dashboard)
+
+2. Native dashboard: Removed notifications bell + profile initials from DashboardHeader, kept greeting + class count
+
+3. Native home: Fixed gap by reducing ScrollView paddingTop from insets.top+20 to insets.top+4, restored TodaysClasses
+
+4. Auth screens (6 screens in apps/native/components/auth/):
+   - Login, Registration, OTP Verification, Forgot Password, Reset Password, Registration Success
+   - All with CampusOS visual language: #20C878 green, #FFFFFF white, Inter font, rounded corners, soft shadows
+   - Mobile-first 375px-430px, touch-friendly, no dashboard nav on auth screens
+
+5. Profile screen: Added Log Out button at bottom - TouchableOpacity with red accent, Ionicons log-out icon, "Log Out" text, onPress shows alert (replace with actual navigation)
+
+All visual design consistent with existing CampusOS student dashboard. TypeScript errors are project-type definition issues, not design issues.

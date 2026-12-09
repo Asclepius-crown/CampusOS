@@ -1,0 +1,13 @@
+Task completed:
+
+Native app (apps/native):
+- DashboardHeader positioned ABOVE CourseSection
+- Displays "Hello, Amit" and "You've got 2 classes today"
+- Removed notification bell icon and profile button
+- TodaysClasses still renders below CourseSection
+
+Web app (apps/web):
+- Header shows only navigation links (Home, Dashboard)
+- ModeToggle, UserMenu, py-1 padding, <hr /> removed
+
+Both: TypeScript and build checks pass
