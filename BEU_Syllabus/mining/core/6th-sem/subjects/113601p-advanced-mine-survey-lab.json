@@ -1,0 +1,30 @@
+{
+  "title": "Advanced Mine Survey Lab",
+  "code": "113601P",
+  "category": "lab",
+  "unitCount": 2,
+  "units": [
+    {
+      "title": "Topics Part 1",
+      "hours": null,
+      "topics": [
+        "Interpretation Of Satellite Images For Mineral Exploration.",
+        "GIS And GPS Integration For Mine Surveying.",
+        "EDM Instrument For Measuring Distance.",
+        "Angular And Distance Measurement Using Total Station.",
+        "Correlation By Direct Traversing In Inclined Shaft.",
+        "Regulatory Provisions For Underground Survey.",
+        "Problem Solving On Dip, Strike, Faults, Area & Volume.",
+        "Study Of Statutory Requirements In Surface Surveying",
+        "Celestial Sphere And Astronomical Terms.",
+        "Determination Of True North By Astronomical Methods.",
+        "Numerical Problems In Astronomical Surveying."
+      ]
+    },
+    {
+      "title": "Prescribed Experiments",
+      "hours": null,
+      "topics": []
+    }
+  ]
+}

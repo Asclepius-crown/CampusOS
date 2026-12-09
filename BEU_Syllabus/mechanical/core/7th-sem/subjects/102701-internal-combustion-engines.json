@@ -1,0 +1,91 @@
+{
+  "title": "Internal Combustion Engines",
+  "code": "102701",
+  "category": "theory",
+  "unitCount": 7,
+  "units": [
+    {
+      "title": "Module 1: Basics of IC Engines, Engine components and classification",
+      "hours": null,
+      "topics": [
+        "Two Strokes, Four Stroke (Si And Ci) Engines",
+        "Engines Parts",
+        "Engines Working Principle And Valve Timing Diagram",
+        "Ideal Cycles And Fuel-air Cycles"
+      ]
+    },
+    {
+      "title": "Module 2: Engine performance-test",
+      "hours": null,
+      "topics": [
+        "Purpose And Types",
+        "Measurement Of Power",
+        "Engine System & Performance Parameters Evaluation"
+      ]
+    },
+    {
+      "title": "Module 3: Combustion in SI and CI engines",
+      "hours": null,
+      "topics": [
+        "Stages Of Combustion In Si Engines",
+        "Abnormal Combustion And Knocking In Si Engines",
+        "Factors Affecting Knocking",
+        "Effects Of Knocking",
+        "Control Of Knocking",
+        "Combustion Chambers For Si Engines",
+        "Stages Of Combustion In Ci Engines",
+        "Detonation In C.i. Engines",
+        "Factors Affecting Detonation",
+        "Controlling Detonation",
+        "Combustion Chamber For Si And Ci Engine"
+      ]
+    },
+    {
+      "title": "Module 4: Fuel supply systems in SI and CI engines",
+      "hours": null,
+      "topics": [
+        "Carburetors",
+        "Port Fuel Injection",
+        "Direct Injection And Common Rail Injection"
+      ]
+    },
+    {
+      "title": "Module 5: Ignition system, Lubrication system and Cooling system",
+      "hours": null,
+      "topics": [
+        "Battery And Magneto Ignition System",
+        "Spark Plug",
+        "Firing Order",
+        "Quality, Quantity & Hit And Miss Governing",
+        "Lubrication Of Engine Components",
+        "Lubrication System Wet Sump And Dry Sump",
+        "Crankcase Ventilation",
+        "Types Of Cooling Systems Liquid And Air Cooled",
+        "Comparison Of Liquid And Air Cooled Systems"
+      ]
+    },
+    {
+      "title": "Module 6: Measurement and Testing of IC engines",
+      "hours": null,
+      "topics": [
+        "Measurement Of Indicated Power, Brake Power, Fuel Consumption And Emission",
+        "Measurement Of Friction Power By Willan's Line Method And Morse Test",
+        "Calculation Of Brake Thermal Efficiency, Brake Power And Brake Specific Fuel Consumption Of Ic Engines",
+        "Variable Compression Ratio Engines",
+        "Heat Balance Sheet Of Ic Engines",
+        "Engine Emission And Their Control: Air Pollution Due To Ic Engines",
+        "Constituent And Types Of Emission Hc, Co And Nox Emission",
+        "Catalytic Converter",
+        "Advanced Ic Engine Concepts"
+      ]
+    },
+    {
+      "title": "Module 7",
+      "hours": null,
+      "topics": [
+        "Super Charging",
+        "Engine Lubrication And Cooling"
+      ]
+    }
+  ]
+}

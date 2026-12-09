@@ -1,0 +1,92 @@
+{
+  "title": "Measurements and Instrumentation",
+  "code": "110601",
+  "category": "theory",
+  "unitCount": 6,
+  "units": [
+    {
+      "title": "Unit 1.0: Concepts Relating to Measurements",
+      "hours": null,
+      "topics": [
+        "True Value",
+        "Accuracy",
+        "Precision",
+        "Resolution",
+        "Drift",
+        "Hysteresis",
+        "Dead-band",
+        "Sensitivity"
+      ]
+    },
+    {
+      "title": "Unit 2.0: Errors and Statistical Analysis",
+      "hours": null,
+      "topics": [
+        "Errors In Measurements",
+        "Basic Statistical Analysis Applied To Measurements Mean",
+        "Standard Deviation",
+        "Six-sigma Estimation",
+        "Cpk"
+      ]
+    },
+    {
+      "title": "Unit 3.0: Sensors and Transducers",
+      "hours": null,
+      "topics": [
+        "Sensors And Transducers For Physical Parameters Temperature",
+        "Pressure",
+        "Torque",
+        "Flow",
+        "Speed And Position Sensors"
+      ]
+    },
+    {
+      "title": "Unit 4.0: Current and Voltage Measurements",
+      "hours": null,
+      "topics": [
+        "Current And Voltage Measurements",
+        "Shunts",
+        "Potential Dividers",
+        "Instrument Transformers",
+        "Hall Sensors"
+      ]
+    },
+    {
+      "title": "Unit 5.0: Measurements of R, L, C and Instruments",
+      "hours": null,
+      "topics": [
+        "Measurements Of R",
+        "L And C",
+        "Digital Multi-meter",
+        "True Rms Meters",
+        "Clamp-on Meters",
+        "Meggers",
+        "Digital Storage Oscilloscope"
+      ]
+    },
+    {
+      "title": "Unit 6.0: Biomedical Instruments",
+      "hours": null,
+      "topics": [
+        "Basic Components Of Bio-medical Instruments",
+        "Bio-electric Signals & Recording Electrodes",
+        "Transducers",
+        "Recording And Display Devices",
+        "Patient Care And Monitoring Systems",
+        "Cardiovascular Measurements Blood Pressure",
+        "Blood Flow",
+        "Cardiac Output",
+        "Heart Sounds Etc",
+        "Instrumentation For Respiratory And Nervous Systems",
+        "Analysis Of Eeg",
+        "Ecg",
+        "Emg",
+        "Eog And Action Potentials",
+        "Non- Invasive Diagnostic Measurements Temperature",
+        "Ultrasonic Diagnosis",
+        "Cat Scan Techniques",
+        "Sensory Measurements Motor Response"
+      ]
+    }
+  ]
+}

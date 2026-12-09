@@ -1,0 +1,65 @@
+{
+  "title": "Indian Knowledge System",
+  "code": "115307",
+  "category": "theory",
+  "unitCount": 6,
+  "units": [
+    {
+      "title": "Unit 1.0: Introduction to Indian Knowledge Systems",
+      "hours": null,
+      "topics": [
+        "Overview of IKS",
+        "Organization of IKS",
+        "Conception and constitution of knowledge in indian tradition",
+        "The oral tradition",
+        "Models and strategies of IKS"
+      ]
+    },
+    {
+      "title": "Unit 2.0: Overview of IKS Domains",
+      "hours": null,
+      "topics": [
+        "The vedasas the basis of IKS",
+        "Overview of all the six vedängas"
+      ]
+    },
+    {
+      "title": "Unit 3.0: Relevance in Current Technical Education System I",
+      "hours": null,
+      "topics": [
+        "Relevance of following IKS domains in present technical education system: arthashastra (indian economics and political systems)",
+        "Ganitaand jyamiti(indianmathematics",
+        "Astronomy and geometry",
+        "Rasayana (indianchemical sciences)"
+      ]
+    },
+    {
+      "title": "Unit 4.0: Relevance in Current Technical Education System II",
+      "hours": null,
+      "topics": [
+        "Ayurveda (indian biological sciences / diet & nutrition)",
+        "Jyotishvidya (observational astronomy and calendar systems)",
+        "Prakriti vidya(indian system of terrestrial/ material sciences/ecology and atmospheric sciences)"
+      ]
+    },
+    {
+      "title": "Unit 5.0: Relevance in Current Technical Education System III",
+      "hours": null,
+      "topics": [
+        "Vastu vidya(indian system of aesthetics-iconography and built-environment /architecture)",
+        "Nyayashastra(indian systems of social ethics",
+        "Logic and law)"
+      ]
+    },
+    {
+      "title": "Unit 6.0: Advanced IKS Domains",
+      "hours": null,
+      "topics": [
+        "Shilpa andnatyashastra (indian classical arts: performing and fine arts)",
+        "Sankhyaand yoga darshna(indian psychology",
+        "Yoga and consciousness studies)",
+        "Vrikshayurveda(plant science/sustainable agriculture/food preservation methods)"
+      ]
+    }
+  ]
+}

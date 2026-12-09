@@ -1,0 +1,33 @@
+{
+  "title": "Dynamics of Machinery Lab",
+  "code": "162501P",
+  "category": "lab",
+  "unitCount": 2,
+  "units": [
+    {
+      "title": "Topics Part 1",
+      "hours": null,
+      "topics": [
+        "Determination of inertia forces",
+        "Piston effort",
+        "And turning moment for a given crank speed",
+        "Experimental/graphical evaluation of correction torque for uniform speed operation",
+        "Construction of turning moment diagram and calculation of flywheel energy fluctuations",
+        "Determination of moment of inertia of a flywheel and coefficient of fluctuation of speed",
+        "Construction of cam profiles for different follower motions (SHM, Uniform velocity, Uniform acceleration)",
+        "Graphical construction of cams with specified contours (roller follower, Flat-faced follower)",
+        "Determination of gyroscopic couple and verification of gyroscopic principles",
+        "Static and dynamic balancing of rotating masses using balancing apparatus",
+        "Study of primary and secondary unbalanced forces in single-cylinder or multi- cylinder engines",
+        "Determination of natural frequency",
+        "Damping factor",
+        "And transmissibility for free and forced vibrations"
+      ]
+    },
+    {
+      "title": "Prescribed Experiments",
+      "hours": null,
+      "topics": []
+    }
+  ]
+}

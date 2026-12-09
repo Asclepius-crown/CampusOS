@@ -1,0 +1,30 @@
+{
+  "title": "Deep Learning Lab",
+  "code": "155701P",
+  "category": "lab",
+  "unitCount": 2,
+  "units": [
+    {
+      "title": "Topics Part 1",
+      "hours": null,
+      "topics": [
+        "Write a program to implement a single-layer perceptron for binary classification",
+        "Build an MLP classifier using a custom forward pass and backpropagation",
+        "Implement Backward propagation neural network",
+        "Implement Gradient Descent, SGD, and Momentum on a simple function and plot convergence",
+        "Write a program to perform manual convolution on an image using a custom filter (edge detection / blur)",
+        "Build a CNN on MNIST / CIFAR-10 using PyTorch or TensorFlow",
+        "Train, test, and report accuracy",
+        "Use a pretrained model (VGG16 / ResNet50) and fine-tune it on a small dataset",
+        "RNN / LSTM for Text Generation, sentiment analysis",
+        "Implement LSTM-based text generation on a small text corpus (e.g., nursery rhymes)",
+        "Build a Denoising Autoencoder to remove noise from images (MNIST/CIFAR-10)"
+      ]
+    },
+    {
+      "title": "Prescribed Experiments",
+      "hours": null,
+      "topics": []
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "title": "Induction Program",
+  "code": "100701",
+  "category": "theory",
+  "unitCount": 1,
+  "units": [
+    {
+      "title": "Topics Part 1",
+      "hours": null,
+      "topics": [
+        "Physical Activity",
+        "Creative Arts",
+        "Universal Human Values",
+        "Literary Proficiency Modules",
+        "Lectures by Eminent People",
+        "Visits to local Areas",
+        "Familiarization to Dept./Branch & Innovations"
+      ]
+    }
+  ]
+}

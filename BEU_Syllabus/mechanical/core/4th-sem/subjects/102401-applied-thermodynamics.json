@@ -1,0 +1,78 @@
+{
+  "title": "Applied Thermodynamics",
+  "code": "102401",
+  "category": "theory",
+  "unitCount": 6,
+  "units": [
+    {
+      "title": "Unit 1.0",
+      "hours": null,
+      "topics": [
+        "Introduction to solid, liquid and gaseous fuels",
+        "Stoichiometry",
+        "Exhaust gas analysis",
+        "First law analysis of combustion reactions",
+        "Heat calculations using enthalpy tables",
+        "Adiabatic flame temperature",
+        "Chemical equilibrium and equilibrium composition calculations using free energy"
+      ]
+    },
+    {
+      "title": "Unit 2.0",
+      "hours": null,
+      "topics": [
+        "Thermodynamic cycles: Air standard Otto, Diesel and Dual Cycles",
+        "Air standard Brayton cycle",
+        "Effect of reheat, regeneration and intercooling",
+        "Combined gas and vapor power cycles",
+        "Vapor power cycles Rankine cycle with superheat, reheat and regeneration",
+        "Exergy analysis",
+        "Supercritical and ultra-super-critical Rankine cycle",
+        "Gas power cycles"
+      ]
+    },
+    {
+      "title": "Unit 3.0",
+      "hours": null,
+      "topics": [
+        "Refrigeration System: Simple Vapor compression refrigeration cycle and Vapor Absorption Cycle",
+        "Refrigerants and their properties"
+      ]
+    },
+    {
+      "title": "Unit 4.0",
+      "hours": null,
+      "topics": [
+        "Reciprocating compressors",
+        "Staging of reciprocating compressors",
+        "Optimal stage pressure ratio",
+        "Effect of intercooling",
+        "Minimum work for multistage reciprocating compressors"
+      ]
+    },
+    {
+      "title": "Unit 5.0",
+      "hours": null,
+      "topics": [
+        "Analysis of steam turbines",
+        "Velocity and pressure compounding of steam turbines"
+      ]
+    },
+    {
+      "title": "Unit 6.0",
+      "hours": null,
+      "topics": [
+        "Basics of compressible flow",
+        "Stagnation properties",
+        "Isentropic flow of a perfect gas through a nozzle",
+        "Choked flow",
+        "Subsonic and supersonic flows",
+        "Normal shocks",
+        "Use of ideal gas tables for isentropic flow and normal shock flow",
+        "Flow of steam and refrigerant through nozzle",
+        "Super saturation compressible flow in diffusers",
+        "Efficiency of nozzle and diffuser"
+      ]
+    }
+  ]
+}

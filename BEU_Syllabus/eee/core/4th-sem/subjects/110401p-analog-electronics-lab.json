@@ -1,0 +1,30 @@
+{
+  "title": "Analog Electronics Lab",
+  "code": "110401P",
+  "category": "lab",
+  "unitCount": 2,
+  "units": [
+    {
+      "title": "Topics Part 1",
+      "hours": null,
+      "topics": [
+        "To verify and plot the V-I characteristics of silicon diode & Zener diode in forward and reverse bias.",
+        "To verify and plot the wave form of half wave rectifier & full wave rectifier",
+        "To verify and draw input and output characteristics of BJT (PNP or NPN) in CE, CB & CC configuration.",
+        "To study h- parameter of transistors in C.E configuration, C.B configuration & C.C configuration",
+        "To study Wein bridge oscillator.",
+        "To study phase shift oscillator.",
+        "To study of clipping circuit.",
+        "To study of clamping circuit.",
+        "To study of characteristics of MOSFET",
+        "To study the operational amplifier as differentiator& integrator.",
+        "To study the operational amplifier as inverting amplifier & non inverting Amplifier."
+      ]
+    },
+    {
+      "title": "Prescribed Experiments",
+      "hours": null,
+      "topics": []
+    }
+  ]
+}

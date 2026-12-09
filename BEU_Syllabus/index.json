@@ -1,0 +1,1402 @@
+{
+  "generatedAt": "2026-12-09T10:02:26.186Z",
+  "sourceUrl": "https://www.beuconnect.in",
+  "branches": [
+    {
+      "branch": "Computer Science & Eng. (CSE)",
+      "branchSlug": "cse",
+      "tracks": [
+        {
+          "track": "Core / Standard Curriculum",
+          "trackSlug": "core",
+          "semesters": [
+            {
+              "semester": "1st Semester",
+              "semesterSlug": "1st-sem",
+              "url": "https://www.beuconnect.in/syllabus/cse/1st-sem",
+              "status": "ok",
+              "courseCount": 10,
+              "totalCredits": 20
+            },
+            {
+              "semester": "2nd Semester",
+              "semesterSlug": "2nd-sem",
+              "url": "https://www.beuconnect.in/syllabus/cse/2nd-sem",
+              "status": "ok",
+              "courseCount": 10,
+              "totalCredits": 20
+            },
+            {
+              "semester": "3rd Semester",
+              "semesterSlug": "3rd-sem",
+              "url": "https://www.beuconnect.in/syllabus/cse/3rd-sem",
+              "status": "ok",
+              "courseCount": 12,
+              "totalCredits": 25
+            },
+            {
+              "semester": "4th Semester",
+              "semesterSlug": "4th-sem",
+              "url": "https://www.beuconnect.in/syllabus/cse/4th-sem",
+              "status": "ok",
+              "courseCount": 11,
+              "totalCredits": 26
+            },
+            {
+              "semester": "5th Semester",
+              "semesterSlug": "5th-sem",
+              "url": "https://www.beuconnect.in/syllabus/cse/5th-sem",
+              "status": "ok",
+              "courseCount": 10,
+              "totalCredits": 22
+            },
+            {
+              "semester": "6th Semester",
+              "semesterSlug": "6th-sem",
+              "url": "https://www.beuconnect.in/syllabus/cse/6th-sem",
+              "status": "ok",
+              "courseCount": 9,
+              "totalCredits": 23
+            },
+            {
+              "semester": "7th Semester",
+              "semesterSlug": "7th-sem",
+              "url": "https://www.beuconnect.in/syllabus/cse/7th-sem",
+              "status": "ok",
+              "courseCount": 8,
+              "totalCredits": 27
+            },
+            {
+              "semester": "8th Semester",
+              "semesterSlug": "8th-sem",
+              "url": "https://www.beuconnect.in/syllabus/cse/8th-sem",
+              "status": "ok",
+              "courseCount": 5,
+              "totalCredits": 18
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "branch": "First Year (Common) (FIRST-YEAR)",
+      "branchSlug": "first-year",
+      "tracks": [
+        {
+          "track": "Core / Standard Curriculum",
+          "trackSlug": "core",
+          "semesters": [
+            {
+              "semester": "1st Semester",
+              "semesterSlug": "1st-sem",
+              "url": "https://www.beuconnect.in/syllabus/first-year/1st-sem",
+              "status": "ok",
+              "courseCount": 17,
+              "totalCredits": 20
+            },
+            {
+              "semester": "2nd Semester",
+              "semesterSlug": "2nd-sem",
+              "url": "https://www.beuconnect.in/syllabus/first-year/2nd-sem",
+              "status": "ok",
+              "courseCount": 19,
+              "totalCredits": 20
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "branch": "Civil Engineering (CIVIL)",
+      "branchSlug": "civil",
+      "tracks": [
+        {
+          "track": "Core / Standard Curriculum",
+          "trackSlug": "core",
+          "semesters": [
+            {
+              "semester": "1st Semester",
+              "semesterSlug": "1st-sem",
+              "url": "https://www.beuconnect.in/syllabus/civil/1st-sem",
+              "status": "ok",
+              "courseCount": 10,
+              "totalCredits": 20
+            },
+            {
+              "semester": "2nd Semester",
+              "semesterSlug": "2nd-sem",
+              "url": "https://www.beuconnect.in/syllabus/civil/2nd-sem",
+              "status": "ok",
+              "courseCount": 10,
+              "totalCredits": 20
+            },
+            {
+              "semester": "3rd Semester",
+              "semesterSlug": "3rd-sem",
+              "url": "https://www.beuconnect.in/syllabus/civil/3rd-sem",
+              "status": "ok",
+              "courseCount": 12,
+              "totalCredits": 25
+            },
+            {
+              "semester": "4th Semester",
+              "semesterSlug": "4th-sem",
+              "url": "https://www.beuconnect.in/syllabus/civil/4th-sem",
+              "status": "ok",
+              "courseCount": 13,
+              "totalCredits": 26
+            },
+            {
+              "semester": "5th Semester",
+              "semesterSlug": "5th-sem",
+              "url": "https://www.beuconnect.in/syllabus/civil/5th-sem",
+              "status": "ok",
+              "courseCount": 13,
+              "totalCredits": 26
+            },
+            {
+              "semester": "6th Semester",
+              "semesterSlug": "6th-sem",
+              "url": "https://www.beuconnect.in/syllabus/civil/6th-sem",
+              "status": "ok",
+              "courseCount": 8,
+              "totalCredits": 20
+            },
+            {
+              "semester": "7th Semester",
+              "semesterSlug": "7th-sem",
+              "url": "https://www.beuconnect.in/syllabus/civil/7th-sem",
+              "status": "ok",
+              "courseCount": 7,
+              "totalCredits": 25
+            },
+            {
+              "semester": "8th Semester",
+              "semesterSlug": "8th-sem",
+              "url": "https://www.beuconnect.in/syllabus/civil/8th-sem",
+              "status": "ok",
+              "courseCount": 5,
+              "totalCredits": 18
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "branch": "Mechanical Engineering (MECHANICAL)",
+      "branchSlug": "mechanical",
+      "tracks": [
+        {
+          "track": "Core / Standard Curriculum",
+          "trackSlug": "core",
+          "semesters": [
+            {
+              "semester": "1st Semester",
+              "semesterSlug": "1st-sem",
+              "url": "https://www.beuconnect.in/syllabus/mechanical/1st-sem",
+              "status": "ok",
+              "courseCount": 10,
+              "totalCredits": 20
+            },
+            {
+              "semester": "2nd Semester",
+              "semesterSlug": "2nd-sem",
+              "url": "https://www.beuconnect.in/syllabus/mechanical/2nd-sem",
+              "status": "ok",
+              "courseCount": 10,
+              "totalCredits": 20
+            },
+            {
+              "semester": "3rd Semester",
+              "semesterSlug": "3rd-sem",
+              "url": "https://www.beuconnect.in/syllabus/mechanical/3rd-sem",
+              "status": "ok",
+              "courseCount": 10,
+              "totalCredits": 24
+            },
+            {
+              "semester": "4th Semester",
+              "semesterSlug": "4th-sem",
+              "url": "https://www.beuconnect.in/syllabus/mechanical/4th-sem",
+              "status": "ok",
+              "courseCount": 9,
+              "totalCredits": 24
+            },
+            {
+              "semester": "5th Semester",
+              "semesterSlug": "5th-sem",
+              "url": "https://www.beuconnect.in/syllabus/mechanical/5th-sem",
+              "status": "ok",
+              "courseCount": 10,
+              "totalCredits": 24
+            },
+            {
+              "semester": "6th Semester",
+              "semesterSlug": "6th-sem",
+              "url": "https://www.beuconnect.in/syllabus/mechanical/6th-sem",
+              "status": "ok",
+              "courseCount": 11,
+              "totalCredits": 26
+            },
+            {
+              "semester": "7th Semester",
+              "semesterSlug": "7th-sem",
+              "url": "https://www.beuconnect.in/syllabus/mechanical/7th-sem",
+              "status": "ok",
+              "courseCount": 8,
+              "totalCredits": 27.5
+            },
+            {
+              "semester": "8th Semester",
+              "semesterSlug": "8th-sem",
+              "url": "https://www.beuconnect.in/syllabus/mechanical/8th-sem",
+              "status": "ok",
+              "courseCount": 5,
+              "totalCredits": 18
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "branch": "Electrical Engineering (ELECTRICAL)",
+      "branchSlug": "electrical",
+      "tracks": [
+        {
+          "track": "Core / Standard Curriculum",
+          "trackSlug": "core",
+          "semesters": [
+            {
+              "semester": "1st Semester",
+              "semesterSlug": "1st-sem",
+              "url": "https://www.beuconnect.in/syllabus/electrical/1st-sem",
+              "status": "ok",
+              "courseCount": 10,
+              "totalCredits": 20
+            },
+            {
+              "semester": "2nd Semester",
+              "semesterSlug": "2nd-sem",
+              "url": "https://www.beuconnect.in/syllabus/electrical/2nd-sem",
+              "status": "ok",
+              "courseCount": 10,
+              "totalCredits": 20
+            },
+            {
+              "semester": "3rd Semester",
+              "semesterSlug": "3rd-sem",
+              "url": "https://www.beuconnect.in/syllabus/electrical/3rd-sem",
+              "status": "ok",
+              "courseCount": 11,
+              "totalCredits": 28
+            },
+            {
+              "semester": "4th Semester",
+              "semesterSlug": "4th-sem",
+              "url": "https://www.beuconnect.in/syllabus/electrical/4th-sem",
+              "status": "ok",
+              "courseCount": 10,
+              "totalCredits": 26
+            },
+            {
+              "semester": "5th Semester",
+              "semesterSlug": "5th-sem",
+              "url": "https://www.beuconnect.in/syllabus/electrical/5th-sem",
+              "status": "ok",
+              "courseCount": 11,
+              "totalCredits": 27
+            },
+            {
+              "semester": "6th Semester",
+              "semesterSlug": "6th-sem",
+              "url": "https://www.beuconnect.in/syllabus/electrical/6th-sem",
+              "status": "ok",
+              "courseCount": 11,
+              "totalCredits": 26
+            },
+            {
+              "semester": "7th Semester",
+              "semesterSlug": "7th-sem",
+              "url": "https://www.beuconnect.in/syllabus/electrical/7th-sem",
+              "status": "ok",
+              "courseCount": 8,
+              "totalCredits": 27
+            },
+            {
+              "semester": "8th Semester",
+              "semesterSlug": "8th-sem",
+              "url": "https://www.beuconnect.in/syllabus/electrical/8th-sem",
+              "status": "ok",
+              "courseCount": 5,
+              "totalCredits": 18
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "branch": "Electronics & Comm. Eng. (ECE)",
+      "branchSlug": "ece",
+      "tracks": [
+        {
+          "track": "Core / Standard Curriculum",
+          "trackSlug": "core",
+          "semesters": [
+            {
+              "semester": "1st Semester",
+              "semesterSlug": "1st-sem",
+              "url": "https://www.beuconnect.in/syllabus/ece/1st-sem",
+              "status": "ok",
+              "courseCount": 10,
+              "totalCredits": 20
+            },
+            {
+              "semester": "2nd Semester",
+              "semesterSlug": "2nd-sem",
+              "url": "https://www.beuconnect.in/syllabus/ece/2nd-sem",
+              "status": "ok",
+              "courseCount": 10,
+              "totalCredits": 20
+            },
+            {
+              "semester": "3rd Semester",
+              "semesterSlug": "3rd-sem",
+              "url": "https://www.beuconnect.in/syllabus/ece/3rd-sem",
+              "status": "ok",
+              "courseCount": 10,
+              "totalCredits": 24
+            },
+            {
+              "semester": "4th Semester",
+              "semesterSlug": "4th-sem",
+              "url": "https://www.beuconnect.in/syllabus/ece/4th-sem",
+              "status": "ok",
+              "courseCount": 10,
+              "totalCredits": 23
+            },
+            {
+              "semester": "5th Semester",
+              "semesterSlug": "5th-sem",
+              "url": "https://www.beuconnect.in/syllabus/ece/5th-sem",
+              "status": "ok",
+              "courseCount": 9,
+              "totalCredits": 24
+            },
+            {
+              "semester": "6th Semester",
+              "semesterSlug": "6th-sem",
+              "url": "https://www.beuconnect.in/syllabus/ece/6th-sem",
+              "status": "ok",
+              "courseCount": 9,
+              "totalCredits": 21
+            },
+            {
+              "semester": "7th Semester",
+              "semesterSlug": "7th-sem",
+              "url": "https://www.beuconnect.in/syllabus/ece/7th-sem",
+              "status": "ok",
+              "courseCount": 8,
+              "totalCredits": 29
+            },
+            {
+              "semester": "8th Semester",
+              "semesterSlug": "8th-sem",
+              "url": "https://www.beuconnect.in/syllabus/ece/8th-sem",
+              "status": "ok",
+              "courseCount": 5,
+              "totalCredits": 18
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "branch": "Electrical & Electronics (EEE)",
+      "branchSlug": "eee",
+      "tracks": [
+        {
+          "track": "Core / Standard Curriculum",
+          "trackSlug": "core",
+          "semesters": [
+            {
+              "semester": "1st Semester",
+              "semesterSlug": "1st-sem",
+              "url": "https://www.beuconnect.in/syllabus/eee/1st-sem",
+              "status": "ok",
+              "courseCount": 10,
+              "totalCredits": 20
+            },
+            {
+              "semester": "2nd Semester",
+              "semesterSlug": "2nd-sem",
+              "url": "https://www.beuconnect.in/syllabus/eee/2nd-sem",
+              "status": "ok",
+              "courseCount": 10,
+              "totalCredits": 20
+            },
+            {
+              "semester": "3rd Semester",
+              "semesterSlug": "3rd-sem",
+              "url": "https://www.beuconnect.in/syllabus/eee/3rd-sem",
+              "status": "ok",
+              "courseCount": 10,
+              "totalCredits": 26
+            },
+            {
+              "semester": "4th Semester",
+              "semesterSlug": "4th-sem",
+              "url": "https://www.beuconnect.in/syllabus/eee/4th-sem",
+              "status": "ok",
+              "courseCount": 10,
+              "totalCredits": 26
+            },
+            {
+              "semester": "5th Semester",
+              "semesterSlug": "5th-sem",
+              "url": "https://www.beuconnect.in/syllabus/eee/5th-sem",
+              "status": "ok",
+              "courseCount": 11,
+              "totalCredits": 26
+            },
+            {
+              "semester": "6th Semester",
+              "semesterSlug": "6th-sem",
+              "url": "https://www.beuconnect.in/syllabus/eee/6th-sem",
+              "status": "ok",
+              "courseCount": 10,
+              "totalCredits": 25
+            },
+            {
+              "semester": "7th Semester",
+              "semesterSlug": "7th-sem",
+              "url": "https://www.beuconnect.in/syllabus/eee/7th-sem",
+              "status": "ok",
+              "courseCount": 7,
+              "totalCredits": 27
+            },
+            {
+              "semester": "8th Semester",
+              "semesterSlug": "8th-sem",
+              "url": "https://www.beuconnect.in/syllabus/eee/8th-sem",
+              "status": "ok",
+              "courseCount": 5,
+              "totalCredits": 18
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "branch": "Information Technology (IT)",
+      "branchSlug": "it",
+      "tracks": [
+        {
+          "track": "Core / Standard Curriculum",
+          "trackSlug": "core",
+          "semesters": [
+            {
+              "semester": "1st Semester",
+              "semesterSlug": "1st-sem",
+              "url": "https://www.beuconnect.in/syllabus/it/1st-sem",
+              "status": "ok",
+              "courseCount": 10,
+              "totalCredits": 20
+            },
+            {
+              "semester": "2nd Semester",
+              "semesterSlug": "2nd-sem",
+              "url": "https://www.beuconnect.in/syllabus/it/2nd-sem",
+              "status": "ok",
+              "courseCount": 10,
+              "totalCredits": 20
+            },
+            {
+              "semester": "3rd Semester",
+              "semesterSlug": "3rd-sem",
+              "url": "https://www.beuconnect.in/syllabus/it/3rd-sem",
+              "status": "ok",
+              "courseCount": 12,
+              "totalCredits": 25
+            },
+            {
+              "semester": "4th Semester",
+              "semesterSlug": "4th-sem",
+              "url": "https://www.beuconnect.in/syllabus/it/4th-sem",
+              "status": "ok",
+              "courseCount": 11,
+              "totalCredits": 26
+            },
+            {
+              "semester": "5th Semester",
+              "semesterSlug": "5th-sem",
+              "url": "https://www.beuconnect.in/syllabus/it/5th-sem",
+              "status": "ok",
+              "courseCount": 10,
+              "totalCredits": 22
+            },
+            {
+              "semester": "6th Semester",
+              "semesterSlug": "6th-sem",
+              "url": "https://www.beuconnect.in/syllabus/it/6th-sem",
+              "status": "ok",
+              "courseCount": 11,
+              "totalCredits": 23
+            },
+            {
+              "semester": "7th Semester",
+              "semesterSlug": "7th-sem",
+              "url": "https://www.beuconnect.in/syllabus/it/7th-sem",
+              "status": "ok",
+              "courseCount": 7,
+              "totalCredits": 27
+            },
+            {
+              "semester": "8th Semester",
+              "semesterSlug": "8th-sem",
+              "url": "https://www.beuconnect.in/syllabus/it/8th-sem",
+              "status": "ok",
+              "courseCount": 5,
+              "totalCredits": 18
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "branch": "Chemical Engineering (CHEMICAL)",
+      "branchSlug": "chemical",
+      "tracks": [
+        {
+          "track": "Core / Standard Curriculum",
+          "trackSlug": "core",
+          "semesters": [
+            {
+              "semester": "1st Semester",
+              "semesterSlug": "1st-sem",
+              "url": "https://www.beuconnect.in/syllabus/chemical/1st-sem",
+              "status": "ok",
+              "courseCount": 10,
+              "totalCredits": 20
+            },
+            {
+              "semester": "2nd Semester",
+              "semesterSlug": "2nd-sem",
+              "url": "https://www.beuconnect.in/syllabus/chemical/2nd-sem",
+              "status": "ok",
+              "courseCount": 9,
+              "totalCredits": 20
+            },
+            {
+              "semester": "3rd Semester",
+              "semesterSlug": "3rd-sem",
+              "url": "https://www.beuconnect.in/syllabus/chemical/3rd-sem",
+              "status": "ok",
+              "courseCount": 11,
+              "totalCredits": 26
+            },
+            {
+              "semester": "4th Semester",
+              "semesterSlug": "4th-sem",
+              "url": "https://www.beuconnect.in/syllabus/chemical/4th-sem",
+              "status": "ok",
+              "courseCount": 10,
+              "totalCredits": 21
+            },
+            {
+              "semester": "5th Semester",
+              "semesterSlug": "5th-sem",
+              "url": "https://www.beuconnect.in/syllabus/chemical/5th-sem",
+              "status": "unavailable",
+              "courseCount": 0,
+              "totalCredits": null
+            },
+            {
+              "semester": "6th Semester",
+              "semesterSlug": "6th-sem",
+              "url": "https://www.beuconnect.in/syllabus/chemical/6th-sem",
+              "status": "ok",
+              "courseCount": 10,
+              "totalCredits": 20
+            },
+            {
+              "semester": "7th Semester",
+              "semesterSlug": "7th-sem",
+              "url": "https://www.beuconnect.in/syllabus/chemical/7th-sem",
+              "status": "ok",
+              "courseCount": 6,
+              "totalCredits": 23
+            },
+            {
+              "semester": "8th Semester",
+              "semesterSlug": "8th-sem",
+              "url": "https://www.beuconnect.in/syllabus/chemical/8th-sem",
+              "status": "ok",
+              "courseCount": 6,
+              "totalCredits": 18
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "branch": "Mining Engineering (MINING)",
+      "branchSlug": "mining",
+      "tracks": [
+        {
+          "track": "Core / Standard Curriculum",
+          "trackSlug": "core",
+          "semesters": [
+            {
+              "semester": "1st Semester",
+              "semesterSlug": "1st-sem",
+              "url": "https://www.beuconnect.in/syllabus/mining/1st-sem",
+              "status": "ok",
+              "courseCount": 10,
+              "totalCredits": 20
+            },
+            {
+              "semester": "2nd Semester",
+              "semesterSlug": "2nd-sem",
+              "url": "https://www.beuconnect.in/syllabus/mining/2nd-sem",
+              "status": "ok",
+              "courseCount": 10,
+              "totalCredits": 20
+            },
+            {
+              "semester": "3rd Semester",
+              "semesterSlug": "3rd-sem",
+              "url": "https://www.beuconnect.in/syllabus/mining/3rd-sem",
+              "status": "ok",
+              "courseCount": 11,
+              "totalCredits": 26
+            },
+            {
+              "semester": "4th Semester",
+              "semesterSlug": "4th-sem",
+              "url": "https://www.beuconnect.in/syllabus/mining/4th-sem",
+              "status": "ok",
+              "courseCount": 10,
+              "totalCredits": 20
+            },
+            {
+              "semester": "5th Semester",
+              "semesterSlug": "5th-sem",
+              "url": "https://www.beuconnect.in/syllabus/mining/5th-sem",
+              "status": "ok",
+              "courseCount": 10,
+              "totalCredits": 23
+            },
+            {
+              "semester": "6th Semester",
+              "semesterSlug": "6th-sem",
+              "url": "https://www.beuconnect.in/syllabus/mining/6th-sem",
+              "status": "ok",
+              "courseCount": 9,
+              "totalCredits": 20
+            },
+            {
+              "semester": "7th Semester",
+              "semesterSlug": "7th-sem",
+              "url": "https://www.beuconnect.in/syllabus/mining/7th-sem",
+              "status": "ok",
+              "courseCount": 7,
+              "totalCredits": 26
+            },
+            {
+              "semester": "8th Semester",
+              "semesterSlug": "8th-sem",
+              "url": "https://www.beuconnect.in/syllabus/mining/8th-sem",
+              "status": "ok",
+              "courseCount": 5,
+              "totalCredits": 18
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "branch": "Aeronautical Engineering (AERONAUTICAL)",
+      "branchSlug": "aeronautical",
+      "tracks": [
+        {
+          "track": "Core / Standard Curriculum",
+          "trackSlug": "core",
+          "semesters": [
+            {
+              "semester": "1st Semester",
+              "semesterSlug": "1st-sem",
+              "url": "https://www.beuconnect.in/syllabus/aeronautical/1st-sem",
+              "status": "ok",
+              "courseCount": 10,
+              "totalCredits": 20
+            },
+            {
+              "semester": "2nd Semester",
+              "semesterSlug": "2nd-sem",
+              "url": "https://www.beuconnect.in/syllabus/aeronautical/2nd-sem",
+              "status": "ok",
+              "courseCount": 10,
+              "totalCredits": 20
+            },
+            {
+              "semester": "3rd Semester",
+              "semesterSlug": "3rd-sem",
+              "url": "https://www.beuconnect.in/syllabus/aeronautical/3rd-sem",
+              "status": "ok",
+              "courseCount": 9,
+              "totalCredits": 22
+            },
+            {
+              "semester": "4th Semester",
+              "semesterSlug": "4th-sem",
+              "url": "https://www.beuconnect.in/syllabus/aeronautical/4th-sem",
+              "status": "ok",
+              "courseCount": 11,
+              "totalCredits": 27
+            },
+            {
+              "semester": "5th Semester",
+              "semesterSlug": "5th-sem",
+              "url": "https://www.beuconnect.in/syllabus/aeronautical/5th-sem",
+              "status": "ok",
+              "courseCount": 8,
+              "totalCredits": 25
+            },
+            {
+              "semester": "6th Semester",
+              "semesterSlug": "6th-sem",
+              "url": "https://www.beuconnect.in/syllabus/aeronautical/6th-sem",
+              "status": "ok",
+              "courseCount": 10,
+              "totalCredits": 20.5
+            },
+            {
+              "semester": "7th Semester",
+              "semesterSlug": "7th-sem",
+              "url": "https://www.beuconnect.in/syllabus/aeronautical/7th-sem",
+              "status": "ok",
+              "courseCount": 7,
+              "totalCredits": 26
+            },
+            {
+              "semester": "8th Semester",
+              "semesterSlug": "8th-sem",
+              "url": "https://www.beuconnect.in/syllabus/aeronautical/8th-sem",
+              "status": "ok",
+              "courseCount": 6,
+              "totalCredits": 18
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "branch": "Biomedical Engineering (BIOMEDICAL)",
+      "branchSlug": "biomedical",
+      "tracks": [
+        {
+          "track": "Core / Standard Curriculum",
+          "trackSlug": "core",
+          "semesters": [
+            {
+              "semester": "1st Semester",
+              "semesterSlug": "1st-sem",
+              "url": "https://www.beuconnect.in/syllabus/biomedical/1st-sem",
+              "status": "ok",
+              "courseCount": 10,
+              "totalCredits": 20
+            },
+            {
+              "semester": "2nd Semester",
+              "semesterSlug": "2nd-sem",
+              "url": "https://www.beuconnect.in/syllabus/biomedical/2nd-sem",
+              "status": "unavailable",
+              "courseCount": 0,
+              "totalCredits": null
+            },
+            {
+              "semester": "3rd Semester",
+              "semesterSlug": "3rd-sem",
+              "url": "https://www.beuconnect.in/syllabus/biomedical/3rd-sem",
+              "status": "ok",
+              "courseCount": 8,
+              "totalCredits": null
+            },
+            {
+              "semester": "4th Semester",
+              "semesterSlug": "4th-sem",
+              "url": "https://www.beuconnect.in/syllabus/biomedical/4th-sem",
+              "status": "ok",
+              "courseCount": 10,
+              "totalCredits": null
+            },
+            {
+              "semester": "5th Semester",
+              "semesterSlug": "5th-sem",
+              "url": "https://www.beuconnect.in/syllabus/biomedical/5th-sem",
+              "status": "unavailable",
+              "courseCount": 0,
+              "totalCredits": null
+            },
+            {
+              "semester": "6th Semester",
+              "semesterSlug": "6th-sem",
+              "url": "https://www.beuconnect.in/syllabus/biomedical/6th-sem",
+              "status": "unavailable",
+              "courseCount": 0,
+              "totalCredits": null
+            },
+            {
+              "semester": "7th Semester",
+              "semesterSlug": "7th-sem",
+              "url": "https://www.beuconnect.in/syllabus/biomedical/7th-sem",
+              "status": "unavailable",
+              "courseCount": 0,
+              "totalCredits": null
+            },
+            {
+              "semester": "8th Semester",
+              "semesterSlug": "8th-sem",
+              "url": "https://www.beuconnect.in/syllabus/biomedical/8th-sem",
+              "status": "unavailable",
+              "courseCount": 0,
+              "totalCredits": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "branch": "Fire Tech. & Safety (FIRE)",
+      "branchSlug": "fire",
+      "tracks": [
+        {
+          "track": "Core / Standard Curriculum",
+          "trackSlug": "core",
+          "semesters": [
+            {
+              "semester": "1st Semester",
+              "semesterSlug": "1st-sem",
+              "url": "https://www.beuconnect.in/syllabus/fire/1st-sem",
+              "status": "ok",
+              "courseCount": 10,
+              "totalCredits": 20
+            },
+            {
+              "semester": "2nd Semester",
+              "semesterSlug": "2nd-sem",
+              "url": "https://www.beuconnect.in/syllabus/fire/2nd-sem",
+              "status": "ok",
+              "courseCount": 10,
+              "totalCredits": 20
+            },
+            {
+              "semester": "3rd Semester",
+              "semesterSlug": "3rd-sem",
+              "url": "https://www.beuconnect.in/syllabus/fire/3rd-sem",
+              "status": "ok",
+              "courseCount": 11,
+              "totalCredits": 24
+            },
+            {
+              "semester": "4th Semester",
+              "semesterSlug": "4th-sem",
+              "url": "https://www.beuconnect.in/syllabus/fire/4th-sem",
+              "status": "unavailable",
+              "courseCount": 0,
+              "totalCredits": null
+            },
+            {
+              "semester": "5th Semester",
+              "semesterSlug": "5th-sem",
+              "url": "https://www.beuconnect.in/syllabus/fire/5th-sem",
+              "status": "unavailable",
+              "courseCount": 0,
+              "totalCredits": null
+            },
+            {
+              "semester": "6th Semester",
+              "semesterSlug": "6th-sem",
+              "url": "https://www.beuconnect.in/syllabus/fire/6th-sem",
+              "status": "unavailable",
+              "courseCount": 0,
+              "totalCredits": null
+            },
+            {
+              "semester": "7th Semester",
+              "semesterSlug": "7th-sem",
+              "url": "https://www.beuconnect.in/syllabus/fire/7th-sem",
+              "status": "unavailable",
+              "courseCount": 0,
+              "totalCredits": null
+            },
+            {
+              "semester": "8th Semester",
+              "semesterSlug": "8th-sem",
+              "url": "https://www.beuconnect.in/syllabus/fire/8th-sem",
+              "status": "unavailable",
+              "courseCount": 0,
+              "totalCredits": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "branch": "Food Technology (FOOD)",
+      "branchSlug": "food",
+      "tracks": [
+        {
+          "track": "Core / Standard Curriculum",
+          "trackSlug": "core",
+          "semesters": [
+            {
+              "semester": "1st Semester",
+              "semesterSlug": "1st-sem",
+              "url": "https://www.beuconnect.in/syllabus/food/1st-sem",
+              "status": "ok",
+              "courseCount": 10,
+              "totalCredits": 20
+            },
+            {
+              "semester": "2nd Semester",
+              "semesterSlug": "2nd-sem",
+              "url": "https://www.beuconnect.in/syllabus/food/2nd-sem",
+              "status": "ok",
+              "courseCount": 10,
+              "totalCredits": 21
+            },
+            {
+              "semester": "3rd Semester",
+              "semesterSlug": "3rd-sem",
+              "url": "https://www.beuconnect.in/syllabus/food/3rd-sem",
+              "status": "ok",
+              "courseCount": 11,
+              "totalCredits": 25
+            },
+            {
+              "semester": "4th Semester",
+              "semesterSlug": "4th-sem",
+              "url": "https://www.beuconnect.in/syllabus/food/4th-sem",
+              "status": "unavailable",
+              "courseCount": 0,
+              "totalCredits": null
+            },
+            {
+              "semester": "5th Semester",
+              "semesterSlug": "5th-sem",
+              "url": "https://www.beuconnect.in/syllabus/food/5th-sem",
+              "status": "unavailable",
+              "courseCount": 0,
+              "totalCredits": null
+            },
+            {
+              "semester": "6th Semester",
+              "semesterSlug": "6th-sem",
+              "url": "https://www.beuconnect.in/syllabus/food/6th-sem",
+              "status": "unavailable",
+              "courseCount": 0,
+              "totalCredits": null
+            },
+            {
+              "semester": "7th Semester",
+              "semesterSlug": "7th-sem",
+              "url": "https://www.beuconnect.in/syllabus/food/7th-sem",
+              "status": "unavailable",
+              "courseCount": 0,
+              "totalCredits": null
+            },
+            {
+              "semester": "8th Semester",
+              "semesterSlug": "8th-sem",
+              "url": "https://www.beuconnect.in/syllabus/food/8th-sem",
+              "status": "unavailable",
+              "courseCount": 0,
+              "totalCredits": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "branch": "Robotics & Automation (ROBOTICS)",
+      "branchSlug": "robotics",
+      "tracks": [
+        {
+          "track": "Core / Standard Curriculum",
+          "trackSlug": "core",
+          "semesters": [
+            {
+              "semester": "1st Semester",
+              "semesterSlug": "1st-sem",
+              "url": "https://www.beuconnect.in/syllabus/robotics/1st-sem",
+              "status": "ok",
+              "courseCount": 10,
+              "totalCredits": 20
+            },
+            {
+              "semester": "2nd Semester",
+              "semesterSlug": "2nd-sem",
+              "url": "https://www.beuconnect.in/syllabus/robotics/2nd-sem",
+              "status": "ok",
+              "courseCount": 10,
+              "totalCredits": 20
+            },
+            {
+              "semester": "3rd Semester",
+              "semesterSlug": "3rd-sem",
+              "url": "https://www.beuconnect.in/syllabus/robotics/3rd-sem",
+              "status": "ok",
+              "courseCount": 10,
+              "totalCredits": 24
+            },
+            {
+              "semester": "4th Semester",
+              "semesterSlug": "4th-sem",
+              "url": "https://www.beuconnect.in/syllabus/robotics/4th-sem",
+              "status": "ok",
+              "courseCount": 10,
+              "totalCredits": 25
+            },
+            {
+              "semester": "5th Semester",
+              "semesterSlug": "5th-sem",
+              "url": "https://www.beuconnect.in/syllabus/robotics/5th-sem",
+              "status": "ok",
+              "courseCount": 9,
+              "totalCredits": 21
+            },
+            {
+              "semester": "6th Semester",
+              "semesterSlug": "6th-sem",
+              "url": "https://www.beuconnect.in/syllabus/robotics/6th-sem",
+              "status": "unavailable",
+              "courseCount": 0,
+              "totalCredits": null
+            },
+            {
+              "semester": "7th Semester",
+              "semesterSlug": "7th-sem",
+              "url": "https://www.beuconnect.in/syllabus/robotics/7th-sem",
+              "status": "unavailable",
+              "courseCount": 0,
+              "totalCredits": null
+            },
+            {
+              "semester": "8th Semester",
+              "semesterSlug": "8th-sem",
+              "url": "https://www.beuconnect.in/syllabus/robotics/8th-sem",
+              "status": "unavailable",
+              "courseCount": 0,
+              "totalCredits": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "branch": "Production Engineering (PRODUCTION)",
+      "branchSlug": "production",
+      "tracks": [
+        {
+          "track": "Core / Standard Curriculum",
+          "trackSlug": "core",
+          "semesters": [
+            {
+              "semester": "1st Semester",
+              "semesterSlug": "1st-sem",
+              "url": "https://www.beuconnect.in/syllabus/production/1st-sem",
+              "status": "unavailable",
+              "courseCount": 0,
+              "totalCredits": null
+            },
+            {
+              "semester": "2nd Semester",
+              "semesterSlug": "2nd-sem",
+              "url": "https://www.beuconnect.in/syllabus/production/2nd-sem",
+              "status": "unavailable",
+              "courseCount": 0,
+              "totalCredits": null
+            },
+            {
+              "semester": "3rd Semester",
+              "semesterSlug": "3rd-sem",
+              "url": "https://www.beuconnect.in/syllabus/production/3rd-sem",
+              "status": "unavailable",
+              "courseCount": 0,
+              "totalCredits": null
+            },
+            {
+              "semester": "4th Semester",
+              "semesterSlug": "4th-sem",
+              "url": "https://www.beuconnect.in/syllabus/production/4th-sem",
+              "status": "unavailable",
+              "courseCount": 0,
+              "totalCredits": null
+            },
+            {
+              "semester": "5th Semester",
+              "semesterSlug": "5th-sem",
+              "url": "https://www.beuconnect.in/syllabus/production/5th-sem",
+              "status": "unavailable",
+              "courseCount": 0,
+              "totalCredits": null
+            },
+            {
+              "semester": "6th Semester",
+              "semesterSlug": "6th-sem",
+              "url": "https://www.beuconnect.in/syllabus/production/6th-sem",
+              "status": "unavailable",
+              "courseCount": 0,
+              "totalCredits": null
+            },
+            {
+              "semester": "7th Semester",
+              "semesterSlug": "7th-sem",
+              "url": "https://www.beuconnect.in/syllabus/production/7th-sem",
+              "status": "unavailable",
+              "courseCount": 0,
+              "totalCredits": null
+            },
+            {
+              "semester": "8th Semester",
+              "semesterSlug": "8th-sem",
+              "url": "https://www.beuconnect.in/syllabus/production/8th-sem",
+              "status": "unavailable",
+              "courseCount": 0,
+              "totalCredits": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "branch": "Textile Engineering (TEXTILE)",
+      "branchSlug": "textile",
+      "tracks": [
+        {
+          "track": "Core / Standard Curriculum",
+          "trackSlug": "core",
+          "semesters": [
+            {
+              "semester": "1st Semester",
+              "semesterSlug": "1st-sem",
+              "url": "https://www.beuconnect.in/syllabus/textile/1st-sem",
+              "status": "unavailable",
+              "courseCount": 0,
+              "totalCredits": null
+            },
+            {
+              "semester": "2nd Semester",
+              "semesterSlug": "2nd-sem",
+              "url": "https://www.beuconnect.in/syllabus/textile/2nd-sem",
+              "status": "unavailable",
+              "courseCount": 0,
+              "totalCredits": null
+            },
+            {
+              "semester": "3rd Semester",
+              "semesterSlug": "3rd-sem",
+              "url": "https://www.beuconnect.in/syllabus/textile/3rd-sem",
+              "status": "unavailable",
+              "courseCount": 0,
+              "totalCredits": null
+            },
+            {
+              "semester": "4th Semester",
+              "semesterSlug": "4th-sem",
+              "url": "https://www.beuconnect.in/syllabus/textile/4th-sem",
+              "status": "unavailable",
+              "courseCount": 0,
+              "totalCredits": null
+            },
+            {
+              "semester": "5th Semester",
+              "semesterSlug": "5th-sem",
+              "url": "https://www.beuconnect.in/syllabus/textile/5th-sem",
+              "status": "unavailable",
+              "courseCount": 0,
+              "totalCredits": null
+            },
+            {
+              "semester": "6th Semester",
+              "semesterSlug": "6th-sem",
+              "url": "https://www.beuconnect.in/syllabus/textile/6th-sem",
+              "status": "unavailable",
+              "courseCount": 0,
+              "totalCredits": null
+            },
+            {
+              "semester": "7th Semester",
+              "semesterSlug": "7th-sem",
+              "url": "https://www.beuconnect.in/syllabus/textile/7th-sem",
+              "status": "unavailable",
+              "courseCount": 0,
+              "totalCredits": null
+            },
+            {
+              "semester": "8th Semester",
+              "semesterSlug": "8th-sem",
+              "url": "https://www.beuconnect.in/syllabus/textile/8th-sem",
+              "status": "unavailable",
+              "courseCount": 0,
+              "totalCredits": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "branch": "Biotechnology (BIOTECHNOLOGY)",
+      "branchSlug": "biotechnology",
+      "tracks": [
+        {
+          "track": "Core / Standard Curriculum",
+          "trackSlug": "core",
+          "semesters": [
+            {
+              "semester": "1st Semester",
+              "semesterSlug": "1st-sem",
+              "url": "https://www.beuconnect.in/syllabus/biotechnology/1st-sem",
+              "status": "unavailable",
+              "courseCount": 0,
+              "totalCredits": null
+            },
+            {
+              "semester": "2nd Semester",
+              "semesterSlug": "2nd-sem",
+              "url": "https://www.beuconnect.in/syllabus/biotechnology/2nd-sem",
+              "status": "unavailable",
+              "courseCount": 0,
+              "totalCredits": null
+            },
+            {
+              "semester": "3rd Semester",
+              "semesterSlug": "3rd-sem",
+              "url": "https://www.beuconnect.in/syllabus/biotechnology/3rd-sem",
+              "status": "unavailable",
+              "courseCount": 0,
+              "totalCredits": null
+            },
+            {
+              "semester": "4th Semester",
+              "semesterSlug": "4th-sem",
+              "url": "https://www.beuconnect.in/syllabus/biotechnology/4th-sem",
+              "status": "unavailable",
+              "courseCount": 0,
+              "totalCredits": null
+            },
+            {
+              "semester": "5th Semester",
+              "semesterSlug": "5th-sem",
+              "url": "https://www.beuconnect.in/syllabus/biotechnology/5th-sem",
+              "status": "unavailable",
+              "courseCount": 0,
+              "totalCredits": null
+            },
+            {
+              "semester": "6th Semester",
+              "semesterSlug": "6th-sem",
+              "url": "https://www.beuconnect.in/syllabus/biotechnology/6th-sem",
+              "status": "unavailable",
+              "courseCount": 0,
+              "totalCredits": null
+            },
+            {
+              "semester": "7th Semester",
+              "semesterSlug": "7th-sem",
+              "url": "https://www.beuconnect.in/syllabus/biotechnology/7th-sem",
+              "status": "unavailable",
+              "courseCount": 0,
+              "totalCredits": null
+            },
+            {
+              "semester": "8th Semester",
+              "semesterSlug": "8th-sem",
+              "url": "https://www.beuconnect.in/syllabus/biotechnology/8th-sem",
+              "status": "unavailable",
+              "courseCount": 0,
+              "totalCredits": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "branch": "VLSI Design & Technology (VLSI)",
+      "branchSlug": "vlsi",
+      "tracks": [
+        {
+          "track": "Core / Standard Curriculum",
+          "trackSlug": "core",
+          "semesters": [
+            {
+              "semester": "1st Semester",
+              "semesterSlug": "1st-sem",
+              "url": "https://www.beuconnect.in/syllabus/vlsi/1st-sem",
+              "status": "ok",
+              "courseCount": 10,
+              "totalCredits": 20
+            },
+            {
+              "semester": "2nd Semester",
+              "semesterSlug": "2nd-sem",
+              "url": "https://www.beuconnect.in/syllabus/vlsi/2nd-sem",
+              "status": "ok",
+              "courseCount": 10,
+              "totalCredits": 20
+            },
+            {
+              "semester": "3rd Semester",
+              "semesterSlug": "3rd-sem",
+              "url": "https://www.beuconnect.in/syllabus/vlsi/3rd-sem",
+              "status": "ok",
+              "courseCount": 10,
+              "totalCredits": 24
+            },
+            {
+              "semester": "4th Semester",
+              "semesterSlug": "4th-sem",
+              "url": "https://www.beuconnect.in/syllabus/vlsi/4th-sem",
+              "status": "ok",
+              "courseCount": 10,
+              "totalCredits": 23
+            },
+            {
+              "semester": "5th Semester",
+              "semesterSlug": "5th-sem",
+              "url": "https://www.beuconnect.in/syllabus/vlsi/5th-sem",
+              "status": "ok",
+              "courseCount": 10,
+              "totalCredits": 28
+            },
+            {
+              "semester": "6th Semester",
+              "semesterSlug": "6th-sem",
+              "url": "https://www.beuconnect.in/syllabus/vlsi/6th-sem",
+              "status": "unavailable",
+              "courseCount": 0,
+              "totalCredits": null
+            },
+            {
+              "semester": "7th Semester",
+              "semesterSlug": "7th-sem",
+              "url": "https://www.beuconnect.in/syllabus/vlsi/7th-sem",
+              "status": "unavailable",
+              "courseCount": 0,
+              "totalCredits": null
+            },
+            {
+              "semester": "8th Semester",
+              "semesterSlug": "8th-sem",
+              "url": "https://www.beuconnect.in/syllabus/vlsi/8th-sem",
+              "status": "unavailable",
+              "courseCount": 0,
+              "totalCredits": null
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

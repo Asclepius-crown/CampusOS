@@ -1,0 +1,59 @@
+{
+  "title": "Elements of Mechanical Engineering",
+  "code": "100204",
+  "category": "theory",
+  "unitCount": 6,
+  "units": [
+    {
+      "title": "Unit 1.0: Energy Resources",
+      "hours": null,
+      "topics": [
+        "Renewable or non-conventional sources of energy, their origin and various forms: solar, wind",
+        "Biogas and biomass energy, their merits & demerits, major applications: brief description",
+        "Non-renewable or conventional sources of energy: the fossil fuel",
+        "Coal, petroleum and natural gas"
+      ]
+    },
+    {
+      "title": "Unit 2.0: Review of Basic Concepts Of Thermodynamics",
+      "hours": null,
+      "topics": [
+        "Thermodynamics system, properties, state, processes and cycles",
+        "Heat, work and internal energy"
+      ]
+    },
+    {
+      "title": "Unit 3.0: Steam Generators",
+      "hours": null,
+      "topics": [
+        "Types of boilers, water-tube and fire-tube boilers: their merits and demerits",
+        "Boiler mountings and accessories: simple description"
+      ]
+    },
+    {
+      "title": "Unit 4.0: Basic Concept of Refrigeration And Air Conditioning",
+      "hours": null,
+      "topics": [
+        "Principles of working of vapour compression, vapour absorption and air refrigeration",
+        "Principles of air conditioning systems"
+      ]
+    },
+    {
+      "title": "Unit 5.0: Prime Movers",
+      "hours": null,
+      "topics": [
+        "Simple steam turbine, gas-turbine, IC engines (SI and CI), their brief description and principles of working",
+        "Power Plant: principles of working of thermal, hydel and nuclear power plants, work output and efficiency"
+      ]
+    },
+    {
+      "title": "Unit 6.0: Engineering Materials and Their Properties",
+      "hours": null,
+      "topics": [
+        "Ferrous and non-ferrous metals",
+        "Mechanical properties e.g. strength, hardness, resilience etc",
+        "Heat Treatment of Steel: Annealing, tempering, quenching, case-hardening etc"
+      ]
+    }
+  ]
+}

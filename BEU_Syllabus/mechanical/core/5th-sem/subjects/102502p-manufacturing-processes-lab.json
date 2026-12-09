@@ -1,0 +1,23 @@
+{
+  "title": "Manufacturing Processes Lab",
+  "code": "102502P",
+  "category": "lab",
+  "unitCount": 2,
+  "units": [
+    {
+      "title": "Topics Part 1",
+      "hours": null,
+      "topics": [
+        "Metal Casting Lab: Pattern Design and making – for one casting drawing; Sand properties testing (strengths and permeability); Moulding, Melting and Casting.",
+        "Welding Lab: ARC Welding Lap & Butt Joint; Spot Welding; Gas Welding.",
+        "Mechanical Press Working: Blanking & Piercing operation and study of simple, compound and progressive press tool; Bending and other operations.",
+        "Machining Lab: Cutting operation (Orthogonal & Oblique) on lathe machine; Bolt making on lathe machine; Facing, plain turning and step turning knurling; Boring and internal thread cutting; Finishing of a surface on surface-grinding machine; Gear cutting on milling machine (Spur Gear); Machining a block on shaper machine; Drilling holes on drilling machine."
+      ]
+    },
+    {
+      "title": "Prescribed Experiments",
+      "hours": null,
+      "topics": []
+    }
+  ]
+}

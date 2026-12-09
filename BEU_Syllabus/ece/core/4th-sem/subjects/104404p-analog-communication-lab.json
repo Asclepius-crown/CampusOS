@@ -1,0 +1,29 @@
+{
+  "title": "Analog Communication Lab",
+  "code": "104404P",
+  "category": "lab",
+  "unitCount": 2,
+  "units": [
+    {
+      "title": "Topics Part 1",
+      "hours": null,
+      "topics": [
+        "To study the function of Amplitude Modulation & Demodulation (under modulation, perfect modulation & over modulation) and calculate the modulation index.",
+        "To study the working of the Balanced Modulator and demodulator.",
+        "To generate SSB using phase method and detection of SSB signal using Synchronous detector.",
+        "To study the process of frequency modulation and demodulation and calculate the depth of modulation by varying the modulating voltage.",
+        "To verify the spectrum of AM and FM signals using spectrum analyzer.",
+        "To study the frequency response of Pre-Emphasis and De-Emphasis circuits.",
+        "To study the frequency division multiplexing and De multiplexing Techniques.",
+        "To study the Pulse amplitude modulation & demodulation Techniques.",
+        "To study the Pulse Width Modulation (PWM) and Demodulation Techniques.",
+        "To study the generation Pulse Position Modulation (PPM) and Demodulation."
+      ]
+    },
+    {
+      "title": "Prescribed Experiments",
+      "hours": null,
+      "topics": []
+    }
+  ]
+}

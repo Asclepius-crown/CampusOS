@@ -1,0 +1,251 @@
+{
+  "title": "Open Elective-I",
+  "code": "1557XX",
+  "category": "elective",
+  "unitCount": 5,
+  "units": [],
+  "electiveOptions": [
+    {
+      "title": "Open Elective: Soft Skills and Interpersonal Communication",
+      "code": "100728",
+      "modules": [
+        {
+          "title": "Unit 1.0: Self-Discovery and Analysis",
+          "hours": null,
+          "topics": [
+            "Self-Analysis: SWOT Analysis, Who am I, Attributes, Importance of Self-Confidence, Self-Esteem"
+          ]
+        },
+        {
+          "title": "Unit 2.0: Creative and Innovative Thinking",
+          "hours": null,
+          "topics": [
+            "Creativity: Out of Box Thinking, Lateral Thinking"
+          ]
+        },
+        {
+          "title": "Unit 3.0: Attitude and Motivation",
+          "hours": null,
+          "topics": [
+            "Attitude: Factors Influencing Attitude, Challenges and Lessons from Attitude, Etiquette",
+            "Motivation: Factors of Motivation, Self-Talk, Intrinsic & Extrinsic Motivators"
+          ]
+        },
+        {
+          "title": "Unit 4.0: Strategic Goal Setting",
+          "hours": null,
+          "topics": [
+            "Goal Setting: Wish List, SMART Goals, Blue Print for Success, Short Term, Long Term, Life Time Goals"
+          ]
+        },
+        {
+          "title": "Unit 5.0: Effective Time Management",
+          "hours": null,
+          "topics": [
+            "Time Management: Value of Time, Diagnosing Time Management, Weekly Planner, To Do List, Prioritizing Work"
+          ]
+        },
+        {
+          "title": "Unit 6.0: Interpersonal Skills and Teamwork",
+          "hours": null,
+          "topics": [
+            "Interpersonal Skills: Gratitude - Understanding the relationship between Leadership Networking & Team work. Assessing Interpersonal Skills Situation description of Interpersonal Skill",
+            "Team Work - Necessity of Team Work Personally, Socially and Educationally"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Open Elective: Introduction to VLSI Design",
+      "code": "100729",
+      "modules": [
+        {
+          "title": "Unit 1.0: Introduction MOSFET, threshold voltage, current, Channel length modulation, body bias effect and short channel effects, MOS switch, MOSFET capacitances, MOSFET models for calculation- Transistors and Layout, CMOS layout elements, parasitics, wires and vias- design rules- layout design SPICE simulation of MOSFET I-V characteristics and parameter extraction",
+          "hours": null,
+          "topics": []
+        },
+        {
+          "title": "Unit 2.0: CMOS inverter, static characteristics, noise margin, effect of process variation, supply scaling, dynamic characteristics, inverter design for a given VTC and speed, effect of input rise time and fall time, static and dynamic power dissipation, energy & power delay product, sizing chain of inverters, latch up effect- Simulation of static and dynamic characteristics, layout, post layout simulation",
+          "hours": null,
+          "topics": []
+        },
+        {
+          "title": "Unit 3.0: Static CMOS design, Complementary CMOS, static properties, propagation delay, Elmore delay model, power consumption, low power design techniques, logical effort for transistor sizing, ratioed logic",
+          "hours": null,
+          "topics": []
+        },
+        {
+          "title": "Unit 4.0: Pseudo NMOS inverter, DCVSL, PTL, DPTL & Transmission gate logic, dynamic CMOS design, speed and power considerations, Domino logic and its derivatives, C2MOS, TSPC registers, NORA CMOS - Course project",
+          "hours": null,
+          "topics": []
+        },
+        {
+          "title": "Unit 5.0: Circuit design considerations of Arithmetic circuits, shifter, CMOS memory design - SRAM and DRAM",
+          "hours": null,
+          "topics": []
+        },
+        {
+          "title": "Unit 6.0: BiCMOS logic - static and dynamic behaviour - Delay and power consumption in BiCMOS Logic",
+          "hours": null,
+          "topics": []
+        }
+      ]
+    },
+    {
+      "title": "Open Elective: Sales and Marketing",
+      "code": "100734",
+      "modules": [
+        {
+          "title": "Unit 1.0: Introduction to Sales and Marketing",
+          "hours": null,
+          "topics": [
+            "Marketing: Definition, importance, and evolution of marketing concepts",
+            "Sales: Definition, role of sales in a business, and the relationship between sales and marketing",
+            "Marketing Mix (4Ps): Product, Price, Place (Distribution), and Promotion",
+            "Consumer Behavior: Understanding consumer motivations, buying decisions, and factors influencing purchasing"
+          ]
+        },
+        {
+          "title": "Unit 2.0: Market Analysis and Strategy",
+          "hours": null,
+          "topics": [
+            "Market Segmentation, Targeting, and Positioning (STP): Identifying target markets, developing positioning strategies",
+            "Market Research: Understanding the purpose of market research, types of research methods, and data analysis",
+            "Competitive Analysis: Identifying competitors, analyzing their strengths and weaknesses, and developing competitive strategies",
+            "Strategic Marketing Planning: Developing marketing plans, setting objectives, and measuring performance"
+          ]
+        },
+        {
+          "title": "Unit 3.0: Sales Management and Techniques",
+          "hours": null,
+          "topics": [
+            "Sales Processes and Strategies: Understanding different sales strategies, lead generation, and sales techniques",
+            "Sales Force Management: Recruiting, training, motivating, and managing sales personnel",
+            "Customer Relationship Management (CRM): Understanding the importance of CRM, managing customer interactions, and building strong relationships",
+            "Sales Communication and Negotiation: Developing effective communication skills, negotiation techniques, and closing sales"
+          ]
+        },
+        {
+          "title": "Unit 4.0: Marketing Communication and Promotion",
+          "hours": null,
+          "topics": [
+            "Advertising: Understanding different advertising media, campaign planning, and media buying",
+            "Sales Promotion: Understanding different types of sales promotions, couponing, and loyalty programs",
+            "Public Relations (PR): Building positive relationships with the public, media relations, and crisis communication",
+            "Digital Marketing: Understanding online marketing channels, social media marketing, SEO, and email marketing"
+          ]
+        },
+        {
+          "title": "Unit 5.0: Product, Branding, and Pricing Strategies",
+          "hours": null,
+          "topics": [
+            "Product and Brand Management: Developing and managing product lines, branding strategies, and brand equity",
+            "Pricing Strategies: Understanding different pricing methods, pricing objectives, and pricing policies"
+          ]
+        },
+        {
+          "title": "Unit 6.0: Distribution Channels and Ethics in Sales & Marketing",
+          "hours": null,
+          "topics": [
+            "Distribution Channels: Understanding different distribution channels, logistics, and supply chain management",
+            "Ethics in Sales and Marketing: Understanding ethical issues in sales and marketing, and responsible marketing practices"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Open Elective: Digital Signal Processing",
+      "code": "100735",
+      "modules": [
+        {
+          "title": "Unit 1.0: Discrete-time signals and systems",
+          "hours": null,
+          "topics": [
+            "Discrete time signals and systems: Sequences; representation of signals on orthogonal basis; Representation of discrete systems using difference equations, Sampling and reconstruction of signals - aliasing; Sampling theorem and Nyquist rate"
+          ]
+        },
+        {
+          "title": "Unit 2.0: Z-transform",
+          "hours": null,
+          "topics": [
+            "Z-Transform, Region of Convergence, Analysis of Linear Shift Invariant systems using z-transform, Properties of z-transform for causal signals, Interpretation of stability in z-domain, Inverse z-transforms"
+          ]
+        },
+        {
+          "title": "Unit 3.0: Discrete Fourier Transform",
+          "hours": null,
+          "topics": [
+            "Frequency Domain Analysis, Discrete Fourier Transform (DFT), Properties of DFT, Convolution of signals, Fast Fourier Transform Algorithm, Parseval's Identity, Implementation of Discrete Time Systems"
+          ]
+        },
+        {
+          "title": "Unit 4.0: Design of Digital filters",
+          "hours": null,
+          "topics": [
+            "Design of FIR Digital filters: Window method, Park-McClellan's method. Design of IIR Digital Filters: Butterworth, Chebyshev and Elliptic Approximations; Low-pass, Bandpass, Band-stop and Highpass filters"
+          ]
+        },
+        {
+          "title": "Unit 5.0: Effect of finite register length in FIR filter design, Parametric and non-parametric spectral estimation. Introduction to multi-rate signal processing",
+          "hours": null,
+          "topics": []
+        },
+        {
+          "title": "Unit 6.0: Applications of Digital Signal Processing",
+          "hours": null,
+          "topics": [
+            "Correlation Functions and Power Spectra, Stationary Processes, Optimal filtering using ARMA Model, Linear Mean-Square Estimation, Wiener Filter"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Open Elective: Control System",
+      "code": "100736",
+      "modules": [
+        {
+          "title": "Unit 1.0: Discrete Representation of Continuous Systems",
+          "hours": null,
+          "topics": [
+            "Basics of Digital Control Systems. Discrete representation of continuous systems. Sample and hold circuit. Mathematical Modelling of sample and hold circuit. Effects of Sampling and Quantization. Choice of sampling frequency. ZOH equivalent"
+          ]
+        },
+        {
+          "title": "Unit 2.0: Discrete System Analysis",
+          "hours": null,
+          "topics": [
+            "Z-Transform and Inverse Z Transform for analyzing discrete time systems. Pulse Transfer function. Pulse transfer function of closed loop systems. Mapping from s-plane to z plane. Solution of Discrete time systems. Time response of discrete time system"
+          ]
+        },
+        {
+          "title": "Unit 3.0: Stability of Discrete Time System",
+          "hours": null,
+          "topics": [
+            "Stability analysis using Jury test, Stability analysis using bilinear transformation, Design of digital control system with dead beat response, Practical issues with dead beat response design"
+          ]
+        },
+        {
+          "title": "Unit 4.0: State Space Approach for discrete time systems",
+          "hours": null,
+          "topics": [
+            "State space models of discrete systems, State space analysis. Lyapunov Stability. Controllability, reach-ability, Re-constructibility and observability analysis. Effect of pole zero cancellation on the controllability & observability"
+          ]
+        },
+        {
+          "title": "Unit 5.0: Design of Digital Control System",
+          "hours": null,
+          "topics": [
+            "Design of Discrete PID Controller, Design of discrete state feedback controller. Design of set point tracker. Design of Discrete Observer for LTI System. Design of Discrete compensator"
+          ]
+        },
+        {
+          "title": "Unit 6.0: Discrete output feedback control",
+          "hours": null,
+          "topics": [
+            "Design of discrete output feedback control. Fast output sampling (FOS) and periodic output feedback controller design for discrete time systems"
+          ]
+        }
+      ]
+    }
+  ]
+}

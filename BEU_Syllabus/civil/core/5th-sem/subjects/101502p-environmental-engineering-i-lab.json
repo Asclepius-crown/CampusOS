@@ -1,0 +1,29 @@
+{
+  "title": "Environmental Engineering-I Lab",
+  "code": "101502P",
+  "category": "lab",
+  "unitCount": 3,
+  "units": [
+    {
+      "title": "Perform all Experiments",
+      "hours": null,
+      "topics": []
+    },
+    {
+      "title": "List of Experiments:",
+      "hours": null,
+      "topics": [
+        "1. Physical Characterization of water: Turbidity, Electrical Conductivity, pH",
+        "2. Analysis of solids content of water: Dissolved, Settleable, suspended, total, volatile, inorganic etc.",
+        "3. Alkalinity and acidity, Hardness: total hardness, calcium and magnesium hardness",
+        "4. Analysis of ions: copper, chloride and sulfate",
+        "5. Optimum coagulant dose"
+      ]
+    },
+    {
+      "title": "Prescribed Experiments",
+      "hours": null,
+      "topics": []
+    }
+  ]
+}

@@ -1,0 +1,82 @@
+{
+  "title": "Heat and Mass Transfer",
+  "code": "102501",
+  "category": "theory",
+  "unitCount": 6,
+  "units": [
+    {
+      "title": "Unit 1.0: Introduction",
+      "hours": null,
+      "topics": [
+        "Three modes of heat transfer",
+        "Examples of equipment (like air conditioner and air cooler) involving heat transfer",
+        "Derivation of heat balance equation."
+      ]
+    },
+    {
+      "title": "Unit 2.0: Conduction Heat Transfer",
+      "hours": null,
+      "topics": [
+        "Steady 1D solution for conduction heat transfer in Cartesian, cylindrical and spherical geometry",
+        "Concept of conduction and film resistances",
+        "Critical insulation thickness",
+        "Lumped system approximation and Biot number",
+        "Heat transfer through pin fins",
+        "2D conduction solutions for steady and unsteady heat transfer."
+      ]
+    },
+    {
+      "title": "Unit 3.0: Convection Heat Transfer",
+      "hours": null,
+      "topics": [
+        "Basic equations",
+        "Boundary layers",
+        "Forced convection",
+        "External and internal flows",
+        "Natural convective heat transfer",
+        "Dimensionless parameters for forced and free convection heat transfer",
+        "Correlations for forced and free convection",
+        "Approximate solutions to laminar boundary layer equations for internal and external flow",
+        "Estimating heat transfer rates in laminar and turbulent flow situations using appropriate correlations for free and forced convection."
+      ]
+    },
+    {
+      "title": "Unit 4.0: Radiation Heat Transfer",
+      "hours": null,
+      "topics": [
+        "Interaction of radiation with materials",
+        "Definitions of radiative properties",
+        "Stefan Boltzmann’s law",
+        "Black and grey body radiation",
+        "Calculation of radiation heat transfer between surfaces using radiative properties",
+        "View factors and the radiosity method",
+        "Examples for two-body enclosures",
+        "Radiation shield."
+      ]
+    },
+    {
+      "title": "Unit 5.0: Heat Exchanger Design",
+      "hours": null,
+      "topics": [
+        "Function, classification and configuration of heat exchangers",
+        "Evaluation of mean temperature difference",
+        "Heat exchanger effectiveness",
+        "Analysis, design and selection of heat exchangers."
+      ]
+    },
+    {
+      "title": "Unit 6.0: Boiling and Condensation Heat Transfer; Introduction to Mass Transfer",
+      "hours": null,
+      "topics": [
+        "Pool boiling",
+        "Flow boiling",
+        "Film and drop wise condensation",
+        "Analogy between heat and mass transfer",
+        "Mass diffusion",
+        "Fick’s Law",
+        "Steady and transient mass diffusion",
+        "Simultaneous heat and mass transfer."
+      ]
+    }
+  ]
+}

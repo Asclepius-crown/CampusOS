@@ -1,0 +1,128 @@
+{
+  "title": "Food Chemistry",
+  "code": "100207",
+  "category": "theory",
+  "unitCount": 6,
+  "units": [
+    {
+      "title": "Unit 1.0: Carbohydrate Metabolism",
+      "hours": null,
+      "topics": [
+        "General formula",
+        "Definition",
+        "Classification of carbohydrates",
+        "Monosaccharides",
+        "Oligosaccharides and polysaccharide",
+        "Open and cyclic structure of glucose",
+        "Structure of disaccharides- Maltose and Sucrose",
+        "Polysaccharides- general introduction to their source and structure of starch",
+        "Cellulose",
+        "Glycogen",
+        "Metabolic pathways for breakdown of carbohydrates: Glycolytic pathway",
+        "Pentose phosphate pathway",
+        "Citric acid cycle",
+        "Electron transport chain",
+        "ATP balance",
+        "Gluconeogenesis"
+      ]
+    },
+    {
+      "title": "Unit 2.0: Protein Metabolism",
+      "hours": null,
+      "topics": [
+        "Amino acids",
+        "Classification of amino acids (acidic",
+        "Basic and neutral)",
+        "Structure of protein (fibrous",
+        "Globular",
+        "Tertiary and quaternary structure of protein)",
+        "Properties of proteins- Amphoteric",
+        "Isoelectric point",
+        "Hydrolysis",
+        "Denaturation",
+        "Coagulation",
+        "Introduction to Casein protein in milk",
+        "Separation of amino acids by Chromatographic method (paper",
+        "Thin layer chromatography)",
+        "Metabolism of proteins- digestion",
+        "Absorption of dietary proteins and removal of nitrogen from amino acids",
+        "Urea cycle"
+      ]
+    },
+    {
+      "title": "Unit 3.0: Lipid Metabolism",
+      "hours": null,
+      "topics": [
+        "Definition",
+        "Structure",
+        "Classification of lipids",
+        "Simple lipids -fats and oils",
+        "Saponification",
+        "Iodine value",
+        "Fatty acids",
+        "Derived lipids -steroids-cholesterol",
+        "Good cholesterol-high density cholesterol and bad cholesterol-low density cholesterol",
+        "Metabolism of lipids- absorption",
+        "Lipolysis",
+        "B-oxidation",
+        "Ketogenesis and lipogenesis"
+      ]
+    },
+    {
+      "title": "Unit 4.0: Enzymes",
+      "hours": null,
+      "topics": [
+        "Concepts",
+        "Classification",
+        "Physico- chemical nature",
+        "Mechanism of enzyme action",
+        "Enzyme kinetics (MME and their transformations)",
+        "Factors affecting enzyme activity",
+        "Enzyme inhibition",
+        "Enzyme specificity",
+        "Co-factors",
+        "Basic concepts on lysozymes & Isozymes",
+        "Enzyme unit",
+        "Turn over number",
+        "Allosteric enzyme"
+      ]
+    },
+    {
+      "title": "Unit 5.0: Food Additives",
+      "hours": null,
+      "topics": [
+        "Introduction to uses",
+        "Advantages and harmful effects of food additives with few examples: Preservatives",
+        "Flavoring agents",
+        "Essence",
+        "Sweetening agents",
+        "Antioxidants",
+        "Thickeners and gelling agents",
+        "Emulsifiers",
+        "Colors (natural and synthetic)",
+        "Bleaching agents",
+        "Anti-caking agents",
+        "Acidity regulators-acid",
+        "Bases",
+        "Buffers",
+        "Food Adulteration and its prevention"
+      ]
+    },
+    {
+      "title": "Unit 6.0: Vitamins and Minerals",
+      "hours": null,
+      "topics": [
+        "Vitamins: Fat soluble and water-soluble vitamins (A",
+        "B12",
+        "Sources and deficiency diseases",
+        "Minerals: Types of minerals",
+        "Importance of Minerals like Na",
+        "Their functions",
+        "Sources",
+        "Effects of excessive mineral consumption",
+        "Dietary supplements-definition and examples",
+        "Harmful effects of high dose of dietary supplements"
+      ]
+    }
+  ]
+}

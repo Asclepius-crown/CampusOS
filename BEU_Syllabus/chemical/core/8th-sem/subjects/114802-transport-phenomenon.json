@@ -1,0 +1,84 @@
+{
+  "title": "Transport Phenomenon",
+  "code": "114802",
+  "category": "theory",
+  "unitCount": 6,
+  "units": [
+    {
+      "title": "Module 1: Unit-1.0 (6 hrs.)",
+      "hours": null,
+      "topics": [
+        "Newton's law of viscosity",
+        "Pressure and temperature dependence of viscosity",
+        "Theory of viscosity of gases (low density) and liquids",
+        "Convective momentum transport",
+        "Shell momentum balances",
+        "Boundary conditions",
+        "Selected applications"
+      ]
+    },
+    {
+      "title": "Module 2: Unit-2.0 (8 hrs.)",
+      "hours": null,
+      "topics": [
+        "The equation of change for isothermal system",
+        "Navier stokes equation",
+        "Use of equation of change to solve steady state flow problems",
+        "Comparisons of laminar and turbulent flows",
+        "Time smoothed equations of change for incompressible fluids",
+        "The time smoothed velocity profile near a wall",
+        "Turbulent flow in ducts and jets"
+      ]
+    },
+    {
+      "title": "Module 3: Unit-3.0 (8 hrs.)",
+      "hours": null,
+      "topics": [
+        "Fourier's law of heat conductions",
+        "Temperature and pressure dependence of thermal conductivity",
+        "Thermal conductivity of gases, liquids, solids and composite solids"
+      ]
+    },
+    {
+      "title": "Module 4: Unit-4.0 (8 hrs.)",
+      "hours": null,
+      "topics": [
+        "Shell energy balance",
+        "Boundary conditions",
+        "Heat conduction with an electrical heat source",
+        "Nuclear heat source",
+        "Viscous heat source",
+        "Chemical heat source",
+        "Composite walls and fins",
+        "Forced convection",
+        "Free convection"
+      ]
+    },
+    {
+      "title": "Module 5: Unit-5.0 (6 hrs.)",
+      "hours": null,
+      "topics": [
+        "Fick's law of diffusions",
+        "Analogy with heat & mass transfer",
+        "Transport by molecular motion",
+        "Shell mass balance and boundary conditions",
+        "Temperature and pressure dependence of diffusivities",
+        "Concentration profile for stagnant gas film",
+        "A heterogeneous chemical reactions",
+        "Homogenous chemical reaction and porous catalyst"
+      ]
+    },
+    {
+      "title": "Module 6: Unit-6.0 (6 hrs.)",
+      "hours": null,
+      "topics": [
+        "Fundamental laws of conservation of thermal energy",
+        "Define the heat transfer",
+        "Conductivity and its dependence on temperature and pressure",
+        "Shell energy balances",
+        "Application in heat flow problems",
+        "Heat transfer by radiation and coupled with conduction as a boundary condition"
+      ]
+    }
+  ]
+}

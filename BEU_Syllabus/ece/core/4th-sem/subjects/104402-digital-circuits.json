@@ -1,0 +1,103 @@
+{
+  "title": "Digital Circuits",
+  "code": "104402",
+  "category": "theory",
+  "unitCount": 6,
+  "units": [
+    {
+      "title": "Unit 1.0: Number System",
+      "hours": null,
+      "topics": [
+        "Binary Codes: BCD code",
+        "Excess-3 code",
+        "Gray-code",
+        "Complements: Signed magnitude",
+        "R's complement",
+        "(r-1)'s complement"
+      ]
+    },
+    {
+      "title": "Unit 2.0: Boolean Laws and Theorems",
+      "hours": null,
+      "topics": [
+        "Logic Gate: Basic",
+        "Universal and Others",
+        "Truth TableLogic Functions",
+        "Conversion of Logic Functions into truth table and vice versa",
+        "SOP and POS forms of Representation",
+        "Canonical form",
+        "Minterm and maxterms",
+        "Simplification of Logic Functions by Theorems and Karnaugh's Map",
+        "Don't Care Conditions"
+      ]
+    },
+    {
+      "title": "Unit 3.0: Combinational Circuits",
+      "hours": null,
+      "topics": [
+        "Adders: Half Adder",
+        "Full Adder",
+        "Parallel Adder",
+        "Carry Look ahead Adder",
+        "Subtractors: Half subtractor",
+        "Full subtractor",
+        "Multiplexer: 2x1",
+        "4x1 and design of 8x1 multiplexer",
+        "Demultiplexer",
+        "Decoder",
+        "Encoder and comparator"
+      ]
+    },
+    {
+      "title": "Unit 4.0: Sequential Circuit",
+      "hours": null,
+      "topics": [
+        "Latches",
+        "Flip-Flops SR",
+        "D and T Flip Flop",
+        "Race around Condition",
+        "Master-Slave flip flop",
+        "Shift Registers",
+        "Counters- Synchronous and Asynchronous: Design of Ripple Counter",
+        "Finite state machines"
+      ]
+    },
+    {
+      "title": "Unit 5.0: Data Converter",
+      "hours": null,
+      "topics": [
+        "Digital to Analog Converter",
+        "Binary-Weighted Resistors DAC",
+        "R-2R Ladder DAC",
+        "Analog to digital converters",
+        "Counter types ADC",
+        "Successive Approximation ADC",
+        "Dual Slope ADC",
+        "Flash ADC"
+      ]
+    },
+    {
+      "title": "Unit 6.0: Logic Families & Semiconductor Memories",
+      "hours": null,
+      "topics": [
+        "Characteristics of Digital ICs: Propagation delay",
+        "Power dissipation",
+        "Figure of Merit",
+        "Fan-out",
+        "Noise immunity",
+        "Wired-logic capability",
+        "Transistor-Transistor Logic",
+        "Emitter-Coupled Logic",
+        "MOS Logic",
+        "CMOS Logic",
+        "Transmission Gate",
+        "Comparison between logic families RAM",
+        "ROM",
+        "PLA",
+        "PAL",
+        "Circuit Implementation using ROM",
+        "PLA and PAL"
+      ]
+    }
+  ]
+}

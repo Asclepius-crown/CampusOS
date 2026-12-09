@@ -1,0 +1,87 @@
+{
+  "title": "Geotechnical Engineering-II",
+  "code": "101606",
+  "category": "theory",
+  "unitCount": 6,
+  "units": [
+    {
+      "title": "Unit 1.0: Consolidation of Soil",
+      "hours": null,
+      "topics": [
+        "Introduction",
+        "Comparison Between Compaction And Consolidation",
+        "Initial",
+        "Primary & Secondary Consolidation",
+        "Spring Analogy For Primary Consolidation",
+        "Interpretation Of Consolidation Test Results",
+        "Terzaghi's Theory Of Consolidation",
+        "Final Settlement Of Soil Deposits",
+        "Computation Of Consolidation Settlement And Secondary Consolidation"
+      ]
+    },
+    {
+      "title": "Unit 2.0: Shear Strength",
+      "hours": null,
+      "topics": [
+        "Mohr Circle And Its Characteristics",
+        "Principal Planes",
+        "Relation Between Major And Minor Principal Stresses",
+        "Mohr-coulomb Theory",
+        "Types Of Shear Tests Direct Shear Test",
+        "Merits Of Direct Shear Test",
+        "Triaxial Compression Tests",
+        "Test Behaviour Of UU",
+        "CU And CD Tests",
+        "Pore-pressure Measurement",
+        "Computation Of Effective Shear Strength Parameters Unconfined Compression Test",
+        "Vane Shear Test"
+      ]
+    },
+    {
+      "title": "Unit 3.0: Stability of Slopes",
+      "hours": null,
+      "topics": [
+        "Introduction",
+        "Types Of Slopes And Their Failure Mechanisms",
+        "Factor Of Safety",
+        "Analysis Of Finite And Infinite Slopes",
+        "Wedge Failure Swedish Circle Method",
+        "Friction Circle Method",
+        "Stability Numbers And Charts"
+      ]
+    },
+    {
+      "title": "Unit 4.0: Soil Exploration",
+      "hours": null,
+      "topics": [
+        "Introduction",
+        "Methods Of Site Exploration And Soil Investigation",
+        "Geophysical And Advance Soil Exploration Methods"
+      ]
+    },
+    {
+      "title": "Unit 5.0: Methods of Boring",
+      "hours": null,
+      "topics": [
+        "Methods Of Boring",
+        "Soil Samplers",
+        "Sampling Procedures",
+        "Trail Pits",
+        "Borings",
+        "Penetrometer Tests",
+        "Analysis Of Borehole Logs"
+      ]
+    },
+    {
+      "title": "Unit 6.0: Application of Soil Mechanics",
+      "hours": null,
+      "topics": [
+        "Application Of Soil Mechanics To Determine Earth Pressures",
+        "Analysis Of Retaining Walls",
+        "Cuts & Excavations And Sheet Piles",
+        "Stability Of Slopes",
+        "Instrumentation"
+      ]
+    }
+  ]
+}

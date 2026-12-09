@@ -1,0 +1,33 @@
+{
+  "title": "Process Equipment Design and Drawing Lab",
+  "code": "114405P",
+  "category": "lab",
+  "unitCount": 2,
+  "units": [
+    {
+      "title": "Topics Part 1",
+      "hours": null,
+      "topics": [
+        "Draw non-destructive testing.",
+        "Design pressure vessel for given parameter.",
+        "Design high pressure vessel for given parameter.",
+        "Design reaction vessel for given parameter.",
+        "Design agitator for given reaction vessels.",
+        "Design of heat exchanger for given parameter.",
+        "Design of evaporator for given parameter.",
+        "Design tall column for given parameter.",
+        "Design storage tank for given parameter.",
+        "Draw different supports for given vessels.",
+        "Draw process flow diagram for given process.",
+        "Draw piping instrumentation diagram",
+        "Draw plant layout/Equipment layout.",
+        "Draw any one equipment using software like AUTOCAD/EDRAW etc."
+      ]
+    },
+    {
+      "title": "Prescribed Experiments",
+      "hours": null,
+      "topics": []
+    }
+  ]
+}

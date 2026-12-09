@@ -1,0 +1,62 @@
+{
+  "title": "Automation in Manufacturing",
+  "code": "102605",
+  "category": "theory",
+  "unitCount": 6,
+  "units": [
+    {
+      "title": "Unit 1: Introduction (5 hrs)",
+      "hours": "5 hrs",
+      "topics": [
+        "Why automation, Current trends",
+        "CAD, CAM, CIM",
+        "Rigid automation: Part handling, Machine tools"
+      ]
+    },
+    {
+      "title": "Unit 2: Flexible automation (7 hrs)",
+      "hours": "7 hrs",
+      "topics": [
+        "Flexible automation: Computer control of Machine tools and Machining centres",
+        "NC and NC part programming, CNC-Adaptive Control",
+        "Automated Material Handling, Assembly, Flexible fixturing"
+      ]
+    },
+    {
+      "title": "Unit 3: Computer Aided Design (6 hrs)",
+      "hours": "6 hrs",
+      "topics": [
+        "Fundamentals of CAD",
+        "Hardware in CAD",
+        "Computer Graphics software and Data Base",
+        "Geometric modelling for downstream applications and analysis methods"
+      ]
+    },
+    {
+      "title": "Unit 4: Computer Aided Manufacturing (7 hrs)",
+      "hours": "7 hrs",
+      "topics": [
+        "CNC Technology, PLC, Micro-controllers",
+        "CNC Adaptive control"
+      ]
+    },
+    {
+      "title": "Unit 5: Low cost automation (8 hrs)",
+      "hours": "8 hrs",
+      "topics": [
+        "Mechanical & Electromechanical systems",
+        "Pneumatic and Hydraulics",
+        "Illustrative examples and case studies"
+      ]
+    },
+    {
+      "title": "Unit 6: Introduction to Modeling and Simulation (9 hrs)",
+      "hours": "9 hrs",
+      "topics": [
+        "Product design, process route modelling",
+        "Optimization techniques",
+        "Case studies & Industrial applications"
+      ]
+    }
+  ]
+}

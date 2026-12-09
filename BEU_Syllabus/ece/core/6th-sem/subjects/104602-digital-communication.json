@@ -1,0 +1,92 @@
+{
+  "title": "Digital Communication",
+  "code": "104602",
+  "category": "theory",
+  "unitCount": 6,
+  "units": [
+    {
+      "title": "Module 1: Introduction",
+      "hours": null,
+      "topics": [
+        "Block Diagram Of Digital Communication System",
+        "Advantages Of Digital Communication System Over Analog Communication Systems",
+        "Sampling Theorem",
+        "Signal Reconstruction In Time Domain",
+        "Practical And Flat Top Sampling",
+        "Sampling Of Band-Pass Signal",
+        "Aliasing Problem",
+        "Uniform And Non-Uniform Quantization",
+        "Signal To Quantization Ratio Of Quantized Signal"
+      ]
+    },
+    {
+      "title": "Module 2: Baseband Transmission",
+      "hours": null,
+      "topics": [
+        "Line Coding And Its Properties",
+        "Various Types Of Pcm Waveforms",
+        "Attributes Of Pcm Waveforms",
+        "Mary Pulse Modulation Waveforms",
+        "Differential Pulse Code Modulation",
+        "Multiplexing Of Pcm Signals",
+        "Delta Modulation",
+        "Idling Noise And Slope Overload",
+        "Adaptive Delta Modulation",
+        "Adaptive Dpcm",
+        "Comparison Of Pcm And Dm"
+      ]
+    },
+    {
+      "title": "Module 3: Baseband Detection",
+      "hours": null,
+      "topics": [
+        "Error Performance Degradation In Communication Systems",
+        "Eb/No Parameter",
+        "Matched Filter And Its Derivation",
+        "Inter-Symbol Interference (Isi)",
+        "Nyquist Criterion For Zero Isi And Raised Cosine Spectrum",
+        "Correlation Detector: Decision Threshold And Error Probability For Binary, Unipolar (On-Off ) Signalling"
+      ]
+    },
+    {
+      "title": "Module 4: Band-Pass Modulation And Demodulation",
+      "hours": null,
+      "topics": [
+        "Types Of Digital Modulation",
+        "Waveforms For Amplitude, Frequency And Phase Shift Keying",
+        "Method Of Generation And Detection Of Coherent And Non-Coherent Binary Ask, Fsk And Psk",
+        "Differential Phase Shift Keying",
+        "Quadrature Modulation Techniques",
+        "M- Ary Fsk",
+        "Minimum Shift Keying (Msk)",
+        "Probability Of Error And Comparison Of Various Digital Modulation Techniques"
+      ]
+    },
+    {
+      "title": "Module 5: Error",
+      "hours": null,
+      "topics": [
+        "A Baseband Signal Receiver",
+        "Probability Of Error",
+        "The Optimum Filter",
+        "Matched Filter",
+        "Probability Of Error In Matched Filter",
+        "Coherent Reception",
+        "Coherent Reception Of Ask, Psk And Fsk",
+        "Non-Coherent Reception Of Ask, Fsk, Psk And Qpsk",
+        "Calculation Of Bit Error Probability Of Bpsk And Bfsk",
+        "Error Probability For Qpsk"
+      ]
+    },
+    {
+      "title": "Module 6: Multiple Access Techniques",
+      "hours": null,
+      "topics": [
+        "Time Division Multiplexing",
+        "Frequency Division Multiplexing",
+        "Code Division Multiplexing",
+        "Introduction To Upcoming Techniques Of Transmission"
+      ]
+    }
+  ]
+}

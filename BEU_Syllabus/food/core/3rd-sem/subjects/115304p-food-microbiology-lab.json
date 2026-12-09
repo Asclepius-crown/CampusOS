@@ -1,0 +1,34 @@
+{
+  "title": "Food Microbiology Lab",
+  "code": "115304P",
+  "category": "lab",
+  "unitCount": 2,
+  "units": [
+    {
+      "title": "Topics Part 1",
+      "hours": null,
+      "topics": [
+        "Carbohydrates in the given food sample",
+        "Browning reaction and inhibition of browning reaction.",
+        "Acid value, RM value and Polenske value of given oil or fat sample",
+        "Amount of fat in the given food samples",
+        "Protein by Kjeldhal, electrophoresis methods",
+        "Pectic substances and pectin in fruit",
+        "Vitamins in foods",
+        "Gram staining technique of bacteria",
+        "Size of a given microbial cell",
+        "Total viable count in a culture",
+        "Growth curve of microorganisms.",
+        "Pure culture using different techniques.",
+        "Analysis of food sample by standard plate count (SPC) method.",
+        "Quality of milk by methylene blue reduction (MBRT) tes",
+        "Presumptive test for coliforms in milk."
+      ]
+    },
+    {
+      "title": "Prescribed Experiments",
+      "hours": null,
+      "topics": []
+    }
+  ]
+}

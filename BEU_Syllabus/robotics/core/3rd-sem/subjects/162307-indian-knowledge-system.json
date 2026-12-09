@@ -1,0 +1,65 @@
+{
+  "title": "Indian Knowledge System",
+  "code": "162307",
+  "category": "theory",
+  "unitCount": 6,
+  "units": [
+    {
+      "title": "Unit 1.0: Introduction to Indian Knowledge Systems",
+      "hours": null,
+      "topics": [
+        "Overview of IKS",
+        "Organization of IKS",
+        "Conception and constitution of knowledge in indian tradition",
+        "The oral tradition",
+        "Models and Strategies of IKS"
+      ]
+    },
+    {
+      "title": "Unit 2.0: Overview of IKS Domains",
+      "hours": null,
+      "topics": [
+        "The vedasas the basis of IKS",
+        "Overview of all the six vedängas"
+      ]
+    },
+    {
+      "title": "Unit 3.0: Relevance in Current Technical Education System I",
+      "hours": null,
+      "topics": [
+        "Relevance of following IKS domains in present technical education system: Arthashastra (Indian economics and political systems)",
+        "Ganitaand Jyamiti(indianmathematics",
+        "Astronomy and geometry",
+        "Rasayana (indianchemical Sciences)"
+      ]
+    },
+    {
+      "title": "Unit 4.0: Relevance in Current Technical Education System II",
+      "hours": null,
+      "topics": [
+        "Ayurveda (Indian Biological Sciences / Diet & Nutrition)",
+        "JyotishVidya (observational astronomy and calendar systems)",
+        "Prakriti Vidya(indian system of terrestrial/ material sciences/ecology and atmospheric sciences)"
+      ]
+    },
+    {
+      "title": "Unit 5.0: Relevance in Current Technical Education System III",
+      "hours": null,
+      "topics": [
+        "Vastu Vidya(indian system of aesthetics-iconography and built-environment/architecture)",
+        "NyayaShastra(indian systems of social ethics",
+        "Logic and law)"
+      ]
+    },
+    {
+      "title": "Unit 6.0: Relevance in Current Technical Education System IV",
+      "hours": null,
+      "topics": [
+        "Shilpa andNatyaShastra (indian classical arts: performing and fine arts)",
+        "Sankhyaand Yoga Darshna(indian psychology",
+        "Yoga and consciousness studies)",
+        "Vrikshayurveda(plant science/sustainable agriculture/food preservation methods)"
+      ]
+    }
+  ]
+}

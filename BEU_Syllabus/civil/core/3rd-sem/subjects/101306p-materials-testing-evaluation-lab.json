@@ -1,0 +1,35 @@
+{
+  "title": "Materials Testing & Evaluation Lab",
+  "code": "101306P",
+  "category": "lab",
+  "unitCount": 2,
+  "units": [
+    {
+      "title": "Topics Part 1",
+      "hours": null,
+      "topics": [
+        "Gradation of coarse and fine aggregates",
+        "Different corresponding tests and need/application of these tests in design and quality control",
+        "Tensile Strength of materials & concrete composites",
+        "Compressive strength test on aggregates",
+        "Tension I - Elastic Behaviour of metals & materials",
+        "Tension II - Failure of Common Materials",
+        "Concrete I - Early Age Properties",
+        "Concrete II - Compression and Indirect Tension",
+        "Compression – Directionality",
+        "Consolidation and Strength Tests",
+        "Tension III - Heat Treatment",
+        "Torsion test",
+        "Hardness tests (Brimel's and Rockwell)",
+        "Tests on closely coiled and open coiled springs",
+        "Theories of Failure and Corroboration with Experiments",
+        "Concrete Mix Design as per BIS"
+      ]
+    },
+    {
+      "title": "Prescribed Experiments",
+      "hours": null,
+      "topics": []
+    }
+  ]
+}

@@ -1,0 +1,350 @@
+{
+  "title": "Program Elective-II",
+  "code": "1106XX",
+  "category": "elective",
+  "unitCount": 4,
+  "units": [],
+  "electiveOptions": [
+    {
+      "title": "Program Elective-II: Computational Electromagnetics",
+      "code": "110603",
+      "modules": [
+        {
+          "title": "Unit 1.0: Introduction",
+          "hours": null,
+          "topics": [
+            "Conventional Design Methodology",
+            "Computer Aided Design Aspects Advantages",
+            "Review Of Basic Fundamentals Of Electrostatics And Electromagnetics",
+            "Development Of Helmhotz Equation",
+            "Energy Transformer Vectors Poynting And Slepian",
+            "Magnetic Diffusion-transients And Time-harmonic"
+          ]
+        },
+        {
+          "title": "Unit 2.0: Analytical Methods",
+          "hours": null,
+          "topics": [
+            "Analytical Methods Of Solving Field Equations",
+            "Method Of Separation Of Variables",
+            "Roths Method",
+            "Integral Methods Greens Function",
+            "Method Of Images"
+          ]
+        },
+        {
+          "title": "Unit 3.0: Finite Difference Method (FDM)",
+          "hours": null,
+          "topics": [
+            "Finite Difference Schemes",
+            "Treatment Of Irregular Boundaries",
+            "Accuracy And Stability Of Fd Solutions",
+            "Finite-difference Time-domain (Fdtd) Method Uniqueness And Convergence"
+          ]
+        },
+        {
+          "title": "Unit 4.0: Finite Element Method (FEM)",
+          "hours": null,
+          "topics": [
+            "Overview Of Fem",
+            "Variational And Galerkin Methods",
+            "Shape Functions",
+            "Lower And Higher Order Elements",
+            "Vector Elements",
+            "2d And 3d Finite Elements",
+            "Efficient Finite Element Computations"
+          ]
+        },
+        {
+          "title": "Unit 5.0: Special Topics",
+          "hours": null,
+          "topics": [
+            "Background Of Experimental Methods Electrolytic Tank",
+            "R-c Network Solution",
+            "Field Plotting (graphical Method)",
+            "Hybrid Methods",
+            "Coupled Circuit Field Computations",
+            "Electromagnetic Thermal And Electromagnetic Structural Coupled Computations",
+            "Solution Of Equations",
+            "Method Of Moments",
+            "Poissons Fields"
+          ]
+        },
+        {
+          "title": "Unit 6.0: Applications",
+          "hours": null,
+          "topics": [
+            "Low Frequency Electrical Devices",
+            "Static/time-harmonic/transient Problems In Transformers",
+            "Rotating Machines",
+            "Actuators",
+            "Cad Packages"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Program Elective-II: Electrical Machine Design",
+      "code": "110609",
+      "modules": [
+        {
+          "title": "Unit 1.0: Introduction",
+          "hours": null,
+          "topics": [
+            "Major Consideration Sin Electrical Machine Design",
+            "Electrical Engineering Materials",
+            "Space Factor",
+            "Choice Of Specific Electrical And Magnetic Loadings",
+            "Thermal Considerations",
+            "Heat Flow",
+            "Temperature Rise",
+            "Rating Of Machines"
+          ]
+        },
+        {
+          "title": "Unit 2.0: Transformers",
+          "hours": null,
+          "topics": [
+            "Sizing Of A Transformer",
+            "Main Dimensions",
+            "Kva Output For Single- And Three-phase Transformers",
+            "Window Space Factor",
+            "Overall Dimensions",
+            "Operating Characteristics",
+            "Regulation",
+            "No Load Current",
+            "Temperature Rise In Transformers",
+            "Design Of Cooling Tank",
+            "Methods For Cooling Of Transformers"
+          ]
+        },
+        {
+          "title": "Unit 3.0: Induction Motors",
+          "hours": null,
+          "topics": [
+            "Sizing Of An Induction Motor",
+            "Main Dimensions",
+            "Length Of Air Gap",
+            "Rules For Selecting Rotor Slots Of Squirrel Cage Machines",
+            "Design Of Rotor Bars & Slots",
+            "Design Of End Rings",
+            "Design Of Wound Rotor",
+            "Magnetic Leakage Calculations",
+            "Leakage Reactance Of Polyphase Machines",
+            "Magnetizing Current",
+            "Short Circuit Current",
+            "Circle Diagram",
+            "Operating Characteristics"
+          ]
+        },
+        {
+          "title": "Unit 4.0: Synchronous Machines",
+          "hours": null,
+          "topics": [
+            "Sizing Of Asynchronous Machine",
+            "Main Dimensions",
+            "Design Of Salient Pole Machines",
+            "Short Circuit Ratio",
+            "Shape Of Pole Face",
+            "Armature Design",
+            "Armature Parameters",
+            "Estimation Of Air Gap Length",
+            "Design Of Rotor",
+            "Design Of Damper Winding",
+            "Determination Of Full Load Field Mmf",
+            "Design Of Field Winding",
+            "Design Of Turbo Alternators",
+            "Rotor Design"
+          ]
+        },
+        {
+          "title": "Unit 5.0: Computer Aided Design (CAD) I",
+          "hours": null,
+          "topics": [
+            "Limitations (assumptions) Of Traditional Designs",
+            "Need For Cad Analysis",
+            "Synthesis And Hybrid Methods",
+            "Design Optimization Methods",
+            "Variables",
+            "Constraints And Objective Function",
+            "Problem Formulation"
+          ]
+        },
+        {
+          "title": "Unit 6.0: Computer Aided Design (CAD) II",
+          "hours": null,
+          "topics": [
+            "Introduction To Fem Based Machine Design",
+            "Introduction To Complex Structures Of Modern Machines Pmsms",
+            "Bldcs",
+            "Srm And Claw-pole Machines"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Program Elective-II: Digital Control Systems",
+      "code": "100612",
+      "modules": [
+        {
+          "title": "Unit 1.0: Discrete Representation of Continuous Systems",
+          "hours": null,
+          "topics": [
+            "Basics Of Digital Control Systems",
+            "Discrete Representation Of Continuous Systems",
+            "Sample And Hold Circuit",
+            "Mathematical Modelling Of Sample And Hold Circuit",
+            "Effects Of Sampling And Quantization",
+            "Choice Of Sampling Frequency",
+            "Zoh Equivalent"
+          ]
+        },
+        {
+          "title": "Unit 2.0: Discrete System Analysis",
+          "hours": null,
+          "topics": [
+            "Z-Transform And Inverse Z Transform For Analyzing Discrete Time Systems",
+            "Pulse Transfer Function",
+            "Pulse Transfer Function Of Closed Loop Systems",
+            "Mapping From S-plane To Z Plane",
+            "Solution Of Discrete Time Systems",
+            "Time Response Of Discrete Time System"
+          ]
+        },
+        {
+          "title": "Unit 3.0: Stability of Discrete Time System",
+          "hours": null,
+          "topics": [
+            "Stability Analysis By Jury Test",
+            "Stability Analysis Using Bilinear Transformation",
+            "Design Of Digital Control System With Dead Beat Response",
+            "Practical Issues With Dead Beat Response Design"
+          ]
+        },
+        {
+          "title": "Unit 4.0: State Space Approach for Discrete Time Systems",
+          "hours": null,
+          "topics": [
+            "State Space Models Of Discrete Systems",
+            "State Space Analysis",
+            "Lyapunov Stability",
+            "Controllability",
+            "Reach-ability",
+            "Reconstructibility And Observability Analysis",
+            "Effect Of Pole Zero Cancellation On The Controllability & Observability"
+          ]
+        },
+        {
+          "title": "Unit 5.0: Design of Digital Control System",
+          "hours": null,
+          "topics": [
+            "Design Of Discrete Pid Controller",
+            "Design Of Discrete State Feedback Controller",
+            "Design Of Set Point Tracker",
+            "Design Of Discrete Observer For Lti System",
+            "Design Of Discrete Compensator"
+          ]
+        },
+        {
+          "title": "Unit 6.0: Discrete Output Feedback Control",
+          "hours": null,
+          "topics": [
+            "Design Of Discrete Output Feedback Control",
+            "Fast Output Sampling (Fos) And Periodic Output Feedback Controller Design For Discrete Time Systems"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Program Elective-II: Electrical Drives",
+      "code": "100613",
+      "modules": [
+        {
+          "title": "Unit 1.0: DC Motor Characteristics",
+          "hours": null,
+          "topics": [
+            "Review Of Emf And Torque Equations Of Dc Machine",
+            "Review Of Torque-speed Characteristics Of Separately Excited Dc Motor",
+            "Change Into Rque-speed Curve With Armature Voltage",
+            "Example Load Torque Speed Characteristics",
+            "Operating Point",
+            "Armature Voltage Control For Varying Motor Speed",
+            "Flux Weakening For High Speed Operation"
+          ]
+        },
+        {
+          "title": "Unit 2.0: Chopper Fed DC Drive",
+          "hours": null,
+          "topics": [
+            "Review Of Dc Chopper And Duty Ratio Control",
+            "Chopper Fed Dc Motor For Speed Control",
+            "Steady State Operation Of A Chopper Fed Drive",
+            "Armature Current Waveform And Ripple",
+            "Calculation Of Losses In Dc Motor And Chopper",
+            "Efficiency Of Dc Drive",
+            "Smooth Starting"
+          ]
+        },
+        {
+          "title": "Unit 3.0: Multi-quadrant DC Drive",
+          "hours": null,
+          "topics": [
+            "Review Of Motoring And Generating Modes Operation Of A Separately Excited Dc Machine",
+            "Four Quadrant Operation Of Dc Machine",
+            "Single-quadrant",
+            "Two-quadrant And Four-quadrant Choppers",
+            "Steady-state Operation Of Multi-quadrant Chopper Fed Dc Drive",
+            "Regenerative Braking"
+          ]
+        },
+        {
+          "title": "Unit 4.0: Closed-loop Control of DC Drive",
+          "hours": null,
+          "topics": [
+            "Control Structure Of Dc Drive",
+            "Inner Current Loop And Outer Speed Loop",
+            "Dynamic Model Of Dc Motor Dynamic Equations And Transfer Functions",
+            "Modeling Of Chopper As Gain With Switching Delay",
+            "Plant Transfer Function",
+            "For Controller Design",
+            "Current Controller Specification And Design",
+            "Speed Controller Specification And Design"
+          ]
+        },
+        {
+          "title": "Unit 5.0: Induction Motor Characteristics",
+          "hours": null,
+          "topics": [
+            "Review Of Induction Motor Equivalent Circuit And Torque-speed Characteristic",
+            "Variation Of Torque Speed Curve With (i) Applied Voltage",
+            "(ii) Applied Frequency And (iii) Applied Voltage And Frequency",
+            "Typical Torque-speed Curves Of Fan And Pump Loads",
+            "Operating Point",
+            "Constant Flux Operation",
+            "Flux Weakening Operation"
+          ]
+        },
+        {
+          "title": "Unit 6.0: Scalar Control and Slip Ring Induction Motor Control",
+          "hours": null,
+          "topics": [
+            "Review Of Three-phase Voltage Source Inverter",
+            "Generation Of Three-phase Pwm Signals",
+            "Sinusoidal Modulation",
+            "Space Vector Theory",
+            "Conventional Space Vector Modulation",
+            "Constant V/f Control Of Induction Motor",
+            "Steady-state Performance Analysis Based On Equivalent Circuit",
+            "Speed Drop With Loading",
+            "Slip Regulation",
+            "Impact Of Rotor Resistance Of The Induction Motor Torque-speed Curve",
+            "Operation Of Slip-ring Induction Motor With External Rotor Resistance",
+            "Starting Torque",
+            "Power Electronic Based Rotor Side Control Of Slip Ring Motor",
+            "Slip Power Recovery"
+          ]
+        }
+      ]
+    }
+  ]
+}

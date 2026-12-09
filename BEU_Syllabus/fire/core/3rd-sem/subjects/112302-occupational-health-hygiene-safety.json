@@ -1,0 +1,67 @@
+{
+  "title": "Occupational Health, Hygiene & Safety",
+  "code": "112302",
+  "category": "theory",
+  "unitCount": 6,
+  "units": [
+    {
+      "title": "Unit 1.0: Occupational Health & Hygiene at Workplace",
+      "hours": null,
+      "topics": [
+        "Common occupational & Job-related diseases such as silicosis, asbestosis",
+        "Occupational hygiene parameters",
+        "Methods of prevention of occupational diseases",
+        "Compensation of occupational diseases",
+        "Occupational dermatitis",
+        "Medical examination of workers, occupational health center, health records",
+        "Difference between industrial hygiene and occupational health",
+        "Hygiene Health hazards, control and preventions"
+      ]
+    },
+    {
+      "title": "Unit 2.0: Health Safety and Occupation",
+      "hours": null,
+      "topics": [
+        "Scope of occupational health and safety (OHS)",
+        "Physical, mental and social well-being of workers in all occupations",
+        "Unhealthy or unsafe working conditions in industries/factories health associated risk factors"
+      ]
+    },
+    {
+      "title": "Unit 3.0: Occupational Hygiene",
+      "hours": null,
+      "topics": [
+        "Prevention and control methods",
+        "Types of PPE"
+      ]
+    },
+    {
+      "title": "Unit 4.0: Safety Hazards Prevention & Control",
+      "hours": null,
+      "topics": [
+        "Safety committee roles and functions",
+        "Emergency action plan",
+        "Level of prevention of hazards"
+      ]
+    },
+    {
+      "title": "Unit 5.0: Workplace Housekeeping and Maintenance",
+      "hours": null,
+      "topics": [
+        "Hose keeping principles and procedures",
+        "Physiology and comfort level",
+        "Ventilation systems"
+      ]
+    },
+    {
+      "title": "Unit 6.0: Safety, Health and Welfare Act & Regulations",
+      "hours": null,
+      "topics": [
+        "General Safety Provision",
+        "Community Health maintenance act",
+        "Fire safety regulation",
+        "Normal safety and health maintenance at construction site"
+      ]
+    }
+  ]
+}

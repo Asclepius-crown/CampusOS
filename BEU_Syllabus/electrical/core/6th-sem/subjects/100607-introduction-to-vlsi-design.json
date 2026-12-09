@@ -1,0 +1,50 @@
+{
+  "title": "Introduction to VLSI Design",
+  "code": "100607",
+  "category": "theory",
+  "unitCount": 4,
+  "units": [
+    {
+      "title": "Module 1: Introduction (10 hours)",
+      "hours": "10 hours",
+      "topics": [
+        "MOSFET, threshold voltage, current, Channel length modulation, body bias effect and short channel effects",
+        "MOS switch, MOSFET capacitances, MOSFET models for calculation",
+        "Transistors and Layout, CMOS layout elements, parasitics, wires and vias-design rules-layout design",
+        "SPICE simulation of MOSFET I-V characteristics and parameter extraction"
+      ]
+    },
+    {
+      "title": "Module 2: CMOS inverter (10 hours)",
+      "hours": "10 hours",
+      "topics": [
+        "Static characteristics, noise margin, effect of process variation, supply scaling",
+        "Dynamic characteristics, inverter design for a given VTC and speed",
+        "Effect of input rise time and fall time, static and dynamic power dissipation",
+        "Energy & power delay product, sizing chain of inverters, latch up effect",
+        "Simulation of static and dynamic characteristics, layout, post layout simulation"
+      ]
+    },
+    {
+      "title": "Module 3: Static and Dynamic CMOS design (10 hours)",
+      "hours": "10 hours",
+      "topics": [
+        "Static CMOS design, Complementary CMOS, static properties, propagation delay, Elmore delay model",
+        "Power consumption, low power design techniques, logical effort for transistor sizing",
+        "Ratioed logic, pseudo NMOS inverter, DCVSL, PTL, DPTL & Transmission gate logic",
+        "Dynamic CMOS design, speed and power considerations",
+        "Domino logic and its derivatives, C2MOS, TSPC registers, NORA CMOS"
+      ]
+    },
+    {
+      "title": "Module 4: Circuit design considerations (10 hours)",
+      "hours": "10 hours",
+      "topics": [
+        "Arithmetic circuits, shifter",
+        "CMOS memory design - SRAM and DRAM",
+        "BiCMOS logic - static and dynamic behaviour",
+        "Delay and power consumption in BiCMOS Logic"
+      ]
+    }
+  ]
+}

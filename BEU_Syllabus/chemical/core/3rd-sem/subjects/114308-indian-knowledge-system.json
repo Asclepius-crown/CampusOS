@@ -1,0 +1,62 @@
+{
+  "title": "Indian Knowledge System",
+  "code": "114308",
+  "category": "theory",
+  "unitCount": 6,
+  "units": [
+    {
+      "title": "Unit 1.0: Introduction To Indian Knowledge Systems",
+      "hours": null,
+      "topics": [
+        "Overview Of IKS",
+        "Organization Of IKS",
+        "Conception And Constitution Of Knowledge In Indian Tradition",
+        "The Oral Tradition",
+        "Models And Strategies Of IKS"
+      ]
+    },
+    {
+      "title": "Unit 2.0: Overview Of IKS Domains",
+      "hours": null,
+      "topics": [
+        "The Vedasas The Basis Of IKS",
+        "Overview Of All The Six Vedangas"
+      ]
+    },
+    {
+      "title": "Unit 3.0: Relevance In Current Technical Education System I",
+      "hours": null,
+      "topics": [
+        "Relevance Of Following IKS Domains In Present Technical Education System: Arthashastra (Indian Economics And Political Systems)",
+        "Ganita And Jayamiti (Indian Mathematics, Astronomy And Geometry)",
+        "Rasayana (Indian Chemical Sciences)"
+      ]
+    },
+    {
+      "title": "Unit 4.0: Relevance In Current Technical Education System II",
+      "hours": null,
+      "topics": [
+        "Ayurveda (Indian Biological Sciences / Diet & Nutrition)",
+        "Jyotish Vidya (Observational Astronomy And Calendar Systems)",
+        "Prakriti Vidya (Indian System Of Terrestrial/ Material Sciences/Ecology And Atmospheric Sciences)"
+      ]
+    },
+    {
+      "title": "Unit 5.0: Relevance In Current Technical Education System III",
+      "hours": null,
+      "topics": [
+        "Vastu Vidya (Indian System Of Aesthetics- Iconography And Built- Environment /Architecture)",
+        "Nyaya Shastra (Indian Systems Of Social Ethics, Logic And Law)"
+      ]
+    },
+    {
+      "title": "Unit 6.0: Shilpa And Natyashastra, Sankhya And Yoga Darshna, Vrikshayurveda",
+      "hours": null,
+      "topics": [
+        "Shilpa And Natyashastra (Indian Classical Arts: Performing And Fine Arts)",
+        "Sankhya And Yoga Darshna (Indian Psychology, Yoga And Consciousness Studies)",
+        "Vrikshayurveda (Plant Science/Sustainable Agriculture/Food Preservation Methods)"
+      ]
+    }
+  ]
+}

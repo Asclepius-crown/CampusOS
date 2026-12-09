@@ -1,0 +1,95 @@
+{
+  "title": "Occupational Health and Safety",
+  "code": "113801",
+  "category": "theory",
+  "unitCount": 6,
+  "units": [
+    {
+      "title": "Unit- 1.0: Introduction to Occupational Health & Safety (7 hrs)",
+      "hours": "7 hrs",
+      "topics": [
+        "Concept And Importance Of Occupational Health & Safety (OHS)",
+        "Evolution Of Mine Safety In India",
+        "Role Of Directorate General Of Mines Safety (DGMS)",
+        "Safety Statistics In Indian Mining Industry",
+        "Accident Causation Theories (Heinrich's Theory, Domino Theory, Swiss Cheese Model)",
+        "Safety Culture And Behavioural Safety"
+      ]
+    },
+    {
+      "title": "Unit- 2.0: Mine Hazards and Risk Assessment (9 hrs)",
+      "hours": "9 hrs",
+      "topics": [
+        "Physical Hazards: Noise",
+        "Vibration",
+        "Heat Stress",
+        "Illumination And Radiation Hazard",
+        "Chemical Hazards: Dust (Coal Dust, Silica Dust)",
+        "Toxic Gas (CO, NOx, $SO_{2}$ CH4, H2S)",
+        "Fumes And Explosive Exposure",
+        "Biological Hazards: Fungal Infections",
+        "Vector-borne Diseases",
+        "Risk Assessment: Hazard Identification & Risk Assessment (HIRA)",
+        "Job Safety Analysis (JSA)",
+        "Fault Tree Analysis (FTA)",
+        "Risk Matrix And Risk Control Hierarchy"
+      ]
+    },
+    {
+      "title": "Unit- 3.0: Occupational Diseases in Mining (9 hrs)",
+      "hours": "9 hrs",
+      "topics": [
+        "Causes",
+        "Symptoms",
+        "And Preventive Measures Of The Following: (a) Pneumoconiosis",
+        "(b) Silicosis",
+        "(c) Asbestosis",
+        "Impact Of Coal Dust Exposure And Recommended Monitoring And Prevention Methods",
+        "Coal Workers' Pneumoconiosis",
+        "Noise Induced Hearing Loss (NIHL)",
+        "Heat Stroke And Fatigue",
+        "Ergonomic Disorders"
+      ]
+    },
+    {
+      "title": "Unit- 4.0: Mine Safety Legislation and Standards (8 hrs)",
+      "hours": "8 hrs",
+      "topics": [
+        "The Mines Act 1952",
+        "Mines Rules 1955",
+        "Coal Mines Regulations (CMR)",
+        "Metalliferous Mines Regulations (MMR)",
+        "DGMS Circulars",
+        "ILO Convention C176",
+        "ISO 45001 Occupational Health & Safety Management System"
+      ]
+    },
+    {
+      "title": "Unit- 5.0: Safety in Underground and Surface Mines (5 hrs)",
+      "hours": "5 hrs",
+      "topics": [
+        "Roof Falls And Ground Control",
+        "Mine Ventilation And Gas Monitoring",
+        "Explosion And Fire Hazards",
+        "Electrical Safety",
+        "Surface Mines",
+        "Slope Stability",
+        "Haul Road Safety",
+        "Blasting Safety",
+        "Machinery Safety"
+      ]
+    },
+    {
+      "title": "Unit- 6.0: Accident Investigation & Safety Management (4 hrs)",
+      "hours": "4 hrs",
+      "topics": [
+        "Accident Reporting Procedures",
+        "Investigation Techniques",
+        "Root Cause Analysis (RCA)",
+        "Safety Audit",
+        "Emergency Preparedness And Disaster Management",
+        "Mine Rescue Organisation"
+      ]
+    }
+  ]
+}

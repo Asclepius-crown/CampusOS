@@ -1,0 +1,890 @@
+{
+  "title": "Program Electives - II",
+  "code": "1016xx",
+  "category": "elective",
+  "unitCount": 13,
+  "units": [],
+  "electiveOptions": [
+    {
+      "title": "Program Elective: Energy Science & Engineering",
+      "code": "101607",
+      "modules": [
+        {
+          "title": "Unit 1.0: Introduction to Energy Science",
+          "hours": null,
+          "topics": [
+            "Scientific Principles And Historical Interpretation To Place Energy Use In The Context Of Pressing Societal",
+            "Environmental And Climate Issues",
+            "Introduction To Energy Systems And Resources",
+            "Introduction To Energy",
+            "Sustainability & The Environment"
+          ]
+        },
+        {
+          "title": "Unit 2.0: Energy Sources",
+          "hours": null,
+          "topics": [
+            "Overview Of Energy Systems",
+            "Sources",
+            "Transformations",
+            "Efficiency",
+            "And Storage",
+            "Fossil Fuels (coal",
+            "Oil",
+            "Oil-bearing Shale And Sands",
+            "Coal Gasification) Past",
+            "Present & Future",
+            "Remedies & Alternatives For Fossil Fuels Biomass",
+            "Wind",
+            "Solar",
+            "Nuclear",
+            "Wave",
+            "Tidal And Hydrogen",
+            "Sustainability And Environmental Trade-offs Of Different Energy Systems",
+            "Possibilities For Energy Storage Or Regeneration (Ex. Pumped Storage Hydro Power Projects",
+            "Superconductor-based Energy Storages",
+            "High Efficiency Batteries)"
+          ]
+        },
+        {
+          "title": "Unit 3.0: Energy & Environment",
+          "hours": null,
+          "topics": [
+            "Energy Efficiency And Conservation",
+            "Introduction To Clean Energy Technologies And Its Importance In Sustainable Development",
+            "Carbon Footprint",
+            "Energy Consumption And Sustainability",
+            "Introduction To The Economics Of Energy",
+            "How The Economic System Determines Production And Consumption",
+            "Linkages Between Economic And Environmental Outcomes",
+            "How Future Energy Use Can Be Influenced By Economic",
+            "Environmental",
+            "Trade",
+            "And Research Policy"
+          ]
+        },
+        {
+          "title": "Unit 4.0: Civil Engineering Projects Connected With the Energy Sources",
+          "hours": null,
+          "topics": [
+            "Coal Mining Technologies",
+            "Oil Exploration Offshore Platforms",
+            "Underground And Under-sea Oil Pipelines",
+            "Solar Chimney Project",
+            "Wave Energy Caissons",
+            "Coastal Installations For Tidal Power",
+            "Wind Mill Towers",
+            "Hydro Power Stations Above-ground And Underground Along With Associated Dams",
+            "Tunnels",
+            "Penstocks",
+            "Etc"
+          ]
+        },
+        {
+          "title": "Unit 5.0: Nuclear Reactor Containment Buildings",
+          "hours": null,
+          "topics": [
+            "Nuclear Reactor Containment Buildings And Associated Buildings",
+            "Design And Construction Constraints And Testing Procedures For Reactor Containment Buildings",
+            "Spent Nuclear Fuel Storage And Disposal Systems"
+          ]
+        },
+        {
+          "title": "Unit 6.0: Engineering for Energy Conservation",
+          "hours": null,
+          "topics": [
+            "Concept Of Green Building And Green Architecture",
+            "Green Building Concepts (Green Building Encompasses Everything From The Choice Of Building Materials To Where A Building Is Located",
+            "How It Is Designed And Operated)",
+            "LEED Ratings",
+            "Identification Of Energy Related Enterprises That Represent The Breath Of The Industry And Prioritizing These As Candidates",
+            "Embodied Energy Analysis And Use As A Tool For Measuring Sustainability",
+            "Energy Audit Of Facilities And Optimization Of Energy Consumption"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Program Elective: Construction Productivity",
+      "code": "101608",
+      "modules": [
+        {
+          "title": "Unit 1.0: Definition of Productivity",
+          "hours": null,
+          "topics": [
+            "Definition Of Productivity",
+            "Impact Of Productivities On Construction Duration And Costs"
+          ]
+        },
+        {
+          "title": "Unit 2.0: Measuring Productivities of Construction Equipment, Staff and Labour",
+          "hours": null,
+          "topics": [
+            "Measuring Productivities Of Construction Equipment",
+            "Staff And Labour And Typical Benchmarks For The Same"
+          ]
+        },
+        {
+          "title": "Unit 3.0: Productivity Analysis from Daily Progress Reports",
+          "hours": null,
+          "topics": [
+            "Productivity Analysis From Daily Progress Reports",
+            "Lean Construction Concepts Of Value Adding Activities",
+            "Non-value Adding Activities And Non-value Adding But Necessary Activities"
+          ]
+        },
+        {
+          "title": "Unit 4.0: Productivity Measurements by Special Lean Construction-oriented Field Methods",
+          "hours": null,
+          "topics": [
+            "Productivity Measurements By Special Lean Construction-oriented Field Methods Such As Work Sampling",
+            "Takt Time Analysis",
+            "Foreman Delay Surveys"
+          ]
+        },
+        {
+          "title": "Unit 5.0: Productivity Improvement Measures",
+          "hours": null,
+          "topics": [
+            "Productivity Improvement Measures Such As Value Stream Mapping",
+            "Location Based Management Systems",
+            "Good Housekeeping",
+            "Etc"
+          ]
+        },
+        {
+          "title": "Unit 6.0: Use of Specialist Software for Productivity Studies",
+          "hours": null,
+          "topics": [
+            "Use Of Specialist Software Such As Vico For Productivity Studies"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Program Elective: Environmental Systems",
+      "code": "101611",
+      "modules": [
+        {
+          "title": "Unit 1.0: Introduction to the Concepts and Applications of Environmental Systems Analysis",
+          "hours": null,
+          "topics": [
+            "Introduction To The Concepts And Applications Of Environmental Systems Analysis"
+          ]
+        },
+        {
+          "title": "Unit 2.0: Application of Mathematical Programming and Modeling",
+          "hours": null,
+          "topics": [
+            "Application Of Mathematical Programming And Modeling To The Design",
+            "Planning And Management Of Engineered Environmental Systems",
+            "Regional Environmental Systems",
+            "And Environmental Policy"
+          ]
+        },
+        {
+          "title": "Unit 3.0: Economic Analysis",
+          "hours": null,
+          "topics": [
+            "Economic Analysis",
+            "Including Benefit-cost Analysis And Management Strategies"
+          ]
+        },
+        {
+          "title": "Unit 4.0: Concepts of Tradeoff",
+          "hours": null,
+          "topics": [
+            "Concepts Of Tradeoff",
+            "Non- Inferior Sets",
+            "Single And Multi-objective Optimization"
+          ]
+        },
+        {
+          "title": "Unit 5.0: Practical Application to Case Studies",
+          "hours": null,
+          "topics": [
+            "Practical Application To Case Studies To Convey An Understanding Of The Complexity Of Actual Design Practice"
+          ]
+        },
+        {
+          "title": "Unit 6.0: Practical Application to Case Studies",
+          "hours": null,
+          "topics": [
+            "Practical Application To Case Studies To Convey An Understanding Of Data Collection Challenges Of Actual Design Practice"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Program Elective: Design of Hydraulic Structures/Irrigation Engineering",
+      "code": "101612",
+      "modules": [
+        {
+          "title": "Unit 1.0: Design & Maintenance of Canals",
+          "hours": null,
+          "topics": [
+            "Design Of Canal Based On Tractive Force Approach",
+            "Maintenance Of Unlined Channels (Based On IS 4839 – 1979 Part – I)",
+            "Maintenance Of Lined Channels (Based On IS 4339 – 1979 Part – II)"
+          ]
+        },
+        {
+          "title": "Unit 2.0: Design of Canal Outlets, Canal Headworks",
+          "hours": null,
+          "topics": [
+            "Design Of Canal Outlets",
+            "Canal Headworks Selection Of Site For Storage & Diversion Head Works Weir Or Barrages",
+            "Divide Wall",
+            "Scouring Sluice Or Under Sluices",
+            "Fish Ladder"
+          ]
+        },
+        {
+          "title": "Unit 3.0: Dams",
+          "hours": null,
+          "topics": [
+            "Dams Gravity Dams",
+            "Earth & Rock Fill Dams",
+            "Buttress Dams & Arch Dams",
+            "Spillways & Outlet Works"
+          ]
+        },
+        {
+          "title": "Unit 4.0: Canal Regulation Works",
+          "hours": null,
+          "topics": [
+            "Canal Regulation Works Head Regulator",
+            "Distributary Head Regulator",
+            "Cross Regulators Necessity Of Channel Falls",
+            "Types Of Falls & Design Of Vertical Drop Fall/Sharda Type Falls"
+          ]
+        },
+        {
+          "title": "Unit 5.0: Cross – Drainage Works",
+          "hours": null,
+          "topics": [
+            "Cross – Drainage Works Types Of C – D Works Aqueducts",
+            "Siphon Aqueducts",
+            "Super Passages",
+            "Siphon Super Passages",
+            "Level Crossings",
+            "Inlet & Outlet",
+            "Fluming Of Channels & Design Of Channel Transitions"
+          ]
+        },
+        {
+          "title": "Unit 6.0: An Introduction to River Basis Development",
+          "hours": null,
+          "topics": [
+            "An Introduction To River Basis Development"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Program Elective: Reliability Analysis of Structures",
+      "code": "101614",
+      "modules": [
+        {
+          "title": "Unit 1.0: Role of Reliability in Civil Engineering",
+          "hours": null,
+          "topics": [
+            "Role Of Reliability In Civil Engineering",
+            "Historical Background",
+            "Random Events",
+            "Random Variables",
+            "Model Uncertainty"
+          ]
+        },
+        {
+          "title": "Unit 2.0: Common Probabilistic Models",
+          "hours": null,
+          "topics": [
+            "Common Probabilistic Models",
+            "Important Statistical Parameters And Their Estimations",
+            "Normal",
+            "Lognormal",
+            "Extreme Value Distribution"
+          ]
+        },
+        {
+          "title": "Unit 3.0: Fundamental Concept of Structural Reliability",
+          "hours": null,
+          "topics": [
+            "Fundamental Concept Of Structural Reliability",
+            "Derivation Of Stress-strength Interface Equation",
+            "Graphical Representation",
+            "Cornell Reliability Index",
+            "Reliability And Failure Probability Computations For Simple Linear Functions"
+          ]
+        },
+        {
+          "title": "Unit 4.0: Second Moment Concepts",
+          "hours": null,
+          "topics": [
+            "Second Moment Concepts",
+            "First Order Second Moment Theory",
+            "Hasofer-lind Transformation",
+            "Linear And Non-linear Limit State Functions",
+            "Solution Schemes",
+            "Geometric Interpretation Of Solution Scheme",
+            "Rackwitz-fiessler Transformation"
+          ]
+        },
+        {
+          "title": "Unit 5.0: First Order Reliability Method",
+          "hours": null,
+          "topics": [
+            "First Order Reliability Method",
+            "Stochastic Models For Material Strength And Loads"
+          ]
+        },
+        {
+          "title": "Unit 6.0: Reliability Assessment",
+          "hours": null,
+          "topics": [
+            "Reliability Assessment Of Structural Component And Simple Civil Engineering Structures"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Program Elective: Concrete Materials",
+      "code": "101617",
+      "modules": [
+        {
+          "title": "Unit 1.0: Influence of Constituent Materials",
+          "hours": null,
+          "topics": [
+            "Examines The Influence Of Constituent Materials (cements",
+            "Aggregates And Admixtures) On The Properties Of Fresh And Hardened Concrete"
+          ]
+        },
+        {
+          "title": "Unit 2.0: Recycled Aggregates",
+          "hours": null,
+          "topics": [
+            "Recycled Aggregates Recovered From Construction And Demolition Wastes",
+            "M-sand",
+            "Light-weight Aggregates"
+          ]
+        },
+        {
+          "title": "Unit 3.0: Use of Fly Ash and Fibre-reinforced Concrete",
+          "hours": null,
+          "topics": [
+            "Use Of Fly Ash In Concrete",
+            "Fibre-reinforced Concrete With Various Types Of Metallic And Nonmetallic Fibres"
+          ]
+        },
+        {
+          "title": "Unit 4.0: Various Types of Concrete",
+          "hours": null,
+          "topics": [
+            "Various Types Of Concrete Such As Self Compacting Concrete",
+            "High Performance Concrete",
+            "Etc",
+            "Mix Design",
+            "Handling And Placement Of Concrete"
+          ]
+        },
+        {
+          "title": "Unit 5.0: Effect of Re Vibration of Concrete",
+          "hours": null,
+          "topics": [
+            "Effect Of Re Vibration Of Concrete"
+          ]
+        },
+        {
+          "title": "Unit 6.0: Behavior of Concrete Under Various Types of Loading and Environment",
+          "hours": null,
+          "topics": [
+            "Behavior Of Concrete Under Various Types Of Loading And Environment",
+            "Test Methods"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Program Elective: Structural Analysis – I",
+      "code": "101618",
+      "modules": [
+        {
+          "title": "Unit 1.0: Basic Introductory Concepts",
+          "hours": null,
+          "topics": [
+            "Basic Introductory Concepts Structural Systems",
+            "Elements",
+            "Joints",
+            "Stability",
+            "Equilibrium",
+            "Compatibility",
+            "Indeterminacy",
+            "Types Of Loading"
+          ]
+        },
+        {
+          "title": "Unit 2.0: Force-displacement Relation",
+          "hours": null,
+          "topics": [
+            "Force-displacement Relation",
+            "Free-body Diagrams",
+            "Analysis Of Forces In Statically Determinate Structures Trusses (including Compound And Complex Trusses)",
+            "Beams And Frames (including Internal Hinges)",
+            "Cables And Three Hinged"
+          ]
+        },
+        {
+          "title": "Unit 3.0: Stability of Walled Structures",
+          "hours": null,
+          "topics": [
+            "Stability Of Walled Structures"
+          ]
+        },
+        {
+          "title": "Unit 4.0: Influence Lines for Beams and Trusses",
+          "hours": null,
+          "topics": [
+            "Influence Lines For Beams And Trusses Under Moving Loads",
+            "Criteria For Maxima"
+          ]
+        },
+        {
+          "title": "Unit 5.0: Work and Energy Principles",
+          "hours": null,
+          "topics": [
+            "Work And Energy Principles Principle Of Virtual Work",
+            "Potential Energy And Clastingliano's Theorems",
+            "Complementary Energy Theorems",
+            "Reciprocal Theorems And Mueller Breslau's Principle With Applications"
+          ]
+        },
+        {
+          "title": "Unit 6.0: In Statically Determinate Structures",
+          "hours": null,
+          "topics": [
+            "In Statically Determinate Structures Unit (dummy) Load And Energy Methods",
+            "Moment Area And Conjugate Beam Methods",
+            "Williot-mohr Diagrams",
+            "Introduction To Matrix Methods For Determinate Structures Flexibility & Stiffness Methods"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Program Elective: Soil Mechanics – I",
+      "code": "101619",
+      "modules": [
+        {
+          "title": "Unit 1.0: Introduction, Origin and Classification of Soils",
+          "hours": null,
+          "topics": [
+            "Introduction",
+            "Origin And Classification Of Soils",
+            "Soil Weight Volume Relationships",
+            "Index Properties Of Soil",
+            "Soil Structures And Clay Minerals"
+          ]
+        },
+        {
+          "title": "Unit 2.0: Effective Stress Principle",
+          "hours": null,
+          "topics": [
+            "Effective Stress Principle",
+            "Surface Tension And Capillarity",
+            "Permeability Of Soils",
+            "Darcy's Law",
+            "Test For Determination Of Permeability",
+            "Engineering Use Of Permeability",
+            "Factors Affecting Permeability"
+          ]
+        },
+        {
+          "title": "Unit 3.0: Seepage Analysis",
+          "hours": null,
+          "topics": [
+            "Seepage Analysis",
+            "Flow Nets",
+            "Flow Through Dams"
+          ]
+        },
+        {
+          "title": "Unit 4.0: Effective Stress Distribution in Soils",
+          "hours": null,
+          "topics": [
+            "Effective Stress Distribution In Soils Under Hydrodynamic Conditions",
+            "Quick Sand",
+            "Piping",
+            "Prevention Of Piping Failures",
+            "Compressibility And Consolidation Consolidation Process Spring Analogy",
+            "Definition",
+            "Measurement Of Consolidations Determination Of Void Ratio At Various Load Increments",
+            "Terzaghi's Theory Of One Dimensional Consolidation",
+            "Determination Of Coefficient Of Consolidation",
+            "Analysis Of Consolidation Data"
+          ]
+        },
+        {
+          "title": "Unit 5.0: Vertical Stress Below Applied Load in Soils",
+          "hours": null,
+          "topics": [
+            "Vertical Stress Below Applied Load In Soils (Boussinesq",
+            "Westergaard",
+            "And Graphical Solutions)",
+            "One And Two- Dimensional Cases"
+          ]
+        },
+        {
+          "title": "Unit 6.0: Compaction Characteristics",
+          "hours": null,
+          "topics": [
+            "Compaction Characteristics",
+            "Water Content – Dry Unit Weight Relationships",
+            "OMC",
+            "Max",
+            "Dry Unit Weight Field Compaction Control",
+            "Soil Stabilization"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Program Elective: Transportation Economics",
+      "code": "101620",
+      "modules": [
+        {
+          "title": "Unit 1.0: Introductory Concepts in Transportation Decision Making",
+          "hours": null,
+          "topics": [
+            "Introductory Concepts In Transportation Decision Making Overall Transportation Project Development",
+            "Budgeting",
+            "Financial Planning",
+            "The Process Of Transportation Project Development",
+            "Models Associated With Transportation Impact Evaluation"
+          ]
+        },
+        {
+          "title": "Unit 2.0: Transportation Costs",
+          "hours": null,
+          "topics": [
+            "Transportation Costs Classification Of Transportation Costs",
+            "Transportation Agency Costs",
+            "Transportation User Costs",
+            "General Structure And Behavior Of Cost Functions And Road Pricing"
+          ]
+        },
+        {
+          "title": "Unit 3.0: Estimating Transportation Demand and Supply",
+          "hours": null,
+          "topics": [
+            "Estimating Transportation Demand And Supply Supply Equilibration",
+            "Dynamics Of Transportation Demand And Supply",
+            "Elasticity Of Travel Demand And Supply",
+            "Classification Of Elasticity"
+          ]
+        },
+        {
+          "title": "Unit 4.0: Vehicle Operating Costs",
+          "hours": null,
+          "topics": [
+            "Vehicle Operating Costs Fuel Costs Maintenance And Spares",
+            "Depreciation Crew Costs Value Of Travel Time Savings Accident Costs"
+          ]
+        },
+        {
+          "title": "Unit 5.0: Economics of Traffic Congestion",
+          "hours": null,
+          "topics": [
+            "Economics Of Traffic Congestion Pricing Policy",
+            "Economic Analysis Of Projects Methods Of Evaluation Cost-benefit Ratio",
+            "First Year Rate Of Return",
+            "Net Present Value",
+            "And Internal-rate Of Return Methods"
+          ]
+        },
+        {
+          "title": "Unit 6.0: Indirect Costs and Benefits of Transport Projects",
+          "hours": null,
+          "topics": [
+            "Indirect Costs And Benefits Of Transport Projects",
+            "Financing Of Road Projects Methods – Private Public Partnership (PPP) Toll Collection",
+            "Economic Viability Of Design-build-operate-transfer Schemes – Risk Analysis – Value For Money Analysis Case Studies"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Program Elective: Infrastructure Planning and Design",
+      "code": "101621",
+      "modules": [
+        {
+          "title": "Unit 1.0: Introduction",
+          "hours": null,
+          "topics": [
+            "Introduction Definition Of Basic Terminologies",
+            "Role Of Infrastructure In Economic Development",
+            "Types Of Infrastructure",
+            "Measurement Of Infrastructure Capacity",
+            "Bases For Quantification Of Demand And Supply Of Various Types Of Infrastructure",
+            "Indian Scenario In Respect Of Adequacy And Quality"
+          ]
+        },
+        {
+          "title": "Unit 2.0: Infrastructure Planning",
+          "hours": null,
+          "topics": [
+            "Infrastructure Planning Goals And Objectives Of Infrastructure Planning",
+            "Identification And Quantification Of The Casual Factors Influence The Demand For Infrastructure",
+            "Review And Application Of Techniques To Estimate Supply And Demand For Infrastructure"
+          ]
+        },
+        {
+          "title": "Unit 3.0: Use of Econometric, Social and Land Use Indicators",
+          "hours": null,
+          "topics": [
+            "Use Of Econometric",
+            "Social And Land Use Indicators And Models To Forecast The Demand And Level Of Service Of Infrastructure And Its Impact On Land Use",
+            "Critical Review Of The Relevant Forecasting Techniques",
+            "Infrastructure Planning To Identify And Prioritize Preferred Areas For Development"
+          ]
+        },
+        {
+          "title": "Unit 4.0: Integration of Strategic Planning for Infrastructure",
+          "hours": null,
+          "topics": [
+            "Integration Of Strategic Planning For Infrastructure At Urban",
+            "Regional And National Levels",
+            "Case Studies In Infrastructure Planning"
+          ]
+        },
+        {
+          "title": "Unit 5.0: Infrastructure Management",
+          "hours": null,
+          "topics": [
+            "Infrastructure Management Concepts",
+            "Common Aspects Of Urban And Rural Infrastructure Management Systems",
+            "Pavement And Bridge Management Systems",
+            "Integrated Infrastructure Management"
+          ]
+        },
+        {
+          "title": "Unit 6.0: Case Studies",
+          "hours": null,
+          "topics": [
+            "Case Studies",
+            "Emerging Trends In Infrastructure Overview Of Public-private Sector Participation In Infrastructure Projects",
+            "Understanding Stakeholders' Concerns",
+            "Regulatory Framework",
+            "Risk Management In Infrastructure Projects",
+            "Public Policy For Infrastructure Sectoral Overview Highways",
+            "Railways",
+            "Waterways",
+            "Airports",
+            "Urban And Rural Infrastructure Roads",
+            "Housing",
+            "Water Supply",
+            "Sanitation – Case Study Examples"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Program Elective: Repair & Rehabilitation of Structures",
+      "code": "101622",
+      "modules": [
+        {
+          "title": "Unit 1.0: Maintenance and Repair Strategies",
+          "hours": null,
+          "topics": [
+            "Maintenance And Repair Strategies Maintenance",
+            "Repair And Rehabilitation",
+            "Facets Of Maintenance",
+            "Importance Of Maintenance",
+            "Various Aspects Of Inspection"
+          ]
+        },
+        {
+          "title": "Unit 2.0: Assessment Procedure for Evaluating a Damaged Structure",
+          "hours": null,
+          "topics": [
+            "Assessment Procedure For Evaluating A Damaged Structure",
+            "Causes Of Deterioration",
+            "Strength And Durability Of Concrete Quality Assurance For Concrete – Strength",
+            "Durability And Thermal Properties",
+            "Of Concrete – Cracks",
+            "Different Types Causes – Effects Due To Climate",
+            "Temperature",
+            "Sustained Elevated Temperature",
+            "Corrosion – Effects Of Cover Thickness"
+          ]
+        },
+        {
+          "title": "Unit 3.0: Special Concretes",
+          "hours": null,
+          "topics": [
+            "Special Concretes Polymer Concrete",
+            "Sulphur Infiltrated Concrete",
+            "Fibre Reinforced Concrete",
+            "High Strength Concrete",
+            "High Performance Concrete",
+            "Vacuum Concrete",
+            "Self-compacting Concrete",
+            "Geopolymer Concrete",
+            "Reactive Powder Concrete",
+            "Concrete Made With Industrial Wastes"
+          ]
+        },
+        {
+          "title": "Unit 4.0: Techniques for Repair and Protection Methods",
+          "hours": null,
+          "topics": [
+            "Techniques For Repair And Protection Methods Non-destructive Testing Techniques",
+            "Epoxy Injection",
+            "Shoring",
+            "Underpinning",
+            "Corrosion Protection Techniques – Corrosion Inhibitors",
+            "Corrosion Resistant Steels",
+            "Coatings To Reinforcement",
+            "Cathodic Protection"
+          ]
+        },
+        {
+          "title": "Unit 5.0: Repair, Rehabilitation and Retrofitting of Structures",
+          "hours": null,
+          "topics": [
+            "Repair",
+            "Rehabilitation And Retrofitting Of Structures Evaluation Of Root Causes",
+            "Underpinning & Shoring",
+            "Some Simple Systems Of Rehabilitation Of Structures",
+            "Gunting",
+            "Shotcreting"
+          ]
+        },
+        {
+          "title": "Unit 6.0: Non Destructive Testing Systems",
+          "hours": null,
+          "topics": [
+            "Non Destructive Testing Systems",
+            "Use Of External Plates",
+            "Carbon Fibre Wrapping And Carbon Composites In Repairs",
+            "Strengthening Of Structural Elements",
+            "Repair Of Structures Distressed Due To Corrosion",
+            "Fire",
+            "Leakage",
+            "Earthquake – Demolition Techniques – Engineered Demolition Methods – Case Studies"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Program Elective: Airport Planning and Design",
+      "code": "101623",
+      "modules": [
+        {
+          "title": "Unit 1.0: Aircraft Characteristics Related to Airport Design",
+          "hours": null,
+          "topics": [
+            "Aircraft Characteristics Related To Airport Design"
+          ]
+        },
+        {
+          "title": "Unit 2.0: Airport Configuration",
+          "hours": null,
+          "topics": [
+            "Airport Configuration Runway Configurations",
+            "Relation Of Terminal Area To Runway Orientation"
+          ]
+        },
+        {
+          "title": "Unit 3.0: Geometric Design of the Airfield",
+          "hours": null,
+          "topics": [
+            "Geometric Design Of The Airfield - ICAO And FAA Design Standards",
+            "Runways",
+            "Taxiways"
+          ]
+        },
+        {
+          "title": "Unit 4.0: Holding Aprons and Aprons",
+          "hours": null,
+          "topics": [
+            "Holding Aprons And Aprons Planning And Design Of The Terminal Area- Apron – Gate System",
+            "Size And Number Of Gates"
+          ]
+        },
+        {
+          "title": "Unit 5.0: Aircraft Parking Configurations",
+          "hours": null,
+          "topics": [
+            "Aircraft Parking Configurations",
+            "The Passenger Terminal System"
+          ]
+        },
+        {
+          "title": "Unit 6.0: Airport Lighting and Marking",
+          "hours": null,
+          "topics": [
+            "Airport Lighting And Marking Air Traffic Control",
+            "Airport Planning And Air Travel Demand Forecasting",
+            "Structural Design Of Airfield Pavements"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Program Elective: High Speed Rail Engineering",
+      "code": "101624",
+      "modules": [
+        {
+          "title": "Unit 1.0: Development, Engineering, Design and Construction of High-speed Rail (HSR)",
+          "hours": null,
+          "topics": [
+            "Development",
+            "Engineering",
+            "Design And Construction Of High- Speed Rail (HSR) Passenger Transport Systems With Particular Emphasis On The Unique Engineering Elements Of HSR Technology"
+          ]
+        },
+        {
+          "title": "Unit 2.0: Key Elements of HSR Systems",
+          "hours": null,
+          "topics": [
+            "Key Elements Of HSR Systems"
+          ]
+        },
+        {
+          "title": "Unit 3.0: Key Elements of HSR Subsystems",
+          "hours": null,
+          "topics": [
+            "Key Elements Of HSR Subsystems Including Core Systems (trains",
+            "Power",
+            "Signal",
+            "Communication And Control)"
+          ]
+        },
+        {
+          "title": "Unit 4.0: Track System and Civil Infrastructure",
+          "hours": null,
+          "topics": [
+            "Track System And Civil Infrastructure (earthwork",
+            "Bridges",
+            "Viaducts And Tunnels)"
+          ]
+        },
+        {
+          "title": "Unit 5.0: Basic Design and Construction of HSR Stations",
+          "hours": null,
+          "topics": [
+            "Basic Design And Construction Of HSR Stations"
+          ]
+        },
+        {
+          "title": "Unit 6.0: Basic Design and Construction of Rolling Stock Maintenance Facilities",
+          "hours": null,
+          "topics": [
+            "Basic Design And Construction Of Rolling Stock Maintenance Facilities"
+          ]
+        }
+      ]
+    }
+  ]
+}

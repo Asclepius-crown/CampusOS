@@ -1,0 +1,37 @@
+{
+  "title": "Mechatronics, Robotics & Control Lab",
+  "code": "162502P",
+  "category": "lab",
+  "unitCount": 2,
+  "units": [
+    {
+      "title": "Topics Part 1",
+      "hours": null,
+      "topics": [
+        "Assembly language programming of 8085: Addition, Subtraction, Multiplication, Division, Sorting, Code Conversion",
+        "Stepper motor interface",
+        "Traffic light interface",
+        "Speed control of DC motor",
+        "Study of various types of transducers",
+        "Study of hydraulic",
+        "Pneumatic",
+        "And electro-pneumatic circuits",
+        "Modelling and analysis basic hydraulic",
+        "Pneumatic",
+        "And electrical circuits using software",
+        "Study of PLC and its applications",
+        "Study of image processing",
+        "Robot Programming and Path Planning",
+        "Microcontroller Programming Using Arduino / Similar Kits",
+        "Robot Kinematics Experiment",
+        "Control System Analysis and PID Control",
+        "Characteristics and Calibration of Sensors"
+      ]
+    },
+    {
+      "title": "Prescribed Experiments",
+      "hours": null,
+      "topics": []
+    }
+  ]
+}

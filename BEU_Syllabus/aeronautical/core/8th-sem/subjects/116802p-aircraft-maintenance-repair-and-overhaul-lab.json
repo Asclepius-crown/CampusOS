@@ -1,0 +1,29 @@
+{
+  "title": "Aircraft Maintenance, Repair and Overhaul Lab",
+  "code": "116802P",
+  "category": "lab",
+  "unitCount": 2,
+  "units": [
+    {
+      "title": "Topics Part 1",
+      "hours": null,
+      "topics": [
+        "Aircraft maintenance documentation study",
+        "Visual inspection of aircraft components",
+        "Perform dye penetrant inspection",
+        "Eddy current crack detection experiment",
+        "Hydraulic system troubleshooting simulation",
+        "Engine-Identification of components and defects",
+        "Composite repair demonstration",
+        "Corrosion identification and treatment methods",
+        "Propeller pitch setting and balancing",
+        "Piston Engine and Jet Engine starting procedure"
+      ]
+    },
+    {
+      "title": "Prescribed Experiments",
+      "hours": null,
+      "topics": []
+    }
+  ]
+}

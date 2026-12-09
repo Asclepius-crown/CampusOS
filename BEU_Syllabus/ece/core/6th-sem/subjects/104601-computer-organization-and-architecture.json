@@ -1,0 +1,72 @@
+{
+  "title": "Computer Organization And Architecture",
+  "code": "104601",
+  "category": "theory",
+  "unitCount": 5,
+  "units": [
+    {
+      "title": "Module 1: Introduction",
+      "hours": null,
+      "topics": [
+        "Computer Arithmetic",
+        "Instruction Sets",
+        "Introduction To Computer Organization",
+        "Cpu Design",
+        "Micro Programmed Control: Control Memory, Address Sequencing, Micro Programming, Sequencing And Execution Of Microinstructions"
+      ]
+    },
+    {
+      "title": "Module 2: Memory System",
+      "hours": null,
+      "topics": [
+        "Hierarchical Memory Structure",
+        "Cache Memories",
+        "Set Associative Memory",
+        "Virtual Memory",
+        "Paging",
+        "Segmentation",
+        "Input-Output Inter- Face",
+        "Asynchronous Data Transfer",
+        "Programmed I/O",
+        "Interrupts",
+        "Direct Memory Access"
+      ]
+    },
+    {
+      "title": "Module 3: Input-Output Organization",
+      "hours": null,
+      "topics": [
+        "Basic Input/Output Structure Of Computers",
+        "Serial And Parallel Communications",
+        "Asynchronous Data Communication",
+        "Programmed I/O",
+        "Interrupt Driven I/O",
+        "Interrupt Controller",
+        "Dma",
+        "Device Drivers",
+        "Buses"
+      ]
+    },
+    {
+      "title": "Module 4: Introduction To Parallel Processing",
+      "hours": null,
+      "topics": [
+        "Evolution Of Computer Systems (Risc Vs. Cisc)",
+        "Parallelism In Uniprocessor Systems",
+        "Architectural Classification Schemes"
+      ]
+    },
+    {
+      "title": "Module 5: Principles Of Pipelining And Vector Processing",
+      "hours": null,
+      "topics": [
+        "Pipeline Strategy",
+        "Pipeline Performance",
+        "Controls And Data Paths",
+        "Overlapped Parallelism",
+        "Principles Of Designing Pipelined Processors",
+        "Vector Processing Requirements"
+      ]
+    }
+  ]
+}

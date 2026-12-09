@@ -1,0 +1,82 @@
+{
+  "title": "Remote Sensing and Image Processing",
+  "code": "113802",
+  "category": "theory",
+  "unitCount": 6,
+  "units": [
+    {
+      "title": "Unit- 1.0: Fundamentals of Remote Sensing (8 hrs)",
+      "hours": "8 hrs",
+      "topics": [
+        "Definition And Scope Of Remote Sensing",
+        "Electromagnetic Spectrum",
+        "EMR Interaction With Atmosphere And Earth Surface",
+        "Spectral Signatures Of Rocks",
+        "Minerals",
+        "Vegetation",
+        "Water",
+        "Resolution Concepts: Spatial",
+        "Spectral",
+        "Radiometric",
+        "Temporal",
+        "Passive And Active Remote Sensing",
+        "Platforms: Ground",
+        "Airborne",
+        "Satellite"
+      ]
+    },
+    {
+      "title": "Unit- 2.0: Satellite Systems and Data Acquisition (8 hrs)",
+      "hours": "8 hrs",
+      "topics": [
+        "Orbit Types (Geostationary & Polar)",
+        "Sensors: Optical",
+        "Thermal And Microwave",
+        "Multispectral And Hyperspectral Imaging",
+        "Data Format And Metadata",
+        "Data Sources (Bhuvan, USGS Earth Explorer)"
+      ]
+    },
+    {
+      "title": "Unit- 3.0: Digital Image Processing (9 hrs)",
+      "hours": "9 hrs",
+      "topics": [
+        "Image Characteristics (Raster Data Structure)",
+        "Image Pre-processing: Radiometric And Geometric Correction",
+        "Image Enhancement: Contrast Stretching And Histogram Equalization",
+        "Image Transformations: Band Ratios And Principal Component Analysis (PCA)",
+        "Image Classification: Supervised And Unsupervised Classification",
+        "Accuracy Assessment"
+      ]
+    },
+    {
+      "title": "Unit- 4.0: GIS Integration and Mining Applications (8 hrs)",
+      "hours": "8 hrs",
+      "topics": [
+        "Introduction To GIS",
+        "Vector And Raster Data Models",
+        "Spatial Analysis And Overlay Techniques",
+        "DEM And Terrain Analysis",
+        "Change Detection Analysis",
+        "Mine Environmental Monitoring"
+      ]
+    },
+    {
+      "title": "Unit- 5.0: Advanced Applications in Mining I (5 hrs)",
+      "hours": "5 hrs",
+      "topics": [
+        "UAV/Drone-based Remote Sensing",
+        "LiDAR Applications In Mining"
+      ]
+    },
+    {
+      "title": "Unit- 6.0: Advanced Applications in Mining II (4 hrs)",
+      "hours": "4 hrs",
+      "topics": [
+        "Hyperspectral Mineral Mapping",
+        "InSAR For Subsidence Monitoring",
+        "Integration With Mine Planning Software"
+      ]
+    }
+  ]
+}

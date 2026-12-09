@@ -1,0 +1,133 @@
+{
+  "title": "Program Electives - II",
+  "code": "ELECTIVE",
+  "category": "elective",
+  "unitCount": 2,
+  "units": [],
+  "electiveOptions": [
+    {
+      "title": "Mechatronics Systems",
+      "code": "102607",
+      "modules": [
+        {
+          "title": "Unit 1: Introduction (8 hrs)",
+          "hours": "8 hrs",
+          "topics": [
+            "Definition of Mechanical Systems, Philosophy and approach",
+            "Systems and Design: Mechatronics approach",
+            "Integrated Product Design, Modeling, Analysis and Simulation",
+            "Man- Machine Interface"
+          ]
+        },
+        {
+          "title": "Unit 2: Sensors and transducers (8 hrs)",
+          "hours": "8 hrs",
+          "topics": [
+            "Classification, Development in Transducer technology",
+            "Optoelectronics Shaft encoders, CD Sensors, Vision System, etc."
+          ]
+        },
+        {
+          "title": "Unit 3: Drives and Actuators (6 hrs)",
+          "hours": "6 hrs",
+          "topics": [
+            "Hydraulic and Pneumatic drives",
+            "Electrical Actuators such as servo motor and Stepper motor",
+            "Drive Circuits, open and closed loop control",
+            "Embedded Systems: Hardware Structure, Software Design and Communication",
+            "Programmable Logic Devices, Automatic Control and Real Time Control Systems"
+          ]
+        },
+        {
+          "title": "Unit 4: Smart materials (6 hrs)",
+          "hours": "6 hrs",
+          "topics": [
+            "Shape Memory Alloy",
+            "Piezoelectric and Magnetostrictive Actuators: Materials, Statics and dynamic characteristics",
+            "Illustrative examples for positioning, vibration isolation, etc."
+          ]
+        },
+        {
+          "title": "Unit 5: Micromechatronic systems (8 hrs)",
+          "hours": "8 hrs",
+          "topics": [
+            "Microsensors, Microactuators",
+            "Micro-fabrication techniques LIGA Process: Lithography, etching, Micro- joining etc."
+          ]
+        },
+        {
+          "title": "Unit 6: Application examples (8 hrs)",
+          "hours": "8 hrs",
+          "topics": [
+            "Case studies Examples of Mechatronic Systems from Robotics Manufacturing",
+            "Machine Diagnostics, Road vehicles and Medical Technology"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Composite Materials",
+      "code": "102609",
+      "modules": [
+        {
+          "title": "Unit 1: Introduction to composite materials (7 hrs)",
+          "hours": "7 hrs",
+          "topics": [
+            "Definition and applications of composite materials",
+            "Fibers-glass, carbon, ceramic and aramid fibers",
+            "Matrices-polymer, graphite, ceramic and metal matrices",
+            "Characteristics of fibers and matrices"
+          ]
+        },
+        {
+          "title": "Unit 2: Lamina assumptions and properties (7 hrs)",
+          "hours": "7 hrs",
+          "topics": [
+            "Lamina assumptions, macroscopic viewpoint, generalized Hookes law",
+            "Reduction of homogenous orthotropic lamina, isotropic limit case",
+            "Orthotropic stiffness matrix, commercial material properties",
+            "Rule of mixtures, transformation matrix, transformed stiffness"
+          ]
+        },
+        {
+          "title": "Unit 3: Manufacturing of composite materials (7 hrs)",
+          "hours": "7 hrs",
+          "topics": [
+            "Bag moulding, compression, pultrusion, filament welding",
+            "Other manufacturing processes"
+          ]
+        },
+        {
+          "title": "Unit 4: Laminated anisotropic plates (7 hrs)",
+          "hours": "7 hrs",
+          "topics": [
+            "Basic assumptions of laminated anisotropic plates",
+            "Symmetric laminates, angle ply plates, cross ply laminates",
+            "Laminate structural moduli, evaluation of lamina properties",
+            "Determination of lamina stresses, maximum stress and strain criterias",
+            "Von Mises yield criterion for isotropic materials"
+          ]
+        },
+        {
+          "title": "Unit 5: Failure criteria and thermal analysis (7 hrs)",
+          "hours": "7 hrs",
+          "topics": [
+            "Generalized Hill's criterion for anisotropic materials",
+            "Tsai-Hill's criterion for composites",
+            "Prediction of laminate failure",
+            "Thermal analysis of composite laminates"
+          ]
+        },
+        {
+          "title": "Unit 6: Analysis of laminated plates (7 hrs)",
+          "hours": "7 hrs",
+          "topics": [
+            "Analysis of laminated plates-equilibrium equations of motion",
+            "Energy formulation, static bending analysis, buckling analysis",
+            "Free vibrations, natural frequencies"
+          ]
+        }
+      ]
+    }
+  ]
+}

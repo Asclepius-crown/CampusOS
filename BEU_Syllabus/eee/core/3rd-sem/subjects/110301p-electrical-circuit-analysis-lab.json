@@ -1,0 +1,29 @@
+{
+  "title": "Electrical Circuit Analysis Lab",
+  "code": "110301P",
+  "category": "lab",
+  "unitCount": 2,
+  "units": [
+    {
+      "title": "Topics Part 1",
+      "hours": null,
+      "topics": [
+        "Verification of the Superposition Theorem",
+        "Verification of Thevenin & Norton Theorem",
+        "Verification of the Maximum Power Transfer Theorem",
+        "To Calculate the Characteristics Impedance of T & Pi Network",
+        "To determine the Driving Point & Transfer Function of a Two-Port Network",
+        "To study Series, Parallel & Cascade Connection of Two-Port Network",
+        "To study Series & Parallel Resonance Circuit",
+        "To study Transient & Steady State Response Of R-L-C Circuit",
+        "To study the Frequency Response of the Twin T-Notch Filter",
+        "To study the Z-H Parameter of a Two-Port Network"
+      ]
+    },
+    {
+      "title": "Prescribed Experiments",
+      "hours": null,
+      "topics": []
+    }
+  ]
+}

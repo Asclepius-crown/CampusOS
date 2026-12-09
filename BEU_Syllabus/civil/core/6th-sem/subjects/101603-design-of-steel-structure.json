@@ -1,0 +1,75 @@
+{
+  "title": "Design of Steel Structure",
+  "code": "101603",
+  "category": "theory",
+  "unitCount": 6,
+  "units": [
+    {
+      "title": "Unit 1.0: Introduction",
+      "hours": null,
+      "topics": [
+        "Steel Structures",
+        "Material Properties",
+        "Limit States And Design Philosophies",
+        "Analysis And Design Methods",
+        "Loads",
+        "Partial Safety Factors And Load Combinations",
+        "Analysis Of Roof For Wind Loads",
+        "Codes And Standards",
+        "Section Classification Plastic",
+        "Compact",
+        "Semi-compact",
+        "And Slender Sections"
+      ]
+    },
+    {
+      "title": "Unit 2.0: Connections",
+      "hours": null,
+      "topics": [
+        "Structural Fasteners Rivets",
+        "Bolts And Welds",
+        "Strength Under Combined Stresses",
+        "Bolted And Welded Connections Simple And Eccentric And Column Bases"
+      ]
+    },
+    {
+      "title": "Unit 3.0: Tension Members",
+      "hours": null,
+      "topics": [
+        "Design Based On Net Section Including Shear Lag Effects And Block Shear",
+        "Lug Angles",
+        "Compression Members"
+      ]
+    },
+    {
+      "title": "Unit 4.0: Design For Flexural And Flexural-torsional Buckling",
+      "hours": null,
+      "topics": [
+        "Effective Length Factor Sway And Non-sway Frames",
+        "Local Buckling",
+        "Built-up Columns Battens And Lacings",
+        "Laterally Supported And Unsupported Beams"
+      ]
+    },
+    {
+      "title": "Unit 5.0: Design Strength Using Shear-moment Interaction",
+      "hours": null,
+      "topics": [
+        "Built-up Beams",
+        "Shear Buckling Strength",
+        "Plate Girders And Design Of Stiffeners",
+        "Lateral Torsional Buckling",
+        "Effect Of Restraints And Effective Length"
+      ]
+    },
+    {
+      "title": "Unit 6.0: Beam-columns",
+      "hours": null,
+      "topics": [
+        "Effect Of Axial Load On Flexure Behaviour",
+        "P-m Interaction And Moment Amplification",
+        "Flexural Torsional Buckling And Bi-axial Bending"
+      ]
+    }
+  ]
+}

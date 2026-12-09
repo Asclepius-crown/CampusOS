@@ -1,0 +1,30 @@
+{
+  "title": "Strength of Materials Lab",
+  "code": "102403P",
+  "category": "lab",
+  "unitCount": 2,
+  "units": [
+    {
+      "title": "Topics Part 1",
+      "hours": null,
+      "topics": [
+        "Hooke's Law.",
+        "Hardness Test: Rockwell, Brinell, Vicker.",
+        "Izod & Charpy Impact Test.",
+        "Bending Test.",
+        "Torsion Test.",
+        "Shear test.",
+        "Compressive strength test.",
+        "Fatigue Test.",
+        "Verification of Maxwell's reciprocal theorem.",
+        "Continuous beam deflection test.",
+        "Strain Measurement."
+      ]
+    },
+    {
+      "title": "Prescribed Experiments",
+      "hours": null,
+      "topics": []
+    }
+  ]
+}

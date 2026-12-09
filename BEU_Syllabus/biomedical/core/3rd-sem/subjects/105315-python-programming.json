@@ -1,0 +1,175 @@
+{
+  "title": "Python Programming",
+  "code": "105315",
+  "category": "theory",
+  "unitCount": 12,
+  "units": [
+    {
+      "title": "Unit 1: Introduction To Python",
+      "hours": null,
+      "topics": [
+        "What Is Python And History Of Python?",
+        "Unique Features Of Python",
+        "Python-2 And Python-3 Differences",
+        "Install Python And Environment Setup",
+        "First Python Program",
+        "Python Identifiers, Keywords And Indentation",
+        "Comments And Document Interlude In Python",
+        "Command Line Arguments",
+        "Getting User Input",
+        "Python Data Types: What Are Variables?",
+        "Python Core Objects And Functions",
+        "Number And Maths",
+        "Week 1 Assignments"
+      ]
+    },
+    {
+      "title": "Unit 2: List, Ranges & Tuples In Python",
+      "hours": null,
+      "topics": [
+        "Introduction Lists In Python",
+        "More About Lists",
+        "Understanding Iterators",
+        "Generators, Comprehensions And Lambda Expressions",
+        "Introduction Generators And Yield",
+        "Next And Ranges",
+        "Understanding And Using Ranges",
+        "More About Ranges",
+        "Ordered Sets With Tuples"
+      ]
+    },
+    {
+      "title": "Unit 3: Python Dictionaries And Sets",
+      "hours": null,
+      "topics": [
+        "Introduction To The Section",
+        "Python Dictionaries",
+        "More On Dictionaries",
+        "Sets Python Sets Examples"
+      ]
+    },
+    {
+      "title": "Unit 4: Input And Output In Python",
+      "hours": null,
+      "topics": [
+        "Reading And Writing Text Files",
+        "Writing Text Files",
+        "Appending To Files And Challenge",
+        "Writing Binary Files Manually",
+        "Using Pickle To Write Binary Files"
+      ]
+    },
+    {
+      "title": "Unit 5: Python Functions And Modules",
+      "hours": null,
+      "topics": [
+        "Python Built In Function",
+        "Python User Defined Functions",
+        "Python Packages Functions",
+        "Defining And Calling Function",
+        "The Anonymous Functions",
+        "Loops And Statement In Python",
+        "Python Modules & Packages"
+      ]
+    },
+    {
+      "title": "Unit 6: Python Object Oriented",
+      "hours": null,
+      "topics": [
+        "Overview Of OOP",
+        "Creating Classes And Objects",
+        "Accessing Attributes",
+        "Built-In Class Attributes",
+        "Destroying Objects"
+      ]
+    },
+    {
+      "title": "Unit 7: Python Exceptions Handling",
+      "hours": null,
+      "topics": [
+        "What Is Exception?",
+        "Handling An Exception Try….Except…Else",
+        "Try-Finally Clause",
+        "Argument Of An Exception",
+        "Python Standard Exceptions",
+        "Raising An Exceptions",
+        "User-Defined Exceptions"
+      ]
+    },
+    {
+      "title": "Unit 8: Python Regular Expressions",
+      "hours": null,
+      "topics": [
+        "What Are Regular Expressions?",
+        "The Match Function",
+        "The Search Function",
+        "Matching Vs Searching",
+        "Search And Replace",
+        "Extended Regular Expressions",
+        "Wildcard"
+      ]
+    },
+    {
+      "title": "Unit 9: Python Multithreaded Programming",
+      "hours": null,
+      "topics": [
+        "What Is Multithreading?",
+        "Starting A New Thread",
+        "The Threading Module",
+        "Synchronizing Threads",
+        "Multithreaded Priority Queue",
+        "Python Spreadsheet Interfaces",
+        "Python XML Interfaces"
+      ]
+    },
+    {
+      "title": "Unit 10: Using Databases In Python",
+      "hours": null,
+      "topics": [
+        "Python MySQL Database Access",
+        "Install The MySQLdb And Other Packages",
+        "Create Database Connection",
+        "CREATE, INSERT, READ, UPDATE And DELETE Operation",
+        "DML And DDL Operation With Databases",
+        "Performing Transactions",
+        "Handling Database Errors",
+        "Web Scraping In Python"
+      ]
+    },
+    {
+      "title": "Unit 11: Python For Data Analysis",
+      "hours": null,
+      "topics": [
+        "Numpy: Introduction To Numpy",
+        "Creating Arrays",
+        "Using Arrays And Scalars",
+        "Indexing Arrays",
+        "Array Transposition",
+        "Universal Array Function",
+        "Array Processing",
+        "Array Input And Output",
+        "Pandas: What Is Pandas? Where It Is Used?",
+        "Series In Pandas",
+        "Index Objects",
+        "Reindex",
+        "Drop Entry",
+        "Selecting Entries",
+        "Data Alignment",
+        "Rank And Sort",
+        "Summary Statics",
+        "Missing Data",
+        "Index Hierarchy",
+        "Matplotlib: Python For Data Visualization",
+        "Welcome To The Data Visualization Section",
+        "Introduction To Matplotlib"
+      ]
+    },
+    {
+      "title": "Unit 12: Django Web Framework In Python",
+      "hours": null,
+      "topics": [
+        "Introduction To Django And Full Stack Web Development"
+      ]
+    }
+  ]
+}

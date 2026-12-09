@@ -1,0 +1,33 @@
+{
+  "title": "Electronics Design Laboratory",
+  "code": "100609P",
+  "category": "lab",
+  "unitCount": 3,
+  "units": [
+    {
+      "title": "Topics Part 1",
+      "hours": null,
+      "topics": [
+        "Understand The Practical Issues Related To Practical Implementation Of Applications Using Electronic Circuits",
+        "Choose Appropriate Components, Software And Hardware Platforms",
+        "Design A Printed Circuit Board, Get It Made And Populate/solder It With Components",
+        "Work As A Team With Other Students To Implement An Application"
+      ]
+    },
+    {
+      "title": "Topics Part 2",
+      "hours": null,
+      "topics": [
+        "Basic Concepts On Measurements; Noise In Electronic Systems; Sensors And Signal Conditioning Circuits",
+        "Introduction To Electronic Instrumentation And Pc Based Data Acquisition; Electronic System Design, Analog System Design",
+        "Interfacing Of Analog And Digital Systems, Embedded Systems, Electronic System Design Employing Microcontrollers, Cplds, And Fpgas, Pcb Design And Layout; System Assembly Considerations",
+        "Group Projects Involving Electronic Hardware (Analog, Digital, Mixed Signal) Leading To Implementation Of An Application"
+      ]
+    },
+    {
+      "title": "Prescribed Experiments",
+      "hours": null,
+      "topics": []
+    }
+  ]
+}

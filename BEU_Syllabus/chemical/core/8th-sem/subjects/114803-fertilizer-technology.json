@@ -1,0 +1,62 @@
+{
+  "title": "Fertilizer Technology",
+  "code": "114803",
+  "category": "theory",
+  "unitCount": 6,
+  "units": [
+    {
+      "title": "Module 1: Unit-1.0 Introduction (5 hrs.)",
+      "hours": null,
+      "topics": [
+        "Plant nutrients",
+        "Different types of fertilizers and their production in India"
+      ]
+    },
+    {
+      "title": "Module 2: Unit-2.0 Nitrogenous Fertilizers (4 hrs.)",
+      "hours": null,
+      "topics": [
+        "Different feed stocks",
+        "Synthesis gas production by steam naptha reforming and gas purification"
+      ]
+    },
+    {
+      "title": "Module 3: Unit-3.0 Fertilizer Industries (5 hrs.)",
+      "hours": null,
+      "topics": [
+        "Ammonia synthesis",
+        "Urea manufacturing processes",
+        "Manufacture of sulphuric acid and ammonium sulphate",
+        "Nitric acid and ammonium nitrate manufacture"
+      ]
+    },
+    {
+      "title": "Module 4: Unit-4.0 Phosphatic Fertilizers (4 hrs.)",
+      "hours": null,
+      "topics": [
+        "Availability and grinding of rock phosphate",
+        "Manufacturing processes for single and triple super-phosphate and phosphoric acid"
+      ]
+    },
+    {
+      "title": "Module 5: Unit-5.0 Mixed fertilizers (3 hrs.)",
+      "hours": null,
+      "topics": [
+        "Availability and manufacture of muriate of potash",
+        "Mono and di-ammonium phosphate",
+        "Urea ammonium phosphates",
+        "NPK complex fertilizers",
+        "Granulation techniques"
+      ]
+    },
+    {
+      "title": "Module 6: Unit-6.0 Engineering Problems (3 hrs.)",
+      "hours": null,
+      "topics": [
+        "Fertilizers Storage and handling",
+        "Corrosion problems in fertilizers industries",
+        "Fertilizer plant effluent treatment and disposal"
+      ]
+    }
+  ]
+}

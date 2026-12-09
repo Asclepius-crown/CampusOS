@@ -1,0 +1,50 @@
+{
+  "title": "Environmental Engineering-I",
+  "code": "101502",
+  "category": "theory",
+  "unitCount": 6,
+  "units": [
+    {
+      "title": "Unit- 1.0: Water — 10 hrs",
+      "hours": null,
+      "topics": [
+        "Water: -Sources of Water and quality issues, water quality requirement for different beneficial uses, Water quality standards, water quality indices, water safety plans, Water Supply systems, Need for planned water supply schemes, Water demand industrial and agricultural water requirements, Components of water supply system; Transmission of water, Distribution system, Various valves used in W/S systems, service reservoirs and design."
+      ]
+    },
+    {
+      "title": "Unit- 2.0: Water Treatment — 5 hrs",
+      "hours": null,
+      "topics": [
+        "Water Treatment: aeration, sedimentation, coagulation flocculation, filtration, disinfection, advanced treatments like adsorption, ion exchange, membrane processes."
+      ]
+    },
+    {
+      "title": "Unit- 3.0 7 hrs",
+      "hours": null,
+      "topics": [
+        "Air - Composition and properties of air, Quantification of air pollutants, Monitoring of air pollutants, Air pollution- Occupational hazards, Urban air pollution automobile pollution, Chemistry of combustion."
+      ]
+    },
+    {
+      "title": "Unit- 4.0 7 hrs",
+      "hours": null,
+      "topics": [
+        "Automobile engines, quality of fuel, operating conditions and interrelationship. Air quality standards, Control measures for Air pollution, construction and limitations."
+      ]
+    },
+    {
+      "title": "Unit- 5.0 5 hrs",
+      "hours": null,
+      "topics": [
+        "Noise- Basic concept, measurement and various control methods."
+      ]
+    },
+    {
+      "title": "Unit- 6.0 8 hrs",
+      "hours": null,
+      "topics": [
+        "Building Plumbing-Introduction to various types of home plumbing systems for water supply and waste water disposal, high rise building plumbing, Pressure reducing valves, Break pressure tanks, Storage tanks, Building drainage for high rise buildings, various kinds of fixtures and fittings used."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,898 @@
+{
+  "branch": "Mechanical Engineering (MECHANICAL)",
+  "branchSlug": "mechanical",
+  "track": "Core / Standard Curriculum",
+  "trackSlug": "core",
+  "semester": "6th Semester",
+  "semesterSlug": "6th-sem",
+  "url": "https://www.beuconnect.in/syllabus/mechanical/6th-sem",
+  "scrapedAt": "2026-12-09T09:55:49.460Z",
+  "creditsTable": [
+    {
+      "title": "Design of Machine Elements",
+      "code": "102601",
+      "l": "3",
+      "t": "0",
+      "p": "0",
+      "credits": "3"
+    },
+    {
+      "title": "Dynamics of Machinery",
+      "code": "102602",
+      "l": "3",
+      "t": "0",
+      "p": "0",
+      "credits": "3"
+    },
+    {
+      "title": "Manufacturing Technology",
+      "code": "102603",
+      "l": "3",
+      "t": "0",
+      "p": "0",
+      "credits": "3"
+    },
+    {
+      "title": "Automation in Manufacturing",
+      "code": "102605",
+      "l": "3",
+      "t": "0",
+      "p": "0",
+      "credits": "3"
+    },
+    {
+      "title": "Program Elective-I",
+      "code": "-",
+      "l": "3",
+      "t": "0",
+      "p": "0",
+      "credits": "3"
+    },
+    {
+      "title": "Program Elective-II",
+      "code": "-",
+      "l": "3",
+      "t": "0",
+      "p": "0",
+      "credits": "3"
+    },
+    {
+      "title": "Renewable Energy Systems (Open Elective-I)",
+      "code": "102611",
+      "l": "3",
+      "t": "0",
+      "p": "0",
+      "credits": "3"
+    },
+    {
+      "title": "Design of Machine Elements Lab",
+      "code": "102601P",
+      "l": "0",
+      "t": "0",
+      "p": "2",
+      "credits": "1"
+    },
+    {
+      "title": "Dynamics of Machinery Lab",
+      "code": "102602P",
+      "l": "0",
+      "t": "0",
+      "p": "3",
+      "credits": "1.5"
+    },
+    {
+      "title": "Manufacturing Technology Lab",
+      "code": "102603P",
+      "l": "0",
+      "t": "0",
+      "p": "3",
+      "credits": "1.5"
+    },
+    {
+      "title": "Automation in Manufacturing Lab",
+      "code": "102605P",
+      "l": "0",
+      "t": "0",
+      "p": "2",
+      "credits": "1"
+    }
+  ],
+  "totalCredits": 26,
+  "courses": [
+    {
+      "title": "Design of Machine Elements",
+      "code": "102601",
+      "category": "theory",
+      "unitCount": 6,
+      "units": [
+        {
+          "title": "Unit 1: Introduction to design (8 hrs)",
+          "hours": "8 hrs",
+          "topics": [
+            "Steps in design process",
+            "Design factors",
+            "Practical considerations in design",
+            "Selection of materials",
+            "Strength of mechanical elements",
+            "Impact load, shock load, fatigue loading",
+            "Effects of surface, size, temperature and stress concentration",
+            "Consideration of creep and thermal stress in design"
+          ]
+        },
+        {
+          "title": "Unit 2: Design of shafts (8 hrs)",
+          "hours": "8 hrs",
+          "topics": [
+            "Stresses in shafts",
+            "Design of static loads",
+            "Combined stresses",
+            "Reversed bending and steady loads",
+            "Design of shafts based on deflection and strength",
+            "Critical speed of shafts",
+            "Analysis and design of sliding and rolling contact bearings"
+          ]
+        },
+        {
+          "title": "Unit 3: Joints (9 hrs)",
+          "hours": "9 hrs",
+          "topics": [
+            "Riveted Joint: Stresses in riveted joint, design of riveted joints with central and eccentric loads, boiler and tank joints, structural joints",
+            "Bolt Joints: Stresses in bolt joint, design of bolt joints with central and eccentric loads",
+            "Welded Joints: Types of welded joints, stresses, design of welded joints subjected to axial, torsional and bending loads, welds subjected to fluctuating loads"
+          ]
+        },
+        {
+          "title": "Unit 4: Design of Clutches and Brakes (7 hrs)",
+          "hours": "7 hrs",
+          "topics": [
+            "Design of Clutches: Friction clutches, uniform wear and uniform pressure assumptions, centrifugal clutches",
+            "Brakes: Design of internal expansion elements, assumptions, design of external contraction elements, band type brakes"
+          ]
+        },
+        {
+          "title": "Unit 5: Design of transmission elements (4 hrs)",
+          "hours": "4 hrs",
+          "topics": [
+            "Spur, helical, bevel and worm gears"
+          ]
+        },
+        {
+          "title": "Unit 6: Springs (6 hrs)",
+          "hours": "6 hrs",
+          "topics": [
+            "Stresses in helical springs",
+            "Deflection of helical compression and tension springs",
+            "Springs subjected to fatigue loading",
+            "Concentric and helical torsion spring",
+            "Critical frequency of springs",
+            "Leaf springs, and design of automotive leaf springs"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Dynamics of Machinery",
+      "code": "102602",
+      "category": "theory",
+      "unitCount": 6,
+      "units": [
+        {
+          "title": "Unit 1: Force analysis of mechanism (4 hrs)",
+          "hours": "4 hrs",
+          "topics": [
+            "Dynamics of plane motion of a rigid body",
+            "Dynamically equivalent two mass system",
+            "Correction torque",
+            "Forced in mechanism and machines"
+          ]
+        },
+        {
+          "title": "Unit 2: Turning moment diagram (6 hrs)",
+          "hours": "6 hrs",
+          "topics": [
+            "Fluctuations of crankshaft speed and energy in a direct acting engine mechanism",
+            "Flywheels"
+          ]
+        },
+        {
+          "title": "Unit 3: Cams (8 hrs)",
+          "hours": "8 hrs",
+          "topics": [
+            "Classification of cams and followers",
+            "Types of follower and retardation",
+            "Cam profile and generation of concentric and offset radial cam profiles by graphical method",
+            "Cams with specified contours tangent cam with roller follower",
+            "Circular arc cam with flat follower"
+          ]
+        },
+        {
+          "title": "Unit 4: Analysis of gyroscopic motion (8 hrs)",
+          "hours": "8 hrs",
+          "topics": [
+            "Principle of gyroscope",
+            "Gyroscopic couple and gyroscopic reaction couple",
+            "Gyroscopic effects on the movement of ships, aeroplanes, two wheeled and four wheeled vehicles",
+            "Gyro stabilizers"
+          ]
+        },
+        {
+          "title": "Unit 5: Effects of inertia of reciprocating masses on engine frame (7 hrs)",
+          "hours": "7 hrs",
+          "topics": [
+            "Unbalanced primary and secondary forces and couples",
+            "Balancing of primary and secondary forces",
+            "Partial balancing of locomotives",
+            "Balancing of multicylinder in line and radial engines",
+            "Direct and reverse cranks methods for balancing of radial engines"
+          ]
+        },
+        {
+          "title": "Unit 6: Mechanical vibrations (9 hrs)",
+          "hours": "9 hrs",
+          "topics": [
+            "Basic concepts degree of freedom",
+            "Types of damping and viscous damping",
+            "Natural free, damped free and damped forced vibrations of a single degree of freedom spring mass system",
+            "Reciprocating and rotating unbalance",
+            "Vibration isolation and transmissibility",
+            "Whirling of shaft",
+            "Elementary treatment of two degree of freedom systems torsional vibrations of single rotor and two rotor systems",
+            "Transverse vibration of simply supported beam energy method",
+            "Rayleigh's and Dankerley method"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Manufacturing Technology",
+      "code": "102603",
+      "category": "theory",
+      "unitCount": 5,
+      "units": [
+        {
+          "title": "Unit 1: Tooling for conventional and non-conventional machining processes (7 hrs)",
+          "hours": "7 hrs",
+          "topics": [
+            "Mould and die design",
+            "Press tools, Cutting tools",
+            "Holding tools: Jigs and fixtures, principles, applications and design",
+            "Press tools –configuration, design of die and punch",
+            "Principles of forging die design"
+          ]
+        },
+        {
+          "title": "Unit 2: Metrology (7 hrs)",
+          "hours": "7 hrs",
+          "topics": [
+            "Dimensions, forms and surface measurements",
+            "Limits, fits and tolerances",
+            "Linear and angular measurements",
+            "Comparators",
+            "Gauge design",
+            "Interferometry"
+          ]
+        },
+        {
+          "title": "Unit 3: Metrology in tool wear and part quality (7 hrs)",
+          "hours": "7 hrs",
+          "topics": [
+            "Metrology in tool wear and part quality including surface integrity",
+            "Alignment and testing methods",
+            "Tolerance analysis in manufacturing and assembly",
+            "Process metrology for emerging machining processes such as microscale machining",
+            "Inspection and workpiece quality"
+          ]
+        },
+        {
+          "title": "Unit 4: Assembly practices (5 hrs)",
+          "hours": "5 hrs",
+          "topics": [
+            "Manufacturing and assembly",
+            "Process planning",
+            "Selective assembly",
+            "Material handling and devices"
+          ]
+        },
+        {
+          "title": "Unit 5: Unconventional Machining Processes (9 hrs)",
+          "hours": "9 hrs",
+          "topics": [
+            "Abrasive Jet Machining, Water Jet Machining, Abrasive Water Jet Machining",
+            "Ultrasonic Machining, principles and process parameters",
+            "Electrical Discharge Machining, principle and processes parameters, MRR, surface finish, tool wear, Dielectric, power and control circuits, wire EDM",
+            "Electro-chemical machining (ECM), etchant & maskant, process parameters, MRR and surface finish",
+            "Laser Beam Machining (LBM), Plasma Arc Machining (PAM) and Electron Beam Machining"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Automation in Manufacturing",
+      "code": "102605",
+      "category": "theory",
+      "unitCount": 6,
+      "units": [
+        {
+          "title": "Unit 1: Introduction (5 hrs)",
+          "hours": "5 hrs",
+          "topics": [
+            "Why automation, Current trends",
+            "CAD, CAM, CIM",
+            "Rigid automation: Part handling, Machine tools"
+          ]
+        },
+        {
+          "title": "Unit 2: Flexible automation (7 hrs)",
+          "hours": "7 hrs",
+          "topics": [
+            "Flexible automation: Computer control of Machine tools and Machining centres",
+            "NC and NC part programming, CNC-Adaptive Control",
+            "Automated Material Handling, Assembly, Flexible fixturing"
+          ]
+        },
+        {
+          "title": "Unit 3: Computer Aided Design (6 hrs)",
+          "hours": "6 hrs",
+          "topics": [
+            "Fundamentals of CAD",
+            "Hardware in CAD",
+            "Computer Graphics software and Data Base",
+            "Geometric modelling for downstream applications and analysis methods"
+          ]
+        },
+        {
+          "title": "Unit 4: Computer Aided Manufacturing (7 hrs)",
+          "hours": "7 hrs",
+          "topics": [
+            "CNC Technology, PLC, Micro-controllers",
+            "CNC Adaptive control"
+          ]
+        },
+        {
+          "title": "Unit 5: Low cost automation (8 hrs)",
+          "hours": "8 hrs",
+          "topics": [
+            "Mechanical & Electromechanical systems",
+            "Pneumatic and Hydraulics",
+            "Illustrative examples and case studies"
+          ]
+        },
+        {
+          "title": "Unit 6: Introduction to Modeling and Simulation (9 hrs)",
+          "hours": "9 hrs",
+          "topics": [
+            "Product design, process route modelling",
+            "Optimization techniques",
+            "Case studies & Industrial applications"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Program Electives - I",
+      "code": "ELECTIVE",
+      "category": "elective",
+      "unitCount": 3,
+      "units": [],
+      "electiveOptions": [
+        {
+          "title": "Process Planning and Cost Estimation",
+          "code": "102606",
+          "modules": [
+            {
+              "title": "Unit 1: Introduction of Process Planning (8 hrs)",
+              "hours": "8 hrs",
+              "topics": [
+                "Methods of process planning, drawing interpretation"
+              ]
+            },
+            {
+              "title": "Unit 2: Material evaluation (5 hrs)",
+              "hours": "5 hrs",
+              "topics": [
+                "Steps in process selection, production equipment and tooling selection"
+              ]
+            },
+            {
+              "title": "Unit 3: Process planning activities (8 hrs)",
+              "hours": "8 hrs",
+              "topics": [
+                "Process parameter calculation for various production processes",
+                "Selection of jigs and fixtures, selection of quality assurance methods",
+                "Documents for process planning, economics of process planning, case studies"
+              ]
+            },
+            {
+              "title": "Unit 4: Introduction to cost estimation (8 hrs)",
+              "hours": "8 hrs",
+              "topics": [
+                "Importance of costing and estimation, method of costing",
+                "Elements of cost estimation, types of estimates, estimating procedure",
+                "Estimation of labor cost, material cost, allocation of overhead charges, calculation of depreciation cost"
+              ]
+            },
+            {
+              "title": "Unit 5: Machining time estimation (6 hrs)",
+              "hours": "6 hrs",
+              "topics": [
+                "Importance of machine time calculation",
+                "Machining time for different lathe operations",
+                "Drilling and boring time calculation",
+                "Machining time calculation for Milling, Shaping, Planning and Grinding"
+              ]
+            },
+            {
+              "title": "Unit 6: Production costs (7 hrs)",
+              "hours": "7 hrs",
+              "topics": [
+                "Different production processes for different jobs",
+                "Estimation of forging cost, estimation of welding cost",
+                "Estimation of foundry cost, estimation of machining cost"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Microprocessors in Automation",
+          "code": "102608",
+          "modules": [
+            {
+              "title": "Unit 1: Number Systems and digital electronics (6 hrs)",
+              "hours": "6 hrs",
+              "topics": [
+                "Number Systems, codes, digital electronics: Logic Gates, combinational circuits design",
+                "Flip-flops, Sequential logic circuits design: Counters, Shift registers"
+              ]
+            },
+            {
+              "title": "Unit 2: Introduction to 8085 (6 hrs)",
+              "hours": "6 hrs",
+              "topics": [
+                "Introduction to 8085 Functional Block Diagram",
+                "Registers, ALU, Bus systems, Timing and control signals"
+              ]
+            },
+            {
+              "title": "Unit 3: Machine cycles and memory interfacing (6 hrs)",
+              "hours": "6 hrs",
+              "topics": [
+                "Machine cycles, instruction cycle and timing states",
+                "Instruction timing diagrams, Memory interfacing"
+              ]
+            },
+            {
+              "title": "Unit 4: Assembly Language Programming (9 hrs)",
+              "hours": "9 hrs",
+              "topics": [
+                "Assembly Language Programming: Addressing modes, Instruction set",
+                "Simple programs in 8085; Concept of Interrupt, Need for Interrupts",
+                "Interrupt structure, Multiple Interrupt requests and their handling",
+                "Programmable interrupt controller; Interfacing peripherals: Programmable peripheral interface (8255)"
+              ]
+            },
+            {
+              "title": "Unit 5: Interfacing and data communication (8 hrs)",
+              "hours": "8 hrs",
+              "topics": [
+                "Interfacing Analog to Digital Converter & Digital to Analog converter",
+                "Multiplexed seven segments LED display systems, Stepper Motor Control",
+                "Data Communication: Serial Data communication (8251)",
+                "Programmable Timers (8253); 8086/8088 Microprocessor and its advanced features"
+              ]
+            },
+            {
+              "title": "Unit 6: Introduction to Digital Control (7 hrs)",
+              "hours": "7 hrs",
+              "topics": [
+                "Sampling theorem, Signal conversion and Processing",
+                "Z-Transform, Digital Filters, Implementation of Digital Algorithm"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Power Plant Engineering",
+          "code": "102610",
+          "modules": [
+            {
+              "title": "Unit 1: Power plants types and classification (7 hrs)",
+              "hours": "7 hrs",
+              "topics": [
+                "Power plants – types and classification based on energy sources"
+              ]
+            },
+            {
+              "title": "Unit 2: Coal based thermal power plants (7 hrs)",
+              "hours": "7 hrs",
+              "topics": [
+                "Basic Rankine cycle and its modifications",
+                "Layout of modern coal power plant; Super critical boilers, FBC boilers",
+                "Turbines, condensers, steam and heating rates; Subsystems of thermal power plants",
+                "Fuel and ash handling; Draught system; Feed water treatment",
+                "Binary cycles and cogeneration systems"
+              ]
+            },
+            {
+              "title": "Unit 3: Gas turbine and combined cycle power plants (7 hrs)",
+              "hours": "7 hrs",
+              "topics": [
+                "Brayton cycle analysis and optimization",
+                "Components of gas turbine power plants",
+                "Combined cycle power plants; Integrated Gasifier based Combined Cycle (IGCC) systems"
+              ]
+            },
+            {
+              "title": "Unit 4: Nuclear power plants (7 hrs)",
+              "hours": "7 hrs",
+              "topics": [
+                "Basics of nuclear energy conversion",
+                "Layout and subsystems of nuclear power plants",
+                "Boiling Water Reactor (BWR); Pressurized Water Reactor (PWR); CANDU Reactor",
+                "Pressurized Heavy Water Reactor (PHWR); Fast Breeder Reactors (FBR)",
+                "Gas cooled and liquid metal cooled reactors; Safety measures for nuclear power plants"
+              ]
+            },
+            {
+              "title": "Unit 5: Renewable energy power plants (7 hrs)",
+              "hours": "7 hrs",
+              "topics": [
+                "Hydroelectric power plants, hydrological cycle",
+                "Rainfall & run-off measurement & plotting of various curves for estimating stream flow",
+                "Site selection, classification, comparison with other types of power plant",
+                "Typical layout and components",
+                "Principles of wind, tidal, solar photovoltaic, solar thermal, geothermal, biogas and fuel cell power systems"
+              ]
+            },
+            {
+              "title": "Unit 6: Economic and environmental issues (7 hrs)",
+              "hours": "7 hrs",
+              "topics": [
+                "Power tariffs; Load distribution parameters; Load curve",
+                "Capital and operating cost of different power plants",
+                "Pollution control technologies including waste disposal options for coal and nuclear plants"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Program Electives - II",
+      "code": "ELECTIVE",
+      "category": "elective",
+      "unitCount": 2,
+      "units": [],
+      "electiveOptions": [
+        {
+          "title": "Mechatronics Systems",
+          "code": "102607",
+          "modules": [
+            {
+              "title": "Unit 1: Introduction (8 hrs)",
+              "hours": "8 hrs",
+              "topics": [
+                "Definition of Mechanical Systems, Philosophy and approach",
+                "Systems and Design: Mechatronics approach",
+                "Integrated Product Design, Modeling, Analysis and Simulation",
+                "Man- Machine Interface"
+              ]
+            },
+            {
+              "title": "Unit 2: Sensors and transducers (8 hrs)",
+              "hours": "8 hrs",
+              "topics": [
+                "Classification, Development in Transducer technology",
+                "Optoelectronics Shaft encoders, CD Sensors, Vision System, etc."
+              ]
+            },
+            {
+              "title": "Unit 3: Drives and Actuators (6 hrs)",
+              "hours": "6 hrs",
+              "topics": [
+                "Hydraulic and Pneumatic drives",
+                "Electrical Actuators such as servo motor and Stepper motor",
+                "Drive Circuits, open and closed loop control",
+                "Embedded Systems: Hardware Structure, Software Design and Communication",
+                "Programmable Logic Devices, Automatic Control and Real Time Control Systems"
+              ]
+            },
+            {
+              "title": "Unit 4: Smart materials (6 hrs)",
+              "hours": "6 hrs",
+              "topics": [
+                "Shape Memory Alloy",
+                "Piezoelectric and Magnetostrictive Actuators: Materials, Statics and dynamic characteristics",
+                "Illustrative examples for positioning, vibration isolation, etc."
+              ]
+            },
+            {
+              "title": "Unit 5: Micromechatronic systems (8 hrs)",
+              "hours": "8 hrs",
+              "topics": [
+                "Microsensors, Microactuators",
+                "Micro-fabrication techniques LIGA Process: Lithography, etching, Micro- joining etc."
+              ]
+            },
+            {
+              "title": "Unit 6: Application examples (8 hrs)",
+              "hours": "8 hrs",
+              "topics": [
+                "Case studies Examples of Mechatronic Systems from Robotics Manufacturing",
+                "Machine Diagnostics, Road vehicles and Medical Technology"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Composite Materials",
+          "code": "102609",
+          "modules": [
+            {
+              "title": "Unit 1: Introduction to composite materials (7 hrs)",
+              "hours": "7 hrs",
+              "topics": [
+                "Definition and applications of composite materials",
+                "Fibers-glass, carbon, ceramic and aramid fibers",
+                "Matrices-polymer, graphite, ceramic and metal matrices",
+                "Characteristics of fibers and matrices"
+              ]
+            },
+            {
+              "title": "Unit 2: Lamina assumptions and properties (7 hrs)",
+              "hours": "7 hrs",
+              "topics": [
+                "Lamina assumptions, macroscopic viewpoint, generalized Hookes law",
+                "Reduction of homogenous orthotropic lamina, isotropic limit case",
+                "Orthotropic stiffness matrix, commercial material properties",
+                "Rule of mixtures, transformation matrix, transformed stiffness"
+              ]
+            },
+            {
+              "title": "Unit 3: Manufacturing of composite materials (7 hrs)",
+              "hours": "7 hrs",
+              "topics": [
+                "Bag moulding, compression, pultrusion, filament welding",
+                "Other manufacturing processes"
+              ]
+            },
+            {
+              "title": "Unit 4: Laminated anisotropic plates (7 hrs)",
+              "hours": "7 hrs",
+              "topics": [
+                "Basic assumptions of laminated anisotropic plates",
+                "Symmetric laminates, angle ply plates, cross ply laminates",
+                "Laminate structural moduli, evaluation of lamina properties",
+                "Determination of lamina stresses, maximum stress and strain criterias",
+                "Von Mises yield criterion for isotropic materials"
+              ]
+            },
+            {
+              "title": "Unit 5: Failure criteria and thermal analysis (7 hrs)",
+              "hours": "7 hrs",
+              "topics": [
+                "Generalized Hill's criterion for anisotropic materials",
+                "Tsai-Hill's criterion for composites",
+                "Prediction of laminate failure",
+                "Thermal analysis of composite laminates"
+              ]
+            },
+            {
+              "title": "Unit 6: Analysis of laminated plates (7 hrs)",
+              "hours": "7 hrs",
+              "topics": [
+                "Analysis of laminated plates-equilibrium equations of motion",
+                "Energy formulation, static bending analysis, buckling analysis",
+                "Free vibrations, natural frequencies"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Renewable Energy Systems (Open Elective-I)",
+      "code": "102611",
+      "category": "theory",
+      "unitCount": 6,
+      "units": [
+        {
+          "title": "Unit 1: Principles of Renewable Energy (8 hrs)",
+          "hours": "8 hrs",
+          "topics": [
+            "Introduction, Energy and sustainable development",
+            "Fundamentals, Scientific Principles of renewable energy",
+            "Technical implications, Social implications, Problems"
+          ]
+        },
+        {
+          "title": "Unit 2: Solar radiation and applications (8 hrs)",
+          "hours": "8 hrs",
+          "topics": [
+            "Solar radiation: Introduction, Extra-terrestrial solar radiation",
+            "Components of radiation, Geometry of collector and the solar beam",
+            "Effects of the Earth's atmosphere, Measurements of solar radiation",
+            "Estimation of solar radiation, Solar water heating: Introduction",
+            "Calculation of heat balance: general remarks",
+            "Uncovered solar water heaters, Improved solar water heaters",
+            "Evacuated collectors, Buildings and other solar thermal applications",
+            "Air heaters, Crop driers, Space cooling, Water desalination, Solar ponds",
+            "Solar concentrators, Solar thermal electric power systems"
+          ]
+        },
+        {
+          "title": "Unit 3: Photovoltaic generation (6 hrs)",
+          "hours": "6 hrs",
+          "topics": [
+            "Introduction, The silicon p-n Junction",
+            "Photon absorption at the Junction, solar radiation absorption",
+            "Maximizing cell efficiency, Solar cell construction, Applications"
+          ]
+        },
+        {
+          "title": "Unit 4: Hydro-power (6 hrs)",
+          "hours": "6 hrs",
+          "topics": [
+            "Introduction, Principles",
+            "Assessing the resource for small installations",
+            "An impulse turbine, Reaction turbines, Hydroelectric systems",
+            "The hydraulic ram pump"
+          ]
+        },
+        {
+          "title": "Unit 5: Power from the wind (8 hrs)",
+          "hours": "8 hrs",
+          "topics": [
+            "Introduction, Turbine types and terms",
+            "Linear momentum and basic theory, Dynamics matching",
+            "Blade element theory, Characteristics of the wind",
+            "Power extraction by a turbine, Electricity generations, Mechanical power"
+          ]
+        },
+        {
+          "title": "Unit 6: Biomass and Biofuels (8 hrs)",
+          "hours": "8 hrs",
+          "topics": [
+            "Introduction, Biofuel classification",
+            "Biomass production for energy farming",
+            "Direct combustion for heat, Pyrolysis (destructive distillation)",
+            "Further thermochemical processes, Alcoholic fermentation",
+            "Anaerobic digestion for biogas, Wastes and residues",
+            "Vegetable oils and biodiesel"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Design of Machine Elements Lab",
+      "code": "102601P",
+      "category": "lab",
+      "unitCount": 2,
+      "units": [
+        {
+          "title": "Topics Part 1",
+          "hours": null,
+          "topics": [
+            "To study the design procedure of Knuckle & Cotter joint.",
+            "Design of shafts subjected to torsion, bending moment and combined bending and torsion.",
+            "Design of flat and square key",
+            "Design and drawing of riveted joints",
+            "Design and drawing of screw jack",
+            "Journal Bearing Test Rig."
+          ]
+        },
+        {
+          "title": "Prescribed Experiments",
+          "hours": null,
+          "topics": []
+        }
+      ]
+    },
+    {
+      "title": "Dynamics of Machinery Lab",
+      "code": "102602P",
+      "category": "lab",
+      "unitCount": 2,
+      "units": [
+        {
+          "title": "Topics Part 1",
+          "hours": null,
+          "topics": [
+            "To study various types of Links, Pairs, Chain and Mechanism",
+            "To study inversion of Four Bar Mechanism",
+            "To study velocity diagram for Slider Crank Mechanism.",
+            "To study various kinds of belts drives.",
+            "To study and find coefficient of friction between belt and pulley.",
+            "To study various types of Cam and Follower arrangement.",
+            "To plot follower displacement Vs cam rotation graph for various cam follower arrangement.",
+            "To study Different types of Gears.",
+            "To study Different types of Gear Trains.",
+            "To Perform Experiment on Watt, Porter, Proell and Hartnell Governors and prepare Performance Characteristic Curves also analyze Stability & Sensitivity",
+            "To study gyroscopic effects through models.",
+            "To determine gyroscopic couple on Motorized Gyroscope.",
+            "To perform the experiment of Balancing of rotating parts and find the unbalanced couple and forces.",
+            "To study Dynamically Equivalent System.",
+            "Determine the moment of inertial of connecting rod by compound pendulum method and trifler suspension pendulum.",
+            "To study the various types of dynamometers.",
+            "To find out critical speed experimentally and to compare the Whirling Speed of a shaft with theoretical values."
+          ]
+        },
+        {
+          "title": "Prescribed Experiments",
+          "hours": null,
+          "topics": []
+        }
+      ]
+    },
+    {
+      "title": "Manufacturing Technology Lab",
+      "code": "102603P",
+      "category": "lab",
+      "unitCount": 3,
+      "units": [
+        {
+          "title": "Topics Part 1",
+          "hours": null,
+          "topics": [
+            "Measurement of angle using Sine Center / Sine bar / bevel protractor",
+            "Measurement of alignment using Autocollimator / Roller set",
+            "Measurement of cutting tool forces using: a. Lathe tool Dynamometerb. Drill tool Dynamometer",
+            "a. Lathe tool Dynamometer",
+            "b. Drill tool Dynamometer",
+            "Measurement of Screw Threads Parameters using Two wire or Three-wire method",
+            "Measurements of Surface roughness, Using Tally Surf/Mechanical Comparator",
+            "Measurement of gear tooth profile using gear tooth Vernier/Gear tooth micrometer",
+            "Calibration of Micrometer using slip gauges",
+            "Measurement using Optical Flats"
+          ]
+        },
+        {
+          "title": "Topics Part 2",
+          "hours": null,
+          "topics": [
+            "a. Lathe tool Dynamometer",
+            "b. Drill tool Dynamometer"
+          ]
+        },
+        {
+          "title": "Prescribed Experiments",
+          "hours": null,
+          "topics": []
+        }
+      ]
+    },
+    {
+      "title": "Automation in Manufacturing Lab",
+      "code": "102605P",
+      "category": "lab",
+      "unitCount": 2,
+      "units": [
+        {
+          "title": "Topics Part 1",
+          "hours": null,
+          "topics": [
+            "Case study on automated system of any industry.",
+            "Practice programming on manual part program.",
+            "Practice Programming on APT.",
+            "Demonstration on robot.",
+            "Performance on robot.",
+            "Demonstration on CNC lathe.",
+            "Performance on CNC lathe.",
+            "Performance and simulation with CNC lathe software.",
+            "Demonstration on CNC milling.",
+            "Performance on CNC milling.",
+            "Performance and simulation with CNC milling software.",
+            "Case study on Computer aided process planning.",
+            "Case study on part coding and group technology.",
+            "Case study on Computer aided quality control.",
+            "Case study on flexible manufacturing system."
+          ]
+        },
+        {
+          "title": "Prescribed Experiments",
+          "hours": null,
+          "topics": []
+        }
+      ]
+    }
+  ]
+}

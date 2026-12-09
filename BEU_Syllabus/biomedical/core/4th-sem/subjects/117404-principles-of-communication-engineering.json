@@ -1,0 +1,75 @@
+{
+  "title": "Principles of Communication Engineering",
+  "code": "117404",
+  "category": "theory",
+  "unitCount": 6,
+  "units": [
+    {
+      "title": "Unit 1.0: Analog Modulation",
+      "hours": null,
+      "topics": [
+        "Frequency domain representation of signals",
+        "Principles of amplitude modulation systems - DSB, SSB and VSB modulations",
+        "Angle Modulation - Representation of FM and PM signals",
+        "Generation and detection of modulation AM and FM",
+        "Super heterodyne receiver"
+      ]
+    },
+    {
+      "title": "Unit 2.0: Digital Modulation",
+      "hours": null,
+      "topics": [
+        "Fundamentals of digital communication system",
+        "Analog vs. digital communication",
+        "Basic digital communication nomenclature",
+        "Generation and detection of modulation schemes - phase shift keying, frequency shift keying, minimum shift keying, Quadrature amplitude modulation",
+        "Power spectra, bandwidth efficiency, BER"
+      ]
+    },
+    {
+      "title": "Unit 3.0: Probability & Random Processes",
+      "hours": null,
+      "topics": [
+        "Review of probability and random process",
+        "Gaussian and white noise characteristics",
+        "Noise in amplitude modulation systems",
+        "Noise in frequency modulation systems",
+        "Pre-emphasis and de-emphasis",
+        "Threshold effect in angle modulation",
+        "Matched Filter"
+      ]
+    },
+    {
+      "title": "Unit 4.0: Pulse Modulation - I",
+      "hours": null,
+      "topics": [
+        "Sampling process",
+        "Baseband pulse transmission - inter symbol interference and nyquist criterion",
+        "Generation and detection of pulse amplitude pulse position and pulse code modulation (PCM)"
+      ]
+    },
+    {
+      "title": "Unit 5.0: Pulse Modulation - II",
+      "hours": null,
+      "topics": [
+        "Differential pulse code modulation",
+        "Delta modulation",
+        "Noise considerations in PCM",
+        "Digital Multiplexers"
+      ]
+    },
+    {
+      "title": "Unit 6.0: Information Coding and Decoding",
+      "hours": null,
+      "topics": [
+        "Coding for error detection and correction",
+        "Block coding - coding and decoding",
+        "Hamming code",
+        "Cyclic codes",
+        "Convolution coding and decoding",
+        "Viterbi algorithm",
+        "Shannon Fano and Hoffman Codes"
+      ]
+    }
+  ]
+}

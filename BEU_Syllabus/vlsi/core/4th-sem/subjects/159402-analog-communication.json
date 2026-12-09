@@ -1,0 +1,65 @@
+{
+  "title": "Analog Communication",
+  "code": "159402",
+  "category": "theory",
+  "unitCount": 6,
+  "units": [
+    {
+      "title": "Unit 1.0: Introduction To The Communication System",
+      "hours": null,
+      "topics": [
+        "Block Diagram Of Communication System",
+        "Comparative Study Of Analog And Digital Communication"
+      ]
+    },
+    {
+      "title": "Unit 2.0: Modulation And Demodulation",
+      "hours": null,
+      "topics": [
+        "Modulation (Upward Frequency Translation) And Demodulation (Downward Frequency Translation)",
+        "The Need For Modulation",
+        "Broad Classification Of Modulation [Linear (Amplitude-AM) And Exponential (Frequency-FM And Phase-PM)]"
+      ]
+    },
+    {
+      "title": "Unit 3.0: Generation And Demodulation Of DSB And SSB",
+      "hours": null,
+      "topics": [
+        "Generation Of Double Side Band (DSB) With Carrier",
+        "Double Side Band With Suppressed Carrier (DSB-SC)",
+        "Single Side Band With Suppressed Carrier",
+        "Demodulation Of Double Side Band With Carrier -Incoherent Detector Or Envelope Detector",
+        "Peak Diode Detector",
+        "Coherent Or Synchronous Detection Of DSBSC And Single Side Band With Suppressed Carrier"
+      ]
+    },
+    {
+      "title": "Unit 4.0: Superhetrodyne Receivers",
+      "hours": null,
+      "topics": [
+        "Characteristics",
+        "Intermediate Frequency And Its Advantages",
+        "Image Rejection Of The Receiver"
+      ]
+    },
+    {
+      "title": "Unit 5.0: FM Signal Generation And Demodulation",
+      "hours": null,
+      "topics": [
+        "Generation Of FM Signals (Direct And Indirect Methods)",
+        "Demodulation"
+      ]
+    },
+    {
+      "title": "Unit 6.0: Noise And Analog Pulse Modulation",
+      "hours": null,
+      "topics": [
+        "Different Types Of Noise",
+        "SNR In AM, FM And PM System",
+        "Use Of Emphasis Circuit In FM For SNR Optimization",
+        "Analog Pulse Modulation: PAM, PWM, PPM And Demodulation",
+        "Comparative Study Of Various Analog Pulse Modulation"
+      ]
+    }
+  ]
+}

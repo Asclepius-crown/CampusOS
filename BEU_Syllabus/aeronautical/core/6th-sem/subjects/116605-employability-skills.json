@@ -1,0 +1,79 @@
+{
+  "title": "Employability Skills",
+  "code": "116605",
+  "category": "theory",
+  "unitCount": 6,
+  "units": [
+    {
+      "title": "Unit 1.0: Goal Setting",
+      "hours": null,
+      "topics": [
+        "Career Planning",
+        "SWOT",
+        "Resume using Internet formats",
+        "Showcase portfolios"
+      ]
+    },
+    {
+      "title": "Unit 2.0: Goal Setting-II",
+      "hours": null,
+      "topics": [
+        "Personal grooming",
+        "Self-Introduction",
+        "Website Development"
+      ]
+    },
+    {
+      "title": "Unit 3.0: Capacity Development I",
+      "hours": null,
+      "topics": [
+        "Interview Skills",
+        "Group Discussion - Do's & don'ts",
+        "Leadership",
+        "Teamwork",
+        "How to interrupt",
+        "Synthesis",
+        "And analysis of topics"
+      ]
+    },
+    {
+      "title": "Unit 4.0: Capacity Development II",
+      "hours": null,
+      "topics": [
+        "Social Media for Personal Enrichment",
+        "Body language",
+        "Self-Management",
+        "Emotional Intelligence"
+      ]
+    },
+    {
+      "title": "Unit 5.0: Utilising Potential I",
+      "hours": null,
+      "topics": [
+        "Social Networking",
+        "Social Engagements",
+        "Volunteering",
+        "Collaboration& Team-work"
+      ]
+    },
+    {
+      "title": "Unit 6.0: Utilising Potential II",
+      "hours": null,
+      "topics": [
+        "QC-Tools Check sheets",
+        "Fishbone Diagram",
+        "Histogram",
+        "Pareto chart",
+        "Control-chart",
+        "Scatter Diagram",
+        "Stratification",
+        "Lean Manufacturing",
+        "Kanban",
+        "Kaizen",
+        "Five S",
+        "Poka-yoke",
+        "Quality Circle"
+      ]
+    }
+  ]
+}

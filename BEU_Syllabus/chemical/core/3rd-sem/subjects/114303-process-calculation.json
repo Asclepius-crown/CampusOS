@@ -1,0 +1,70 @@
+{
+  "title": "Process Calculation",
+  "code": "114303",
+  "category": "theory",
+  "unitCount": 6,
+  "units": [
+    {
+      "title": "Unit 1.0: Introduction To Fundamentals Of Chemical Calculations",
+      "hours": null,
+      "topics": [
+        "Dimensions And Units",
+        "Systems Of Units, Conversion Of Units",
+        "Physical Properties Of Solutions, Gases",
+        "Concentration & Composition Of Mixtures And Solutions",
+        "Ideal Gas Law, Dalton's Law, Amagat's Law And Raoult's Law"
+      ]
+    },
+    {
+      "title": "Unit 2.0: Material Balance Without Chemical Reactions",
+      "hours": null,
+      "topics": [
+        "Law Of Conservation Of Mass",
+        "Material Balance Without Chemical Reaction Concept And Procedure",
+        "Material Balance For Different Unit Operations",
+        "Recycle And Bypass Operations",
+        "Unsteady State Operations"
+      ]
+    },
+    {
+      "title": "Unit 3.0: Material Balance With Chemical Reactions",
+      "hours": null,
+      "topics": [
+        "Approach To Solve Material Balance Involving Chemical Reactions",
+        "Different Chemical Reaction Terms",
+        "Material Balance For Different Unit Processes",
+        "Recycle And Bypass Operations",
+        "Unsteady State Operations"
+      ]
+    },
+    {
+      "title": "Unit 4.0: Energy Balance",
+      "hours": null,
+      "topics": [
+        "Law Of Conservation Of Energy",
+        "Different Forms Of Energy",
+        "Different Terms Used In Energy Balance",
+        "Energy Balance Equation, Procedure To Do Energy Balance",
+        "Hess's Law And Calculation Of Enthalpy Change And Heat Capacity",
+        "Energy Balances For Process Involving Chemical Reaction Including Adiabatic Reactions"
+      ]
+    },
+    {
+      "title": "Unit 5.0: Combustion",
+      "hours": null,
+      "topics": [
+        "Types Of Fuels And Calorific Value Of Fuel",
+        "Calculation Of Air Requirement For Combustion",
+        "Combustion Numerical"
+      ]
+    },
+    {
+      "title": "Unit 6.0: Psychrometry",
+      "hours": null,
+      "topics": [
+        "Psychrometric Terms",
+        "Psychrometric Calculations"
+      ]
+    }
+  ]
+}

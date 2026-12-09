@@ -1,0 +1,20 @@
+{
+  "title": "Internship- II",
+  "code": "110505",
+  "category": "lab",
+  "unitCount": 2,
+  "units": [
+    {
+      "title": "Guidelines",
+      "hours": null,
+      "topics": [
+        "Internship- II Guidelines: Internship II is of a minimum duration of four weeks which can be completed in an Industry/Institute in consultation with concerned Engineering College/ Institute. After completion of internship a detailed report of the internship mentioning the training undertaken along with certificate should be submitted."
+      ]
+    },
+    {
+      "title": "Prescribed Experiments",
+      "hours": null,
+      "topics": []
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "title": "Solid Mechanics Lab",
+  "code": "101301P",
+  "category": "lab",
+  "unitCount": 2,
+  "units": [
+    {
+      "title": "Topics Part 1",
+      "hours": null,
+      "topics": [
+        "Tension test",
+        "Bending tests on simply supported beam and Cantilever beam",
+        "Compression test on concrete",
+        "Impact test",
+        "Shear test",
+        "Investigation of Hook's law that is the proportional relation between force and stretching in elastic deformation",
+        "Determination of torsion and deflection",
+        "Measurement of forces on supports in statically determinate beam",
+        "Determination of shear forces in beams",
+        "Determination of bending moments in beams",
+        "Measurement of deflections in statically determinate beam",
+        "Measurement of strain in a bar",
+        "Bend test steel bar",
+        "Yield/tensile strength of steel bar"
+      ]
+    },
+    {
+      "title": "Prescribed Experiments",
+      "hours": null,
+      "topics": []
+    }
+  ]
+}

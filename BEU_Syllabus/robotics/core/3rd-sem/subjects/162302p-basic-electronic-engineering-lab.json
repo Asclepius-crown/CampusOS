@@ -1,0 +1,29 @@
+{
+  "title": "Basic Electronic Engineering Lab",
+  "code": "162302P",
+  "category": "lab",
+  "unitCount": 2,
+  "units": [
+    {
+      "title": "Topics Part 1",
+      "hours": null,
+      "topics": [
+        "Measurement of different signal parameters using oscilloscope.",
+        "Lissajous pattern.",
+        "V-I characteristics of ordinary p-n junction diode.",
+        "Full wave rectifier-with and without filter.",
+        "Zener diode as a voltage regulator.",
+        "Input and output characteristics of BJT.",
+        "Input and output characteristics of FET.",
+        "Op-amp based inverting and non-inverting amplifier.",
+        "Op-Amp based differentiator and integrator.",
+        "Op-Amp based adder and subtractor."
+      ]
+    },
+    {
+      "title": "Prescribed Experiments",
+      "hours": null,
+      "topics": []
+    }
+  ]
+}

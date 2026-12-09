@@ -1,0 +1,1041 @@
+{
+  "title": "Program Electives - II",
+  "code": "ELECTIVE",
+  "category": "elective",
+  "unitCount": 31,
+  "units": [],
+  "electiveOptions": [
+    {
+      "title": "Program Elective: Pavement Design",
+      "code": "PD",
+      "modules": [
+        {
+          "title": "Introduction",
+          "hours": null,
+          "topics": [
+            "Types And Component Parts Of Pavements",
+            "Factors Affecting Design And Performance Of Pavements",
+            "Highway And Airport Pavements"
+          ]
+        },
+        {
+          "title": "Stresses and Deflections in Flexible Pavements",
+          "hours": null,
+          "topics": [
+            "Stresses And Deflections In Homogeneous Masses",
+            "Burmister's Two Layer Theory",
+            "Three Layer And Multi-layer Theories",
+            "Wheel Load Stresses",
+            "Various Factors In Traffic Wheel Loads",
+            "Eswl Of Multiple Wheels",
+            "Repeated Loads And Ewl Factors",
+            "Sustained Loads",
+            "Pavement Behaviour Under Transient Traffic Loads"
+          ]
+        },
+        {
+          "title": "Flexible Pavement Design Methods For Highways and Airports",
+          "hours": null,
+          "topics": [
+            "Empirical, Semi-empirical And Theoretical Approaches",
+            "Development, Principle, Design Steps, Advantages",
+            "Design Of Flexible Pavements As Per IRC"
+          ]
+        },
+        {
+          "title": "Stresses in Rigid Pavements",
+          "hours": null,
+          "topics": [
+            "Types Of Stresses And Causes",
+            "Factors Influencing The Stresses",
+            "General Considerations In Rigid Pavement Analysis",
+            "Ewl",
+            "Wheel Load Stresses",
+            "Warping Stresses",
+            "Frictional Stresses",
+            "Combined Stresses"
+          ]
+        },
+        {
+          "title": "Rigid Pavement Design",
+          "hours": null,
+          "topics": [
+            "Types Of Joints In Cement Concrete Pavements And Their Functions",
+            "Joint Spacings",
+            "Design Of Cc Pavement For Roads And Runways As Per IRC",
+            "Design Of Joint Details For Longitudinal Joints, Contraction Joints And Expansion Joints",
+            "IRC Method Of Design By Stress Ratio Method",
+            "Design Of Continuously Reinforced Concrete Pavements",
+            "Maintenance, Repair And Rehabilitation Of Pavements Including Design Of Bituminous And Concrete Overlays As Per IRC"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Program Elective: Building Construction Practice",
+      "code": "BCP",
+      "modules": [
+        {
+          "title": "Specifications, details and sequence of activities and construction coordination",
+          "hours": null,
+          "topics": [
+            "Site Clearance",
+            "Marking",
+            "Earthwork",
+            "Masonry",
+            "Stone Masonry",
+            "Bond In Masonry",
+            "Concrete Hollow Block Masonry",
+            "Flooring",
+            "Damp Proof Courses",
+            "Construction Joints",
+            "Movement And Expansion Joints",
+            "Precast Pavements",
+            "Building Foundations",
+            "Basements",
+            "Temporary Shed",
+            "Centering And Shuttering",
+            "Slip Forms",
+            "Scaffoldings",
+            "De-shuttering Forms",
+            "Fabrication And Erection Of Steel Trusses",
+            "Frames",
+            "Braced Domes",
+            "Laying Brick",
+            "Weather And Water Proof",
+            "Roof Finishes",
+            "Acoustic And Fire Protection"
+          ]
+        },
+        {
+          "title": "Sub Structure Construction",
+          "hours": null,
+          "topics": [
+            "Techniques Of Box Jacking",
+            "Pipe Jacking",
+            "Under Water Construction Of Diaphragm Walls And Basement",
+            "Tunnelling Techniques",
+            "Piling Techniques",
+            "Well And Caisson",
+            "Sinking Cofferdam",
+            "Cable Anchoring And Grouting",
+            "Driving Diaphragm Walls, Sheet Piles",
+            "Shorting For Deep Cutting",
+            "Well Points",
+            "Dewatering And Stand By Plant Equipment For Underground Open Excavation"
+          ]
+        },
+        {
+          "title": "Super Structure Construction",
+          "hours": null,
+          "topics": [
+            "Launching Girders, Bridge Decks, Offshore Platforms",
+            "Special Forms For Shells",
+            "Techniques For Heavy Decks",
+            "In-situ Prestressing In High Rise Structures",
+            "Material Handling",
+            "Erecting Light Weight Components On Tall Structures",
+            "Support Structure For Heavy Equipment And Conveyors",
+            "Erection Of Articulated Structures, Braced Domes And Space Decks"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Program Elective: Transport of Water and Wastewater",
+      "code": "TWW",
+      "modules": [
+        {
+          "title": "Water Supply Systems",
+          "hours": null,
+          "topics": [
+            "Storage Requirements",
+            "Impounding Reservoirs",
+            "Intake Structures",
+            "Pipe Hydraulics",
+            "Design Of Distribution Systems",
+            "Distribution And Balancing Reservoirs",
+            "Pipe Materials",
+            "Appurtenances",
+            "Design For External Loads",
+            "Maintenance And Operation"
+          ]
+        },
+        {
+          "title": "Sanitary Sewerage Systems",
+          "hours": null,
+          "topics": [
+            "Flow Estimation",
+            "Sewer Materials",
+            "Hydraulics Of Flow In Sewers",
+            "Sewer Layout",
+            "Sewer Transitions",
+            "Materials For Sewers",
+            "Appurtenances",
+            "Manholes",
+            "Sewer Design",
+            "Conventional And Model Based Design",
+            "Sewage Pumps And Pumping Stations",
+            "Corrosion Prevention",
+            "Operation And Maintenance",
+            "Safety"
+          ]
+        },
+        {
+          "title": "Storm water Drainage Systems",
+          "hours": null,
+          "topics": [
+            "Drainage Layouts",
+            "Storm Runoff Estimation",
+            "Hydraulics Of Flow In Storm Water Drains",
+            "Materials",
+            "Cross Sections",
+            "Design Of Storm Water Drainage Systems",
+            "Inlets",
+            "Storm Water Pumping",
+            "Operation And Maintenance"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Program Elective: Pipeline Engineering",
+      "code": "PE",
+      "modules": [
+        {
+          "title": "Analysis of flow in water transmission and water distribution systems",
+          "hours": null,
+          "topics": [
+            "Pump & Gravity",
+            "Optimal Design And Operation Of Systems For Achieving Different Goals (including latest tools available for optimization)",
+            "Extended Period Simulations",
+            "Software For WDN Analysis And Design",
+            "Rehabilitation Of Pipeline Systems",
+            "Water Auditing",
+            "Online Monitoring And Control",
+            "Leak And Burst Detection",
+            "Transient Analysis And Surge Protection",
+            "Appurtenances (valves / flow meters etc.)",
+            "Selection Of Pipe Material",
+            "Joining Details",
+            "Pipe Laying And Testing",
+            "Structural Design For Buried And Surface Mounted Pipes"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Program Elective: Surface Hydrology",
+      "code": "SH",
+      "modules": []
+    },
+    {
+      "title": "Program Elective: Masonry Structures",
+      "code": "MS",
+      "modules": [
+        {
+          "title": "Mechanical properties",
+          "hours": null,
+          "topics": [
+            "Mechanical Properties Of Clay And Concrete Masonry Units",
+            "Mortar",
+            "Grout",
+            "Compressive, Tensile, Flexural, And Shear Behavior Of Masonry Structural Components",
+            "Strength And Behavior Of Unreinforced Bearing Walls"
+          ]
+        },
+        {
+          "title": "Design of masonry components",
+          "hours": null,
+          "topics": [
+            "Detailed Design Of Reinforced Masonry Beams",
+            "Columns",
+            "Structural Walls With And Without Openings",
+            "Complete Lateral-force Resisting Building Systems"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Program Elective: Wood Structures",
+      "code": "WS",
+      "modules": [
+        {
+          "title": "Properties and behavior of wood",
+          "hours": null,
+          "topics": [
+            "Mechanical Properties Of Wood",
+            "Stress Grades And Working Stresses",
+            "Effects Of Strength- Reducing Characteristics",
+            "Moisture Content",
+            "Duration Of Loading And Causes Of Wood Deterioration",
+            "Glued- Laminated Timber And Plywood"
+          ]
+        },
+        {
+          "title": "Design and applications",
+          "hours": null,
+          "topics": [
+            "Behavior And Design Of Connections",
+            "Beams",
+            "Beam-columns",
+            "Design Of Buildings And Bridges",
+            "Other Structural Applications: Trusses, Rigid Frames, Arches, And Pole-type Buildings",
+            "Prismatic Plates And Hyperbolic Paraboloids"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Program Elective: Concrete Technology",
+      "code": "CT",
+      "modules": [
+        {
+          "title": "Concrete basics",
+          "hours": null,
+          "topics": [
+            "Concrete",
+            "Properties Of Ingredients, Tests",
+            "Production Of Concrete",
+            "Mixing, Compaction Curing",
+            "Properties Of Fresh Concrete",
+            "Defects In Concrete",
+            "Concrete Additives"
+          ]
+        },
+        {
+          "title": "Behavior of concrete",
+          "hours": null,
+          "topics": [
+            "Behavior Of Concrete In Tension And Compression",
+            "Shear And Bond",
+            "Influence Of Various Factors On Test Results",
+            "Time Dependent Behavior Of Concrete -creep, Shrinkage And Fatigue"
+          ]
+        },
+        {
+          "title": "Concrete mix design",
+          "hours": null,
+          "topics": [
+            "Proportioning Of Concrete Mixes",
+            "Basic Considerations",
+            "Cost Specifications",
+            "Factors In The Choice Of Mix Proportion",
+            "Different Method Of Mix Design",
+            "Quality Control"
+          ]
+        },
+        {
+          "title": "Concrete in extreme environments",
+          "hours": null,
+          "topics": [
+            "Behavior Of Concrete In Extreme Environment",
+            "Temperature Problem In Concreting",
+            "Hot Weather, Cold Weather And Under Water Conditions",
+            "Resistance To Freezing",
+            "Sulphate And Acid Attack",
+            "Efflorescence",
+            "Fire Resistance"
+          ]
+        },
+        {
+          "title": "Testing and inspection",
+          "hours": null,
+          "topics": [
+            "Inspection And Testing Of Concrete",
+            "Concrete Cracking, Types Of Cracks, Causes And Remedies",
+            "Non-destructive Tests On Concrete",
+            "Chemical Tests On Cement And Aggregates"
+          ]
+        },
+        {
+          "title": "Special concrete",
+          "hours": null,
+          "topics": [
+            "Special Concrete",
+            "Types And Specifications",
+            "Fibre Reinforced And Steel Fibre Reinforced Concrete",
+            "Polymer Concrete",
+            "Use Of Admixtures",
+            "Deterioration Of Concrete And Its Prevention",
+            "Repair And Rehabilitation"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Program Elective: Advanced Structural Analysis",
+      "code": "ASA",
+      "modules": [
+        {
+          "title": "Elasticity",
+          "hours": null,
+          "topics": [
+            "Introduction",
+            "Components Of Strain And Strain",
+            "Hooke's Law",
+            "Plane Stress And Plane Strain",
+            "Equations Of Equilibrium And Compatibility",
+            "Boundary Conditions",
+            "Two Dimensional Problems In Rectangular And Polar Coordinates",
+            "Bending Of Simple And Cantilever Beams"
+          ]
+        },
+        {
+          "title": "Model Analysis",
+          "hours": null,
+          "topics": [
+            "Structural Similitude",
+            "Direct And Indirect Model Analysis",
+            "Model Material And Model Making",
+            "Measurement For Forces And Deformations"
+          ]
+        },
+        {
+          "title": "Introduction to Finite element method",
+          "hours": null,
+          "topics": [
+            "Review Of Principle Of Virtual Work",
+            "Ritz Method",
+            "Discretization Of Domain",
+            "Basic Element Shape",
+            "Discretization Process",
+            "Application Of Finite Element Method To One And Two Dimensional Plane Stress Strain Elements"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Program Elective: Soil Mechanics-II",
+      "code": "SM2",
+      "modules": [
+        {
+          "title": "Topics Part 1",
+          "hours": null,
+          "topics": [
+            "Should be able design retaining walls subjected to various loads with the knowledge of earth pressure theories.",
+            "Should be able to design sheet pile walls with different methods.",
+            "Should get familiarized with different construction practices for excavation with advantages and disadvantages of each method.",
+            "Should be able to determine the safety analysis for slopes with different methods proposed in the syllabus.",
+            "Should get introduced with the commercial softwares for analyzing the stability of slopes and retaining walls."
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Program Elective: Environmental Impact Assessment and Life Cycle Analyses",
+      "code": "EIALCA",
+      "modules": [
+        {
+          "title": "Evolution of EIA",
+          "hours": null,
+          "topics": [
+            "Concepts Of EIA Methodologies",
+            "Screening And Scoping",
+            "Rapid EIA And Comprehensive EIA",
+            "General Framework For Environmental Impact Assessment",
+            "Characterization And Site Assessment"
+          ]
+        },
+        {
+          "title": "Environmental Risk Analysis",
+          "hours": null,
+          "topics": [
+            "Definition Of Risk",
+            "Matrix Method",
+            "Checklist Method",
+            "Fault Tree Analysis",
+            "Consequence Analysis",
+            "Socioeconomic Aspects",
+            "Measures Of Effectiveness Of Pollution Control Activities",
+            "Environmental Legislation"
+          ]
+        },
+        {
+          "title": "Introduction to Environmental Management Systems",
+          "hours": null,
+          "topics": [
+            "Environmental Statement - Procedures",
+            "Environmental Audit",
+            "Cost Benefit Analysis",
+            "Life Cycle Assessment",
+            "Resource Balance",
+            "Energy Balance & Management Review",
+            "Operational Control",
+            "Case Studies On EIA"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Program Elective: Groundwater Engineering",
+      "code": "GE",
+      "modules": [
+        {
+          "title": "Introduction",
+          "hours": null,
+          "topics": [
+            "Problems And Perspectives Regarding Groundwater In India",
+            "Hydrogeology",
+            "Darcy's Equation",
+            "Flow Characteristics",
+            "General Flow Equations",
+            "Unsaturated Flow"
+          ]
+        },
+        {
+          "title": "Well Hydraulics",
+          "hours": null,
+          "topics": [
+            "Steady And Unsteady Radial Flows In Aquifers",
+            "Partially Penetrating Wells",
+            "Multiple Well Systems",
+            "Characteristic Well Losses",
+            "Specific Capacity"
+          ]
+        },
+        {
+          "title": "Surface and Subsurface investigations",
+          "hours": null,
+          "topics": [
+            "Geologic Methods",
+            "Remote Sensing",
+            "Geophysical Explorations",
+            "Electrical Resistivity And Seismic Refraction"
+          ]
+        },
+        {
+          "title": "Water Wells",
+          "hours": null,
+          "topics": [
+            "Construction",
+            "Completion, Development, Protection And Rehabilitation Of Wells"
+          ]
+        },
+        {
+          "title": "Groundwater quality",
+          "hours": null,
+          "topics": []
+        },
+        {
+          "title": "Groundwater Management",
+          "hours": null,
+          "topics": [
+            "Basin Management",
+            "Investigations",
+            "Conjunctive Use",
+            "Modeling",
+            "Artificial Recharge",
+            "Saline Water Intrusion"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Program Elective: Structural Dynamics",
+      "code": "SD",
+      "modules": []
+    },
+    {
+      "title": "Program Elective: Geographic Information Systems and Science",
+      "code": "GISS",
+      "modules": []
+    },
+    {
+      "title": "Program Elective: Civil Engineering Design-II",
+      "code": "CED2",
+      "modules": [
+        {
+          "title": "Topics Part 1",
+          "hours": null,
+          "topics": [
+            "Innovation And Creativity In Conceptual Design",
+            "Sustainability",
+            "Health And Safety",
+            "Investigative Procedures",
+            "The Use Of Analysis, Synthesis And Optimization In Design",
+            "Project Planning, Networks And Graphs",
+            "Design Of Embankments, Dams",
+            "Drainage Design",
+            "Route Location And Alignment Design Of Roads",
+            "Assessment Of Natural Hazard Impacts And Environmental Impacts"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Program Elective: Public Transportation Systems",
+      "code": "PTS",
+      "modules": [
+        {
+          "title": "Public Transport",
+          "hours": null,
+          "topics": [
+            "Definitions",
+            "Modes Of Public Transport And Comparison",
+            "Public Transport Travel Characteristics",
+            "Trip Chaining",
+            "Technology Of Bus, Rail, Rapid Transit Systems",
+            "Basic Operating Elements"
+          ]
+        },
+        {
+          "title": "Transit Network Planning",
+          "hours": null,
+          "topics": [
+            "Planning Objectives",
+            "Principles, Considerations",
+            "Transit Lines - Types, Geometry And Characteristics",
+            "Transit Routes And Their Characteristics",
+            "Timed Transfer Networks",
+            "Prediction Of Transit Usage",
+            "Evaluation Of Network",
+            "Accessibility Considerations"
+          ]
+        },
+        {
+          "title": "Transit Scheduling",
+          "hours": null,
+          "topics": [
+            "Components Of Scheduling Process",
+            "Determination Of Service Requirements",
+            "Scheduling Procedure",
+            "Marginal Ridership",
+            "Crew Scheduling"
+          ]
+        },
+        {
+          "title": "Transit Agency and Economics",
+          "hours": null,
+          "topics": [
+            "Organizational Structure Of Transit Agency",
+            "Management And Personnel",
+            "Transit System Statistics",
+            "Performance And Economic Measures",
+            "Operations",
+            "Fare Structure"
+          ]
+        },
+        {
+          "title": "Design of Facilities",
+          "hours": null,
+          "topics": [
+            "Design Of Bus Stops",
+            "Design Of Terminals -principles Of Good Layout",
+            "Types Of Layout",
+            "Depot Location",
+            "Twin Depot Concept",
+            "Crew Facilities And Amenities"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Program Elective: Traffic Engineering and Management",
+      "code": "TEM",
+      "modules": [
+        {
+          "title": "Traffic Forecast",
+          "hours": null,
+          "topics": [
+            "General Travel Forecasting Principles",
+            "Different Methods Of Traffic Forecast - Mechanical And Analytical Methods",
+            "Demand Relationships",
+            "Methods For Future Projection"
+          ]
+        },
+        {
+          "title": "Design Hourly Volume For Varying Demand Conditions",
+          "hours": null,
+          "topics": [
+            "Concept Of Design Vehicle Units And Determination Of Pcu Under Mixed Traffic Conditions",
+            "Price-volume Relationships",
+            "Demand Functions",
+            "Determination Of Design Hourly Volume",
+            "Critical Hour Concept"
+          ]
+        },
+        {
+          "title": "Highway Capacity",
+          "hours": null,
+          "topics": [
+            "Factors Affecting Capacity",
+            "Level Of Service",
+            "Capacity Studies - Capacity Of Different Highway Facilities Including Unsignalised And Signalised Intersections",
+            "Problems In Mixed Traffic Flow",
+            "Case Studies"
+          ]
+        },
+        {
+          "title": "Accident Analysis",
+          "hours": null,
+          "topics": [
+            "Analysis Of Individual Accidents And Statistical Data",
+            "Methods Of Representing Accident Rate",
+            "Factors In Traffic Accidents",
+            "Influence Of Roadway And Traffic Conditions On Traffic Safety",
+            "Accident Coefficients",
+            "Driver Strains Due To Roadway And Traffic Conditions"
+          ]
+        },
+        {
+          "title": "Traffic Flow Theory",
+          "hours": null,
+          "topics": [
+            "Fundamental Flow Relationship And Their Applications",
+            "Traffic Flow Theories And Applications",
+            "Shock Waves",
+            "Queuing Theory And Applications"
+          ]
+        },
+        {
+          "title": "Probabilistic Aspects Of Traffic Flow",
+          "hours": null,
+          "topics": [
+            "Vehicle Arrivals",
+            "Distribution Models",
+            "Gaps And Headway Distribution Models",
+            "Gap Acceptance Merging Parameters",
+            "Delay Models",
+            "Applications"
+          ]
+        },
+        {
+          "title": "Simulation",
+          "hours": null,
+          "topics": [
+            "Fundamental Principle",
+            "Application Of Simulation Techniques In Traffic Engineering - Formulation Of Simulation Models",
+            "Case Studies",
+            "Formulation Of System Models"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Program Elective: Foundation Engineering",
+      "code": "FE",
+      "modules": [
+        {
+          "title": "Topics Part 1",
+          "hours": null,
+          "topics": [
+            "Learn about types and purposes of different foundation systems and structures.",
+            "Have an exposure to the systematic methods for designing foundations.",
+            "Be able evaluate the feasibility of foundation solutions to different types of soil conditions considering the time effect on soil behaviour.",
+            "Have necessary theoretical background for design and construction of foundation systems."
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Program Elective: Structural Analysis by Matrix Methods",
+      "code": "SAMM",
+      "modules": []
+    },
+    {
+      "title": "Program Elective: Structural Mechanics",
+      "code": "SM",
+      "modules": [
+        {
+          "title": "Topics Part 1",
+          "hours": null,
+          "topics": [
+            "Beams Under Lateral Load And Thrust",
+            "Beams On Elastic Foundations",
+            "Virtual Work And Energy Principles",
+            "Principles Of Solid Mechanics",
+            "Stress And Strain In Three Dimensions",
+            "Static Stability Theory",
+            "Torsion",
+            "Computational Methods"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Program Elective: Reinforced Concrete",
+      "code": "RC",
+      "modules": []
+    },
+    {
+      "title": "Program Elective: Structural Analysis-II",
+      "code": "SA2",
+      "modules": [
+        {
+          "title": "Topics Part 1",
+          "hours": null,
+          "topics": [
+            "Analysis Of Building Frames",
+            "Kani's, Moment Distribution And Other Methods And Approximate Methods",
+            "Stiffness Matrix Method",
+            "Application To Simple Problems Of Beams And Frames",
+            "Flexibility Matrix Method",
+            "Application To Simple Problems Of Beams And Frames",
+            "Moving Loads For Determinate Beams",
+            "Different Load Cases",
+            "Influence Lines For Forces For Determinate Beams",
+            "Influence Lines For Pin-jointed Trusses",
+            "Influence Lines For Indeterminate Beams Using Muller Breslau Principle",
+            "Influence Lines For Arches And Stiffening Girders"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Program Elective: Decision and Risk Analysis",
+      "code": "DRA",
+      "modules": []
+    },
+    {
+      "title": "Program Elective: Design of Concrete Structures-I",
+      "code": "DCS1",
+      "modules": [
+        {
+          "title": "Introduction",
+          "hours": null,
+          "topics": [
+            "Study Of The Strength, Behavior, And Design Of Indeterminate Reinforced Concrete Structures",
+            "Load And Stresses",
+            "Load Combinations",
+            "Working Stress And Limit State Approach"
+          ]
+        },
+        {
+          "title": "Analysis and design of sections in bending",
+          "hours": null,
+          "topics": [
+            "Working Stress And Limit State Method",
+            "Rectangular And T-sections",
+            "Beams With Reinforcement In Compression",
+            "One-way Slab"
+          ]
+        },
+        {
+          "title": "Design for shear and bond",
+          "hours": null,
+          "topics": [
+            "Mechanism Of Shear And Bond Failure",
+            "Design Of Shear Using Limit State Concept",
+            "Development Length Of Bars",
+            "Design Of Sections In Torsion"
+          ]
+        },
+        {
+          "title": "Design of two-way slabs",
+          "hours": null,
+          "topics": [
+            "Design Of Two-way Slabs",
+            "Design Of Flat Slab - Direct Method",
+            "Circular Slab",
+            "Slab Type Staircase",
+            "Placement Of Reinforcement In Slabs",
+            "Voided Slab"
+          ]
+        },
+        {
+          "title": "Design of compression members",
+          "hours": null,
+          "topics": [
+            "Short Column",
+            "Columns With Uniaxial And Bi-axial Bending",
+            "Long Columns",
+            "Use Of Design Charts"
+          ]
+        },
+        {
+          "title": "Design of foundation",
+          "hours": null,
+          "topics": [
+            "Wall Footing",
+            "Isolated And Combined Footing For Columns"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Program Elective: Environmental Fluid Mechanics",
+      "code": "EFM",
+      "modules": []
+    },
+    {
+      "title": "Program Elective: Unsteady Open Channel Flow",
+      "code": "UOCF",
+      "modules": [
+        {
+          "title": "Topics Part 1",
+          "hours": null,
+          "topics": [
+            "Derivation Of 1-D And 2-D Shallow Water Flow Equations",
+            "Consideration For Non-hydrostatic Pressure Distribution",
+            "Basics Of Numerical Methods: FiniteDifference And Finite Element Methods",
+            "Latest Shock Capturing Finite Volume Methods For Solving 1-D And 2-D Shallow Water Flow Equations",
+            "Dam Break Flow",
+            "Flood Routing In Large Channel Networks",
+            "Flood Routing In Compound Channels",
+            "Flood Routing In Channels With Flood Plains",
+            "Surface Irrigation Flow Modeling"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Program Elective: Environmental Laws and Policy",
+      "code": "ELP",
+      "modules": [
+        {
+          "title": "Topics Part 1",
+          "hours": null,
+          "topics": [
+            "Overview Of Environment, Nature And Ecosystem",
+            "Concept Of Laws And Policies",
+            "Origin Of Environmental Law",
+            "Introduction To Environmental Laws And Policies",
+            "Environment And Governance",
+            "Sustainable Development And Environment",
+            "Understanding Climate Change",
+            "Carbon Crediting, Carbon Footprint Etc.",
+            "Introduction To Trade And Environment",
+            "International Environmental Laws",
+            "Right To Environment As Human Right",
+            "International Humanitarian Law And Environment",
+            "Environment And Conflicts Management",
+            "Famous International Protocols Like Kyoto"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Program Elective: Rock Mechanics",
+      "code": "RM",
+      "modules": [
+        {
+          "title": "Topics Part 1",
+          "hours": null,
+          "topics": [
+            "Determination Of Physical Properties Of Rocks",
+            "Failure Criterion",
+            "Rock Mass Classification",
+            "Stress Around Mine Openings",
+            "Strain And Displacement Of The Rock Mass",
+            "Rock Reinforcement And Support",
+            "Subsidence"
+          ]
+        },
+        {
+          "title": "Topics Part 2",
+          "hours": null,
+          "topics": [
+            "Define the properties (viz., physical, mechanical) of rocks and failure criterion of rock mass.",
+            "Use engineering rock mass classification (RMR, Q-system, RQD)",
+            "Analyse the stress distribution in situ and around an opening in underground structures (viz., mine openings, tunnels).",
+            "Determine the relation between strain and displacement components of rock mass.",
+            "Perform field Instrumentation techniques and laboratory studies.",
+            "Understand the fundamentals of ground subsidence."
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Program Elective: Earthquake Engineering",
+      "code": "EE",
+      "modules": [
+        {
+          "title": "Theory of Vibrations",
+          "hours": null,
+          "topics": [
+            "Concept Of Inertia And Damping",
+            "Types Of Damping",
+            "Difference Between Static Forces And Dynamic Excitation",
+            "Degrees Of Freedom",
+            "SDOF Idealization",
+            "Equations Of Motion Of SDOF System For Mass As Well As Base Excitation",
+            "Free Vibration Of SDOF System",
+            "Response To Harmonic Excitation",
+            "Impulse And Response To Unit Impulse",
+            "Duhamel Integral"
+          ]
+        },
+        {
+          "title": "Multiple Degree of Freedom System",
+          "hours": null,
+          "topics": [
+            "Two Degree Of Freedom System",
+            "Normal Modes Of Vibration",
+            "Natural Frequencies",
+            "Mode Shapes",
+            "Introduction To MDOF Systems",
+            "Decoupling Of Equations Of Motion",
+            "Concept Of Mode Superposition (No Derivations)"
+          ]
+        },
+        {
+          "title": "Elements of Seismology",
+          "hours": null,
+          "topics": [
+            "Causes Of Earthquake",
+            "Geological Faults",
+            "Tectonic Plate Theory",
+            "Elastic Rebound",
+            "Epicentre",
+            "Hypocentre",
+            "Primary, Shear And Rayleigh Waves",
+            "Seismogram",
+            "Magnitude And Intensity Of Earthquakes",
+            "Magnitude And Intensity Scales",
+            "Spectral Acceleration",
+            "Information On Some Disastrous Earthquakes"
+          ]
+        },
+        {
+          "title": "Response of Structures to Earthquake",
+          "hours": null,
+          "topics": [
+            "Response And Design Spectra",
+            "Design Earthquake",
+            "Concept Of Peak Acceleration",
+            "Site Specific Response Spectrum",
+            "Effect Of Soil Properties And Damping",
+            "Liquefaction Of Soils",
+            "Importance Of Ductility",
+            "Methods Of Introducing Ductility Into RC Structures",
+            "Design Methodology IS 1893, IS 13920 And IS 4326",
+            "Codal Provisions",
+            "Design As Per The Codes",
+            "Base Isolation Techniques",
+            "Vibration Control Measures",
+            "Important Points In Mitigating Effects Of Earthquake On Structures"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Program Elective: Transients in Closed Conduits",
+      "code": "TCC",
+      "modules": [
+        {
+          "title": "Topics Part 1",
+          "hours": null,
+          "topics": [
+            "Differential Equations For Unsteady Pipe Flow",
+            "Characteristic Method For Solution",
+            "Formulation Of Boundary Conditions",
+            "Transients In Pumping Mains (power Failure; Pump Start Up)",
+            "Transients In Penstocks Of Hydro-electric Schemes",
+            "Analysis For Transient Control Using Surge Tanks",
+            "Air Chambers",
+            "Air Valves",
+            "Pressure Regulating Valves Etc.",
+            "Emphasis Should Be On Development Of Computer Programs For Transient Analysis",
+            "Awareness About Commercially Available Software For Transient Analysis"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Program Elective: Urban Hydrology and Hydraulics",
+      "code": "UHH",
+      "modules": []
+    }
+  ]
+}

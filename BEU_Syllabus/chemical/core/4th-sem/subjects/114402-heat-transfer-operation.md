@@ -1,0 +1,118 @@
+# Heat Transfer Operation (114402)
+
+- **Branch:** Chemical Engineering (CHEMICAL)
+- **Track:** Core / Standard Curriculum
+- **Semester:** 4th Semester
+- **Category:** theory
+- **Units:** 6
+- **Source:** https://www.beuconnect.in/syllabus/chemical/4th-sem
+
+## Unit-1.0: Conduction
+
+- Basics concept of Heat Transfer
+- Steady state & unsteady state heat transfer
+- Concept of driving force & Fourier's law of heat transfer
+- Modes of heat transfer
+- Conduction
+- Convention & radiation
+- Concept of Thermal Conductivity
+- Calculation of Thermal Conductivity for solid
+- Liquid & gases
+- Rate of heat transfer from plane wall
+- Composite wall
+- Sphere & cylinder
+- Concept of Thermal Diffusivity
+- Lagging of pipes
+- Concept & importance of insulation
+- Critical thickness of insulation
+- Unsteady state conduction: Biot number
+- Fourier number
+- Numerical based on above topics
+
+## Unit-2.0: Convection
+
+- Concept of convection mode of heat transfer
+- Concept of heat transfer coefficient
+- Derivation for individual & overall heat transfer coefficient
+- Natural Convection: Introduction convection current
+- Coefficient of thermal expansion
+- Significance of Dimensionless number
+- Dimensionless analysis
+- Forced Convection: Introduction
+- Thermal & hydrodynamic boundary layer
+- Heat transfer in laminar & turbulent flow inside & outside tube
+- Heat transfer analogies
+- Reynold's Analogy
+- Prandtl Analogy
+- Concept of condensation
+- Types & Nusselt's theory
+- Heat transfer to boiling liquids & Corelations
+- Film wise & dropwise condensation on vertical & horizontal surfaces
+- Numerical on above topics
+
+## Unit-3.0: Radiation
+
+- Radiation mode of heat transfer
+- Maxwell's electromagnetic theory
+- Max Planck's theory
+- Radiative properties: Absorptivity
+- Transitivity
+- Reflectivity
+- Black body
+- Spectral Black body radiation intensity
+- Gray body
+- Black body emission power
+- Wein's displacement law
+- Stephan's Boltzmann's law
+- Opaque body
+- Kirchhoff's Law
+- Heat transfer between black bodies for finite & infinite distances
+- Radiation shield
+- Numerical on Radiation
+
+## Unit-4.0: Heat Exchanger
+
+- Heat Exchanger: Concept
+- Importance & classification
+- Calculation of overall heat transfer coefficient for heat exchanger
+- Fouling: Concept of fouling
+- Reasons of fouling
+- Methods to reduce fouling
+- Fouling factors
+- Log Mean Temperature: Concept of LMTD
+- Calculation of LMTD for single pass
+- Multipass
+- Parallel
+- Cocurrent & Counter current flow
+- Concept of N.T.U
+- Calculation of effectiveness for co current & counter current mode of heat transfer
+- Heat Exchanger Construction
+- Working
+- Merits
+- Demerits of Shell & Tube heat exchanger
+- Double pipe heat exchanger
+- Reboiler
+- Plate type heat exchanger
+- Fins: Concept of fins
+- Fin efficiency & effectiveness
+- Numerical based on above topics
+
+## Unit-5.0: Evaporators I
+
+- Evaporation: Concept of evaporation
+- Difference between evaporation & drying
+- Evaporator: Capacity & economy
+- Single effect & Multiple effect evaporator
+- Forward feed
+- Backward feed & mixed feed to evaporator
+- Vapor recompression
+- Mass & enthalpy balance for single effect evaporator
+
+## Unit-6.0: Evaporators I
+
+- Construction
+- Working & application of evaporators such as: Falling film
+- Thin film
+- Forced circulation
+- Agitated Thin film & Multiple effect evaporator
+- Numerical on above topics

@@ -1,0 +1,29 @@
+{
+  "title": "Aero Engineering Thermodynamics Lab",
+  "code": "116304P",
+  "category": "lab",
+  "unitCount": 2,
+  "units": [
+    {
+      "title": "Topics Part 1",
+      "hours": null,
+      "topics": [
+        "Performance test on a 4-stroke engine.",
+        "Valve timing of a 4-stroke engine and port timing of a 2 stroke engine.",
+        "Determination of effectiveness of a parallel flow heat exchanger.",
+        "Determination of effectiveness of a counter flow heat exchanger.",
+        "Determination of heating value of a fuel.",
+        "Determination of specific heat of solid.",
+        "Determination of thermal conductivity of solid.",
+        "Determination of thermal resistance of a composite wall.",
+        "COP test on a vapour compression refrigeration.",
+        "COP test on a vapour compression air-conditioning."
+      ]
+    },
+    {
+      "title": "Prescribed Experiments",
+      "hours": null,
+      "topics": []
+    }
+  ]
+}

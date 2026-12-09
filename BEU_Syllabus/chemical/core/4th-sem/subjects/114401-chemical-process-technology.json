@@ -1,0 +1,94 @@
+{
+  "title": "Chemical Process Technology",
+  "code": "114401",
+  "category": "theory",
+  "unitCount": 6,
+  "units": [
+    {
+      "title": "Unit-1.0: Introduction to Chemical Processing",
+      "hours": null,
+      "topics": [
+        "Introduction to process technology",
+        "Worldwide scenario of chemical industries",
+        "Absorption",
+        "Extraction etc",
+        "Hydrogenation etc",
+        "General principles applied in chemical industry"
+      ]
+    },
+    {
+      "title": "Unit-2.0: Industrial Gases",
+      "hours": null,
+      "topics": [
+        "Preparation, properties & application of water gas",
+        "Preparation, properties & application of coke oven gas",
+        "Synthesis, properties, application of natural gas and LPG",
+        "Synthesis, properties, application of oxygen and nitrogen production"
+      ]
+    },
+    {
+      "title": "Unit-3.0: Inorganic Chemical Industries",
+      "hours": null,
+      "topics": [
+        "Synthesis method",
+        "Properties",
+        "Application of sulphur industry (sulphuric acid)",
+        "Synthesis method",
+        "Properties",
+        "Application of nitrogen industry (ammonia and nitric acid)",
+        "Synthesis method",
+        "Properties",
+        "Application phosphorous industry (phosphorous, phosphoric acid, soda ash)",
+        "Synthesis method",
+        "Properties",
+        "Application of fertilizer industry (urea, ammonium nitrate)"
+      ]
+    },
+    {
+      "title": "Unit-4.0: Organic Chemicals Industry",
+      "hours": null,
+      "topics": [
+        "Synthesis method",
+        "Properties",
+        "Application of methanol production",
+        "Synthesis method",
+        "Properties",
+        "Application of formaldehyde production",
+        "Synthesis method",
+        "Properties",
+        "Application of ethylene production",
+        "Synthesis method",
+        "Properties",
+        "Application of acetic acid production"
+      ]
+    },
+    {
+      "title": "Unit-5.0: Acetone and Phenol Synthesis and Production",
+      "hours": null,
+      "topics": [
+        "Synthesis method",
+        "Properties",
+        "Application of acetone production",
+        "Synthesis method",
+        "Properties",
+        "Application of cumene production",
+        "Synthesis method",
+        "Properties",
+        "Application of phenol production"
+      ]
+    },
+    {
+      "title": "Unit-6.0: Natural Product Industries",
+      "hours": null,
+      "topics": [
+        "Synthesis",
+        "Properties of edible oil",
+        "Synthesis",
+        "Properties and application of Soap and detergent",
+        "Synthesis",
+        "Properties",
+        "Application of Paints and varnishes"
+      ]
+    }
+  ]
+}

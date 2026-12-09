@@ -1,0 +1,96 @@
+{
+  "title": "Object Oriented Programming",
+  "code": "159302",
+  "category": "theory",
+  "unitCount": 6,
+  "units": [
+    {
+      "title": "Unit 1.0: Introduction to C++",
+      "hours": null,
+      "topics": [
+        "Object Oriented Technology",
+        "Advantages of OOP",
+        "Input-output in C++",
+        "Tokens, Keywords, Identifiers",
+        "Data Types C++",
+        "Derived data types",
+        "The void data type",
+        "Type Modifiers",
+        "Typecasting",
+        "Constant",
+        "Operator",
+        "Precedence of Operators",
+        "Strings"
+      ]
+    },
+    {
+      "title": "Unit 2.0: Control Structure",
+      "hours": null,
+      "topics": [
+        "Control Structures: Decision making statements like if-else, Nested if-else",
+        "Go to, break, continue",
+        "Switch case",
+        "Loop statement like for loop, nested for loop, while loop, do-while loop"
+      ]
+    },
+    {
+      "title": "Unit 3.0: Functions",
+      "hours": null,
+      "topics": [
+        "Parts of Function",
+        "User-defined Functions",
+        "Value-Returning Functions",
+        "Void Functions",
+        "Value Parameters",
+        "Function overloading",
+        "Virtual Functions",
+        "Classes and Data Abstraction: Structure in C++",
+        "Class, Build-in Operations on Classes",
+        "Assignment Operator and Classes",
+        "Class Scope",
+        "Reference parameters and Class Objects (Variables)",
+        "Member functions",
+        "Accessor and Mutator Functions",
+        "Constructors, default Constructor",
+        "Destructors"
+      ]
+    },
+    {
+      "title": "Unit 4.0: Overloading and Templates",
+      "hours": null,
+      "topics": [
+        "Operator Overloading",
+        "Function Overloading",
+        "Function Templates",
+        "Class Templates",
+        "Inheritance: Single and Multiple Inheritance",
+        "Virtual Base class",
+        "Abstract Class",
+        "Pointer and Inheritance",
+        "Overloading Member Function"
+      ]
+    },
+    {
+      "title": "Unit 5.0: Pointers and Arrays",
+      "hours": null,
+      "topics": [
+        "Void Pointers",
+        "Pointer to Class",
+        "Pointer to Object",
+        "This Pointer",
+        "Void Pointer",
+        "Arrays"
+      ]
+    },
+    {
+      "title": "Unit 6.0: Exception Handling",
+      "hours": null,
+      "topics": [
+        "The keywords try, throw, and catch",
+        "Creating own Exception Classes",
+        "Exception Handling Techniques (Terminate the Program, Fix the Error and Continue, Log the Error and continue)",
+        "Stack Unwinding"
+      ]
+    }
+  ]
+}

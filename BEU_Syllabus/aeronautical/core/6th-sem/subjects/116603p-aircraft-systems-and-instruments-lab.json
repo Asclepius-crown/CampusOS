@@ -1,0 +1,29 @@
+{
+  "title": "Aircraft Systems and Instruments Lab",
+  "code": "116603P",
+  "category": "lab",
+  "unitCount": 2,
+  "units": [
+    {
+      "title": "Topics Part 1",
+      "hours": null,
+      "topics": [
+        "Inspection of primary and secondary controls of Cessna/ Hansa Aircraft",
+        "Demonstrate and testing of aircraft hydraulic system",
+        "Demonstrate and testing of aircraft pneumatic system",
+        "Demonstrate and testing of aircraft landing gear system",
+        "Dismantling and assembly of aircraft piston engine",
+        "Dismantling and assembly of jet engine",
+        "Inspection of aircraft instruments and its functions in Cessna/ Hansa aircraft",
+        "Troubleshoot various systems of aircraft",
+        "Demonstrate and testing of aircraft brake system",
+        "Demonstrate and testing of aircraft fuel system"
+      ]
+    },
+    {
+      "title": "Prescribed Experiments",
+      "hours": null,
+      "topics": []
+    }
+  ]
+}

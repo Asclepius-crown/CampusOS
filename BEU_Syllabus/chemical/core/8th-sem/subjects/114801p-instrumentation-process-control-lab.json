@@ -1,0 +1,29 @@
+{
+  "title": "Instrumentation Process & Control Lab",
+  "code": "114801P",
+  "category": "lab",
+  "unitCount": 2,
+  "units": [
+    {
+      "title": "List of Experiments: (Perform all experiments)",
+      "hours": null,
+      "topics": [
+        "To calibrate and study the response of bimetallic thermometer",
+        "To study the response of a liquid level tank system",
+        "To calibrate the P/I converter",
+        "To calibrate the given manometer for level measurement",
+        "To determine the viscosity of given samples by constant stress rotational viscometer",
+        "To study and calibrate diaphragm control valve",
+        "To study the response of first order system in series using two tank liquid level system (non-interacting system) to step input",
+        "To study the response of first order system in series using two tank liquid level system (interacting system)",
+        "To calibrate a thermocouple using a glass bulb thermometer",
+        "To assess the accuracy of a pressure gauge with a dead weight gauge tester"
+      ]
+    },
+    {
+      "title": "Prescribed Experiments",
+      "hours": null,
+      "topics": []
+    }
+  ]
+}

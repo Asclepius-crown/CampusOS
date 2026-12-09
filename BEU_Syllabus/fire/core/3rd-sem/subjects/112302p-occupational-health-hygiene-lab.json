@@ -1,0 +1,27 @@
+{
+  "title": "Occupational Health & Hygiene Lab",
+  "code": "112302P",
+  "category": "lab",
+  "unitCount": 2,
+  "units": [
+    {
+      "title": "Topics Part 1",
+      "hours": null,
+      "topics": [
+        "Diagnose Common occupational & Job-related diseases",
+        "Measure health associated risk factors",
+        "Carryout Medical examination of workers, occupational health center, health records",
+        "Perform demonstration of use PPE used in fire safety",
+        "Demonstrate Good housekeeping at work place",
+        "Prepare a flow chart on safety at a workplace",
+        "Develop emergency exit plan for fire safety",
+        "Carry out drill for safety against fire as standard/regulation"
+      ]
+    },
+    {
+      "title": "Prescribed Experiments",
+      "hours": null,
+      "topics": []
+    }
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "title": "Design of Machine Elements",
+  "code": "102601",
+  "category": "theory",
+  "unitCount": 6,
+  "units": [
+    {
+      "title": "Unit 1: Introduction to design (8 hrs)",
+      "hours": "8 hrs",
+      "topics": [
+        "Steps in design process",
+        "Design factors",
+        "Practical considerations in design",
+        "Selection of materials",
+        "Strength of mechanical elements",
+        "Impact load, shock load, fatigue loading",
+        "Effects of surface, size, temperature and stress concentration",
+        "Consideration of creep and thermal stress in design"
+      ]
+    },
+    {
+      "title": "Unit 2: Design of shafts (8 hrs)",
+      "hours": "8 hrs",
+      "topics": [
+        "Stresses in shafts",
+        "Design of static loads",
+        "Combined stresses",
+        "Reversed bending and steady loads",
+        "Design of shafts based on deflection and strength",
+        "Critical speed of shafts",
+        "Analysis and design of sliding and rolling contact bearings"
+      ]
+    },
+    {
+      "title": "Unit 3: Joints (9 hrs)",
+      "hours": "9 hrs",
+      "topics": [
+        "Riveted Joint: Stresses in riveted joint, design of riveted joints with central and eccentric loads, boiler and tank joints, structural joints",
+        "Bolt Joints: Stresses in bolt joint, design of bolt joints with central and eccentric loads",
+        "Welded Joints: Types of welded joints, stresses, design of welded joints subjected to axial, torsional and bending loads, welds subjected to fluctuating loads"
+      ]
+    },
+    {
+      "title": "Unit 4: Design of Clutches and Brakes (7 hrs)",
+      "hours": "7 hrs",
+      "topics": [
+        "Design of Clutches: Friction clutches, uniform wear and uniform pressure assumptions, centrifugal clutches",
+        "Brakes: Design of internal expansion elements, assumptions, design of external contraction elements, band type brakes"
+      ]
+    },
+    {
+      "title": "Unit 5: Design of transmission elements (4 hrs)",
+      "hours": "4 hrs",
+      "topics": [
+        "Spur, helical, bevel and worm gears"
+      ]
+    },
+    {
+      "title": "Unit 6: Springs (6 hrs)",
+      "hours": "6 hrs",
+      "topics": [
+        "Stresses in helical springs",
+        "Deflection of helical compression and tension springs",
+        "Springs subjected to fatigue loading",
+        "Concentric and helical torsion spring",
+        "Critical frequency of springs",
+        "Leaf springs, and design of automotive leaf springs"
+      ]
+    }
+  ]
+}

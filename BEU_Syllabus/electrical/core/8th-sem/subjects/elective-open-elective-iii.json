@@ -1,0 +1,159 @@
+{
+  "title": "Open Elective- III",
+  "code": "ELECTIVE",
+  "category": "elective",
+  "unitCount": 2,
+  "units": [],
+  "electiveOptions": [
+    {
+      "title": "Digital Image Processing",
+      "code": "100813",
+      "modules": [
+        {
+          "title": "Module 1: Introduction (8 hours)",
+          "hours": "8 hours",
+          "topics": [
+            "Background",
+            "Digital Image Representation",
+            "Fundamental Steps In Image Processing",
+            "Elements Of A Digital Image Processing System",
+            "Digital Image Fundamentals",
+            "Elements Of Visual Perception",
+            "A Simple Image Model",
+            "Sampling And Quantization",
+            "Some Basic Relationships Between Pixels",
+            "Imagining Geometry"
+          ]
+        },
+        {
+          "title": "Module 2: Image Transforms (8 hours)",
+          "hours": "8 hours",
+          "topics": [
+            "Introduction To The Fourier Transform",
+            "The Discrete Fourier Transform",
+            "Some Properties Of The Two-Dimensional Fourier Transform",
+            "Other Separable Image Transforms"
+          ]
+        },
+        {
+          "title": "Module 3: Image Enhancement (8 hours)",
+          "hours": "8 hours",
+          "topics": [
+            "Spatial Domain Methods",
+            "Frequency Domain Methods",
+            "Some Simple Intensity Transformations",
+            "Histogram Processing",
+            "Image Subtraction",
+            "Image Averaging",
+            "Background",
+            "Smoothing Filters",
+            "Sharpening Filters",
+            "Lowpass Filtering",
+            "Highpass Filtering",
+            "Generation Of Spatial Masks From Frequency Domain Specifications"
+          ]
+        },
+        {
+          "title": "Module 4: Image Restoring (8 hours)",
+          "hours": "8 hours",
+          "topics": [
+            "Degradations Model - Definitions",
+            "Degradation Model For Continuous Functions",
+            "Diagonalization Of Circulant And Block-Circulant Matrices",
+            "Circulant Matrices",
+            "Block Circulant Matrices",
+            "Effects Of Diagonalization On The Degradation Model",
+            "Algebraic Approach To Restoration",
+            "Unconstrained Restoration",
+            "Constrained Restoration",
+            "Inverse Filtering – Formulation",
+            "Removal Of Blur Caused By Uniform Linear Motion",
+            "Restoration In The Spatial Domain",
+            "Geometric Transformation"
+          ]
+        },
+        {
+          "title": "Module 5: Image Compression (8 hours)",
+          "hours": "8 hours",
+          "topics": [
+            "Fundamentals – Coding Redundancy",
+            "Interpixel Redundancy",
+            "Psychovisual Redundancy",
+            "Fidelity Criteria",
+            "Image Compression Models – The Source Encoder And Decoder",
+            "The Channel Encoder And Decoder",
+            "Elements Of Information Theory – Measuring Information",
+            "The Information Channel",
+            "Fundamental Coding Theorems",
+            "Using Information Theory",
+            "Error-Free Compression – Variable-Length Coding",
+            "Bit-Plane Coding",
+            "Lossless Predictive Coding",
+            "Lossy Compression – Lossy Predictive Coding",
+            "Transform Coding"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Strength Of Materials",
+      "code": "103807",
+      "modules": [
+        {
+          "title": "Module 1: (8 lectures)",
+          "hours": null,
+          "topics": [
+            "Deformation In Solids- Hooke's Law",
+            "Stress And Strain- Tension",
+            "Compression And Shear Stresses- Elastic Constants And Their Relations- Volumetric",
+            "Linear And Shear Strains- Principal Stresses And Principal Planes- Mohr's Circle",
+            "Theories Of Failure"
+          ]
+        },
+        {
+          "title": "Module 2: (8 lectures)",
+          "hours": null,
+          "topics": [
+            "Beams And Types Transverse Loading On Beams- Shear Force And Bend Moment Diagrams- Types Of Beam Supports",
+            "Simply Supported And Over-Hanging Beams",
+            "Cantilevers",
+            "Theory Of Bending Of Beams",
+            "Bending Stress Distribution And Neutral Axis",
+            "Shear Stress Distribution",
+            "Point And Distributed Loads"
+          ]
+        },
+        {
+          "title": "Module 3: (8 lectures)",
+          "hours": null,
+          "topics": [
+            "Moment Of Inertia About An Axis And Polar Moment Of Inertia",
+            "Deflection Of A Beam Using Double Integration Method",
+            "Computation Of Slopes And Deflection In Beams",
+            "Maxwell's Reciprocal Theorems"
+          ]
+        },
+        {
+          "title": "Module 4: (8 lectures)",
+          "hours": null,
+          "topics": [
+            "Torsion",
+            "Stresses And Deformation In Circular And Hollow Shafts",
+            "Stepped Shafts",
+            "Deflection Of Shafts Fixed At Both Ends",
+            "Stresses And Deflection Of Helical Springs"
+          ]
+        },
+        {
+          "title": "Module 5: (8 lectures)",
+          "hours": null,
+          "topics": [
+            "Axial And Hoop Stresses In Cylinders Subjected To Internal Pressure",
+            "Deformation Of Thick And Thin Cylinders",
+            "Deformation In Spherical Shells Subjected To Internal Pressure"
+          ]
+        }
+      ]
+    }
+  ]
+}

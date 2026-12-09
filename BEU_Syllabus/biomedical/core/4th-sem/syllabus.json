@@ -1,0 +1,522 @@
+{
+  "branch": "Biomedical Engineering (BIOMEDICAL)",
+  "branchSlug": "biomedical",
+  "track": "Core / Standard Curriculum",
+  "trackSlug": "core",
+  "semester": "4th Semester",
+  "semesterSlug": "4th-sem",
+  "url": "https://www.beuconnect.in/syllabus/biomedical/4th-sem",
+  "scrapedAt": "2026-12-09T09:58:16.101Z",
+  "creditsTable": [],
+  "totalCredits": null,
+  "courses": [
+    {
+      "title": "Biomedical Transducer and Instrumentation",
+      "code": "117401",
+      "category": "theory",
+      "unitCount": 6,
+      "units": [
+        {
+          "title": "Unit 1.0: Overview and Basic Concepts",
+          "hours": null,
+          "topics": [
+            "Overview of biomedical transducers and instrumentation",
+            "Basic concepts: transduction principles, sensors, and actuators",
+            "Signal conditioning techniques",
+            "Introduction to physiological measurements and applications",
+            "Biomedical sensors and their classifications"
+          ]
+        },
+        {
+          "title": "Unit 2.0: Biosignal Acquisition and Processing - I",
+          "hours": null,
+          "topics": [
+            "Physiology of bioelectric signals (ECG, EEG, EMG, etc.)",
+            "Principles of biosignal acquisition and processing",
+            "Electrodes and electrode-skin interface"
+          ]
+        },
+        {
+          "title": "Unit 3.0: Biosignal Acquisition and Processing - II",
+          "hours": null,
+          "topics": [
+            "Amplification, filtering, and artifact removal techniques",
+            "Noise reduction and signal enhancement methods"
+          ]
+        },
+        {
+          "title": "Unit 4.0: Imaging Modalities in Biomedical Instrumentation",
+          "hours": null,
+          "topics": [
+            "Introduction to medical imaging techniques",
+            "Instrumentation of X-ray imaging and computed tomography (CT)",
+            "Instrumentation of magnetic resonance imaging (MRI)",
+            "Instrumentation of ultrasound imaging principles and applications",
+            "Instrumentation of nuclear medicine imaging techniques"
+          ]
+        },
+        {
+          "title": "Unit 5.0: Biomedical Instrumentation for Therapeutic Applications",
+          "hours": null,
+          "topics": [
+            "Principles of therapeutic devices: pacemakers, defibrillators, etc.",
+            "Drug delivery systems and infusion pumps",
+            "Neurostimulation devices and prosthetics",
+            "Rehabilitation and assistive devices",
+            "Wearable health monitoring devices"
+          ]
+        },
+        {
+          "title": "Unit 6.0: Emerging Trends in Biomedical Instrumentation",
+          "hours": null,
+          "topics": [
+            "Wearable biosensors and remote monitoring systems",
+            "Point-of-care diagnostic devices",
+            "Nanotechnology in biomedical instrumentation",
+            "Biomedical robotics and artificial intelligence",
+            "Regulatory standards and ethical considerations"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Robotics Engineering",
+      "code": "117402",
+      "category": "theory",
+      "unitCount": 6,
+      "units": [
+        {
+          "title": "Unit 1.0: Introduction - Robot Anatomy",
+          "hours": null,
+          "topics": [
+            "Robot Anatomy, types of robots, degree of freedom, robot workspace",
+            "Robot configurations, mobile robots",
+            "Coordinate frames - mappings: changing descriptions from frame to frame - translations, rotations, homogenous transformations"
+          ]
+        },
+        {
+          "title": "Unit 2.0: Introduction-II",
+          "hours": null,
+          "topics": [
+            "RPY configurations",
+            "Overview of robot subsystems - sensors and actuators",
+            "Pneumatic, hydraulic, and electrical actuators",
+            "Specifications of different industrial robots"
+          ]
+        },
+        {
+          "title": "Unit 3.0: Robot Mechanisms",
+          "hours": null,
+          "topics": [
+            "Types of links, kinematics pair and classification of kinematics pairs",
+            "Types of constrained motion",
+            "Kinematic chain degrees of freedom of mechanisms",
+            "Linear and angular velocity of rigid bodies",
+            "Motion of the links of a robot - velocity propagation from link to link",
+            "Jacobians - singularity"
+          ]
+        },
+        {
+          "title": "Unit 4.0: Robot Kinematics",
+          "hours": null,
+          "topics": [
+            "Forward Kinematics: denavit hartenberg (DH) notation of forward kinematic equations",
+            "Forward kinematic analysis for four axes SCARA robot and three, five, and six-axis articulated robots",
+            "The inverse kinematics problem: general properties of solutions",
+            "Inverse kinematics of four-axis SCARA robot and three and five-axis articulated robot"
+          ]
+        },
+        {
+          "title": "Unit 5.0: Workspace Analysis and Trajectory Planning",
+          "hours": null,
+          "topics": [
+            "Workspace analysis, work envelope of a four axis SCARA robot",
+            "Work envelope of five axis articulated robot workspace fixtures",
+            "The pick and place operations",
+            "Joint space technique - continuous path motion, interpolated motion, straight-line motion",
+            "Cartesian space technique in trajectory planning"
+          ]
+        },
+        {
+          "title": "Unit 6.0: Manipulator Dynamics",
+          "hours": null,
+          "topics": [
+            "Lagrange's equation for kinetic and potential energy",
+            "Link inertia tensor, link jacobian manipulator inertia tensor",
+            "Lagrange-euler dynamic model - for a two-axis planar robot",
+            "Newton euler formulation, lagrange euler formulation"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Sensors and Actuators",
+      "code": "117403",
+      "category": "theory",
+      "unitCount": 6,
+      "units": [
+        {
+          "title": "Unit 1.0: Sensor Classifications and Characteristics",
+          "hours": null,
+          "topics": [
+            "Sensor classifications and characteristics",
+            "Overview and their working",
+            "Touch and proximity sensors: IR, Photodiodes, Tactile sensors, Collision sensors, Interaction sensors, Proximity/distance sensors"
+          ]
+        },
+        {
+          "title": "Unit 2.0: Position and Velocity Measurement",
+          "hours": null,
+          "topics": [
+            "Optical encoder",
+            "Potentiometer",
+            "2D and 3D cameras velocity measurement",
+            "Inertia sensors: Gyroscopes, Accelerometer"
+          ]
+        },
+        {
+          "title": "Unit 3.0: Force and Torque Measurement",
+          "hours": null,
+          "topics": [
+            "Force sensors: definition, types, application, advantage and disadvantage",
+            "Torque sensors: definition, types, application, advantage and disadvantage",
+            "Range sensors: IR, Ultrasonic sensors, laser ranger finder: definition, types, application, advantage and disadvantage"
+          ]
+        },
+        {
+          "title": "Unit 4.0: Robotic Actuators",
+          "hours": null,
+          "topics": [
+            "Hydraulic actuators: operating principle, advantage and disadvantage",
+            "Pneumatic actuators: operating principle, advantage and disadvantage",
+            "Electrical actuators: operating principle, advantage and disadvantage"
+          ]
+        },
+        {
+          "title": "Unit 5.0: Introduction to Motors",
+          "hours": null,
+          "topics": [
+            "DC motors: Component, types, application, advantage and disadvantage",
+            "AC motors: Component, types, application, advantage and disadvantage",
+            "Stepping motors: Component, types, application, advantage and disadvantage",
+            "Servo motors: Component, types, application, advantage and disadvantage"
+          ]
+        },
+        {
+          "title": "Unit 6.0: Motion Transmission",
+          "hours": null,
+          "topics": [
+            "Gear transmission: Component, application, advantage and disadvantage",
+            "Belt transmission: Component, application, advantage and disadvantage",
+            "Hydraulic drive: Component, application, advantage and disadvantage"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Principles of Communication Engineering",
+      "code": "117404",
+      "category": "theory",
+      "unitCount": 6,
+      "units": [
+        {
+          "title": "Unit 1.0: Analog Modulation",
+          "hours": null,
+          "topics": [
+            "Frequency domain representation of signals",
+            "Principles of amplitude modulation systems - DSB, SSB and VSB modulations",
+            "Angle Modulation - Representation of FM and PM signals",
+            "Generation and detection of modulation AM and FM",
+            "Super heterodyne receiver"
+          ]
+        },
+        {
+          "title": "Unit 2.0: Digital Modulation",
+          "hours": null,
+          "topics": [
+            "Fundamentals of digital communication system",
+            "Analog vs. digital communication",
+            "Basic digital communication nomenclature",
+            "Generation and detection of modulation schemes - phase shift keying, frequency shift keying, minimum shift keying, Quadrature amplitude modulation",
+            "Power spectra, bandwidth efficiency, BER"
+          ]
+        },
+        {
+          "title": "Unit 3.0: Probability & Random Processes",
+          "hours": null,
+          "topics": [
+            "Review of probability and random process",
+            "Gaussian and white noise characteristics",
+            "Noise in amplitude modulation systems",
+            "Noise in frequency modulation systems",
+            "Pre-emphasis and de-emphasis",
+            "Threshold effect in angle modulation",
+            "Matched Filter"
+          ]
+        },
+        {
+          "title": "Unit 4.0: Pulse Modulation - I",
+          "hours": null,
+          "topics": [
+            "Sampling process",
+            "Baseband pulse transmission - inter symbol interference and nyquist criterion",
+            "Generation and detection of pulse amplitude pulse position and pulse code modulation (PCM)"
+          ]
+        },
+        {
+          "title": "Unit 5.0: Pulse Modulation - II",
+          "hours": null,
+          "topics": [
+            "Differential pulse code modulation",
+            "Delta modulation",
+            "Noise considerations in PCM",
+            "Digital Multiplexers"
+          ]
+        },
+        {
+          "title": "Unit 6.0: Information Coding and Decoding",
+          "hours": null,
+          "topics": [
+            "Coding for error detection and correction",
+            "Block coding - coding and decoding",
+            "Hamming code",
+            "Cyclic codes",
+            "Convolution coding and decoding",
+            "Viterbi algorithm",
+            "Shannon Fano and Hoffman Codes"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Energy, Environment and Sustainability",
+      "code": "114705",
+      "category": "theory",
+      "unitCount": 4,
+      "units": [
+        {
+          "title": "Unit 1.0: Ecosystem and Biodiversity",
+          "hours": null,
+          "topics": [
+            "Ecosystem - definition, types - aquatic and terrestrial ecosystem",
+            "Structure of a basic ecosystem",
+            "Food chain and food web",
+            "Cycles in ecosystem - water, carbon, nitrogen, sulphur and phosphorus",
+            "Biodiversity - definition, types - genetic, species and ecosystem biodiversity",
+            "Threats - Habitat loss, poaching of wild life, man-wild life conflicts - endangered and endemic species of India",
+            "Conservation of biodiversity"
+          ]
+        },
+        {
+          "title": "Unit 2.0: Sustainable Energy Sources",
+          "hours": null,
+          "topics": [
+            "Sustainable/ Renewable energy sources - solar energy, wind energy, small hydro energy, bio energy, geothermal, and new energy sources - hydrogen energy, ocean energy and tidal energy",
+            "Definition of energy audit, energy conservation, energy efficiency and energy management (definition only with one/two examples)",
+            "Solar Energy - (i) Solar thermal energy conversion principle and applications - solar water heater, solar dryers, solar stills distillation, solar cooker, solar ponds",
+            "(ii) PV system energy conversion principle, solar cell technologies, thin film generations, solar cell, module, array, series parallel combinations and operations, applications - standalone, SPV water pump",
+            "Wind Energy, wind plant and its parts, types - horizontal and vertical axis, principle of harnessing wind energy, advantages and challenges of harnessing wind energy",
+            "Small hydro energy - Principle, types - Mini, Micro and Pico, advantages and disadvantages",
+            "Biomass - biomass energy sources and their energy content, biological conversion technologies - thermo-chemical conversion, bio-chemical conversion and oil extraction, biogas production, types of biogas plant - floating (gobar gas) and fixed type",
+            "New Energy Sources: hydrogen energy, geothermal, ocean - tidal and wave energy"
+          ]
+        },
+        {
+          "title": "Unit 3.0: Environmental Pollution",
+          "hours": null,
+          "topics": [
+            "Environmental pollution - air, water, noise and soil",
+            "Air pollution - sources of air pollution - chemical, photochemical, green house effect, ozone layer depletion and acid rain",
+            "Air pollutants classification - primary and secondary pollutants",
+            "Adverse effects of air pollution on human, plant and animal",
+            "Air monitoring system and air pollution control",
+            "Water pollution - sources of water pollution",
+            "Adverse effects of water pollution",
+            "Control of water pollution",
+            "Physical and chemical standard of domestic water as per Indian standard",
+            "Sound Pollution - causes, controlling measures, measurement of sound pollution (deciblage), industrial and non - industrial",
+            "Soil Pollution - soil profile, pollutants in soil, their adverse effects, controlling measures"
+          ]
+        },
+        {
+          "title": "Unit 4.0: Climate Change and Sustainable Development",
+          "hours": null,
+          "topics": [
+            "Topics not specified in document"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Indian Knowledge System",
+      "code": "117406",
+      "category": "theory",
+      "unitCount": 2,
+      "units": [
+        {
+          "title": "Unit 1.0: Introduction to Indian Knowledge Systems",
+          "hours": null,
+          "topics": [
+            "Overview of IKS",
+            "Organization of IKS",
+            "Conception and constitution of knowledge in indian tradition",
+            "The oral tradition",
+            "Models and Strategies of IKS"
+          ]
+        },
+        {
+          "title": "Unit 2.0: Overview of IKS Domains and Relevance",
+          "hours": null,
+          "topics": [
+            "The Vedas as the basis of IKS",
+            "Overview of all the six vedangas",
+            "Relevance of following IKS domains in present technical education system:",
+            "Arthashastra (Indian economics and political systems)",
+            "Ganita and Jyamiti (Indian mathematics, astronomy and geometry)",
+            "Rasayana (Indian chemical Sciences)",
+            "Ayurveda (Indian Biological Sciences / Diet & Nutrition)",
+            "Jyotish Vidya (observational astronomy and calendar systems)",
+            "Prakriti Vidya (Indian system of terrestrial/ material sciences/ecology and atmospheric sciences)",
+            "Vastu Vidya (Indian system of aesthetics - iconography and built-environment /architecture)",
+            "Nyaya Shastra (Indian systems of social ethics, logic and law)",
+            "Shilpa and Natya Shastra (Indian classical arts: performing and fine arts)",
+            "Sankhya and Yoga Darshna (Indian psychology, yoga and consciousness studies)",
+            "Vrikshayurveda (plant science/sustainable agriculture/food preservation methods)"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Biomedical Transducer and Instrumentation Lab",
+      "code": "117401P",
+      "category": "lab",
+      "unitCount": 2,
+      "units": [
+        {
+          "title": "Topics Part 1",
+          "hours": null,
+          "topics": [
+            "Calibration and verification of various biomedical transducers and sensors",
+            "Experimentation with signal conditioning circuits",
+            "Calibration of biomedical sensors",
+            "Data acquisition systems and software",
+            "Acquisition and processing of bioelectric signals (ECG, EEG, EMG) using lab-grade equipment",
+            "Design and implementation of filtering and amplification circuits",
+            "Electrode-skin interface and electrode placement techniques",
+            "Signal processing using MATLAB or similar software",
+            "Demonstration of X-ray imaging and CT scan procedures",
+            "MRI imaging principles and safety precautions",
+            "Ultrasound imaging techniques and image interpretation",
+            "Simulations to nuclear medicine imaging experiments",
+            "Dissection and demonstration of therapeutic devices",
+            "Simulation of drug delivery systems and infusion pumps",
+            "Experimentation with neurostimulation devices",
+            "Wearable health monitoring devices",
+            "Wearable Biosensors",
+            "Demonstration of point-of-care diagnostic devices",
+            "Experimentation with nanotechnology-based biomedical instruments",
+            "Regulatory standards and ethical issues in biomedical instrumentation"
+          ]
+        },
+        {
+          "title": "Prescribed Experiments",
+          "hours": null,
+          "topics": []
+        }
+      ]
+    },
+    {
+      "title": "Robotics Engineering Lab",
+      "code": "117402P",
+      "category": "lab",
+      "unitCount": 2,
+      "units": [
+        {
+          "title": "Topics Part 1",
+          "hours": null,
+          "topics": [
+            "Coordinate frames and transformations in robotics using roboanalyzer/MATLAB/others",
+            "Performing position analysis, velocity analysis, acceleration analysis and dynamic force analysis using MATLAB/others",
+            "Evaluation of Joint angles of robot by inverse kinematics using C/MATLAB/others",
+            "Determination of mass moment of inertia and radius of gyration of robotic links",
+            "Forward kinematics of robots using roboanalyzer/MATLAB/others",
+            "Inverse kinematics of robots using roboanalyzer/MATLAB/others",
+            "Forward and inverse dynamics of robots using roboanalyzer/MATLAB/others",
+            "Virtual Models of Industrial Robots using roboanalyzer/MATLAB/others",
+            "Graphical modeling of scara, cartesian, cylindrical, polar robot (robo analyzer)",
+            "Graphical modeling of multi-robot cell (abb studio/robo analyzer)",
+            "Robot programming and simulation for any industrial process (Packaging, Assembly)",
+            "Robot programming and simulation for machining (cutting, welding)"
+          ]
+        },
+        {
+          "title": "Prescribed Experiments",
+          "hours": null,
+          "topics": []
+        }
+      ]
+    },
+    {
+      "title": "Sensors and Actuators Lab",
+      "code": "117403P",
+      "category": "lab",
+      "unitCount": 2,
+      "units": [
+        {
+          "title": "Topics Part 1",
+          "hours": null,
+          "topics": [
+            "To evaluate the performance and effectiveness of an IR proximity sensor",
+            "To understand and calibrate the sensitivity of Use a capacitive touch sensor",
+            "Learn how to control the position of a servomotor",
+            "Understand the basic operation of a stepping motor",
+            "To investigate how different gear ratios affect the speed and torque of a gear transmission system",
+            "To evaluate the performance of hydraulic actuators under various operating conditions",
+            "To analyze the performance of pneumatic cylinders under various conditions",
+            "To calibrate a force sensor and determine its accuracy",
+            "To evaluate how temperature variations affect the performance of a force sensor",
+            "To calibrate a torque sensor and determine its accuracy",
+            "To study the performance of servomotor control for open & closed loop system",
+            "To study the PLC control process of bottle filling Module"
+          ]
+        },
+        {
+          "title": "Prescribed Experiments",
+          "hours": null,
+          "topics": []
+        }
+      ]
+    },
+    {
+      "title": "Communication Engineering Lab",
+      "code": "117404P",
+      "category": "lab",
+      "unitCount": 2,
+      "units": [
+        {
+          "title": "Topics Part 1",
+          "hours": null,
+          "topics": [
+            "Establish simple and half duplex communication link",
+            "Establish simple and full duplex communication link",
+            "Generation of AM Modulated Wave for different Carrier Frequencies",
+            "Measurement of Modulation Index of generated the AM Wave",
+            "Use AM Demodulator circuit to detect the received signal. Calculate the S/N ratio",
+            "Use IC 566 to generate FM modulation and measure its Modulation Index",
+            "Use any software to generate AM and FM waves",
+            "Perform the generation and detection of ASK, FSK, BPSK, DBPSK signals with variable length data pattern",
+            "Verify the Sampling Theorem for different frequencies",
+            "Verify the Modulation and demodulation of PAM, PWM & PPM",
+            "Perform the generation the various data formatting schemes (Unipolar, Bipolar, Manchester, AMI etc.)",
+            "Calculate the S/N ratio and design Matched Filter for PCM System"
+          ]
+        },
+        {
+          "title": "Prescribed Experiments",
+          "hours": null,
+          "topics": []
+        }
+      ]
+    }
+  ]
+}

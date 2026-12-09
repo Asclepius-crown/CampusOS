@@ -1,0 +1,66 @@
+{
+  "title": "Engineering Mechanics",
+  "code": "162303",
+  "category": "theory",
+  "unitCount": 6,
+  "units": [
+    {
+      "title": "Unit 1.0: Statics",
+      "hours": null,
+      "topics": [
+        "Force System",
+        "Moment of a force about a point and an axis",
+        "Equivalent force and moment"
+      ]
+    },
+    {
+      "title": "Unit 2.0: Equilibrium",
+      "hours": null,
+      "topics": [
+        "Free body diagram",
+        "Equations of equilibrium",
+        "Problems in two and three dimension",
+        "Plane frames and trusses"
+      ]
+    },
+    {
+      "title": "Unit 3.0: Friction",
+      "hours": null,
+      "topics": [
+        "Laws of Coulomb friction",
+        "Impending motion problems involving large and small contact surfaces",
+        "Square threaded screw",
+        "Principle of virtual work and stability"
+      ]
+    },
+    {
+      "title": "Unit 4.0: Dynamics",
+      "hours": null,
+      "topics": [
+        "Kinematics and kinetics of particles dynamics in rectangular coordinates cylindrical coordinates and in terms of path variables"
+      ]
+    },
+    {
+      "title": "Unit 5.0: Properties of areas",
+      "hours": null,
+      "topics": [
+        "Center of mass",
+        "Moments of inertia",
+        "Kinematics of rigid bodies",
+        "Chasle's Theorem",
+        "Concept of fixed vector",
+        "Velocity and acceleration of particles in different frames of references",
+        "General plane motion"
+      ]
+    },
+    {
+      "title": "Unit 6.0: Work & Energy and impulse and Momentum methods for particles and rigid bodies",
+      "hours": null,
+      "topics": [
+        "Conservation of momentum",
+        "Coefficient of restitution",
+        "Moment of momentum equation"
+      ]
+    }
+  ]
+}

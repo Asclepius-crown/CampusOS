@@ -1,0 +1,80 @@
+{
+  "title": "Food Processing Operations",
+  "code": "115303",
+  "category": "theory",
+  "unitCount": 6,
+  "units": [
+    {
+      "title": "Unit 1.0: Unit Operations -Size Reduction",
+      "hours": null,
+      "topics": [
+        "Size reduction: theory of communition",
+        "Ritinger's law",
+        "Kick's law",
+        "Bond's law and their applications in calculation of energy required in grinding",
+        "Crushing efficiency",
+        "Size reduction equipment used in food industry"
+      ]
+    },
+    {
+      "title": "Unit 2.0: Mixing",
+      "hours": null,
+      "topics": [
+        "Mixing: solid mixing",
+        "Mixing index",
+        "Rate of mixing",
+        "Theory of liquid mixing",
+        "Equipment for liquid and solid mixing"
+      ]
+    },
+    {
+      "title": "Unit 3.0: Sieving and Sedimentation",
+      "hours": null,
+      "topics": [
+        "Separation based on size",
+        "Effectiveness of screens",
+        "Types of screens",
+        "Factors affecting the sieving process",
+        "Fineness modules and particle size distribution",
+        "Gravitational sedimentation of particles in liquids and gases",
+        "Sedimentation equipment"
+      ]
+    },
+    {
+      "title": "Unit 4.0: Centrifugal separation",
+      "hours": null,
+      "topics": [
+        "Basic equation",
+        "Centrifugal clarification",
+        "Equipment",
+        "Filtration: fundamental equation for filtration",
+        "Filtration equipment",
+        "Crystallization: rate of crystallization",
+        "Crystallization equilibrium"
+      ]
+    },
+    {
+      "title": "Unit 5.0: Distillation",
+      "hours": null,
+      "topics": [
+        "Liquid vapor equilibrium",
+        "Distillation of binary mixtures",
+        "Simple distillation",
+        "Continuous distillation",
+        "Flash distillation",
+        "Steam distillation"
+      ]
+    },
+    {
+      "title": "Unit 6.0: Leaching and extraction",
+      "hours": null,
+      "topics": [
+        "Gas - liquid equilibria",
+        "Solid - liquid equilibria",
+        "Extraction-solid liquid extraction",
+        "Liquid- liquid extraction",
+        "Stage equilibrium extraction"
+      ]
+    }
+  ]
+}

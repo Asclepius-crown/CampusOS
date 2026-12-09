@@ -1,0 +1,106 @@
+{
+  "title": "Effective Technical Communication",
+  "code": "105405",
+  "category": "theory",
+  "unitCount": 6,
+  "units": [
+    {
+      "title": "Unit 1.0- Information Design and Development",
+      "hours": null,
+      "topics": [
+        "Different kinds of technical documents",
+        "Information development life cycle",
+        "Organization structures",
+        "Factors affecting information and document design",
+        "Strategies for organization",
+        "Information design and writing for print and for online media"
+      ]
+    },
+    {
+      "title": "Unit 2.0- Technical Writing, Grammar and Editing",
+      "hours": null,
+      "topics": [
+        "Technical writing process",
+        "Forms of discourse",
+        "Writing drafts and revising",
+        "Collaborative writing",
+        "Creating indexes",
+        "Technical writing style and language",
+        "Basics of grammar",
+        "Study of advanced grammar",
+        "Editing strategies to achieve appropriate technical style",
+        "Introduction to advanced technical communication",
+        "Usability",
+        "Human factors",
+        "Managing technical communication projects",
+        "Time estimation",
+        "Single sourcing",
+        "Localization"
+      ]
+    },
+    {
+      "title": "Unit 3.0-Self-development and Assessment",
+      "hours": null,
+      "topics": [
+        "Self assessment",
+        "Awareness",
+        "Perception and Attitudes",
+        "Values and belief",
+        "Personal goal setting",
+        "Career planning",
+        "Self-esteem. Managing Time",
+        "Personal memory",
+        "Rapid reading",
+        "Taking notes",
+        "Complex problem solving",
+        "Creativity"
+      ]
+    },
+    {
+      "title": "Unit 4.0- Communication",
+      "hours": null,
+      "topics": [
+        "Public speaking",
+        "Group discussion",
+        "Oral presentation",
+        "Interviews",
+        "Graphic presentation",
+        "Presentation aids",
+        "Personality Development"
+      ]
+    },
+    {
+      "title": "Unit 5.0-Technical Writing",
+      "hours": null,
+      "topics": [
+        "Writing reports",
+        "Project proposals",
+        "Brochures",
+        "Newsletters",
+        "Technical articles",
+        "Manuals",
+        "Official notes",
+        "Business letters",
+        "Memos",
+        "Progress reports",
+        "Minutes of meetings",
+        "Event report"
+      ]
+    },
+    {
+      "title": "Unit 6.0- Ethics",
+      "hours": null,
+      "topics": [
+        "Business ethics",
+        "Etiquettes in social and office settings",
+        "Email etiquettes",
+        "Telephone Etiquettes",
+        "Engineering ethics",
+        "Managing time",
+        "Role and responsibility of engineer",
+        "Work culture in jobs",
+        "Personal memo"
+      ]
+    }
+  ]
+}

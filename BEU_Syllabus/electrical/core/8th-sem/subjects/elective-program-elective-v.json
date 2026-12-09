@@ -1,0 +1,241 @@
+{
+  "title": "Program Elective- V",
+  "code": "ELECTIVE",
+  "category": "elective",
+  "unitCount": 3,
+  "units": [],
+  "electiveOptions": [
+    {
+      "title": "Control Systems Design",
+      "code": "100802",
+      "modules": [
+        {
+          "title": "Module 1: Design Specifications (6 hours)",
+          "hours": "6 hours",
+          "topics": [
+            "Introduction To Design Problem And Philosophy",
+            "Introduction To Time Domain And Frequency Domain Design Specification And Its Physical Relevance",
+            "Effect Of Gain On Transient And Steady State Response",
+            "Effect Of Addition Of Pole On System Performance",
+            "Effect Of Addition Of Zero On System Response"
+          ]
+        },
+        {
+          "title": "Module 2: Design Of Classical Control System In The Time Domain (8 hours)",
+          "hours": "8 hours",
+          "topics": [
+            "Introduction To Compensator",
+            "Design Of Lag",
+            "Lead Lag-lead Compensator In Time Domain",
+            "Feedback And Feed Forward Compensator Design",
+            "Feedback Compensation",
+            "Realization Of Compensators"
+          ]
+        },
+        {
+          "title": "Module 3: Design Of Classical Control System In Frequency Domain (8 hours)",
+          "hours": "8 hours",
+          "topics": [
+            "Compensator Design In Frequency Domain To Improve Steady State And Transient Response",
+            "Feedback And Feed Forward Compensator Design Using Bode Diagram"
+          ]
+        },
+        {
+          "title": "Module 4: Design Of PID Controllers (6 hours)",
+          "hours": "6 hours",
+          "topics": [
+            "Design Of P",
+            "PD And PID Controllers In Time Domain And Frequency Domain For First",
+            "Second And Third Order Systems",
+            "Control Loop With Auxiliary Feedback – Feed Forward Control"
+          ]
+        },
+        {
+          "title": "Module 5: Control System Design In State Space (8 hours)",
+          "hours": "8 hours",
+          "topics": [
+            "Review Of State Space Representation",
+            "Concept Of Controllability & Observability",
+            "Effect Of Pole Zero Cancellation On The Controllability & Observability Of The System",
+            "Pole Placement Design Through State Feedback",
+            "Ackerman's Formula For Feed Back Gain Design",
+            "Design Of Observer",
+            "Reduced Order Observer",
+            "Separation Principle"
+          ]
+        },
+        {
+          "title": "Module 6: Nonlinearities And Its Effect On System Performance (3 hours)",
+          "hours": "3 hours",
+          "topics": [
+            "Various Types Of Non-linearities",
+            "Effect Of Various Non-linearities On System Performance",
+            "Singular Points",
+            "Phase Plot Analysis"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Electrical And Hybrid Vehicles",
+      "code": "103801",
+      "modules": [
+        {
+          "title": "Module 1: Introduction (10 hours)",
+          "hours": "10 hours",
+          "topics": [
+            "Conventional Vehicles: Basics Of Vehicle Performance",
+            "Vehicle Power Source Characterization",
+            "Transmission Characteristics",
+            "Mathematical Models To Describe Vehicle Performance",
+            "Introduction To Hybrid Electric Vehicles: History Of Hybrid And Electric Vehicles",
+            "Social And Environmental Importance Of Hybrid And Electric Vehicles",
+            "Impact Of Modern Drive-trains On Energy Supplies",
+            "Hybrid Electric Drive-trains: Basic Concept Of Hybrid Traction",
+            "Introduction To Various Hybrid Drivetrain Topologies",
+            "Power Flow Control In Hybrid Drive-train Topologies",
+            "Fuel Efficiency Analysis"
+          ]
+        },
+        {
+          "title": "Module 2: Electric Trains (10 hours)",
+          "hours": "10 hours",
+          "topics": [
+            "Electric Drive-trains: Basic Concept Of Electric Traction",
+            "Introduction To Various Electric Drive-train Topologies",
+            "Power Flow Control In Electric Drive-train Topologies",
+            "Fuel Efficiency Analysis",
+            "Electric Propulsion Unit: Introduction To Electric Components Used In Hybrid And Electric Vehicles",
+            "Configuration And Control Of DC Motor Drives",
+            "Configuration And Control Of Induction Motor Drives",
+            "Configuration And Control Of Permanent Magnet Motor Drives",
+            "Configuration And Control Of Switch Reluctance Motor Drives",
+            "Drive System Efficiency"
+          ]
+        },
+        {
+          "title": "Module 3: Energy Storage (10 hours)",
+          "hours": "10 hours",
+          "topics": [
+            "Energy Storage: Introduction To Energy Storage Requirements In Hybrid And Electric Vehicles",
+            "Battery Based Energy Storage And Its Analysis",
+            "Fuel Cell Based Energy Storage And Its Analysis",
+            "Super Capacitor Based Energy Storage And Its Analysis",
+            "Flywheel Based Energy Storage And Its Analysis",
+            "Hybridization Of Different Energy Storage Devices",
+            "Sizing The Drive System: Matching The Electric Machine And The Internal Combustion Engine (ICE)",
+            "Sizing The Propulsion Motor",
+            "Sizing The Power Electronics",
+            "Selecting The Energy Storage Technology",
+            "Communications",
+            "Supporting Subsystems"
+          ]
+        },
+        {
+          "title": "Module 4: Energy Management Strategies (9 hours)",
+          "hours": "9 hours",
+          "topics": [
+            "Energy Management Strategies: Introduction To Energy Management Strategies Used In Hybrid And Electric Vehicles",
+            "Classification Of Different Energy Management Strategies",
+            "Comparison Of Different Energy Management Strategies",
+            "Implementation Issues Of Energy Management Strategies",
+            "Case Studies: Design Of A Hybrid Electric Vehicle (HEV)",
+            "Design Of A Battery Electric Vehicle (BEV)"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "HVDC Transmission Systems",
+      "code": "100803",
+      "modules": [
+        {
+          "title": "Module 1: DC Transmission Technology (4 hours)",
+          "hours": "4 hours",
+          "topics": [
+            "Comparison Of AC And DC Transmission (Economics, Technical Performance And Reliability)",
+            "Application Of DC Transmission",
+            "Types Of HV DC Systems",
+            "Components Of A HV DC System",
+            "Line Commutated Converter And Voltage Source Converter Based Systems"
+          ]
+        },
+        {
+          "title": "Module 2: Analysis Of Line Commutated And Voltage Source Converters (10 hours)",
+          "hours": "10 hours",
+          "topics": [
+            "Line Commutated Converters (LCCs): Six Pulse Converter",
+            "Analysis Neglecting Commutation Overlap",
+            "Harmonics",
+            "Twelve Pulse Converters",
+            "Inverter Operation",
+            "Effect Of Commutation Overlap",
+            "Expressions For Average DC Voltage",
+            "AC Current And Reactive Power Absorbed By The Converters",
+            "Effect Of Commutation Failure",
+            "Misfire And Current Extinction In LCC Links",
+            "Voltage Source Converters (VSCs): Two And Three-level VSCs",
+            "PWM Schemes: Selective Harmonic Elimination",
+            "Sinusoidal Pulse Width Modulation",
+            "Analysis Of A Six Pulse Converter",
+            "Equations In The Rotating Frame",
+            "Real And Reactive Power Control Using A VSC"
+          ]
+        },
+        {
+          "title": "Module 3: Control Of HV DC Converters (10 hours)",
+          "hours": "10 hours",
+          "topics": [
+            "Principles Of Link Control In A LCC HV DC System",
+            "Control Hierarchy",
+            "Firing Angle Controls – Phase-Locked Loop",
+            "Current And Extinction Angle Control",
+            "Starting And Stopping Of A Link",
+            "Higher Level Controllers Power Control",
+            "Frequency Control",
+            "Stability Controllers",
+            "Reactive Power Control",
+            "Principles Of Link Control In A VSC HV DC System: Power Flow And DC Voltage Control",
+            "Reactive Power Control/AC Voltage Regulation"
+          ]
+        },
+        {
+          "title": "Module 4: Components Of HV DC Systems (8 hours)",
+          "hours": "8 hours",
+          "topics": [
+            "Smoothing Reactors",
+            "Reactive Power Sources And Filters In LCC HV DC Systems DC Line: Corona Effects",
+            "Insulators",
+            "Transient Over-voltages",
+            "DC Line Faults In LCC Systems",
+            "DC Line Faults In VSC Systems",
+            "DC Breakers",
+            "Monopolar Operation",
+            "Ground Electrodes"
+          ]
+        },
+        {
+          "title": "Module 5: Stability Enhancement Using HV DC Control (4 hours)",
+          "hours": "4 hours",
+          "topics": [
+            "Basic Concepts: Power System Angular",
+            "Voltage And Frequency Stability",
+            "Power Modulation: Basic Principles – Synchronous And Asynchronous Links",
+            "Voltage Stability Problem In AC/DC Systems"
+          ]
+        },
+        {
+          "title": "Module 6: MT DC Links (4 hours)",
+          "hours": "4 hours",
+          "topics": [
+            "Multi-Terminal And Multi-Infeed Systems",
+            "Series And Parallel MT DC Systems Using LCCs",
+            "MT DC Systems Using VSCs",
+            "Modern Trends In HV DC Technology",
+            "Introduction To Modular Multi-level Converters"
+          ]
+        }
+      ]
+    }
+  ]
+}

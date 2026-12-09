@@ -1,0 +1,73 @@
+{
+  "title": "Mining Geology",
+  "code": "113305",
+  "category": "theory",
+  "unitCount": 6,
+  "units": [
+    {
+      "title": "Unit 1.0: Introduction to Geology",
+      "hours": null,
+      "topics": [
+        "Geology: Definition, its branches, and scope emphasising mining engineering",
+        "Internal structure of the earth",
+        "The basic idea on Plate Tectonics",
+        "Brief study of important landforms"
+      ]
+    },
+    {
+      "title": "Unit 2.0: Introduction to Minerals",
+      "hours": null,
+      "topics": [
+        "Minerals: Definition",
+        "Physical Properties of Minerals",
+        "Classification of Minerals",
+        "Study of important Rock-forming minerals concerning their physical properties",
+        "Significance of Rock-forming minerals"
+      ]
+    },
+    {
+      "title": "Unit 3.0: Petrology and Indian Geology",
+      "hours": null,
+      "topics": [
+        "Rocks: Definition and types of rocks",
+        "Origin, Textures, Structures and Classification of Rocks",
+        "Petrographic Description of Common Rocks",
+        "Significance of Rocks",
+        "Standard Geological Time Scale",
+        "Brief on important Geological Units of India and their Economic significance"
+      ]
+    },
+    {
+      "title": "Unit 4.0: Structural Geology",
+      "hours": null,
+      "topics": [
+        "Concept of Rock Deformation",
+        "Attitudes of strata: Dip and strike",
+        "Study of Unconformity",
+        "Folds, Joints, Faults and their Influence in Mining Operations",
+        "Concept of geological maps, its importance",
+        "Contours and important terminology used for map",
+        "Topography and its representations",
+        "Making a geological section from the Geological maps and its description"
+      ]
+    },
+    {
+      "title": "Unit 5.0: Economic Geology",
+      "hours": null,
+      "topics": [
+        "Genetic Classification of Mineral Deposits and its Distribution and Morphology of Minerals Deposits",
+        "Mode of Occurrence, Origin, Distribution, Association and Industrial uses of important Metallic Minerals and Non-Metallic Minerals",
+        "Coal and Petroleum deposits of India"
+      ]
+    },
+    {
+      "title": "Unit 6.0: Prospecting and Exploration",
+      "hours": null,
+      "topics": [
+        "Introduction: Prospecting and Exploration: their definitions and classification of methods",
+        "Methods and Guides: Elementary methods of Geological, Geophysical, and Geochemical prospecting",
+        "Guides to Ores: Ringed Targets, Intersection Loci, Physiographical, Mineralogical, Stratigraphical and Structural Guides to Ores"
+      ]
+    }
+  ]
+}

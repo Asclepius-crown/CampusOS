@@ -1,0 +1,1026 @@
+{
+  "branch": "Robotics & Automation (ROBOTICS)",
+  "branchSlug": "robotics",
+  "track": "Core / Standard Curriculum",
+  "trackSlug": "core",
+  "semester": "5th Semester",
+  "semesterSlug": "5th-sem",
+  "url": "https://www.beuconnect.in/syllabus/robotics/5th-sem",
+  "scrapedAt": "2026-12-09T09:59:53.242Z",
+  "creditsTable": [
+    {
+      "title": "Dynamics of Machinery",
+      "code": "162501",
+      "l": "3",
+      "t": "0",
+      "p": "0",
+      "credits": "3"
+    },
+    {
+      "title": "Mechatronics, Robotics & Control",
+      "code": "162502",
+      "l": "3",
+      "t": "0",
+      "p": "0",
+      "credits": "3"
+    },
+    {
+      "title": "Instrumentation & Sensors",
+      "code": "162503",
+      "l": "3",
+      "t": "0",
+      "p": "0",
+      "credits": "3"
+    },
+    {
+      "title": "Open Elective-I",
+      "code": "1005XX",
+      "l": "3",
+      "t": "0",
+      "p": "0",
+      "credits": "3"
+    },
+    {
+      "title": "Professional Practice, Law & Ethics",
+      "code": "162504",
+      "l": "3",
+      "t": "0",
+      "p": "0",
+      "credits": "0"
+    },
+    {
+      "title": "Dynamics of Machinery Lab",
+      "code": "162501P",
+      "l": "0",
+      "t": "0",
+      "p": "2",
+      "credits": "1"
+    },
+    {
+      "title": "Mechatronics, Robotics & Control Lab",
+      "code": "162502P",
+      "l": "0",
+      "t": "0",
+      "p": "2",
+      "credits": "1"
+    },
+    {
+      "title": "Instrumentation & Sensors Lab",
+      "code": "162503P",
+      "l": "0",
+      "t": "0",
+      "p": "2",
+      "credits": "1"
+    },
+    {
+      "title": "Internship-II",
+      "code": "162505P",
+      "l": "-",
+      "t": "-",
+      "p": "-",
+      "credits": "6"
+    }
+  ],
+  "totalCredits": 21,
+  "courses": [
+    {
+      "title": "Dynamics of Machinery",
+      "code": "162501",
+      "category": "theory",
+      "unitCount": 6,
+      "units": [
+        {
+          "title": "Unit 1.0: Force analysis of mechanism",
+          "hours": null,
+          "topics": [
+            "Dynamics of plane motion of a rigid body",
+            "Dynamically equivalent two mass system",
+            "Correction torque",
+            "Forced in mechanism and machines"
+          ]
+        },
+        {
+          "title": "Unit 2.0: Turning moment diagram",
+          "hours": null,
+          "topics": [
+            "Fluctuations of crankshaft speed and energy in a direct acting engine mechanism",
+            "Flywheels"
+          ]
+        },
+        {
+          "title": "Unit 3.0: Cams",
+          "hours": null,
+          "topics": [
+            "Classification of cams and followers",
+            "Types of followers and retardation",
+            "Cam profile and generation of concentric and offset radial cam profiles by graphical method",
+            "Cams with specified contours tangent Cam with roller follower",
+            "Circular arc Cam with flat follower"
+          ]
+        },
+        {
+          "title": "Unit 4.0: Analysis of gyroscopic motion",
+          "hours": null,
+          "topics": [
+            "Principle of gyroscope",
+            "Gyroscopic couple and gyroscopic reaction couple",
+            "Gyroscopic effects on the movement of ships",
+            "Aeroplanes",
+            "Two wheeled and four wheeled vehicles",
+            "Gyrostabilizers"
+          ]
+        },
+        {
+          "title": "Unit 5.0: Effects of inertia of reciprocating masses on engine frame",
+          "hours": null,
+          "topics": [
+            "Unbalanced primary and secondary forces and couples",
+            "Balancing of primary and secondary forces",
+            "Partial balancing of locomotives",
+            "Balancing of multicylinder in line and radial engines",
+            "Direct and reverse cranks methods for balancing of radial engines"
+          ]
+        },
+        {
+          "title": "Unit 6.0: Mechanical vibrations",
+          "hours": null,
+          "topics": [
+            "Basic concepts degree of freedom",
+            "Types of damping and viscous damping",
+            "Natural free",
+            "Damped free and damped forced vibrations of a single degree of freedom spring mass system",
+            "Reciprocating and rotating unbalance",
+            "Vibration isolation and transmissibility",
+            "Whirling of shaft",
+            "Elementary treatment of two degree of freedom systems torsional vibrations of single rotor and two rotor systems",
+            "Transverse vibration of simply supported beam energy method",
+            "Rayleigh's and Dunkerley method"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Mechatronics, Robotics and Control",
+      "code": "162502",
+      "category": "theory",
+      "unitCount": 7,
+      "units": [
+        {
+          "title": "Unit 1.0: Introduction",
+          "hours": null,
+          "topics": [
+            "Electro-mechanical systems",
+            "Typical applications",
+            "Examples automobiles",
+            "Home appliances",
+            "Medical instruments",
+            "Etc."
+          ]
+        },
+        {
+          "title": "Unit 2.0: Sensors",
+          "hours": null,
+          "topics": [
+            "Transduction principles",
+            "Sensitivity",
+            "Accuracy",
+            "Range",
+            "Resolution",
+            "Noise sources",
+            "Sensors for common engineering measurements proximity",
+            "Force",
+            "Velocity",
+            "Temperature",
+            "Etc.",
+            "Signal processing and conditioning",
+            "Selection of sensors"
+          ]
+        },
+        {
+          "title": "Unit 3.0: Actuators",
+          "hours": null,
+          "topics": [
+            "Pneumatic and hydraulic actuators",
+            "Electric motors including DC",
+            "BLDC",
+            "Servo and stepper motors",
+            "Solenoids and relays",
+            "Active materials piezoelectric and shape memory alloys"
+          ]
+        },
+        {
+          "title": "Unit 4.0: Machine Controls",
+          "hours": null,
+          "topics": [
+            "Microprocessors and their architecture",
+            "Memory and peripheral interfacing",
+            "Programming",
+            "Microcontrollers",
+            "Programmable Logic Controllers",
+            "PLC principle and operation",
+            "Analog and digital input/output Unit-s",
+            "Memory Unit-",
+            "Timers",
+            "Internal relays",
+            "Counters and data handling",
+            "Industrial automation systems",
+            "Basic PLC programming",
+            "Industry kits (Arduino, Raspberry Pi, Etc.)"
+          ]
+        },
+        {
+          "title": "Unit 5.0: Robotics",
+          "hours": null,
+          "topics": [
+            "Robot configurations: serial and parallel",
+            "Denavit-Hartenberg parameters",
+            "Manipulators kinematics",
+            "Rotation matrix",
+            "Homogenous transformation matrix",
+            "Direct and inverse Kinematics for robot position and orientation",
+            "Workspace estimation and path planning",
+            "Robot vision",
+            "Motion tracking",
+            "Robot programming and control",
+            "Industrial robots - Pick and place robots",
+            "Sorting",
+            "Assembly",
+            "Welding",
+            "Inspection",
+            "Etc."
+          ]
+        },
+        {
+          "title": "Unit 6.0: Control Theory and Systems",
+          "hours": null,
+          "topics": [
+            "Basic control concepts",
+            "Feedback",
+            "Open and closed loop control",
+            "Concept of block diagrams",
+            "PI and PID controllers",
+            "Tuning the gain of controllers",
+            "System models",
+            "Transfer functions",
+            "System response",
+            "Frequency response",
+            "Root Locus method and Bode plots"
+          ]
+        },
+        {
+          "title": "Computational Tools",
+          "hours": null,
+          "topics": [
+            "Demonstration and projects using simulation software (e.g., MATLAB, Scilab, ROBODK) for control systems and robotics."
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Instrumentation & Sensors",
+      "code": "162503",
+      "category": "theory",
+      "unitCount": 6,
+      "units": [
+        {
+          "title": "Unit 1.0: Measurement Systems",
+          "hours": null,
+          "topics": [
+            "Introduction",
+            "Significance of measurement",
+            "Block diagram of measurement system",
+            "Methods of measurements",
+            "Elements and their functions of measurement systems",
+            "And applications"
+          ]
+        },
+        {
+          "title": "Unit 2.0: Characteristics of measurement systems-static and dynamic",
+          "hours": null,
+          "topics": [
+            "Static characteristics- accuracy",
+            "Precision",
+            "Sensitivity",
+            "Reproducibility",
+            "Drift",
+            "Static error",
+            "Dead zone",
+            "Linearity",
+            "Resolution",
+            "Hysteresis",
+            "Loading effects",
+            "Dynamic characteristics- Speed of response",
+            "Measuring lag",
+            "Fidelity",
+            "Dynamic error",
+            "Calibration"
+          ]
+        },
+        {
+          "title": "Unit 3.0: Errors in Measurement and their Statistical Analysis",
+          "hours": null,
+          "topics": [
+            "Types of Error- Gross",
+            "Systematic (Instrumental, Environmental, Observational error)",
+            "And random error",
+            "Statistical treatment of data measurement tests",
+            "Histogram",
+            "Arithmetic mean",
+            "Dispersion measurement",
+            "Range",
+            "Deviation",
+            "Average deviation",
+            "Standard deviation",
+            "Variance",
+            "Noise",
+            "Signal to noise ratio"
+          ]
+        },
+        {
+          "title": "Unit 4.0: Thermal Sensors",
+          "hours": null,
+          "topics": [
+            "Temperature sensors",
+            "Thermo-resistive sensors- Resistance Temperature Detectors",
+            "Thermistor",
+            "Thermoelectric sensors- Thermocouple",
+            "Electric Sensors- Capacitive position",
+            "Proximity",
+            "And displacement sensors",
+            "LVDT"
+          ]
+        },
+        {
+          "title": "Unit 5.0: Force, Pressure, Humidity, and Moisture Sensors",
+          "hours": null,
+          "topics": [
+            "Force sensor- Strain gauge",
+            "Semiconductor strain gauge",
+            "Strain gauge accelerometers",
+            "Pressure sensors- Mechanical pressure sensors",
+            "Piezoresistive pressure sensor",
+            "Capacitive pressure sensor",
+            "Resistive humidity sensor",
+            "Capacitive moisture sensors",
+            "Thermal conduction moisture sensors"
+          ]
+        },
+        {
+          "title": "Unit 6.0: MEMS and Smart sensors and Actuators",
+          "hours": null,
+          "topics": [
+            "Introduction",
+            "MEMS sensors",
+            "MEMS actuators",
+            "Applications",
+            "Nano sensors and actuators",
+            "Smart sensors and actuators",
+            "Light dependent resistor",
+            "Wireless sensors and actuators and issues associated with their use",
+            "RFIDs and embedded sensors"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Professional Practice, Law & Ethics",
+      "code": "162504",
+      "category": "theory",
+      "unitCount": 6,
+      "units": [
+        {
+          "title": "Unit 1.0: Professional Practice",
+          "hours": null,
+          "topics": [
+            "Respective roles of various stakeholders: Government (constituting regulatory bodies and standardization organizations, prescribing norms to ensure safety of the citizens)",
+            "Standardization Bodies (ex. BIS, IRC) (formulating standards of practice)",
+            "Professional bodies (ex. Institution of Engineers (India), Indian Roads Congress, IIA/ COA, ECI, Local Bodies/ Planning Authorities) (certifying professionals and offering platforms for interaction)",
+            "Clients/ owners (role governed by contracts)",
+            "Developers (role governed by regulations such as RERA)",
+            "Consultants (role governed by bodies such as CEAI)",
+            "Contractors (role governed by contracts and regulatory Acts and Standards)",
+            "Manufacturers/Vendors/ Service agencies (role governed by contracts and regulatory Acts and Standards)"
+          ]
+        },
+        {
+          "title": "Unit 2.0: Professional Ethics",
+          "hours": null,
+          "topics": [
+            "Definition of Ethics",
+            "Professional Ethics",
+            "Business Ethics",
+            "Corporate Ethics",
+            "Engineering Ethics",
+            "Personal Ethics",
+            "Code of Ethics as defined in the website of Institution of Engineers (India)",
+            "Profession",
+            "Professionalism",
+            "Professional Responsibility",
+            "Professional Ethics",
+            "Conflict of Interest",
+            "Gift Vs Bribery",
+            "Environmental breaches",
+            "Negligence",
+            "Deficiencies in state-of-the-art",
+            "Vigil Mechanism",
+            "Whistleblowing",
+            "Protected disclosures"
+          ]
+        },
+        {
+          "title": "Unit 3.0: General Principles of Contracts Management",
+          "hours": null,
+          "topics": [
+            "Indian Contract Act, 1972 and amendments covering General principles of contracting",
+            "Contract Formation & Law",
+            "Privacy of contract",
+            "Various types of contract and their features",
+            "Valid & Voidable Contracts",
+            "Prime and sub- contracts",
+            "Joint Ventures & Consortium",
+            "Complex contract terminology",
+            "Tenders",
+            "Request For Proposals",
+            "Bids & Proposals",
+            "Bid Evaluation",
+            "Contract Conditions & Specifications",
+            "Critical \"Red Flag\" conditions",
+            "Contract award & Notice To Proceed",
+            "Variations & Changes in Contracts",
+            "Differing site conditions",
+            "Cost escalation",
+            "Delays",
+            "Suspensions & Terminations",
+            "Time extensions & Force Majeure",
+            "Delay Analysis",
+            "Liquidated damages & Penalties",
+            "Insurance & Taxation",
+            "Performance and Excusable Non-performance",
+            "Contract documentation",
+            "Contract Notices",
+            "Wrong practices in contracting (Bid shopping, Bid fixing, Cartels)",
+            "Reverse auction",
+            "Case Studies",
+            "Build-Own-Operate & variations",
+            "Public- Private Partnerships",
+            "International Commercial Terms"
+          ]
+        },
+        {
+          "title": "Unit 4.0: Arbitration, Conciliation and ADR (Alternative Dispute Resolution) system",
+          "hours": null,
+          "topics": [
+            "Arbitration meaning",
+            "Scope and types - distinction between laws of 1940 and 1996",
+            "UNCITRAL model law Arbitration and expert determination",
+            "Extent of judicial intervention",
+            "International commercial arbitration",
+            "Arbitration agreements - essential and kinds",
+            "Validity",
+            "Reference and interim measures by court",
+            "Arbitration tribunal appointment",
+            "Challenge",
+            "Jurisdiction of arbitral tribunal",
+            "Powers",
+            "Grounds of challenge",
+            "Procedure and court assistance",
+            "Award including Form and content",
+            "Grounds for setting aside an award",
+            "Enforcement",
+            "Appeal and Revision",
+            "Enforcement of foreign awards New York and Geneva Convention Awards",
+            "Distinction between conciliation",
+            "Negotiation",
+            "Mediation and arbitration",
+            "Confidentiality",
+            "Resort to judicial proceedings",
+            "Costs",
+            "Dispute Resolution Boards",
+            "Lok Adalats"
+          ]
+        },
+        {
+          "title": "Unit 5.0: Engagement of Labour and Labour & other construction-related Laws",
+          "hours": null,
+          "topics": [
+            "Role of Labour in Civil Engineering",
+            "Methods of engaging labour- on rolls",
+            "Labour sub-contract",
+            "Piece rate work",
+            "Industrial Disputes Act, 1947",
+            "Collective bargaining",
+            "Industrial Employment ( Standing Orders) Act, 1946",
+            "Workmen's Compensation Act, 1923",
+            "Building & Other Construction Workers (regulation of employment and conditions of service) Act (1996) and Rules (1998)",
+            "RERA Act 2017",
+            "NBC 2017"
+          ]
+        },
+        {
+          "title": "Unit 6.0: Law relating to Intellectual property",
+          "hours": null,
+          "topics": [
+            "Introduction - meaning of intellectual property",
+            "Main forms of IP",
+            "Copyright",
+            "Trademarks",
+            "Patents and Designs",
+            "Secrets",
+            "Law relating to Copyright in India including Historical evolution of Copy Rights Act, 1957",
+            "Meaning of copyright computer programs",
+            "Ownership of copyrights and assignment",
+            "Criteria of infringement",
+            "Piracy in Internet - Remedies and procedures in India",
+            "Law relating to Patents under Patents Act, 1970 including Concept and historical perspective of patents law in India",
+            "Patentable inventions with special reference to biotechnology products",
+            "Patent protection for computer programs",
+            "Process of obtaining patent application",
+            "Examination",
+            "Opposition and sealing of patents",
+            "Patent cooperation treaty and grounds for opposition",
+            "Rights and obligations of patentee",
+            "Duration of patents law and policy considerations",
+            "Infringement and related remedies"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Open Elective-I",
+      "code": "1005XX",
+      "category": "elective",
+      "unitCount": 4,
+      "units": [],
+      "electiveOptions": [
+        {
+          "title": "Open Elective: Principle of Entrepreneurship",
+          "code": "100521",
+          "modules": [
+            {
+              "title": "Unit 1.0: Introduction to Entrepreneurship",
+              "hours": null,
+              "topics": [
+                "Definition of Entrepreneur Entrepreneurial Traits",
+                "Entrepreneur vs Manager",
+                "Creating and starting the venture: sources of new ideas",
+                "Method of generating ideas",
+                "Creative problem solving - writing business plan",
+                "Evaluating business plans",
+                "Launching formalities"
+              ]
+            },
+            {
+              "title": "Unit 2.0: Generating and Evaluating New Venture Ideas",
+              "hours": null,
+              "topics": [
+                "Sources of New Ideas",
+                "Identifying market needs",
+                "Technological advancements",
+                "Emerging trends",
+                "Methods of Generating Ideas: Brainstorming",
+                "Mind mapping",
+                "SWOT analysis",
+                "Design thinking",
+                "Creative Problem Solving: Techniques for overcoming challenges and developing innovative solutions",
+                "Opportunity Evaluation: Market analysis",
+                "Competitive analysis",
+                "Feasibility studies",
+                "Writing a Business Plan: Purpose",
+                "Structure",
+                "Key sections (executive summary, market analysis, financial projections, management team)"
+              ]
+            },
+            {
+              "title": "Unit 3.0: Financing and managing the new ventures",
+              "hours": null,
+              "topics": [
+                "Sources of capital",
+                "Record keeping",
+                "Recruitment",
+                "Motivating and leading teams",
+                "Financial controls",
+                "Marketing and sales controls",
+                "E commerce and Entrepreneurship",
+                "Internet advertising - new venture expansion strategies and issues"
+              ]
+            },
+            {
+              "title": "Unit 4.0: Industrial Financial Support",
+              "hours": null,
+              "topics": [
+                "Schemes and functions of directorate of industries",
+                "District industries center (DICs) Industrial development corporation (IDC)",
+                "State Financial corporation (SFCs)",
+                "Small scale industries development corporation (SSIDCs) Khadi and village industries commission (KVIC) Technical Consultancy organization (TCO)",
+                "Small industries service institute (SISI)",
+                "National small industries corporation (NSIC)",
+                "Small industries development bank of India (SIDBI)"
+              ]
+            },
+            {
+              "title": "Unit 5.0: Production and marketing management",
+              "hours": null,
+              "topics": [
+                "Thrust areas of production management",
+                "Selection of production techniques",
+                "Plant utilization and maintenance",
+                "Designing the work place",
+                "Inventory control",
+                "Material handling and quality control",
+                "Marketing functions",
+                "Market segmentation market research and channels of distribution",
+                "Sales promotion and product pricing"
+              ]
+            },
+            {
+              "title": "Unit 6.0: Labour legislation",
+              "hours": null,
+              "topics": [
+                "Salient provision of health",
+                "Safety",
+                "And welfare under Indian Factories Act",
+                "Industrial dispute act",
+                "Employees state insurance act",
+                "Workmen's compensation act and payment of bonus act"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Open Elective: Internet of Things",
+          "code": "100522",
+          "modules": [
+            {
+              "title": "Unit 1.0: Introduction to IoT",
+              "hours": null,
+              "topics": [
+                "Basics of IoT and its building blocks",
+                "Concept of IR 4.0 and IoT",
+                "Structure and planning involved for making an IoT project",
+                "Introducing IoT platforms",
+                "Development boards used in IoT Projects"
+              ]
+            },
+            {
+              "title": "Unit 2.0: Sensors",
+              "hours": null,
+              "topics": [
+                "Communication protocols used in IoT",
+                "Sensors and Actuators",
+                "Choosing the sensors and develop the boards depending on the requirements",
+                "Creating custom sensors and boards (digital and analog electronics circuits)",
+                "Introducing Embedded Systems"
+              ]
+            },
+            {
+              "title": "Unit 3.0: Raspberry Pi",
+              "hours": null,
+              "topics": [
+                "Introducing Raspberry pi",
+                "Setting up a Raspberry pi as our customized IoT server",
+                "Introducing ESP boards ESP8266/ESP32",
+                "Embedded C programming language"
+              ]
+            },
+            {
+              "title": "Unit 4.0: Arduino",
+              "hours": null,
+              "topics": [
+                "Arduino IDE",
+                "Setting up Arduino IDE to program other boards"
+              ]
+            },
+            {
+              "title": "Unit 5.0: IoT Web Applications",
+              "hours": null,
+              "topics": [
+                "Introducing Python Programming",
+                "Development of IoT web applications",
+                "Flask framework in Python programming",
+                "HTML",
+                "CSS and JavaScript programming languages for creating interactive GUIs",
+                "Introducing APIs and how to use them in the applications"
+              ]
+            },
+            {
+              "title": "Unit 6.0: IoT Security",
+              "hours": null,
+              "topics": [
+                "Security policies",
+                "Risk assessment",
+                "Concept of Cyber-security",
+                "Authentication techniques used in web applications",
+                "Authorization techniques used in web applications",
+                "Security in cloud computing",
+                "Securing your products from online attacks"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Open Elective: Green Energy Technologies",
+          "code": "100523",
+          "modules": [
+            {
+              "title": "Unit 1.0: Solar Energy Technology",
+              "hours": null,
+              "topics": [
+                "Solar energy- history",
+                "Sun light- properties",
+                "Solar cell physics",
+                "Dark and illuminate junctions characteristics",
+                "PV cell architecture and fabrication",
+                "PV cell- PV Unit- and Array- characteristics",
+                "Estimation of solar panel requirement for the given application",
+                "Tilt angle calculation",
+                "Algorithm for maximum power point tracking"
+              ]
+            },
+            {
+              "title": "Unit 2.0: Solar Thermal Energy Technology",
+              "hours": null,
+              "topics": [
+                "Concentrating and non- Concentrating Solar thermal Collectors",
+                "Black bodies and radiation",
+                "Inclined surfaces and diffuse radiation Models",
+                "Absorber",
+                "Reflection plates",
+                "And operation",
+                "Collector Efficiency",
+                "Solar collector efficiency Factor"
+              ]
+            },
+            {
+              "title": "Unit 3.0: Wind Energy Technology",
+              "hours": null,
+              "topics": [
+                "Wind energy",
+                "Current status and future prospects in India",
+                "Wind resource assessment",
+                "Wind Turbines: types and components of horizontal and vertical axis wind turbines",
+                "Power extracted from wind",
+                "Betz limit",
+                "Airfoil",
+                "Lift and drag force-characteristics",
+                "Stand-alone systems",
+                "Wind pumps and small wind turbine - schemes and system design"
+              ]
+            },
+            {
+              "title": "Unit 4.0: Fuel Cell",
+              "hours": null,
+              "topics": [
+                "Operating principle of fuel cell",
+                "Types of fuel cell and polarization curves",
+                "Low and high temperature fuel cells",
+                "Fuel cell stacks",
+                "Advantage of electrochemical energy Conversion"
+              ]
+            },
+            {
+              "title": "Unit 5.0: Hydrogen Energy Technology",
+              "hours": null,
+              "topics": [
+                "Hydrogen energy System- components",
+                "Concepts and working principles of electrolysers",
+                "Methodologies of hydrogen energy extraction process",
+                "Monitoring",
+                "And control"
+              ]
+            },
+            {
+              "title": "Unit 6.0: Ocean Energy Technologies",
+              "hours": null,
+              "topics": [
+                "Ocean Energy: Introduction and types",
+                "Tidal Energy: General Arrangement",
+                "Components and working principle",
+                "Wave Energy: General Arrangement",
+                "Components and working principle",
+                "Marine Current: General Arrangement",
+                "Components and working principle",
+                "Ocean Thermal Energy Conversion: General Arrangement",
+                "Components and working principle"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Open Elective: Sales and Marketing",
+          "code": "100524",
+          "modules": [
+            {
+              "title": "Unit 1.0: Introduction to Sales and Marketing",
+              "hours": null,
+              "topics": [
+                "What is Marketing? Definition",
+                "Importance",
+                "And evolution of marketing concepts",
+                "What is Sales? Definition",
+                "Role of sales in a business",
+                "And the relationship between sales and marketing",
+                "Marketing Mix (4Ps): Product",
+                "Price",
+                "Place (Distribution)",
+                "And Promotion",
+                "Consumer Behavior: Understanding consumer motivations",
+                "Buying decisions",
+                "And factors influencing purchasing"
+              ]
+            },
+            {
+              "title": "Unit 2.0: Market Analysis and Strategy",
+              "hours": null,
+              "topics": [
+                "Market Segmentation",
+                "Targeting",
+                "And Positioning (STP): Identifying target markets",
+                "Developing positioning strategies",
+                "Market Research: Understanding the purpose of market research",
+                "Types of research methods",
+                "And data analysis",
+                "Competitive Analysis: Identifying competitors",
+                "Analyzing their strengths and weaknesses",
+                "And developing competitive strategies",
+                "Strategic Marketing Planning: Developing marketing plans",
+                "Setting objectives",
+                "And measuring performance"
+              ]
+            },
+            {
+              "title": "Unit 3.0: Sales Management and Techniques",
+              "hours": null,
+              "topics": [
+                "Sales Processes and Strategies: Understanding different sales strategies",
+                "Lead generation",
+                "And sales techniques",
+                "Sales Force Management: Recruiting",
+                "Training",
+                "Motivating",
+                "And managing sales personnel",
+                "Customer Relationship Management (CRM): Understanding the importance of CRM",
+                "Managing customer interactions",
+                "And building strong relationships",
+                "Sales Communication and Negotiation: Developing effective communication skills",
+                "Negotiation techniques",
+                "And closing sales"
+              ]
+            },
+            {
+              "title": "Unit 4.0: Marketing Communication and Promotion",
+              "hours": null,
+              "topics": [
+                "Advertising: Understanding different advertising media",
+                "Campaign planning",
+                "And media buying",
+                "Sales Promotion: Understanding different types of sales promotions",
+                "Couponing",
+                "And loyalty programs",
+                "Public Relations (PR): Building positive relationships with the public",
+                "Media relations",
+                "And crisis communication",
+                "Digital Marketing: Understanding online marketing channels",
+                "Social media marketing",
+                "SEO",
+                "And email marketing"
+              ]
+            },
+            {
+              "title": "Unit 5.0: Product and Brand Management",
+              "hours": null,
+              "topics": [
+                "Developing and managing product lines",
+                "Branding strategies",
+                "And brand equity",
+                "Pricing Strategies: Understanding different pricing methods",
+                "Pricing objectives",
+                "And pricing policies"
+              ]
+            },
+            {
+              "title": "Unit 6.0: Distribution Channels",
+              "hours": null,
+              "topics": [
+                "Understanding different distribution channels",
+                "Logistics",
+                "And supply chain management",
+                "Ethics in Sales and Marketing: Understanding ethical issues in sales and marketing",
+                "And responsible marketing practices"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Dynamics of Machinery Lab",
+      "code": "162501P",
+      "category": "lab",
+      "unitCount": 2,
+      "units": [
+        {
+          "title": "Topics Part 1",
+          "hours": null,
+          "topics": [
+            "Determination of inertia forces",
+            "Piston effort",
+            "And turning moment for a given crank speed",
+            "Experimental/graphical evaluation of correction torque for uniform speed operation",
+            "Construction of turning moment diagram and calculation of flywheel energy fluctuations",
+            "Determination of moment of inertia of a flywheel and coefficient of fluctuation of speed",
+            "Construction of cam profiles for different follower motions (SHM, Uniform velocity, Uniform acceleration)",
+            "Graphical construction of cams with specified contours (roller follower, Flat-faced follower)",
+            "Determination of gyroscopic couple and verification of gyroscopic principles",
+            "Static and dynamic balancing of rotating masses using balancing apparatus",
+            "Study of primary and secondary unbalanced forces in single-cylinder or multi- cylinder engines",
+            "Determination of natural frequency",
+            "Damping factor",
+            "And transmissibility for free and forced vibrations"
+          ]
+        },
+        {
+          "title": "Prescribed Experiments",
+          "hours": null,
+          "topics": []
+        }
+      ]
+    },
+    {
+      "title": "Mechatronics, Robotics & Control Lab",
+      "code": "162502P",
+      "category": "lab",
+      "unitCount": 2,
+      "units": [
+        {
+          "title": "Topics Part 1",
+          "hours": null,
+          "topics": [
+            "Assembly language programming of 8085: Addition, Subtraction, Multiplication, Division, Sorting, Code Conversion",
+            "Stepper motor interface",
+            "Traffic light interface",
+            "Speed control of DC motor",
+            "Study of various types of transducers",
+            "Study of hydraulic",
+            "Pneumatic",
+            "And electro-pneumatic circuits",
+            "Modelling and analysis basic hydraulic",
+            "Pneumatic",
+            "And electrical circuits using software",
+            "Study of PLC and its applications",
+            "Study of image processing",
+            "Robot Programming and Path Planning",
+            "Microcontroller Programming Using Arduino / Similar Kits",
+            "Robot Kinematics Experiment",
+            "Control System Analysis and PID Control",
+            "Characteristics and Calibration of Sensors"
+          ]
+        },
+        {
+          "title": "Prescribed Experiments",
+          "hours": null,
+          "topics": []
+        }
+      ]
+    },
+    {
+      "title": "Instrumentation & Sensors Lab",
+      "code": "162503P",
+      "category": "lab",
+      "unitCount": 2,
+      "units": [
+        {
+          "title": "Topics Part 1",
+          "hours": null,
+          "topics": [
+            "Study of Generalized Measurement System",
+            "Calibration of Measuring Instruments",
+            "Evaluation of Static Characteristics of Sensors",
+            "Dynamic Response of First-Order Measurement System",
+            "Error Analysis and Statistical Treatment of Measurement Data",
+            "Measurement of Temperature Using RTD",
+            "Measurement of Temperature Using Thermistor",
+            "Measurement of Temperature Using Thermocouple",
+            "Displacement Measurement Using LVDT",
+            "Measurement of Force Using Strain Gauge",
+            "Measurement of Pressure Using Piezoresistive Sensor",
+            "Measurement of Humidity Using Resistive / Capacitive Sensor",
+            "Study of MEMS Sensors and Actuators",
+            "Study of Smart Sensors and Wireless Sensor Systems"
+          ]
+        },
+        {
+          "title": "Prescribed Experiments",
+          "hours": null,
+          "topics": []
+        }
+      ]
+    },
+    {
+      "title": "Internship-II",
+      "code": "162505P",
+      "category": "lab",
+      "unitCount": 0,
+      "units": []
+    }
+  ]
+}

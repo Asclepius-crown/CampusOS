@@ -1,0 +1,127 @@
+{
+  "title": "Building Planning and Computer Aided Civil Engineering Drawings",
+  "code": "101402",
+  "category": "theory",
+  "unitCount": 6,
+  "units": [
+    {
+      "title": "Unit 1.0: Principles of Residential and Public Buildings",
+      "hours": null,
+      "topics": [
+        "Concept of built environment and its application in planning",
+        "Recommendation of National building code",
+        "Green building",
+        "Introduction-Benefits",
+        "National priorities",
+        "Rating system",
+        "Check list",
+        "Site selection and planning",
+        "Water efficiency",
+        "Energy efficiency",
+        "Materials",
+        "Indoor environmental quality",
+        "Innovation and design process"
+      ]
+    },
+    {
+      "title": "Unit 2.0: Principle of Planning for differently abled publics",
+      "hours": null,
+      "topics": [
+        "Standardization and Contextualization of accessibility in built environment",
+        "Overview of accessibility codes (National and International Perspectives)",
+        "Design for Inclusion A holistic Approach (User centric approach to design, WINIT Model)",
+        "Accessibility Elements of Built Environment in urban and rural Contexts (Kerb Ramps, Bollards, Level and gratings, Ramps, Gradients and other relevant elements)",
+        "Principle of site planning and approaches for accessibility",
+        "Accessibility in public Sanitation System (Washroom typologies and Accessibility perspectives emergency evacuation systems and codes)"
+      ]
+    },
+    {
+      "title": "Unit 3.0: Planning of Building",
+      "hours": null,
+      "topics": [
+        "Preparation of constructional details and drawings-plan",
+        "Elevation",
+        "Section",
+        "Site plan",
+        "Foundation plan",
+        "Terrace plan",
+        "Waterproofing treatment",
+        "Typical door and window",
+        "Planning of building such as Residential building -Load bearing structure",
+        "RCC framed structure",
+        "Building for Education - school",
+        "College",
+        "Library Building for health Dispensary",
+        "Hospital Industrial structure Building for entertainment-Theatre",
+        "Club house",
+        "Sports club",
+        "Other structure-Office",
+        "Hostel",
+        "Guest house",
+        "Building's Water Supply and Drainage & Solid Waste Collection and Disposal System: Design of water supply",
+        "Waste water and storm water collection system for various types of buildings",
+        "Pumps and Pump House",
+        "Wet and dry solid waste segregation",
+        "Vermi-composting etc.",
+        "Provision of Chutes",
+        "Accessibility in public Sanitation Systems"
+      ]
+    },
+    {
+      "title": "Unit 4.0: Electrical Services",
+      "hours": null,
+      "topics": [
+        "Domestic Supply",
+        "Distribution Circuits",
+        "Basic wiring systems",
+        "Design and planning: Lighting of staircase",
+        "Corridors",
+        "Automatic Water Level controller",
+        "Closed Circuit Security Monitors with Intercom/ EPBX facility",
+        "Common Dish TV antenna",
+        "Use of Solar Panels as source of power",
+        "Lightening Conductor for High-rise Buildings",
+        "Fire Protection System: Introduction",
+        "Fire protection",
+        "Requirement of water quantity estimation",
+        "Systems of firefighting external and internal",
+        "Wet and dry risers",
+        "Smoke alarm",
+        "Sprinkler system",
+        "Safety corridors in Highrise structures"
+      ]
+    },
+    {
+      "title": "Unit 5.0: Elevators",
+      "hours": null,
+      "topics": [
+        "Introduction",
+        "Types of elevators",
+        "Essential features of lifts its size and requirement of minimum numbers",
+        "Norms for safety doors",
+        "Operation and maintenance",
+        "Safety norms",
+        "Control systems",
+        "Electrical requirement",
+        "And generator back-up",
+        "Escalators in Industry and in malls-multiplex",
+        "Design of Accessible Circulation System for differently abled publics"
+      ]
+    },
+    {
+      "title": "Unit 6.0: Heating Ventilation and Air Conditioning",
+      "hours": null,
+      "topics": [
+        "Ventilation",
+        "Functional requirement",
+        "Heat balance system of ventilation",
+        "General rules and regulations in artificial ventilation system",
+        "Central air conditioning: - ducting and glass claddings",
+        "Operation and maintenance",
+        "Building Management System: Security Guard's Cabin",
+        "Postage collection boxes",
+        "Parking space"
+      ]
+    }
+  ]
+}

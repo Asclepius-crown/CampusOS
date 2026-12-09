@@ -1,0 +1,31 @@
+{
+  "title": "Microprocessor and Microcontroller Lab",
+  "code": "110404P",
+  "category": "lab",
+  "unitCount": 2,
+  "units": [
+    {
+      "title": "Topics Part 1",
+      "hours": null,
+      "topics": [
+        "Programs for 16/8 bit arithmetic operations for 8086/8085 (using Various Addressing Modes).",
+        "Program for sorting an array for 8086.",
+        "Program for searching for a number or character in a string for 8086.",
+        "Program for string manipulations for 8086.",
+        "Program for digital clock design using 8086.",
+        "Interfacing ADC and DAC to 8086/8051.",
+        "Interfacing stepper motor to 8086/8051.",
+        "Programming using arithmetic, logical and bit manipulation instructions of 8051.",
+        "Program and verify Timer/Counter in 8051.",
+        "Program and verify Interrupt handling in 8051",
+        "UART Operation in 8051.",
+        "Communication between 8051 kit and PC."
+      ]
+    },
+    {
+      "title": "Prescribed Experiments",
+      "hours": null,
+      "topics": []
+    }
+  ]
+}

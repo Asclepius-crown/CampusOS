@@ -1,0 +1,29 @@
+{
+  "title": "Control System Lab",
+  "code": "162405P",
+  "category": "lab",
+  "unitCount": 2,
+  "units": [
+    {
+      "title": "Topics Part 1",
+      "hours": null,
+      "topics": [
+        "To obtain output v/s input characteristics of Synchros.",
+        "To determine speed torque characteristics of an AC Servo Motor.",
+        "To analyse the close loop transfer function for the de positional servo system.",
+        "To study of different blocks of control system.",
+        "To study of Close Loop Response of Ist order control 'system.",
+        "To study of Close Loop Response of 2nd order control system.",
+        "To study P temperature controller for an oven & compare.",
+        "To study PI temperature controller for an oven & compare.",
+        "To study PID temperature controler for an oven & compare.",
+        "To Design, Implement and study the effects of different cascade compensation network for a given system."
+      ]
+    },
+    {
+      "title": "Prescribed Experiments",
+      "hours": null,
+      "topics": []
+    }
+  ]
+}

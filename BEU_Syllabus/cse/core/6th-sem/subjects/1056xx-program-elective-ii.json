@@ -1,0 +1,497 @@
+{
+  "title": "Program Elective-II",
+  "code": "1056XX",
+  "category": "elective",
+  "unitCount": 7,
+  "units": [],
+  "electiveOptions": [
+    {
+      "title": "Program Elective: Advanced Data Structures and Algorithms",
+      "code": "105612",
+      "modules": [
+        {
+          "title": "Unit 1.0: Basic Algorithms",
+          "hours": null,
+          "topics": [
+            "Asymptotic Notation",
+            "Recursion, Divide-and-Conquer Paradigm",
+            "Basic Data Structures",
+            "Possibly Fast Fourier Transform"
+          ]
+        },
+        {
+          "title": "Unit 2.0: Sorting",
+          "hours": null,
+          "topics": [
+            "Merge Sort, Bucket And Radix Sort",
+            "Medians and Order Statistics"
+          ]
+        },
+        {
+          "title": "Unit 3.0: Data Structures",
+          "hours": null,
+          "topics": [
+            "Priority Queues And Heaps, Dictionaries, Hash Tables",
+            "Bloom Filters, Binary Search Trees, Interval Trees",
+            "Union-Find, Range Trees, Fractional Cascading"
+          ]
+        },
+        {
+          "title": "Unit 4.0: Algorithmic Techniques and Data Compression",
+          "hours": null,
+          "topics": [
+            "Divide-and-conquer, Dynamic Programming, Greedy Algorithms",
+            "Data Compression: Huffman's coding, BWT, LZW"
+          ]
+        },
+        {
+          "title": "Unit 5.0: Advanced Algorithms",
+          "hours": null,
+          "topics": [
+            "Network Flow, String Algorithms, Suffix Trees",
+            "Geometric Algorithms, Linear Programming",
+            "Polynomial and the FFT"
+          ]
+        },
+        {
+          "title": "Unit 6.0: Complexity Classes",
+          "hours": null,
+          "topics": [
+            "Complexity classes and NP"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Program Elective: Advance Java Programming Language",
+      "code": "105613",
+      "modules": [
+        {
+          "title": "Unit 1.0: Java Beans and Web Servers",
+          "hours": null,
+          "topics": [
+            "Introduction to Java Beans, Advantage, Properties, BDK",
+            "Introduction to EJB, Java Beans API",
+            "Introduction to Servlet, Lifecycle, JSDK, Servlet API",
+            "Servlet Packages: HTTP package, Working with Http request and response",
+            "Security Issues",
+            "JavaScript: Data types, variables, operators, conditional statements",
+            "Array object, date object, string object",
+            "Dynamic Positioning and front end validation, Event Handling"
+          ]
+        },
+        {
+          "title": "Unit 2.0: JSP",
+          "hours": null,
+          "topics": [
+            "Introduction to JSP, JSP processing, JSP Application Design",
+            "Tomcat Server, Implicit JSP objects",
+            "Conditional Processing, Declaring variables and methods",
+            "Error Handling and Debugging",
+            "Sharing data between JSP pages- Sharing Session and Application Data"
+          ]
+        },
+        {
+          "title": "Unit 3.0: Database Connectivity",
+          "hours": null,
+          "topics": [
+            "Database Programming using JDBC",
+            "Studying javax.sql.*package",
+            "Accessing a database from a JSP page",
+            "Application-specific Database Action",
+            "Developing Java Beans in a JSP page",
+            "Introduction to Struts framework"
+          ]
+        },
+        {
+          "title": "Unit 4.0: Java Servlet",
+          "hours": null,
+          "topics": [
+            "Brief origin and advantages over CGI",
+            "J2EE Servlet 2.x Specification",
+            "Writing small Servlet Programs, Deployment Descriptor",
+            "Inter Servlet Collaboration",
+            "Session: Definition, State on web, Different ways to track sessions"
+          ]
+        },
+        {
+          "title": "Unit 5.0: J2SE",
+          "hours": null,
+          "topics": [
+            "Concepts and Prerequisites: Data Types, Arrays, Dynamic Arrays",
+            "Type Casting, Classes and Objects, Inheritance, Interfaces",
+            "Exception Handling, Multi-Threading"
+          ]
+        },
+        {
+          "title": "Unit 6.0: J2EE Architecture",
+          "hours": null,
+          "topics": [
+            "J2EE as a framework",
+            "Client Server Traditional model",
+            "Comparison amongst 2-tier, 3-tier and N-tier architectures",
+            "Thin and Thick Clients"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Program Elective: Web and Internet Technology",
+      "code": "105614",
+      "modules": [
+        {
+          "title": "Unit 1.0: Web Basics",
+          "hours": null,
+          "topics": [
+            "Introduction, Concept of Internet- History of Internet",
+            "Protocols of Internet, World Wide Web, URL, Web Server, Web Browser",
+            "Recent Web technologies - A case study on WWW, web 2.0 etc.",
+            "Client/Server Computing: C/S Computing, Middleware",
+            "Fat client VS Fat Servers, N-tiered Software Architecture",
+            "Markup-language: Markup Languages and their grammars - SGML, DTD Resources",
+            "HTML, CSS, XML, XSL, Query Languages for XML"
+          ]
+        },
+        {
+          "title": "Unit 2.0: HTML",
+          "hours": null,
+          "topics": [
+            "Introduction, History of HTML",
+            "Structure of HTML Document: Text Basics, Images and Multimedia",
+            "Links and webs, Document Layout",
+            "Cascading Style Sheet- HTML 4 style sheet features",
+            "Creating Forms, Frames and Tables",
+            "Dynamic HTML: Introduction of DHTML- HTML vs. DHTML",
+            "Advantages of DHTML, CSS of DHTML, Event Handling",
+            "Data Binding, Browser Object Models"
+          ]
+        },
+        {
+          "title": "Unit 3.0: XML Introduction and programming",
+          "hours": null,
+          "topics": [
+            "Introduction of XML- Some current applications of XML",
+            "Features of XML, Anatomy of XML document",
+            "The XML Declaration, Element Tags- Nesting and structure",
+            "XML text and text formatting element, Table element",
+            "Mark-up Element and Attributes, Document Type Definition (DTD), types",
+            "XML Programming- XML Objects, Checking Validity",
+            "Understanding XLinks, XPointer, Event-driven Programming, XML Scripting"
+          ]
+        },
+        {
+          "title": "Unit 4.0: XML Presentation Technology & XML Processor",
+          "hours": null,
+          "topics": [
+            "Introduction, XML with Style Sheet Technologies- Concept of XSL",
+            "XML Schema, Importance of XML schema",
+            "Creating Element in XML Schema, XML Schema Types",
+            "Introduction of XML Processor- Components of XML processor",
+            "Concept of DOM and SAX",
+            "Introduction of Java Script, JavaScript characteristics",
+            "Objects in Java Script, Dynamic HTML with Java Script",
+            "XML Http Request: Introduction, XML Http Request",
+            "The XML Http Request Object, Events for the XML Http Request Object",
+            "Request Object for XML Http Request, Response Object for XML Http Request"
+          ]
+        },
+        {
+          "title": "Unit 5.0: AJAX Introduction",
+          "hours": null,
+          "topics": [
+            "Introduction, AJAX Introduction, AJAX Components",
+            "Handling Dynamic HTML with Ajax, CSS to Define Look and Feel",
+            "Understand the XML Mark-up, XMLHttpRequest",
+            "AJAX using XML and XML Http Request: Introduction",
+            "Ajax Using XML and XML Http Request, Accessing, Creating and Modifying XML Nodes",
+            "Loading XML Data into an HTML Page, Receiving XML Responses",
+            "Handling Response XML"
+          ]
+        },
+        {
+          "title": "Unit 6.0: PHP Introduction & AJAX with Database",
+          "hours": null,
+          "topics": [
+            "PHP Introduction, Structure of PHP, PHP Functions",
+            "AJAX with PHP, PHP Code and the Complete AJAX Example",
+            "AJAX Database, Working of AJAX with PHP",
+            "Ajax PHP Database Form, AJAX PHP MySQL Select Query",
+            "Active Server Page & ASP Database Connectivity : Introduction",
+            "Introduction of ASP, ASP – Variables, ASP Control Structure",
+            "ASP Objects' Properties and Methods, ASP Components",
+            "ASP Database Connection, ASP Scripting Components"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Program Elective: Multimedia Technology and its Applications",
+      "code": "105615",
+      "modules": [
+        {
+          "title": "Unit 1.0: Introduction to Multimedia System",
+          "hours": null,
+          "topics": [
+            "Architecture and components",
+            "Multimedia distributed processing model",
+            "Synchronization, Orchestration and Quality of Service (QOS) architecture"
+          ]
+        },
+        {
+          "title": "Unit 2.0: Audio and Speech",
+          "hours": null,
+          "topics": [
+            "Data acquisition, Sampling and Quantization",
+            "Human Speech production mechanism",
+            "Digital model of speech production, Analysis and synthesis",
+            "Psycho-acoustics, low bit rate speech compression",
+            "MPEG audio compression"
+          ]
+        },
+        {
+          "title": "Unit 3.0: Images and Video",
+          "hours": null,
+          "topics": [
+            "Image acquisition and representation",
+            "Composite video signal NTSC, PAL and SECAM video standards",
+            "Bi-level image compression standards: ITU (formerly CCITT) Group III and IV standards",
+            "JPEG image compression standards",
+            "MPEG video compression standards"
+          ]
+        },
+        {
+          "title": "Unit 4.0: Multimedia Communication",
+          "hours": null,
+          "topics": [
+            "Fundamentals of data communication and networking",
+            "Bandwidth requirements of different media",
+            "Real time constraints: Audio latency, Video data rate",
+            "multimedia over LAN and WAN",
+            "Multimedia conferencing, Multimedia devices"
+          ]
+        },
+        {
+          "title": "Unit 5.0: Hypermedia presentation",
+          "hours": null,
+          "topics": [
+            "Authoring and Publishing",
+            "Linear and non-linear presentation",
+            "Structuring Information",
+            "Different approaches of authoring hypermedia documents",
+            "Hyper-media data models and standards"
+          ]
+        },
+        {
+          "title": "Unit 6.0: Multimedia Information Systems",
+          "hours": null,
+          "topics": [
+            "Operating system support for continuous media applications: limitations is usual OS",
+            "New OS support, Media stream protocol",
+            "File system support for continuous media",
+            "Data models for multimedia and hypermedia information",
+            "Content based retrieval of unstructured data"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Program Elective: Cryptography and Network Security",
+      "code": "105616",
+      "modules": [
+        {
+          "title": "Unit 1.0: Introduction to Security",
+          "hours": null,
+          "topics": [
+            "Security Services, Mechanisms and Attacks",
+            "The OSI Security Architecture",
+            "A Model for Network Security",
+            "Symmetric Cipher Model, Substitution Techniques",
+            "Transposition Techniques, Rotor Machines, Steganography"
+          ]
+        },
+        {
+          "title": "Unit 2.0: Block Ciphers",
+          "hours": null,
+          "topics": [
+            "Simplified DES, Block Cipher Principles",
+            "The Data Encryption Standard",
+            "The Strength of DES, Differential and Linear Cryptanalysis",
+            "Block Cipher Design Principles",
+            "Block Cipher Modes of Operation"
+          ]
+        },
+        {
+          "title": "Unit 3.0: Finite Fields and Confidentiality",
+          "hours": null,
+          "topics": [
+            "Groups, Rings, and Fields, Modular Arithmetic",
+            "Euclid's Algorithm, Finite Fields of the Form GF(p)",
+            "Polynomial arithmetic, Finite Fields of the Form GF(2n)",
+            "Placement of Encryption Function, Traffic Confidentiality",
+            "Key Distribution, Random Number Generation"
+          ]
+        },
+        {
+          "title": "Unit 4.0: Encryption Standard and Ciphers",
+          "hours": null,
+          "topics": [
+            "Evaluation criteria for AES, AES cipher",
+            "Multiple encryption and Triple DES",
+            "Block cipher Modes of operation",
+            "Stream ciphers and RC4"
+          ]
+        },
+        {
+          "title": "Unit 5.0: Number Theory and Public-Key Cryptography",
+          "hours": null,
+          "topics": [
+            "Prime Numbers, Fermat's and Euler's Theorems",
+            "Testing for Primality",
+            "The Chinese Remainder Theorem",
+            "Discrete Logarithms",
+            "Principles of Public-Key Cryptosystems",
+            "The RSA Algorithm"
+          ]
+        },
+        {
+          "title": "Unit 6.0: Message Authentication and Digital Signatures",
+          "hours": null,
+          "topics": [
+            "Authentication Requirements, Authentication Functions",
+            "Message Authentication Codes",
+            "Hash Functions, Security of Hash Functions and MACs",
+            "Secure Hash Algorithm, HMAC",
+            "Digital Signatures, Authentication Protocols"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Program Elective: Mobile and Wireless Computing",
+      "code": "105617",
+      "modules": [
+        {
+          "title": "Unit 1.0: Introduction to Wireless Networks",
+          "hours": null,
+          "topics": [
+            "Applications, History, Simplified Reference Model",
+            "Wireless transmission, Frequencies, Signals, Antennas",
+            "Signal propagation, Multiplexing, Modulation",
+            "Spread spectrum, Cellular Systems"
+          ]
+        },
+        {
+          "title": "Unit 2.0: MAC",
+          "hours": null,
+          "topics": [
+            "Motivation, SDMA, FDMA, TDMA, CDMA"
+          ]
+        },
+        {
+          "title": "Unit 3.0: Telecommunication Systems",
+          "hours": null,
+          "topics": [
+            "GSM, DECT, TETRA, UMTS, MT-2000"
+          ]
+        },
+        {
+          "title": "Unit 4.0: Wireless LAN",
+          "hours": null,
+          "topics": [
+            "Infrared Vs Radio transmission, Infrastructure",
+            "Adhoc Network, 802.11, HIPERLAN, Bluetooth",
+            "Mobile Network Layer, Mobile IP",
+            "Dynamic Host Configuration Protocol"
+          ]
+        },
+        {
+          "title": "Unit 5.0: Adhoc Networks and Transport Layer",
+          "hours": null,
+          "topics": [
+            "Adhoc Networks, Mobile Transport Layer",
+            "Traditional TCP, Indirect TCP, Snooping TCP",
+            "Mobile TCP, Fast retransmit / Fast recovery",
+            "Transmission / Time-out freezing, Selective retransmission",
+            "Transaction Oriented TCP"
+          ]
+        },
+        {
+          "title": "Unit 6.0: Support for Mobility",
+          "hours": null,
+          "topics": [
+            "File Systems, WWW, Wireless Application Protocol"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Program Elective: Computer Graphics",
+      "code": "100610",
+      "modules": [
+        {
+          "title": "Unit 1.0: Introduction and Line Generation",
+          "hours": null,
+          "topics": [
+            "Types of computer graphics",
+            "Graphic Displays- Random scan displays, Raster scan displays",
+            "Frame buffer and video controller",
+            "RGB color model, direct coding, lookup table",
+            "Storage tube graphics display, Raster scan display",
+            "3D viewing devices, Plotters, printers, digitizers, Light pens etc.",
+            "Active & Passive graphics devices",
+            "Computer graphics software",
+            "Points and lines, Line drawing algorithms; DDA algorithm",
+            "Bresenham's line algorithm",
+            "Circle generating algorithms, Mid-point circle generating algorithm, and parallel version of these algorithms",
+            "Ellipse generating algorithm",
+            "Scan line polygon, fill algorithm, boundary fill algorithm, flood fill algorithm",
+            "Transformations: Basic transformation, Matrix representations and homogenous coordinates",
+            "Composite transformations, Reflections and shearing"
+          ]
+        },
+        {
+          "title": "Unit 2.0: Windowing and Clipping",
+          "hours": null,
+          "topics": [
+            "Viewing pipeline, Viewing transformations",
+            "2-D Clipping algorithms- Line clipping algorithms such as Cohen Sutherland line clipping algorithm",
+            "Liang Barsky algorithm",
+            "Line clipping against non-rectangular clip windows",
+            "Polygon clipping – Sutherland Hodgeman polygon clipping",
+            "Weiler and Atherton polygon clipping",
+            "Curve clipping, Text clipping"
+          ]
+        },
+        {
+          "title": "Unit 3.0: Three Dimensional Graphics",
+          "hours": null,
+          "topics": [
+            "3-D Geometric Primitives, 3-D Object representation",
+            "3-D Transformation, 3-D viewing, projections",
+            "3-D Clipping"
+          ]
+        },
+        {
+          "title": "Unit 4.0: Curves and Surfaces",
+          "hours": null,
+          "topics": [
+            "Quadric surfaces, Spheres, Ellipsoid, Blobby objects",
+            "Introductory concepts of Spline, B-spline and Bezier curves and surfaces"
+          ]
+        },
+        {
+          "title": "Unit 5.0: Hidden Lines and Surfaces",
+          "hours": null,
+          "topics": [
+            "Back Face Detection algorithm",
+            "Depth buffer method, A- buffer method, Scan line method",
+            "Basic illumination models– Ambient light, Diffuse reflection",
+            "Specular reflection and Phong model, Combined approach",
+            "Warn model, Intensity Attenuation, Color consideration",
+            "Transparency and Shadows"
+          ]
+        }
+      ]
+    }
+  ]
+}

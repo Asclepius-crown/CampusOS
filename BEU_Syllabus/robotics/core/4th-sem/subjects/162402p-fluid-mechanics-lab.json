@@ -1,0 +1,28 @@
+{
+  "title": "Fluid Mechanics Lab",
+  "code": "162402P",
+  "category": "lab",
+  "unitCount": 2,
+  "units": [
+    {
+      "title": "Topics Part 1",
+      "hours": null,
+      "topics": [
+        "Determination of density & viscosity of oil.",
+        "To determine the meta-centric height of a floating body.",
+        "Measurement of Coefficient of Discharge of given Orifice and Venturimeter.",
+        "To determine the coefficient of discharge of Notch (V and Rectangular types)",
+        "To determine the friction factor for the pipes.",
+        "To verify the Bernoulli's Theorem.",
+        "To find critical Reynolds number for a pipe flow.",
+        "To determine the minor losses due to sudden enlargemnent, sudden contraction, and bends.",
+        "To show the velocity and pressure variation with radius in a free and forced vortex."
+      ]
+    },
+    {
+      "title": "Prescribed Experiments",
+      "hours": null,
+      "topics": []
+    }
+  ]
+}

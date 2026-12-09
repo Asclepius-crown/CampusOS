@@ -1,0 +1,93 @@
+{
+  "title": "Chemical Engineering Thermodynamics",
+  "code": "114403",
+  "category": "theory",
+  "unitCount": 6,
+  "units": [
+    {
+      "title": "Unit-1.0: First Law of Thermodynamics",
+      "hours": null,
+      "topics": [
+        "Introductory concepts of thermodynamic systems and variables",
+        "Work",
+        "Heat",
+        "Internal energy",
+        "Enthalpy",
+        "Heat capacity",
+        "Thermodynamic equilibrium",
+        "Reversible and irreversible processes",
+        "Phase rule: significance of chemical engineering thermodynamics",
+        "First law of thermodynamics for flow and non-flow processes",
+        "Calculation of heat and work for various types of processes",
+        "Numerical"
+      ]
+    },
+    {
+      "title": "Unit-2.0: Second Law of Thermodynamics",
+      "hours": null,
+      "topics": [
+        "Second Law of Thermodynamics",
+        "Concepts of heat engine",
+        "Heat pump and refrigerator",
+        "Carnot principle and carnot cycle",
+        "Clausius Inequality",
+        "Concept of entropy and estimation of entropy change of various processes",
+        "Third law of Thermodynamics"
+      ]
+    },
+    {
+      "title": "Unit-3.0: Volumetric Properties of Fluid: P-V-T behavior of pure fluids",
+      "hours": null,
+      "topics": [
+        "Equation of state for real gases: van der waals EOS",
+        "Redlich-Kwong",
+        "Redlich-Kwong-Soave EOS and virial equation of state",
+        "Principle of corresponding states and generalized compressibility charts",
+        "Thermodynamic properties of pure fluids",
+        "Maxwell's equations",
+        "Joule-thomson Effect",
+        "Enthalpy and Entropy departure functions (van der waals and redlich-Kwong EOS)",
+        "Application of the laws of thermodynamics to flow process and refrigeration"
+      ]
+    },
+    {
+      "title": "Unit-4.0: Properties of Mixture",
+      "hours": null,
+      "topics": [
+        "Properties of ideal mixtures and solutions",
+        "Non-idealities of solutions and mixtures",
+        "Partial molar properties",
+        "Chemical potential",
+        "Activity and activity coefficients",
+        "Gibbs-duhem equation",
+        "Vapour-liquid equilibrium in ideal and non-ideal solutions",
+        "Estimation of activity coefficients using margules equations",
+        "Vanderwall equation and Wilson equation",
+        "Introduction to Vanderwall equation",
+        "UNIQUAC equation and UNIFAC method"
+      ]
+    },
+    {
+      "title": "Unit-5.0: Chemical Reaction Equilibrium & Solution Thermodynamics",
+      "hours": null,
+      "topics": [
+        "Concept of chemical reaction equilibrium",
+        "The standard Gibbs free energy change and equilibrium constant",
+        "Effect of temperature and pressure",
+        "Other factors affecting equilibrium conversion",
+        "Homogeneous liquid phase reactions",
+        "Heterogeneous reactions"
+      ]
+    },
+    {
+      "title": "Unit-6.0: Solution Thermodynamics",
+      "hours": null,
+      "topics": [
+        "Fugacity & fugacity coefficient",
+        "Pure species & species in solution",
+        "Excess properties",
+        "Excess gibbs free energy and activity coefficient"
+      ]
+    }
+  ]
+}

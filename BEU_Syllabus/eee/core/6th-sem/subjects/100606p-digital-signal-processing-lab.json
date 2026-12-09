@@ -1,0 +1,27 @@
+{
+  "title": "Digital Signal Processing Lab",
+  "code": "100606P",
+  "category": "lab",
+  "unitCount": 2,
+  "units": [
+    {
+      "title": "Topics Part 1",
+      "hours": null,
+      "topics": [
+        "To Represent Basic Signals (Unit Step, Unit Impulse, Ramp, Exponential, Sine And Cosine)",
+        "To Develop Program For Discrete Convolution",
+        "To Develop Program For Discrete Correlation",
+        "To Understand Stability Test",
+        "To Understand Sampling Theorem",
+        "To Design Analog Filters (Low-pass, High Pass, Band Pass, Band Stop)",
+        "To Design Digital Filters (Low-pass, High Pass, Band Pass, Band Stop)",
+        "To Design Fir Filters Using Windows Techniques"
+      ]
+    },
+    {
+      "title": "Prescribed Experiments",
+      "hours": null,
+      "topics": []
+    }
+  ]
+}

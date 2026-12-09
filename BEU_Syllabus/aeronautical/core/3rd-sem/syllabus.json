@@ -1,0 +1,729 @@
+{
+  "branch": "Aeronautical Engineering (AERONAUTICAL)",
+  "branchSlug": "aeronautical",
+  "track": "Core / Standard Curriculum",
+  "trackSlug": "core",
+  "semester": "3rd Semester",
+  "semesterSlug": "3rd-sem",
+  "url": "https://www.beuconnect.in/syllabus/aeronautical/3rd-sem",
+  "scrapedAt": "2026-12-09T09:57:55.612Z",
+  "creditsTable": [
+    {
+      "title": "Engineering Mathematics -III (PDE, Prob/Stat)",
+      "code": "116301",
+      "l": "3",
+      "t": "1",
+      "p": "0",
+      "credits": "4"
+    },
+    {
+      "title": "Elements of Aeronautical Engineering",
+      "code": "116302",
+      "l": "3",
+      "t": "0",
+      "p": "0",
+      "credits": "3"
+    },
+    {
+      "title": "Mechanics of Solids",
+      "code": "116303",
+      "l": "3",
+      "t": "0",
+      "p": "0",
+      "credits": "3"
+    },
+    {
+      "title": "Aero Engineering Thermodynamics",
+      "code": "116304",
+      "l": "3",
+      "t": "1",
+      "p": "0",
+      "credits": "4"
+    },
+    {
+      "title": "Universal Human Values",
+      "code": "116305",
+      "l": "3",
+      "t": "0",
+      "p": "0",
+      "credits": "3"
+    },
+    {
+      "title": "Indian Knowledge System",
+      "code": "116306",
+      "l": "3",
+      "t": "0",
+      "p": "0",
+      "credits": "0"
+    },
+    {
+      "title": "Mechanics of Solids Lab",
+      "code": "116303P",
+      "l": "0",
+      "t": "0",
+      "p": "3",
+      "credits": "1.5"
+    },
+    {
+      "title": "Aero Engineering Thermodynamics Lab",
+      "code": "116304P",
+      "l": "0",
+      "t": "0",
+      "p": "3",
+      "credits": "1.5"
+    },
+    {
+      "title": "Internship-I",
+      "code": "116307",
+      "l": "-",
+      "t": "-",
+      "p": "-",
+      "credits": "2"
+    }
+  ],
+  "totalCredits": 22,
+  "courses": [
+    {
+      "title": "Engineering Mathematics-III (PDE, Prob/stat)",
+      "code": "116301",
+      "category": "theory",
+      "unitCount": 6,
+      "units": [
+        {
+          "title": "Unit 1.0: First order and second order linear PDEs",
+          "hours": null,
+          "topics": [
+            "Definition of Partial Differential Equations",
+            "First order partial differential equations",
+            "Solutions of first order linear PDEs",
+            "Solution to homogenous and non-homogenous linear partial differential equations of second order by complimentary function and particular integral method"
+          ]
+        },
+        {
+          "title": "Unit 2.0: Second-order linear equations and Wave/Heat equation",
+          "hours": null,
+          "topics": [
+            "Second-order linear equations and their classification",
+            "Initial and boundary conditions",
+            "D'Alembert's solution of the wave equation",
+            "Duhamel's principle for one dimensional wave equation",
+            "Heat diffusion and vibration problems",
+            "Separation of variables method to simple problems in Cartesian coordinates",
+            "The Laplacian in plane",
+            "Cylindrical and spherical polar coordinates",
+            "Solutions with Bessel functions and Legendre functions",
+            "One dimensional diffusion equation and its solution by separation of variables"
+          ]
+        },
+        {
+          "title": "Unit 3.0: Probability and Discrete Random Variables",
+          "hours": null,
+          "topics": [
+            "Probability spaces",
+            "Conditional probability",
+            "Independence",
+            "Discrete random variables",
+            "Independent random variables",
+            "The multinomial distribution",
+            "Poisson approximation to the binomial distribution",
+            "Infinite sequences of Bernoulli trials",
+            "Sums of independent random variables",
+            "Expectation of Discrete Random Variables",
+            "Moments",
+            "Variance of a sum",
+            "Correlation coefficient",
+            "Chebyshev's Inequality"
+          ]
+        },
+        {
+          "title": "Unit 4.0: Continuous Random Variables and Bivariate distributions",
+          "hours": null,
+          "topics": [
+            "Continuous random variables and their properties",
+            "Distribution functions and densities",
+            "Normal",
+            "Exponential and gamma densities",
+            "Bivariate distributions and their properties",
+            "Distribution of sums and quotients",
+            "Conditional densities",
+            "Bayes' rule"
+          ]
+        },
+        {
+          "title": "Unit 5.0: Basic Statistics and Curve fitting",
+          "hours": null,
+          "topics": [
+            "Basic Statistics",
+            "Measures of Central tendency: Moments",
+            "Skewness and Kurtosis Probability distributions: Binomial",
+            "Poisson and Normal - evaluation of statistical parameters for these three distributions",
+            "Correlation and regression - Rank correlation",
+            "Curve fitting by the method of least squares- fitting of straight lines",
+            "Second degree parabolas and more general curves"
+          ]
+        },
+        {
+          "title": "Unit 6.0: Test of significance",
+          "hours": null,
+          "topics": [
+            "Test of significance: Large sample test for single proportion",
+            "Difference of proportions",
+            "Tests for single mean",
+            "Difference of means",
+            "And difference of standard deviations",
+            "Test for ratio of variances - Chi- square test for goodness of fit and independence of attributes"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Elements of Aeronautical Engineering",
+      "code": "116302",
+      "category": "theory",
+      "unitCount": 6,
+      "units": [
+        {
+          "title": "Unit 1.0: Aeronautics: History of Flying and the Industry",
+          "hours": null,
+          "topics": [
+            "Early attempts of flying",
+            "Major events in the development of aerial vehicle and their contributors",
+            "Development cycle of aircraft to the present state and future ahead",
+            "Development cycle of helicopter to the current state",
+            "Indian Aeronautical Industry",
+            "Aeronautical Industry"
+          ]
+        },
+        {
+          "title": "Unit 2.0: Aerodynamics",
+          "hours": null,
+          "topics": [
+            "Atmosphere and Standard Atmosphere",
+            "Pressure",
+            "Temperature and Density Altitude",
+            "Airfoil Nomenclatures",
+            "Aerodynamic forces and coefficients: lift",
+            "Drag and moment",
+            "Pressure coefficient",
+            "Speed of sound",
+            "Subsonic wind tunnels and supersonic wind tunnels"
+          ]
+        },
+        {
+          "title": "Unit 3.0: Propulsion",
+          "hours": null,
+          "topics": [
+            "Aircraft propulsion: Propellers",
+            "Reciprocating engines",
+            "Jet engines",
+            "Jet engines: Working principle",
+            "Types Turbojet",
+            "Turbofan",
+            "Turboshaft",
+            "Ramjet",
+            "Scramjet propulsion",
+            "Brief introduction of rocket propulsion"
+          ]
+        },
+        {
+          "title": "Unit 4.0: Aircraft Structures",
+          "hours": null,
+          "topics": [
+            "Various materials used in different components/parts of the aircraft",
+            "Evolution of aircraft materials with time",
+            "Properties of flight vehicle material",
+            "Factors impacting choice of aircraft material",
+            "Layout of aircraft along with various structure components including control surfaces"
+          ]
+        },
+        {
+          "title": "Unit 5.0: Aircraft Systems",
+          "hours": null,
+          "topics": [
+            "Brief introduction to various aircrafts instruments and systems"
+          ]
+        },
+        {
+          "title": "Unit 6.0: Aircraft Performance",
+          "hours": null,
+          "topics": [
+            "Equation of motion",
+            "Drag polar",
+            "Level and un-accelerated flight: thrust and power requirements",
+            "Aircraft power requirements and power available (Jet and propeller propulsion)",
+            "Range and Endurance Phenomenon",
+            "Take-off and landing performance"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Mechanics of Solids",
+      "code": "116303",
+      "category": "theory",
+      "unitCount": 6,
+      "units": [
+        {
+          "title": "Unit 1.0: Direct Stresses and Strains in Components",
+          "hours": null,
+          "topics": [
+            "Different types of Loads",
+            "Mechanical properties of materials like Strength",
+            "Stiffness",
+            "Hardness",
+            "Toughness",
+            "Ductility",
+            "Malleability",
+            "Elasticity",
+            "Plasticity",
+            "Creep",
+            "Fatigue etc. Statically Determinate and Indeterminate structures",
+            "Direct Stress",
+            "Linear Strain",
+            "Hook's Law",
+            "Stress- Strain curve of ferrous and non ferrous materials",
+            "Modulus of Elasticity",
+            "Yield",
+            "Proof",
+            "Breaking and Ultimate Stress and Factor of safety",
+            "Lateral Strain and Poisson's ratio",
+            "Relations between different Moduli",
+            "Taper circular bar",
+            "Bar of Uniform strength",
+            "Composite bars",
+            "Stresses in Bolted connections bolted joint when subjected to direct external load only",
+            "Temperature Stresses and Strain with and without yielding",
+            "Shear Stress",
+            "Shear Strain and Shear Modulus",
+            "Bulk Modulus and Volumetric Strain Sudden",
+            "Gradual and Impact Loads",
+            "Strain Energy and Proof Resilience for Sudden",
+            "Gradual and Impact Loads"
+          ]
+        },
+        {
+          "title": "Unit 2.0: Shear Force, Bending Moment, Slope and Deflection in Beam type Components",
+          "hours": null,
+          "topics": [
+            "Types of Beams like Cantilever",
+            "Simply Supported and Over Hang Beams",
+            "Relation between Shear Force and Bending Moment",
+            "Sagging and Hogging Bending Moment and its importance",
+            "Point of Contra flexure and its importance",
+            "S.F and B.M Diagram for various beams under different loadings",
+            "Slope and Deflection in Cantilever and Simply Supported beams using Double Integration Method",
+            "McCauley's method",
+            "Area Moment method",
+            "Conjugate Beam method"
+          ]
+        },
+        {
+          "title": "Unit 3.0: Bending and Shear Stresses in Beam type Components",
+          "hours": null,
+          "topics": [
+            "Bending Theory",
+            "Flexural equation",
+            "Bending stress",
+            "Bending strain",
+            "Sectional Modulus",
+            "Neutral Axis",
+            "Application of Bending theory to Statically determinate beams elements like shaft",
+            "Axle",
+            "Spindle",
+            "Pulley arm having rectangular or circular section to find out stresses",
+            "Flitched/Composite beams",
+            "Shear stresses in beams",
+            "Beams of Uniform strength"
+          ]
+        },
+        {
+          "title": "Unit 4.0: Eccentric Loading",
+          "hours": null,
+          "topics": [
+            "Axial and eccentric load",
+            "Effects of eccentricity",
+            "Field cases (Hook",
+            "Clamp",
+            "Bench Vice",
+            "Frame etc)",
+            "Axial stress and bending stress",
+            "Resultant stress intensities",
+            "Resultant stress variation (Eccentricity about one axis only)",
+            "Limiting eccentricity",
+            "Core of section",
+            "No tension condition"
+          ]
+        },
+        {
+          "title": "Unit 5.0: Thick and Thin Pressure Vessels",
+          "hours": null,
+          "topics": [
+            "Pressure Vessels",
+            "Thin cylinders and spheres subjected to internal pressure",
+            "Hoop stresses",
+            "Longitudinal stress and change in volume",
+            "Wire bound thin Cylindrical pressure vessels",
+            "Thick cylinders subjected to both internal and external pressure",
+            "Lame's equation",
+            "Hoop stresses",
+            "Longitudinal stress and Radial stresses",
+            "Radial and Hoop stress distribution",
+            "Shrink fit thick cylindrical pressure vessels",
+            "Column and Strut: Short and Long Column",
+            "End Conditions of Column",
+            "Effective Length of Column and Modes of Failure in column",
+            "Radius of Gyration",
+            "Slenderness Ratio",
+            "Euler's Crippling Load and its application",
+            "Limitations of Euler's theory",
+            "Rankin's load / Buckling Load and its application in screw of Screw jack",
+            "Connecting Rod"
+          ]
+        },
+        {
+          "title": "Unit 6.0: Torsion of Shaft",
+          "hours": null,
+          "topics": [
+            "Torsion/Twisting Moment",
+            "Torsional Equation",
+            "Angle of Twist",
+            "Polar Moment of Inertia",
+            "Torsional Rigidity",
+            "Torsional Stress and Strain in solid and hollow shafts",
+            "Comparison between Solid and Hollow Shafts subjected to pure torsion",
+            "Composite Shafts",
+            "Power Transmitted/Consumed for shaft",
+            "Spindle and axle of solid and hollow sections subjected to Twisting Moment",
+            "Shafts subjected to combined bending and torsion",
+            "Principal Stresses and Strains: Multi load situations and need of estimating principal stresses",
+            "Definition of principal plane and principal stresses",
+            "Expression for normal and tangential stress",
+            "Maximum shear stress",
+            "Stresses on inclined planes",
+            "Position of principal planes and planes of maximum shear",
+            "Graphical solution using Mohr's circle of Stresses"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Aero Engineering Thermodynamics",
+      "code": "116304",
+      "category": "theory",
+      "unitCount": 6,
+      "units": [
+        {
+          "title": "Unit 1.0: Basic Concepts",
+          "hours": null,
+          "topics": [
+            "Concept of continuum",
+            "Macroscopic approach",
+            "And thermodynamic systems",
+            "Property",
+            "State",
+            "Path and process-quasi-static process",
+            "Work",
+            "Zeroth law of thermodynamics",
+            "Concept of temperature and heat",
+            "Internal energy",
+            "Specific heat capacities",
+            "Enthalpy",
+            "Concept of ideal and real gases"
+          ]
+        },
+        {
+          "title": "Unit 2.0: First Law",
+          "hours": null,
+          "topics": [
+            "First law of thermodynamics and its applications to closed and open systems"
+          ]
+        },
+        {
+          "title": "Unit 3.0: Second Law and Entropy",
+          "hours": null,
+          "topics": [
+            "Second law of thermodynamics",
+            "Kelvin planck and clausius statements of second law",
+            "Reversibility and irreversibility",
+            "Carnot theorem Carnot cycle",
+            "Reversed Carnot cycle",
+            "Efficiency",
+            "Thermodynamic temperature scale Clausius inequality",
+            "Concept of entropy",
+            "Entropy of ideal gas",
+            "Principle of increase of entropy"
+          ]
+        },
+        {
+          "title": "Unit 4.0: Air Standard Cycles",
+          "hours": null,
+          "topics": [
+            "Otto",
+            "Diesel",
+            "Dual",
+            "Ericsson",
+            "Atkinson",
+            "Stirling and Brayton cycles",
+            "Air Standard efficiency",
+            "Mean effective pressure"
+          ]
+        },
+        {
+          "title": "Unit 5.0: Fundamentals of Vapour Power Cycles",
+          "hours": null,
+          "topics": [
+            "Properties of pure substances - solid",
+            "Liquid and vapour phases",
+            "Phase rule",
+            "P-v",
+            "P-T",
+            "T-v",
+            "T-s",
+            "H-s diagrams",
+            "P-v-T surfaces",
+            "Thermodynamic properties of steam",
+            "Calculations of work done and heat transfer in non-flow and flow processes",
+            "Standard Rankine cycle",
+            "Reheat and Regeneration cycle",
+            "Heat rate",
+            "Specific steam consumption",
+            "Tonne of refrigeration"
+          ]
+        },
+        {
+          "title": "Unit 6.0: Basics of Propulsion and Heat Transfer",
+          "hours": null,
+          "topics": [
+            "Classification of jet engines",
+            "Basic jet propulsion arrangement",
+            "Engine station number",
+            "Thrust equation",
+            "Specific thrust",
+            "SFC",
+            "TSFC",
+            "Specific impulse",
+            "Actual cycles",
+            "Isentropic efficiencies of jet engine components",
+            "Polytropic efficiency",
+            "Conduction in parallel",
+            "Radial and composite wall",
+            "Basics of convective and radiation heat transfer"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Universal Human Values",
+      "code": "116305",
+      "category": "theory",
+      "unitCount": 6,
+      "units": [
+        {
+          "title": "Unit 1.0: Introduction to Value Education",
+          "hours": null,
+          "topics": [
+            "Right Understanding",
+            "Relationship and Physical Facility (Holistic Development and the Role of Education)",
+            "Understanding Value Education Sharing about Oneself",
+            "Self-exploration as the Process for Value Education",
+            "Continuous Happiness and Prosperity the Basic Human Aspirations",
+            "Exploring Human Consciousness",
+            "Happiness and Prosperity - Current Scenario",
+            "Method to Fulfill the Basic Human Aspirations"
+          ]
+        },
+        {
+          "title": "Unit 2.0: Harmony in the Human Being",
+          "hours": null,
+          "topics": [
+            "Understanding Human being as the Co-existence of the Self and the Body",
+            "Distinguishing between the Needs of the Self and the Body",
+            "The Body as an Instrument of the Self",
+            "Understanding Harmony in the Self",
+            "Harmony of the Self with the Body",
+            "Programme to ensure self-regulation and Health"
+          ]
+        },
+        {
+          "title": "Unit 3.0: Harmony in the Family and Society",
+          "hours": null,
+          "topics": [
+            "Harmony in the Family the Basic Unit of Human Interaction",
+            "'Trust' the Foundational Value in Relationship",
+            "'Respect' as the Right Evaluation",
+            "Other Feelings",
+            "Justice in Human-to-Human Relationship",
+            "Understanding Harmony in the Society",
+            "Vision for the Universal Human Order"
+          ]
+        },
+        {
+          "title": "Unit 4.0: Harmony in the Nature/Existence",
+          "hours": null,
+          "topics": [
+            "Understanding Harmony in the Nature",
+            "Interconnectedness",
+            "Self-regulation and Mutual Fulfilment among the Four Orders of Nature",
+            "Realizing Existence as Co-existence at All Levels",
+            "The Holistic Perception of Harmony in Existence"
+          ]
+        },
+        {
+          "title": "Unit 5.0: Implications of the Holistic Understanding - a Look at Professional",
+          "hours": null,
+          "topics": [
+            "Natural Acceptance of Human Values",
+            "Definitiveness of (Ethical) Human Conduct",
+            "A Basis for Humanistic Education",
+            "Humanistic Constitution and Universal Human Order",
+            "Competence in Professional Ethics",
+            "Holistic Technologies",
+            "Production Systems and Management Models-Typical Case Studies",
+            "Strategies for Transition towards Value-based Life and Profession"
+          ]
+        },
+        {
+          "title": "Unit 6.0: Implications of the Holistic Understanding (Continued)",
+          "hours": null,
+          "topics": [
+            "Competence in Professional Ethics",
+            "Holistic Technologies",
+            "Production Systems and Management Models-Typical Case Studies",
+            "Strategies for Transition towards Value-based Life and Profession"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Indian Knowledge System",
+      "code": "116306",
+      "category": "theory",
+      "unitCount": 6,
+      "units": [
+        {
+          "title": "Unit 1.0: Introduction to Indian Knowledge Systems",
+          "hours": null,
+          "topics": [
+            "Overview of IKS",
+            "Organization of IKS",
+            "Conception and constitution of knowledge in indian tradition",
+            "The oral tradition",
+            "Models and Strategies of IKS"
+          ]
+        },
+        {
+          "title": "Unit 2.0: Overview of IKS Domains",
+          "hours": null,
+          "topics": [
+            "The vedasas the basis of IKS",
+            "Overview of all the six vedängas"
+          ]
+        },
+        {
+          "title": "Unit 3.0: Relevance in Current Technical Education System I",
+          "hours": null,
+          "topics": [
+            "Relevance of following IKS domains in present technical education system: Arthashastra (Indian economics and political systems)",
+            "Ganitaand Jyamiti(indianmathematics",
+            "Astronomy and geometry",
+            "Rasayana (indianchemical Sciences)"
+          ]
+        },
+        {
+          "title": "Unit 4.0: Relevance in Current Technical Education System II",
+          "hours": null,
+          "topics": [
+            "Ayurveda (Indian Biological Sciences / Diet & Nutrition)",
+            "JyotishVidya (observational astronomy and calendar systems)",
+            "Prakriti Vidya(indian system of terrestrial/ material sciences/ecology and atmospheric sciences)"
+          ]
+        },
+        {
+          "title": "Unit 5.0: Relevance in Current Technical Education System III",
+          "hours": null,
+          "topics": [
+            "Vastu Vidya(indian system of aesthetics-iconography and built-environment /architecture)",
+            "NyayaShastra(indian systems of social ethics",
+            "Logic and law)"
+          ]
+        },
+        {
+          "title": "Unit 6.0: Advanced IKS Domains",
+          "hours": null,
+          "topics": [
+            "Shilpa andNatyaShastra (indian classical arts: performing and fine arts)",
+            "Sankhyaand Yoga Darshna(indian psychology",
+            "Yoga and consciousness studies)",
+            "Vrikshayurveda(plant science/sustainable agriculture/food preservation methods)"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Mechanics of Solids Lab",
+      "code": "116303P",
+      "category": "lab",
+      "unitCount": 2,
+      "units": [
+        {
+          "title": "Topics Part 1",
+          "hours": null,
+          "topics": [
+            "Perform Tension Test on Mild Steel/ Aluminium on Universal Testing machine as per IS432 (I) To estimate hardness of water by EDTA method.",
+            "Perform Compression test on Cast Iron on Universal Testing Machine as per IS 14858.",
+            "Perform direct Shear Test on Mild Steel using Universal Testing Machine as per IS 5242.",
+            "Determine Young's Modulus of Elasticity of different materials beam simply supported at ends.",
+            "Calculate Impact Value/Toughness of Mild Steel and Aluminium using Izod and Charpy Impact Test Apparatus as per IS 1757.",
+            "Perform Brinell, Rockwell and Vicker's hardness test on different metals.",
+            "Estimate Maximum Bending moment and Shear force for simply supported and cantilever beams under point load and UDL using 'Combined Shear Force and Bending Moment' apparatus.",
+            "Measure flexural rigidity (EI) for beam using 'Slope and Deflection' apparatus Identification of organic substances and their functional groups and compare it with theoretical value.",
+            "Investigate the effect of beam length and width on deflection of beam and compare it with theoretical value using 'Slope and Deflection' apparatus.",
+            "Perform the torsion test on wire/ Rod of different materials using 'Torsion of Bar' apparatus. (Part I) as per IS 1717.",
+            "Measure the buckling load of three different slenderness ratio long columns of same lengths using 'Behaviour of column and struts' apparatus."
+          ]
+        },
+        {
+          "title": "Prescribed Experiments",
+          "hours": null,
+          "topics": []
+        }
+      ]
+    },
+    {
+      "title": "Aero Engineering Thermodynamics Lab",
+      "code": "116304P",
+      "category": "lab",
+      "unitCount": 2,
+      "units": [
+        {
+          "title": "Topics Part 1",
+          "hours": null,
+          "topics": [
+            "Performance test on a 4-stroke engine.",
+            "Valve timing of a 4-stroke engine and port timing of a 2 stroke engine.",
+            "Determination of effectiveness of a parallel flow heat exchanger.",
+            "Determination of effectiveness of a counter flow heat exchanger.",
+            "Determination of heating value of a fuel.",
+            "Determination of specific heat of solid.",
+            "Determination of thermal conductivity of solid.",
+            "Determination of thermal resistance of a composite wall.",
+            "COP test on a vapour compression refrigeration.",
+            "COP test on a vapour compression air-conditioning."
+          ]
+        },
+        {
+          "title": "Prescribed Experiments",
+          "hours": null,
+          "topics": []
+        }
+      ]
+    },
+    {
+      "title": "Internship – I",
+      "code": "116307",
+      "category": "lab",
+      "unitCount": 0,
+      "units": []
+    }
+  ]
+}

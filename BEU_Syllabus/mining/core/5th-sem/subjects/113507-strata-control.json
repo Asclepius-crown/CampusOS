@@ -1,0 +1,81 @@
+{
+  "title": "Strata Control",
+  "code": "113507",
+  "category": "theory",
+  "unitCount": 6,
+  "units": [
+    {
+      "title": "Unit-1.0 Introduction",
+      "hours": null,
+      "topics": [
+        "Objectives Of Strata Control",
+        "Present Status Of Strata Conditions Of Before And After Mining Of The Indian Mines",
+        "Rock Pressure Due To Narrow And Wide Excavation",
+        "Rock Support Interaction",
+        "Theories Of Ground Movement",
+        "Failure Of Roof And Floor",
+        "Rock Burst And Bumps"
+      ]
+    },
+    {
+      "title": "Unit-2.0 Strata Management",
+      "hours": null,
+      "topics": [
+        "Strata Control And Management Plan",
+        "Examination Of Roof, Floor And Working Areas",
+        "Instrumentation In Strata Control",
+        "Support Load And Design Of Support Loads"
+      ]
+    },
+    {
+      "title": "Unit-3.0 Supports",
+      "hours": null,
+      "topics": [
+        "Objectives Of Supports In Mines",
+        "Applicability",
+        "Material Used",
+        "Types, Size And Shape And Classification",
+        "Friction And Hydraulic Props",
+        "Roof Bolting And Stitching",
+        "Powered Support Their Principles Of Operation, Classification, Designation, Constructional Features And Applications",
+        "Withdrawal Of Supports"
+      ]
+    },
+    {
+      "title": "Unit-4.0 Subsidence",
+      "hours": null,
+      "topics": [
+        "Theories Of Subsidence",
+        "Factors Affecting Subsidence And Protective Measures",
+        "Cause, Impacts And Mechanics Of Subsidence",
+        "Discontinuous And Continuous Subsidence",
+        "Subsidence Measurement, Monitoring, Prediction, Control And Management"
+      ]
+    },
+    {
+      "title": "Unit-5.0 Stowing-I",
+      "hours": null,
+      "topics": [
+        "Introduction",
+        "Applicability Condition",
+        "Classification",
+        "Merit, Demerit, Limitations And Precautions",
+        "Factors Influencing Of Goaf Stowing",
+        "Surface And Underground Arrangements Of Stowing"
+      ]
+    },
+    {
+      "title": "Unit-6.0 Stowing-II",
+      "hours": null,
+      "topics": [
+        "Sand Gathering Methods- Manual, Shovel, Pontoon",
+        "Transportation Of Sand",
+        "Mixing Chambers",
+        "Hydraulic Profile",
+        "Face Arrangements",
+        "Pneumatic And Hydraulic Stowing, Their Applicability, Merits And Demerits",
+        "Paste Back Filling, Their Applicability, Merits And Demerits"
+      ]
+    }
+  ]
+}
