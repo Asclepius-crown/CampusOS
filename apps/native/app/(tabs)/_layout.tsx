@@ -7,8 +7,8 @@ import { colors } from "@/constants/theme";
 
 const icons = {
   index: { active: "home", inactive: "home-outline" },
-  tasks: { active: "checkbox", inactive: "checkbox-outline" },
-  classroom: { active: "school", inactive: "school-outline" },
+  class: { active: "checkbox", inactive: "checkbox-outline" },
+  syllabus: { active: "book", inactive: "book-outline" },
   profile: { active: "person", inactive: "person-outline" },
 } as const;
 
@@ -54,7 +54,7 @@ export default function TabLayout() {
         }}
       />
       <Tabs.Screen
-        name="tasks"
+        name="class"
         options={{
           title: "Class",
           tabBarIcon: ({ color, focused }) => (
@@ -63,7 +63,7 @@ export default function TabLayout() {
               style={{ backgroundColor: focused ? "rgba(32, 200, 120, 0.16)" : "transparent" }}
             >
               <Ionicons
-                name={focused ? icons.tasks.active : icons.tasks.inactive}
+                name={focused ? icons.class.active : icons.class.inactive}
                 size={20}
                 color={color}
               />
@@ -72,16 +72,16 @@ export default function TabLayout() {
         }}
       />
       <Tabs.Screen
-        name="classroom"
+        name="syllabus"
         options={{
-          title: "Subject",
+          title: "Syllabus",
           tabBarIcon: ({ color, focused }) => (
             <View
               className="h-7 w-11 items-center justify-center rounded-full"
               style={{ backgroundColor: focused ? "rgba(32, 200, 120, 0.16)" : "transparent" }}
             >
               <Ionicons
-                name={focused ? icons.classroom.active : icons.classroom.inactive}
+                name={focused ? icons.syllabus.active : icons.syllabus.inactive}
                 size={20}
                 color={color}
               />

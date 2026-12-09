@@ -102,7 +102,7 @@ function formatNotificationTime(isoString: string) {
   return `${days}d ago`;
 }
 
-export default function ClassroomScreen() {
+export default function SubjectsScreen() {
   const router = useRouter();
   const insets = useSafeAreaInsets();
   const { data: session } = authClient.useSession();

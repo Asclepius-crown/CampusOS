@@ -7,7 +7,7 @@ import { useSafeAreaInsets } from "react-native-safe-area-context";
 
 import { colors } from "@/constants/theme";
 
-export default function TasksScreen() {
+export default function ClassScreen() {
   const insets = useSafeAreaInsets();
   const [uploadedFile, setUploadedFile] =
     useState<DocumentPicker.DocumentPickerAsset | null>(null);
@@ -50,26 +50,7 @@ export default function TasksScreen() {
       >
         <View className="w-full self-center" style={{ maxWidth: 480 }}>
           <View className="px-6 pt-3">
-            <View className="flex-row items-center justify-between">
-              <View className="flex-row items-center">
-                <Ionicons name="school" size={34} color={colors.green} />
-                <Text className="ml-2 text-[23px] font-extrabold text-[#171717]">
-                  Campus<Text className="text-[#20C878]">OS</Text>
-                </Text>
-              </View>
-
-              <Pressable
-                accessibilityRole="button"
-                accessibilityLabel="Notifications"
-                onPress={() => Alert.alert("Notifications", "You're all caught up.")}
-                className="relative h-11 w-11 items-center justify-center"
-              >
-                <Ionicons name="notifications-outline" size={25} color={colors.ink} />
-                <View className="absolute right-2 top-1 h-2.5 w-2.5 rounded-full bg-[#20C878]" />
-              </Pressable>
-            </View>
-
-            <View className="mt-7">
+            <View>
               <Text className="text-[30px] font-extrabold text-[#171717]">Class</Text>
               <Text className="mt-1 text-[15px] text-[#858585]">
                 Your academic class resources
