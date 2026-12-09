@@ -1,5 +1,6 @@
 import { Ionicons, MaterialCommunityIcons } from "@expo/vector-icons";
 import { useMutation, useQuery } from "@tanstack/react-query";
+import { useRouter } from "expo-router";
 import { useState } from "react";
 import {
   ActivityIndicator,
@@ -37,6 +38,7 @@ function formatNotificationTime(isoString: string) {
 }
 
 export default function ClassroomScreen() {
+  const router = useRouter();
   const insets = useSafeAreaInsets();
 
   const [selectedSemester, setSelectedSemester] = useState<number | undefined>(undefined);
@@ -551,6 +553,17 @@ export default function ClassroomScreen() {
                   key={subject.id}
                   subject={subject}
                   onPress={(item) => {
+                    setDeleteError(null);
+                    router.push({
+                      pathname: "/subject-details",
+                      params: {
+                        name: item.name,
+                        code: item.code,
+                        faculty: item.faculty,
+                      },
+                    });
+                  }}
+                  onLongPress={(item) => {
                     setDeleteError(null);
                     setSelectedSubject(item);
                   }}

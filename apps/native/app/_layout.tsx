@@ -49,6 +49,8 @@ function StackLayout() {
       <Stack.Screen name="registration-success" />
       <Stack.Protected guard={!!session} redirectTo="/login">
         <Stack.Screen name="(tabs)" />
+        <Stack.Screen name="subject-details" />
+        <Stack.Screen name="syllabus" options={{ headerShown: true, title: "Syllabus" }} />
       </Stack.Protected>
       <Stack.Screen name="modal" options={{ headerShown: true, title: "Modal", presentation: "modal" }} />
     </Stack>

@@ -43,6 +43,12 @@ Open [http://localhost:3001](http://localhost:3001) in your browser to see the w
 From `apps/native`, run the `ios` script for iOS or the `android` script for Android to build and launch the app. See [Expo development builds](https://docs.expo.dev/develop/development-builds/introduction/) for device setup.
 The API is running at [http://localhost:3000](http://localhost:3000).
 
+### Native app cannot connect to the API
+
+The native app reads its API address from `apps/native/.env` as `EXPO_PUBLIC_SERVER_URL`. `localhost` works in an iOS simulator; for an Android emulator, run `adb reverse tcp:3000 tcp:3000` before launching the app. A physical phone cannot use `localhost` to reach your computer: put your computer's LAN IPv4 address in the URL (for example, `http://192.168.1.25:3000`) and keep the phone and computer on the same Wi-Fi. Set `BETTER_AUTH_URL` in `apps/server/.env` to that same URL when using a physical phone.
+
+Make sure MongoDB and the API server are running (`pnpm run dev:server`), allow port 3000 through the computer's firewall if prompted, and restart Expo after changing `.env`.
+
 ## UI Customization
 
 React web apps in this stack share shadcn/ui primitives through `packages/ui`.

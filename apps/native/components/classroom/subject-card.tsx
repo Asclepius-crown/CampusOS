@@ -53,16 +53,19 @@ export const SUBJECT_THEME_STYLES: Record<
 type Props = {
   subject: ClassroomSubject;
   onPress: (subject: ClassroomSubject) => void;
+  onLongPress?: (subject: ClassroomSubject) => void;
 };
 
-export function SubjectCard({ subject, onPress }: Props) {
+export function SubjectCard({ subject, onPress, onLongPress }: Props) {
   const themeStyle = SUBJECT_THEME_STYLES[subject.theme] ?? SUBJECT_THEME_STYLES.indigo;
 
   return (
     <Pressable
       accessibilityRole="button"
       accessibilityLabel={`${subject.name}, ${subject.code}`}
+      accessibilityHint={onLongPress ? "Long press for subject actions" : undefined}
       onPress={() => onPress(subject)}
+      onLongPress={onLongPress ? () => onLongPress(subject) : undefined}
       style={({ pressed }) => [
         {
           flexDirection: "row",
