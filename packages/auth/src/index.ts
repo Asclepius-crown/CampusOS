@@ -1,7 +1,10 @@
 import { expo } from "@better-auth/expo";
 import type { Database } from "@CampusOS/db";
 import { betterAuth } from "better-auth";
+import { APIError } from "better-auth/api";
 import { mongodbAdapter } from "better-auth/adapters/mongodb";
+
+import { parseRollNumber } from "./roll-number";
 
 export type AuthConfig = {
   NODE_ENV: "development" | "production" | "test";
@@ -27,10 +30,26 @@ export function createAuth(
     emailAndPassword: { enabled: true },
     user: {
       additionalFields: {
-        enrollmentNumber: {
+        rollNo: {
           type: "string",
-          required: false,
+          required: true,
           input: true,
+        },
+        branch: { type: "string", required: true, input: false },
+      },
+    },
+    databaseHooks: {
+      user: {
+        create: {
+          before: async (user) => {
+            const rollNo = typeof user.rollNo === "string" ? parseRollNumber(user.rollNo) : null;
+            if (!rollNo) {
+              throw new APIError("BAD_REQUEST", {
+                message: "Enter a roll number like 23CS10",
+              });
+            }
+            return { data: { ...user, ...rollNo } };
+          },
         },
       },
     },

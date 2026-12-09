@@ -1,7 +1,7 @@
 import { Ionicons, MaterialCommunityIcons } from "@expo/vector-icons";
 import { useMutation, useQuery } from "@tanstack/react-query";
 import { useRouter } from "expo-router";
-import { useState } from "react";
+import { useMemo, useState } from "react";
 import {
   ActivityIndicator,
   Modal,
@@ -21,9 +21,60 @@ import {
   type SubjectTheme,
 } from "@/components/classroom/subject-card";
 import { colors } from "@/constants/theme";
+import { authClient } from "@/lib/auth-client";
+import {
+  beuBranches,
+  getBeuBranch,
+  getBeuSemester,
+  normalizeCourseCode,
+  normalizeCourseTitle,
+  resolveBeuCourses,
+  resolveStudentAcademics,
+  semesterSlugFromNumber,
+  type BeuCourseCategory,
+} from "@/lib/beu-syllabus";
 import { queryClient, trpc } from "@/utils/trpc";
 
 const THEME_OPTIONS = Object.keys(SUBJECT_THEME_STYLES) as SubjectTheme[];
+
+const CATEGORY_THEME: Record<BeuCourseCategory, SubjectTheme> = {
+  theory: "indigo",
+  lab: "amber",
+  elective: "rose",
+};
+
+type ClassroomListItem = ClassroomSubject & {
+  courseId?: string;
+  branchSlug?: string;
+  trackSlug?: string;
+  isBeuCatalog?: boolean;
+};
+
+function getBeuSubjectsForSemester(
+  branchSlug: string | null | undefined,
+  semesterNumber: number,
+): ClassroomListItem[] {
+  const branch = getBeuBranch(branchSlug ?? undefined) ?? beuBranches[0];
+  const track = branch?.tracks[0];
+  const semester = track ? getBeuSemester(track, semesterSlugFromNumber(semesterNumber)) : null;
+  if (!semester) return [];
+
+  return resolveBeuCourses(semester).map((entry) => ({
+    id: `beu-${entry.branch.slug}-${entry.semester.slug}-${entry.id}`,
+    semester: semesterNumber,
+    code: entry.course.code,
+    name: entry.course.title,
+    faculty: `${entry.branch.name} · BEU`,
+    credits: entry.credits ?? 3,
+    schedule: entry.semester.name,
+    room: entry.track.name,
+    theme: CATEGORY_THEME[entry.course.category] ?? "indigo",
+    courseId: entry.id,
+    branchSlug: entry.branch.slug,
+    trackSlug: entry.track.slug,
+    isBeuCatalog: true,
+  }));
+}
 
 function formatNotificationTime(isoString: string) {
   if (!isoString) return "Recently";
@@ -40,12 +91,18 @@ function formatNotificationTime(isoString: string) {
 export default function ClassroomScreen() {
   const router = useRouter();
   const insets = useSafeAreaInsets();
+  const { data: session } = authClient.useSession();
+
+  const studentAcademics = useMemo(
+    () => resolveStudentAcademics(session?.user?.rollNo, session?.user?.branch),
+    [session?.user?.rollNo, session?.user?.branch],
+  );
 
   const [selectedSemester, setSelectedSemester] = useState<number | undefined>(undefined);
   const [searchQuery, setSearchQuery] = useState("");
-  const [semesterModalOpen, setSemesterModalOpen] = useState(false);
+  const [semesterDropdownOpen, setSemesterDropdownOpen] = useState(false);
   const [notificationsOpen, setNotificationsOpen] = useState(false);
-  const [selectedSubject, setSelectedSubject] = useState<ClassroomSubject | null>(null);
+  const [selectedSubject, setSelectedSubject] = useState<ClassroomListItem | null>(null);
   const [addModalOpen, setAddModalOpen] = useState(false);
 
   // Add Subject draft state (preserved on error per offline/save guidelines)
@@ -59,9 +116,11 @@ export default function ClassroomScreen() {
   const [formError, setFormError] = useState<string | null>(null);
   const [deleteError, setDeleteError] = useState<string | null>(null);
 
+  const requestedSemester = selectedSemester ?? studentAcademics.defaultSemester ?? undefined;
+
   const classroomQuery = useQuery(
     trpc.classroom.list.queryOptions(
-      selectedSemester !== undefined ? { semester: selectedSemester } : undefined,
+      requestedSemester !== undefined ? { semester: requestedSemester } : undefined,
       {
         placeholderData: (previous) => previous,
         staleTime: 1000 * 60,
@@ -122,17 +181,56 @@ export default function ClassroomScreen() {
   );
 
   const data = classroomQuery.data;
-  const activeSemester = selectedSemester ?? data?.activeSemester ?? 7;
+  const activeSemester =
+    selectedSemester ?? studentAcademics.defaultSemester ?? data?.activeSemester ?? 7;
   const activeSemesterLabel = `Semester ${activeSemester}`;
-  const semesters =
-    data?.semesters ??
-    Array.from({ length: 8 }, (_, index) => ({
-      semester: index + 1,
-      label: `Semester ${index + 1}`,
-      count: 0,
-    }));
 
-  const subjects = data?.subjects ?? [];
+  const beuSubjectsBySemester = useMemo(() => {
+    const map = new Map<number, ClassroomListItem[]>();
+    for (let sem = 1; sem <= 8; sem += 1) {
+      map.set(sem, getBeuSubjectsForSemester(studentAcademics.branchSlug, sem));
+    }
+    return map;
+  }, [studentAcademics.branchSlug]);
+
+  const semesters = useMemo(() => {
+    const backendCounts = new Map<number, number>(
+      (data?.semesters ?? []).map((entry) => [entry.semester, entry.count]),
+    );
+    return Array.from({ length: 8 }, (_, index) => {
+      const semNumber = index + 1;
+      const beuCount = beuSubjectsBySemester.get(semNumber)?.length ?? 0;
+      const backendCount = backendCounts.get(semNumber) ?? 0;
+      return {
+        semester: semNumber,
+        label: `Semester ${semNumber}`,
+        count: Math.max(beuCount, backendCount),
+      };
+    });
+  }, [data?.semesters, beuSubjectsBySemester]);
+
+  const subjects = useMemo(() => {
+    const customSubjects: ClassroomListItem[] = (data?.subjects ?? []).filter(
+      (subject) => subject.semester === activeSemester,
+    );
+    const beuSubjects = beuSubjectsBySemester.get(activeSemester) ?? [];
+    if (customSubjects.length === 0) return beuSubjects;
+
+    const seenCodes = new Set(customSubjects.map((item) => normalizeCourseCode(item.code)));
+    const seenTitles = new Set(customSubjects.map((item) => normalizeCourseTitle(item.name)));
+    const merged: ClassroomListItem[] = [...customSubjects];
+
+    for (const beuItem of beuSubjects) {
+      const codeKey = normalizeCourseCode(beuItem.code);
+      const titleKey = normalizeCourseTitle(beuItem.name);
+      if ((codeKey && seenCodes.has(codeKey)) || (titleKey && seenTitles.has(titleKey))) {
+        continue;
+      }
+      merged.push(beuItem);
+    }
+    return merged;
+  }, [data?.subjects, activeSemester, beuSubjectsBySemester]);
+
   const notifications = data?.notifications ?? [];
   const unreadCount = data?.unreadCount ?? 0;
 
@@ -148,7 +246,7 @@ export default function ClassroomScreen() {
   const handleSelectSemester = (semesterNumber: number) => {
     setSelectedSemester(semesterNumber);
     setSearchQuery("");
-    setSemesterModalOpen(false);
+    setSemesterDropdownOpen(false);
     setActiveSemesterMutation.mutate({ semester: semesterNumber });
   };
 
@@ -276,41 +374,112 @@ export default function ClassroomScreen() {
           </View>
 
           {/* Semester Selector */}
-          <Pressable
-            accessibilityRole="button"
-            accessibilityLabel={`Selected semester: ${activeSemesterLabel}. Tap to change semester.`}
-            onPress={() => setSemesterModalOpen(true)}
-            style={({ pressed }) => [
-              {
-                marginTop: 18,
-                height: 48,
-                borderRadius: 14,
-                borderCurve: "continuous",
-                borderWidth: 1,
-                borderColor: colors.border,
-                backgroundColor: colors.white,
-                paddingHorizontal: 14,
-                flexDirection: "row",
-                alignItems: "center",
-                justifyContent: "space-between",
-              },
-              pressed && { backgroundColor: "#FAFAFA" },
-            ]}
-          >
-            <View style={{ flexDirection: "row", alignItems: "center", gap: 10 }}>
-              <MaterialCommunityIcons name="calendar-check-outline" size={20} color="#159B5B" />
-              <Text
+          <View style={{ marginTop: 18 }}>
+            <Pressable
+              accessibilityRole="button"
+              accessibilityState={{ expanded: semesterDropdownOpen }}
+              accessibilityLabel={`Selected semester: ${activeSemesterLabel}. Tap to change semester.`}
+              onPress={() => setSemesterDropdownOpen((open) => !open)}
+              style={({ pressed }) => [
+                {
+                  height: 48,
+                  borderRadius: 14,
+                  borderCurve: "continuous",
+                  borderWidth: 1,
+                  borderColor: semesterDropdownOpen ? "#159B5B" : colors.border,
+                  backgroundColor: colors.white,
+                  paddingHorizontal: 14,
+                  flexDirection: "row",
+                  alignItems: "center",
+                  justifyContent: "space-between",
+                },
+                pressed && { backgroundColor: "#FAFAFA" },
+              ]}
+            >
+              <View style={{ flexDirection: "row", alignItems: "center", gap: 10 }}>
+                <MaterialCommunityIcons name="calendar-check-outline" size={20} color="#159B5B" />
+                <Text
+                  style={{
+                    fontSize: 15,
+                    fontWeight: "600",
+                    color: colors.ink,
+                  }}
+                >
+                  {activeSemesterLabel}
+                </Text>
+              </View>
+              <Ionicons
+                name={semesterDropdownOpen ? "chevron-up" : "chevron-down"}
+                size={18}
+                color="#374151"
+              />
+            </Pressable>
+
+            {semesterDropdownOpen ? (
+              <View
                 style={{
-                  fontSize: 15,
-                  fontWeight: "600",
-                  color: colors.ink,
+                  marginTop: 8,
+                  borderRadius: 16,
+                  borderCurve: "continuous",
+                  borderWidth: 1,
+                  borderColor: colors.border,
+                  backgroundColor: colors.white,
+                  padding: 8,
+                  maxHeight: 280,
+                  boxShadow: "0 10px 24px rgba(23, 23, 23, 0.1)",
                 }}
               >
-                {activeSemesterLabel}
-              </Text>
-            </View>
-            <Ionicons name="chevron-down" size={18} color="#374151" />
-          </Pressable>
+                <ScrollView
+                  nestedScrollEnabled
+                  showsVerticalScrollIndicator={false}
+                  contentContainerStyle={{ gap: 4 }}
+                >
+                  {semesters.map((semester) => {
+                    const isSelected = semester.semester === activeSemester;
+                    return (
+                      <Pressable
+                        key={semester.semester}
+                        accessibilityRole="button"
+                        accessibilityState={{ selected: isSelected }}
+                        onPress={() => handleSelectSemester(semester.semester)}
+                        style={({ pressed }) => [
+                          {
+                            flexDirection: "row",
+                            alignItems: "center",
+                            justifyContent: "space-between",
+                            paddingHorizontal: 12,
+                            paddingVertical: 10,
+                            borderRadius: 12,
+                            borderCurve: "continuous",
+                            backgroundColor: isSelected ? "#E7F8EE" : "transparent",
+                          },
+                          pressed && !isSelected && { backgroundColor: "#F5F6F8" },
+                        ]}
+                      >
+                        <View style={{ flexDirection: "row", alignItems: "center", gap: 10 }}>
+                          <Text
+                            style={{
+                              fontSize: 14.5,
+                              fontWeight: isSelected ? "700" : "500",
+                              color: isSelected ? "#159B5B" : colors.ink,
+                            }}
+                          >
+                            {semester.label}
+                          </Text>
+                          <Text style={{ fontSize: 12, color: colors.muted }}>
+                            {semester.count} {semester.count === 1 ? "subject" : "subjects"}
+                          </Text>
+                        </View>
+                        {isSelected ? (
+                          <Ionicons name="checkmark-circle" size={18} color="#159B5B" />
+                        ) : null}
+                      </Pressable>
+                    );
+                  })}
+                </ScrollView>
+              </View>
+            ) : null}
+          </View>
 
           {/* Search Input */}
           <View
@@ -552,20 +721,24 @@ export default function ClassroomScreen() {
                 <SubjectCard
                   key={subject.id}
                   subject={subject}
-                  onPress={(item) => {
+                  onPress={() => {
                     setDeleteError(null);
                     router.push({
                       pathname: "/subject-details",
                       params: {
-                        name: item.name,
-                        code: item.code,
-                        faculty: item.faculty,
+                        courseId: subject.courseId,
+                        name: subject.name,
+                        code: subject.code,
+                        faculty: subject.faculty,
+                        semester: String(subject.semester),
+                        branch: subject.branchSlug,
+                        track: subject.trackSlug,
                       },
                     });
                   }}
-                  onLongPress={(item) => {
+                  onLongPress={() => {
                     setDeleteError(null);
-                    setSelectedSubject(item);
+                    setSelectedSubject(subject);
                   }}
                 />
               ))}
@@ -674,85 +847,6 @@ export default function ClassroomScreen() {
           )}
         </View>
       </ScrollView>
-
-      {/* Semester Picker Modal */}
-      <Modal
-        visible={semesterModalOpen}
-        transparent
-        animationType="fade"
-        onRequestClose={() => setSemesterModalOpen(false)}
-      >
-        <Pressable
-          style={{
-            flex: 1,
-            backgroundColor: "rgba(23, 23, 23, 0.35)",
-            justifyContent: "center",
-            paddingHorizontal: 24,
-          }}
-          onPress={() => setSemesterModalOpen(false)}
-        >
-          <Pressable
-            onPress={() => {}}
-            style={{
-              width: "100%",
-              maxWidth: 400,
-              maxHeight: "75%",
-              alignSelf: "center",
-              backgroundColor: colors.white,
-              borderRadius: 24,
-              borderCurve: "continuous",
-              padding: 20,
-              gap: 10,
-              boxShadow: "0 18px 40px rgba(23, 23, 23, 0.16)",
-            }}
-          >
-            <Text style={{ fontSize: 17, fontWeight: "700", color: colors.ink }}>
-              Select Semester
-            </Text>
-
-            <ScrollView showsVerticalScrollIndicator={false} contentContainerStyle={{ gap: 8 }}>
-              {semesters.map((semester) => {
-                const isSelected = semester.semester === activeSemester;
-                return (
-                  <Pressable
-                    key={semester.semester}
-                    accessibilityRole="button"
-                    onPress={() => handleSelectSemester(semester.semester)}
-                    style={{
-                      flexDirection: "row",
-                      alignItems: "center",
-                      justifyContent: "space-between",
-                      paddingHorizontal: 14,
-                      paddingVertical: 12,
-                      borderRadius: 14,
-                      borderCurve: "continuous",
-                      backgroundColor: isSelected ? "#E7F8EE" : colors.soft,
-                    }}
-                  >
-                    <View>
-                      <Text
-                        style={{
-                          fontSize: 15,
-                          fontWeight: "600",
-                          color: isSelected ? "#159B5B" : colors.ink,
-                        }}
-                      >
-                        {semester.label}
-                      </Text>
-                      <Text style={{ fontSize: 12, color: colors.muted, marginTop: 2 }}>
-                        {semester.count} {semester.count === 1 ? "subject" : "subjects"}
-                      </Text>
-                    </View>
-                    {isSelected ? (
-                      <Ionicons name="checkmark-circle" size={20} color="#159B5B" />
-                    ) : null}
-                  </Pressable>
-                );
-              })}
-            </ScrollView>
-          </Pressable>
-        </Pressable>
-      </Modal>
 
       {/* Notifications Modal */}
       <Modal
@@ -953,23 +1047,25 @@ export default function ClassroomScreen() {
               ) : null}
 
               <View style={{ flexDirection: "row", gap: 10 }}>
-                <Pressable
-                  accessibilityRole="button"
-                  disabled={deleteSubjectMutation.isPending}
-                  onPress={() => deleteSubjectMutation.mutate({ id: selectedSubject.id })}
-                  style={{
-                    flex: 1,
-                    borderRadius: 14,
-                    borderCurve: "continuous",
-                    backgroundColor: "#FEF2F2",
-                    paddingVertical: 12,
-                    alignItems: "center",
-                  }}
-                >
-                  <Text style={{ fontSize: 14, fontWeight: "600", color: "#B42318" }}>
-                    {deleteSubjectMutation.isPending ? "Removing..." : "Remove"}
-                  </Text>
-                </Pressable>
+                {!selectedSubject.isBeuCatalog ? (
+                  <Pressable
+                    accessibilityRole="button"
+                    disabled={deleteSubjectMutation.isPending}
+                    onPress={() => deleteSubjectMutation.mutate({ id: selectedSubject.id })}
+                    style={{
+                      flex: 1,
+                      borderRadius: 14,
+                      borderCurve: "continuous",
+                      backgroundColor: "#FEF2F2",
+                      paddingVertical: 12,
+                      alignItems: "center",
+                    }}
+                  >
+                    <Text style={{ fontSize: 14, fontWeight: "600", color: "#B42318" }}>
+                      {deleteSubjectMutation.isPending ? "Removing..." : "Remove"}
+                    </Text>
+                  </Pressable>
+                ) : null}
 
                 <Pressable
                   accessibilityRole="button"

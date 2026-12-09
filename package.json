@@ -20,7 +20,8 @@
     "dev:server": "vp run --filter server dev",
     "env:generate": "varlock codegen --path ./apps/web/ && varlock codegen --path ./apps/server/ && varlock codegen --path ./apps/native/ && varlock codegen --path ./packages/db/",
     "postinstall": "varlock codegen --path ./apps/web/ && varlock codegen --path ./apps/server/ && varlock codegen --path ./apps/native/ && varlock codegen --path ./packages/db/",
-    "scrape:syllabus": "node scripts/scrape-beu-syllabus.ts"
+    "scrape:syllabus": "node scripts/scrape-beu-syllabus.ts",
+    "build:syllabus-data": "node scripts/build-native-syllabus-data.ts"
   },
   "dependencies": {
     "zod": "catalog:"

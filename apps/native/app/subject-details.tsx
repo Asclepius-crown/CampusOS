@@ -13,10 +13,14 @@ const subjectPurpleSoft = "#E8E8FA";
 export default function SubjectDetailsScreen() {
   const router = useRouter();
   const insets = useSafeAreaInsets();
-  const { name, code, faculty } = useLocalSearchParams<{
+  const { courseId, name, code, faculty, semester, branch, track } = useLocalSearchParams<{
+    courseId?: string;
     name?: string;
     code?: string;
     faculty?: string;
+    semester?: string;
+    branch?: string;
+    track?: string;
   }>();
 
   return (
@@ -125,8 +129,12 @@ export default function SubjectDetailsScreen() {
                 router.push({
                   pathname: "/syllabus",
                   params: {
+                    courseId,
                     name: name || "Compiler Design",
                     code: code || "CS-701",
+                    semester,
+                    branch,
+                    track,
                   },
                 })
               }

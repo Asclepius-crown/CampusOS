@@ -23,7 +23,8 @@ export const authClient = createAuthClient({
     }),
     inferAdditionalFields({
       user: {
-        enrollmentNumber: { type: "string", required: false },
+        rollNo: { type: "string", required: true },
+        branch: { type: "string", required: false },
       },
     }),
   ],

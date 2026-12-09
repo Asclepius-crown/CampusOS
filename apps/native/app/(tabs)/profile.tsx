@@ -4,6 +4,7 @@ import { ActivityIndicator, Alert, Pressable, ScrollView, Text, View } from "rea
 import { useSafeAreaInsets } from "react-native-safe-area-context";
 
 import { authClient } from "@/lib/auth-client";
+import { formatSemesterLabel, resolveStudentAcademics } from "@/lib/beu-syllabus";
 import { queryClient } from "@/utils/trpc";
 import { router } from "expo-router";
 import { colors } from "@/constants/theme";
@@ -24,14 +25,25 @@ export default function ProfileScreen() {
 
   const user = session?.user;
   const name = user?.name?.trim() || "CampusOS user";
+  const studentAcademics = resolveStudentAcademics(user?.rollNo, user?.branch);
   const profileDetails = [
     {
-      label: "Enrollment No",
-      value: user?.enrollmentNumber || "Not provided",
+      label: "Roll No.",
+      value: studentAcademics.rollNo || "Not provided",
       icon: "card-outline",
     },
-    { label: "Branch", value: "Not provided", icon: "git-network-outline" },
-    { label: "Semester", value: "Not provided", icon: "calendar-outline" },
+    {
+      label: "Branch",
+      value: studentAcademics.branchName || user?.branch || "Not provided",
+      icon: "git-network-outline",
+    },
+    {
+      label: "Semester",
+      value: studentAcademics.defaultSemester
+        ? formatSemesterLabel(studentAcademics.defaultSemester)
+        : "Not provided",
+      icon: "calendar-outline",
+    },
     { label: "College", value: "Not provided", icon: "business-outline" },
   ] as const;
   const initials =

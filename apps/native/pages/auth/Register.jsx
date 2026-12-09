@@ -11,11 +11,17 @@ import { colors } from "@/constants/theme";
 import { authClient } from "@/lib/auth-client";
 
 export default function Register() {
-  const enrollmentRef = useRef(null);
+  const rollNoRef = useRef(null);
   const emailRef = useRef(null);
   const passwordRef = useRef(null);
   const confirmRef = useRef(null);
-  const [values, setValues] = useState({ fullName: "", enrollment: "", email: "", password: "", confirm: "" });
+  const [values, setValues] = useState({
+    fullName: "",
+    rollNo: "",
+    email: "",
+    password: "",
+    confirm: "",
+  });
   const [errors, setErrors] = useState({});
   const [loading, setLoading] = useState(false);
 
@@ -27,7 +33,9 @@ export default function Register() {
   const validate = () => {
     const next = {};
     if (values.fullName.trim().length < 2) next.fullName = "Enter your full name";
-    if (!values.enrollment.trim()) next.enrollment = "Enrollment number is required";
+    if (!/^\d{2}[A-Z]+\d+$/.test(values.rollNo.trim().toUpperCase())) {
+      next.rollNo = "Enter a roll number like 23CS10";
+    }
     if (!values.email.trim()) next.email = "College email is required";
     else if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(values.email.trim())) next.email = "Enter a valid email address";
     if (values.password.length < 8) next.password = "Use at least 8 characters";
@@ -49,7 +57,7 @@ export default function Register() {
           name: values.fullName.trim(),
           email: values.email.trim(),
           password: values.password,
-          enrollmentNumber: values.enrollment.trim(),
+          rollNo: values.rollNo.trim().toUpperCase(),
         },
         {
           onError(error) {
@@ -85,16 +93,17 @@ export default function Register() {
           error={errors.fullName}
           autoComplete="name"
           autoCapitalize="words"
-          onSubmitEditing={() => enrollmentRef.current?.focus()}
+          onSubmitEditing={() => rollNoRef.current?.focus()}
         />
         <AuthInput
-          inputRef={enrollmentRef}
-          label="Enrollment Number"
-          placeholder="ENR-123456"
+          inputRef={rollNoRef}
+          label="Roll No."
+          placeholder="23CS10"
           icon="hash"
-          value={values.enrollment}
-          onChangeText={(value) => setValue("enrollment", value)}
-          error={errors.enrollment}
+          value={values.rollNo}
+          onChangeText={(value) => setValue("rollNo", value.toUpperCase())}
+          error={errors.rollNo}
+          autoCapitalize="characters"
           onSubmitEditing={() => emailRef.current?.focus()}
         />
         <AuthInput
