@@ -1,0 +1,29 @@
+{
+  "title": "IoT Architecture & Design Lab",
+  "code": "IoTADLab",
+  "category": "lab",
+  "unitCount": 2,
+  "units": [
+    {
+      "title": "Topics Part 1",
+      "hours": null,
+      "topics": [
+        "Introduction to IoT Platforms: Setting Up Arduino, Raspberry Pi, and NodeMCU",
+        "Interfacing Ultrasonic Sensor for Distance Measurement Using Arduino, Raspberry Pi, and",
+        "IoT-Based LED Control Using Arduino, Raspberry Pi, and NodeMCU",
+        "Temperature Monitoring and Notification System Using LM35 and NodeMCU",
+        "Intrusion Detection System Using Ultrasonic Sensor and Arduino",
+        "IoT-Based Smart Lighting System Using LDR and Arduino",
+        "Air Quality Monitoring Using MQ135 Sensor and IoT Cloud Integration",
+        "Wi-Fi-Based IoT Connectivity: Connecting Arduino to Available Networks",
+        "Bluetooth-Based Home Automation Using Arduino and Relay Module",
+        "Smart Agriculture: Sensor-Based Monitoring Using NodeMCU"
+      ]
+    },
+    {
+      "title": "Prescribed Experiments",
+      "hours": null,
+      "topics": []
+    }
+  ]
+}

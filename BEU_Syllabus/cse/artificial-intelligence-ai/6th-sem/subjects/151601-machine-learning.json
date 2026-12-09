@@ -1,0 +1,80 @@
+{
+  "title": "Machine Learning",
+  "code": "151601",
+  "category": "theory",
+  "unitCount": 6,
+  "units": [
+    {
+      "title": "Unit 1.0: Introduction",
+      "hours": null,
+      "topics": [
+        "Basic definitions",
+        "Linear Algebra",
+        "Statistical learning theory",
+        "Types of learning",
+        "Hypothesis space and Inductive bias",
+        "Evaluation and cross validation",
+        "Optimization"
+      ]
+    },
+    {
+      "title": "Unit 2.0: Statistical Decision Theory and Learning",
+      "hours": null,
+      "topics": [
+        "Statistical Decision Theory",
+        "Bayesian Learning (ML, MAP, Bayes estimates, Conjugate priors)",
+        "Linear Regression",
+        "Ridge Regression",
+        "Lasso",
+        "Principal Component Analysis",
+        "Partial Least Squares"
+      ]
+    },
+    {
+      "title": "Unit 3.0: Linear Classification and Advanced Models",
+      "hours": null,
+      "topics": [
+        "Linear Classification",
+        "Logistic Regression",
+        "Linear Discriminant Analysis",
+        "Quadratic Discriminant Analysis",
+        "Perceptron",
+        "Support Vector Machines + Kernels",
+        "Artificial Neural Networks + Back Propagation",
+        "Decision Trees",
+        "Bayes Optimal Classifier",
+        "Naive Bayes"
+      ]
+    },
+    {
+      "title": "Unit 4.0: Hypothesis testing and Ensemble Methods",
+      "hours": null,
+      "topics": [
+        "Hypothesis testing",
+        "Ensemble Methods",
+        "Bagging Adaboost Gradient Boosting"
+      ]
+    },
+    {
+      "title": "Unit 5.0: Clustering",
+      "hours": null,
+      "topics": [
+        "Clustering",
+        "K-means",
+        "K-medoids",
+        "Density-based Hierarchical",
+        "Spectral"
+      ]
+    },
+    {
+      "title": "Unit 6.0: Advanced Learning Theory",
+      "hours": null,
+      "topics": [
+        "Expectation Maximization",
+        "GMMs",
+        "Learning theory Intro to Reinforcement Learning",
+        "Bayesian Networks"
+      ]
+    }
+  ]
+}

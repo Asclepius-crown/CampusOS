@@ -1,0 +1,397 @@
+{
+  "title": "Program Elective Course-II",
+  "code": "1526XX",
+  "category": "elective",
+  "unitCount": 5,
+  "units": [],
+  "electiveOptions": [
+    {
+      "title": "Program Elective Course-II: Soft Computing",
+      "code": "152607",
+      "modules": [
+        {
+          "title": "Unit-1.0: Introduction to Soft Computing",
+          "hours": null,
+          "topics": [
+            "Evolution of Computing: Soft Computing Constituents",
+            "Soft vs Hard Computing",
+            "From Conventional AI to Computational Intelligence: Machine Learning Basics"
+          ]
+        },
+        {
+          "title": "Unit-2.0: Neural Networks",
+          "hours": null,
+          "topics": [
+            "Machine Learning Using Neural Network",
+            "Adaptive Networks",
+            "Feed forward Networks",
+            "Supervised Learning Neural Networks"
+          ]
+        },
+        {
+          "title": "Unit-3.0: Radial Basis Function Networks",
+          "hours": null,
+          "topics": [
+            "Reinforcement Learning",
+            "Unsupervised Learning Neural Networks",
+            "Adaptive Resonance architectures",
+            "Advances in Neural networks"
+          ]
+        },
+        {
+          "title": "Unit-4.0: Fuzzy Systems",
+          "hours": null,
+          "topics": [
+            "Fuzzy Sets",
+            "Operations on Fuzzy Sets",
+            "Fuzzy Relations",
+            "Membership Functions: Fuzzy Rules and Fuzzy Reasoning",
+            "Fuzzy Inference Systems",
+            "Fuzzy Expert Systems",
+            "Fuzzy Decision Making",
+            "Fuzzy based Back Propagation network"
+          ]
+        },
+        {
+          "title": "Unit-5.0: Genetic Algorithm",
+          "hours": null,
+          "topics": [
+            "Introduction to Genetic Algorithms (GA)",
+            "Applications of GA in Machine Learning: Machine Learning Approach to Knowledge Acquisition",
+            "GA based Back P"
+          ]
+        },
+        {
+          "title": "Unit-6.0: Matlab/Python Lib",
+          "hours": null,
+          "topics": [
+            "Introduction to Matlab/Python",
+            "Arrays and array operations",
+            "Functions and Files",
+            "Study of neural network toolbox and fuzzy logic toolbox",
+            "Simple implementation of Artificial Neural Network and Fuzzy Logic"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Program Elective Course-II: Distributed Database",
+      "code": "152608",
+      "modules": [
+        {
+          "title": "Unit-1.0: Concept And Overview Distributed Database System",
+          "hours": null,
+          "topics": [
+            "What is Distributed Database System (DDBS)",
+            "Features of DDBS",
+            "Promises of DDBS",
+            "Design issue in DDBS",
+            "Distributed DBMS architecture:- Client/server System",
+            "Peer-to-Peer",
+            "Multi-Database system"
+          ]
+        },
+        {
+          "title": "Unit-2.0: Distributed Database Design",
+          "hours": null,
+          "topics": [
+            "Distributed database design concept",
+            "Objective of Data Distribution",
+            "Data Fragmentation",
+            "The allocation of fragment",
+            "Transparencies in Distributed Database Design"
+          ]
+        },
+        {
+          "title": "Unit-3.0: Distributed Transaction And Concurrency Control",
+          "hours": null,
+          "topics": [
+            "Basic concept of Transaction management",
+            "Objective Distributed transaction management",
+            "Model for Transaction management Distributed Concurrency control:- Objective",
+            "Concurrency control anomalies",
+            "Distributed Serializability",
+            "Locking based algorithm"
+          ]
+        },
+        {
+          "title": "Unit-4.0: Distributed Deadlock and Recovery",
+          "hours": null,
+          "topics": [
+            "Introduction to Deadlock",
+            "Distributed Deadlock prevention",
+            "Avoidance",
+            "Detection and recovery",
+            "Two-Phase and Three-Phase Commit Protocol"
+          ]
+        },
+        {
+          "title": "Unit-5.0: Distributed Query Processing And Optimization",
+          "hours": null,
+          "topics": [
+            "Concepts",
+            "Objective",
+            "And phases of distributed query processing",
+            "Join strategies in fragment relation",
+            "Global query optimization"
+          ]
+        },
+        {
+          "title": "Unit-6.0: Heterogeneous Database",
+          "hours": null,
+          "topics": [
+            "Architecture of Heterogeneous Database",
+            "Database Integration: Schema Translation and schema Integration",
+            "Query processing issues in Heterogeneous database"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Program Elective Course-II: Mobile and Wireless Computing",
+      "code": "152609",
+      "modules": [
+        {
+          "title": "Unit-1.0: Introduction to Wireless Networks",
+          "hours": null,
+          "topics": [
+            "Applications",
+            "History",
+            "Simplified Reference Model",
+            "Wireless transmission",
+            "Frequencies",
+            "Signals",
+            "Antennas",
+            "Signal propagation",
+            "Multiplexing",
+            "Modulation",
+            "Spread spectrum",
+            "Cellular Systems"
+          ]
+        },
+        {
+          "title": "Unit-2.0: MAC",
+          "hours": null,
+          "topics": [
+            "Motivation",
+            "SDMA",
+            "FDMA",
+            "TDMA",
+            "CDMA"
+          ]
+        },
+        {
+          "title": "Unit-3.0: Telecommunication Systems",
+          "hours": null,
+          "topics": [
+            "GSM",
+            "DECT",
+            "TETRA. UMTS",
+            "MT-2000"
+          ]
+        },
+        {
+          "title": "Unit-4.0: Wireless LAN",
+          "hours": null,
+          "topics": [
+            "Infrared Vs Radio transmission",
+            "Infrastructure",
+            "Adhoc Network",
+            "802.11",
+            "HIPERLAN",
+            "Bluetooth",
+            "Mobile Network Layer",
+            "Mobile IP",
+            "Dynamic Host Configuration Protocol"
+          ]
+        },
+        {
+          "title": "Unit-5.0: Adhoc Networks",
+          "hours": null,
+          "topics": [
+            "Adhoc Networks",
+            "Mobile Transport Layer",
+            "Traditional TCP",
+            "Indirect TCP",
+            "Snooping TCP",
+            "Mobile TCP",
+            "Fast retransmit / Fast recovery",
+            "Transmission / Time-out freezing",
+            "Selective retransmission",
+            "Transaction Oriented TCP"
+          ]
+        },
+        {
+          "title": "Unit-6.0: Support for Mobility",
+          "hours": null,
+          "topics": [
+            "Support for Mobility",
+            "File Systems",
+            "WWW",
+            "Wireless Application Protocol"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Program Elective Course-II: Cloud Computing",
+      "code": "152610",
+      "modules": [
+        {
+          "title": "Unit-1.0: Introduction",
+          "hours": null,
+          "topics": [
+            "Distributed Computing and Enabling Technologies",
+            "Cloud Fundamentals: Cloud Definition",
+            "Evolution",
+            "Architecture",
+            "Applications",
+            "Deployment models",
+            "And service models"
+          ]
+        },
+        {
+          "title": "Unit-2.0: Virtualization",
+          "hours": null,
+          "topics": [
+            "Issues with virtualization",
+            "Virtualization technologies and architectures",
+            "Internals of virtual machine monitors/hypervisors",
+            "Virtualization of data centers",
+            "And Issues with Multi-tenancy"
+          ]
+        },
+        {
+          "title": "Unit-3.0: Implementation",
+          "hours": null,
+          "topics": [
+            "Study of Cloud computing Systems like Amazon EC2 and S3",
+            "Google App Engine",
+            "And Microsoft Azure",
+            "Build Private/Hybrid Cloud using open source tools",
+            "SLA management"
+          ]
+        },
+        {
+          "title": "Unit-4.0: Resource Management",
+          "hours": null,
+          "topics": [
+            "Cloud resource provisioning plan (advance reservation, on demand plan, spot instances)",
+            "Various scheduling and load balancing techniques to improve QoS parameters",
+            "Resource Optimization algorithms",
+            "Task migration and VM migration technique"
+          ]
+        },
+        {
+          "title": "Unit-5.0: Security",
+          "hours": null,
+          "topics": [
+            "Vulnerability Issues and Security Threats",
+            "Application-level Security",
+            "Data level Security",
+            "And Virtual Machine level Security",
+            "Infrastructure Security",
+            "And Multi-tenancy Issues"
+          ]
+        },
+        {
+          "title": "Unit-6.0: Advances",
+          "hours": null,
+          "topics": [
+            "Green Cloud",
+            "Mobile Cloud Computing",
+            "Fog Computing",
+            "Internet of Things"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Program Elective Course-II: Data Mining",
+      "code": "152611",
+      "modules": [
+        {
+          "title": "Unit-1.0: Data Warehousing and Business Analysis",
+          "hours": null,
+          "topics": [
+            "Data warehousing Components",
+            "Building a Data warehouse",
+            "Data Warehouse Architecture",
+            "DBMS Schemas for Decision Support Data Extraction",
+            "Cleanup",
+            "And Transformation Tools",
+            "Metadata reporting Query tools and Applications Online Analytical Processing (OLAP)",
+            "OLAP and Multidimensional Data Analysis"
+          ]
+        },
+        {
+          "title": "Unit-2.0: Data Mining",
+          "hours": null,
+          "topics": [
+            "Data Mining Functionalities",
+            "Data Preprocessing",
+            "Data Cleaning",
+            "Data Integration and Transformation",
+            "Data Reduction",
+            "Data Discretization and Concept Hierarchy Generation",
+            "Architecture of a Typical Data Mining Systems",
+            "Classification of Data Mining Systems"
+          ]
+        },
+        {
+          "title": "Unit-3.0: Association Rule Mining",
+          "hours": null,
+          "topics": [
+            "Efficient and Scalable Frequent Item set Mining Methods",
+            "Mining Various Kinds of Association Rules",
+            "Association Mining to Correlation Analysis",
+            "Constraint Based Association Mining"
+          ]
+        },
+        {
+          "title": "Unit-4.0: Classification and Prediction",
+          "hours": null,
+          "topics": [
+            "Issues Regarding Classification and Prediction",
+            "Classification by Decision Tree Introduction",
+            "Bayesian Classification",
+            "Rule Based Classification",
+            "Classification by Back propagation",
+            "Support Vector Machines",
+            "Associative Classification",
+            "Lazy Learners",
+            "Other Classification Methods Prediction Accuracy and Error Measures",
+            "Evaluating the Accuracy of a Classifier or Predictor",
+            "Ensemble Methods",
+            "Model Section"
+          ]
+        },
+        {
+          "title": "Unit-5.0: Cluster Analysis",
+          "hours": null,
+          "topics": [
+            "Types of Data in Cluster Analysis",
+            "A Categorization of Major Clustering Methods Partitioning Methods",
+            "Hierarchical methods",
+            "Density-Based Methods",
+            "Grid-Based Methods",
+            "Model-Based Clustering Methods",
+            "Clustering High-Dimensional Data",
+            "Constraint-Based Cluster Analysis Outlier Analysis"
+          ]
+        },
+        {
+          "title": "Unit-6.0: Mining Object, Spatial, Multimedia, Text and Web Data",
+          "hours": null,
+          "topics": [
+            "Multidimensional Analysis and Descriptive Mining of Complex Data Objects",
+            "Spatial Data Mining",
+            "Multimedia Data Mining",
+            "Text Mining",
+            "Mining the World Wide Web"
+          ]
+        }
+      ]
+    }
+  ]
+}

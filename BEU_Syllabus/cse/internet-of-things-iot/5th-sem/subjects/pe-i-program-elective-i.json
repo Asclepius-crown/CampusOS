@@ -1,0 +1,292 @@
+{
+  "title": "Program Elective-I",
+  "code": "PE-I",
+  "category": "elective",
+  "unitCount": 5,
+  "units": [],
+  "electiveOptions": [
+    {
+      "title": "Ad-hoc & Sensor Networks",
+      "code": "AHNS",
+      "modules": [
+        {
+          "title": "Unit-1.0 Introduction to Ad Hoc and Sensor Networks:",
+          "hours": null,
+          "topics": [
+            "Characteristics of ad hoc wireless networks, Applications of ad hoc networks, Challenges in ad hoc networks, Wireless sensor networks (WSN) – Characteristics and applications, Design issues in WSN, Sensor network architecture – Layered architecture, Cross-layer design"
+          ]
+        },
+        {
+          "title": "Unit-2.0 MAC Protocols for Ad Hoc and Sensor Networks:",
+          "hours": null,
+          "topics": [
+            "Fundamentals of MAC design, Issues in designing MAC protocols, MAC protocols for ad hoc networks – Contention-based protocols (Aloha, CSMA, MACA, MACAW), Scheduling-based MAC protocols, MAC protocols for WSN – S-MAC, T-MAC, B-MAC, X-MAC, Energy-efficient MAC protocols"
+          ]
+        },
+        {
+          "title": "Unit-3.0 Routing Protocols in Ad Hoc and Sensor Networks:",
+          "hours": null,
+          "topics": [
+            "Challenges in routing, Proactive vs",
+            "Reactive routing, Ad hoc routing protocols – AODV, DSR, DSDV, OLSR, Hybrid routing (ZRP), Hierarchical routing, Geographic routing, Routing protocols for WSN – Flooding, SPIN, LEACH, TEEN, Directed diffusion, Geographic and Energy-Aware Routing (GEAR)"
+          ]
+        },
+        {
+          "title": "Unit-4.0 Transport and Energy Management in Wireless Sensor Networks:",
+          "hours": null,
+          "topics": [
+            "Issues in transport protocols, TCP over ad hoc networks, Transport protocols for WSN – CODA, RMST, PSFQ, ESRT, Energy-efficient routing in WSN, Data aggregation, Clustering techniques for WSN, Energy harvesting in sensor networks, Sleep-wake scheduling algorithms"
+          ]
+        },
+        {
+          "title": "Unit-5.0 Localization, Synchronization, and Data Dissemination in WSN:",
+          "hours": null,
+          "topics": [
+            "Localization techniques – GPS-based localization, Range-based localization (RSSI, TOA, TDOA, AOA), Range-free localization (Centroid, DV-Hop, APIT), Time synchronization in WSN – RBS, TPSN, Data dissemination and query processing in WSN, Mobile sink-based data collection"
+          ]
+        },
+        {
+          "title": "Unit-6.0 Security and Emerging Trends in Ad Hoc and Sensor Networks :",
+          "hours": null,
+          "topics": [
+            "Security issues in ad hoc and sensor networks, Attack models – Eavesdropping, Sybil attack, Blackhole, Wormhole, Intrusion detection in WSN, Secure routing in ad hoc networks, Privacy-preserving techniques, Emerging trends – Mobile ad hoc networks (MANETs), Vehicular ad hoc networks (VANETs), Cognitive radio sensor networks (CRSN), AI/ML applications in WSN"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "High Performance Computing",
+      "code": "HPC",
+      "modules": [
+        {
+          "title": "Unit-1.0 Introduction to Parallel Computing:",
+          "hours": null,
+          "topics": [
+            "Introduction to parallel computing, parallel processing terminology",
+            "Pipelining vs",
+            "data parallelism, control parallelism, scalability",
+            "Control parallel approach, data parallel approach, data parallel approach with I/O"
+          ]
+        },
+        {
+          "title": "Unit-2.0 PRAM Algorithms:",
+          "hours": null,
+          "topics": [
+            "Parallel reduction, prefix sums, list ranking, preorder tree traversal, merging two sorted lists, graph coloring",
+            "Reducing the number of processors",
+            "Problems defying fast solutions on PRAMs"
+          ]
+        },
+        {
+          "title": "Unit-3.0 Parallel Architectures:",
+          "hours": null,
+          "topics": [
+            "Thread-level and process-level parallel architectures",
+            "MIMD architectures, multi-threaded architectures",
+            "Distributed memory and shared memory MIMD architectures"
+          ]
+        },
+        {
+          "title": "Unit-4.0 Interconnection Networks, Mapping and Scheduling:",
+          "hours": null,
+          "topics": [
+            "Dynamic interconnection networks",
+            "Mapping data to processors on processor arrays and multicomputers",
+            "Dynamic load balancing on multicomputers",
+            "Static scheduling on UMA multiprocessors",
+            "Deadlock"
+          ]
+        },
+        {
+          "title": "Unit-5.0 Parallel Programming Models and Algorithm Analysis:",
+          "hours": null,
+          "topics": [
+            "Parallel programming models",
+            "Parallel programming on multiprocessors and multicomputers",
+            "Parallel algorithm structure",
+            "Analyzing parallel algorithms"
+          ]
+        },
+        {
+          "title": "Unit-6.0 Matrix, Sorting and Graph Algorithms:",
+          "hours": null,
+          "topics": [
+            "Elementary parallel algorithms",
+            "Matrix algorithms",
+            "Sorting algorithms",
+            "Graph algorithms"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Data Science for IoT",
+      "code": "DS4IoT",
+      "modules": [
+        {
+          "title": "Unit-1.0 Introduction to Data Science and IoT Analytics:",
+          "hours": null,
+          "topics": [
+            "Structured vs",
+            "unstructured data, quantitative vs",
+            "qualitative data",
+            "Four levels of data: nominal, ordinal, interval, ratio",
+            "Five steps of data science",
+            "Defining IoT analytics and its challenges, IoT analytics for the cloud",
+            "Types of analytics: streaming, time-series and prescriptive analytics"
+          ]
+        },
+        {
+          "title": "Unit-2.0 Python for Data Science:",
+          "hours": null,
+          "topics": [
+            "Python environment (Jupyter Notebook, Google Colab)",
+            "Data structures: lists, tuples, dictionaries",
+            "NumPy: arrays and matrix operations",
+            "Pandas: Series, DataFrames, indexing, filtering and grouping",
+            "Reading data from CSV files and IoT cloud platforms"
+          ]
+        },
+        {
+          "title": "Unit-3.0 Mathematics and Probability for Data Science:",
+          "hours": null,
+          "topics": [
+            "Vectors and matrices, basics of linear algebra, logarithms and exponents, set theory",
+            "Probability: basic definitions, conditional probability, rules of probability, Bayes' theorem, random variables"
+          ]
+        },
+        {
+          "title": "Unit-4.0 Statistics and IoT Data Exploration:",
+          "hours": null,
+          "topics": [
+            "Data collection strategies for IoT, data preprocessing of IoT data",
+            "Sampling, descriptive statistics: mean, standard deviation, skewness and kurtosis",
+            "Empirical rule, confidence intervals, hypothesis testing (basic)",
+            "Exploratory Data Analysis (EDA) of sensor data"
+          ]
+        },
+        {
+          "title": "Unit-5.0 Model Development and Communicating Data:",
+          "hours": null,
+          "topics": [
+            "Simple and multiple linear regression using scikit-learn",
+            "Model evaluation: residual plot, MSE, R²",
+            "Effective visualizations: scatter plot, line graph, bar chart, histogram, box plot, heat map",
+            "Correlation vs",
+            "causation, Simpson's paradox"
+          ]
+        },
+        {
+          "title": "Unit-6.0 IoT Analytics Applications and Emerging Trends:",
+          "hours": null,
+          "topics": [
+            "Economics of IoT analytics: cost and revenue opportunities, predictive maintenance",
+            "Emerging trends: edge analytics, digital twins (overview)",
+            "Applications of IoT analytics: healthcare, smart agriculture, weather forecasting, smart surveillance"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Mathematical Foundation for IoT",
+      "code": "MF4IoT",
+      "modules": [
+        {
+          "title": "Unit-1.0 Mathematical Logic and Set Theory:",
+          "hours": null,
+          "topics": [
+            "Propositional Logic: Statements, Connectives, Well-formed Formulas, Truth Tables, Tautologies Normal Forms, Predicate Logic: Quantifiers, Free and Bound Variables, Inference Theory, Set Theory: Operations on Sets, Principle of Inclusion-Exclusion, Relations (Equivalence, Partial Ordering), Hasse Diagrams"
+          ]
+        },
+        {
+          "title": "Unit-2.0 Number Theory and Algebraic Structures:",
+          "hours": null,
+          "topics": [
+            "Number Theory: Congruences, Modular Arithmetic, Fermat’s Theorem, Euler’s Theorem, Chinese Remainder Theorem, Algebraic Structures: Groups, Subgroups, Cosets, Normal Subgroups, Lagrange’s Theorem, Rings, Fields, Homomorphism & Isomorphism"
+          ]
+        },
+        {
+          "title": "Unit-3.0 Probability and Statistics for IoT:",
+          "hours": null,
+          "topics": [
+            "Counting Principles: Permutations and Combinations, Binomial Theorem, Probability: Conditional Probability, Bayes' Theorem, Random Variables: Discrete & Continuous, Expectation, Variance, Distributions: Binomial, Poisson, Normal Distributions, Moment Generating Functions, Inequalities: Markov’s and Chebyshev’s Inequalities"
+          ]
+        },
+        {
+          "title": "Unit-4.0 Graph Theory and Network Structures:",
+          "hours": null,
+          "topics": [
+            "Graph Basics: Eulerian & Hamiltonian Graphs, Adjacency & Incidence Matrices, Graph 7 hrs",
+            "7 hrs",
+            "Traversals: BFS, DFS, Shortest Path (Dijkstra’s, Floyd-Warshall), Graph Coloring & Covering: Chromatic Number, Planar Graphs, Kuratowski's Theorem, Trees: Spanning Trees, Prim’s & Kruskal’s Algorithms, Weighted Trees, Max-Flow Min-Cut Theorem"
+          ]
+        },
+        {
+          "title": "Unit-5.0 Recurrence Relations and Generating Functions:",
+          "hours": null,
+          "topics": [
+            "Recurrence Relations: Generating Functions, Function of Sequences, Partial Fractions, Calculating Coefficient of Generating Functions, Solving Homogeneous & Non Homogeneous Recurrence Relations"
+          ]
+        },
+        {
+          "title": "Unit-6.0 Linear Algebra for IoT and Data Analysis:",
+          "hours": null,
+          "topics": [
+            "Vector Spaces: Basis, Dimension, Linear Transformations, Matrices: Rank, Determinants, Inverse, Eigenvalues & Eigenvectors, Orthogonality: Gram-Schmidt Process, QR Factorization, Applications in IoT: PCA for Data Reduction, SVD for Signal Processing"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Software Engineering",
+      "code": "SE",
+      "modules": [
+        {
+          "title": "Unit-1.0 Introduction:",
+          "hours": null,
+          "topics": [
+            "Propositional Logic: Statements, Connectives, Well-formed Formulas, Truth Tables, Tautologies What is Software Engineering and its history, software crisis, Evolution of a Programming System Product, Characteristics of Software, Brooks’ No Silver Bullet, and Software Myths, Software Development Life Cycles: Software Development Process, The Code-and-Fix model, The Waterfall model, The Evolutionary Model, The Incremental Implementation, Prototyping, The Spiral Model, Software Reuse, Critical Comparisons of SDLC models, An Introduction to Non-Traditional Software Development Process: Rational Unified Process, Rapid Application Development, Agile Development Process"
+          ]
+        },
+        {
+          "title": "Unit-2.0 Requirements:",
+          "hours": null,
+          "topics": [
+            "Importance of Requirement Analysis, User Needs, Software Features and Software Requirements, Classes of User Requirements: Enduring and Volatile, Sub phases of Requirement Analysis, Functional and Nonfunctional requirements, Barriers to Eliciting User requirements, The software requirements document and SRS standards, Requirements ngineering, Case Study of SRS for a Real Time System",
+            "Tools for Requirements Gathering: Document Flow Chart, Decision Table, Decision Tree, Introduction to nontraditional Requirements"
+          ]
+        },
+        {
+          "title": "Unit-3.0 Software Design:",
+          "hours": null,
+          "topics": [
+            "Goals of good software design, Design strategies and methodologies, Data oriented software design, Coupling, Cohesion, Modular structure, Packaging, Structured Analysis: DFD, Data Dictionary, Structured Design: Structure chart, Object oriented design, Top-down and bottom-up approach, UML, UML Diagrams, Design patterns"
+          ]
+        },
+        {
+          "title": "Unit-4.0 Software Project Management:",
+          "hours": null,
+          "topics": [
+            "Overview of Project Manager Responsibilities & project planning, Software Measurement and Metrics: Line of Code (LOC), Function Point (FP) based measures, Various Size Oriented Measures: Halstead's software science, Project Size estimation Metrics Project Estimation, Techniques, COCOMO, Staffing Level Estimation, Scheduling, Organization & Team Structures Staffing, Risk Management"
+          ]
+        },
+        {
+          "title": "Unit-5.0 Software Coding & Testing:",
+          "hours": null,
+          "topics": [
+            "Recurrence Relations: Generating Functions, Function of Sequences, Partial Fractions, Calculating Development: Selecting a language, Coding guidelines, Writing code, Code documentation",
+            "Testing process, Design of test cases, Functional Testing: Boundary value analysis, Equivalence class testing, Decision table testing, Cause effect graphing, Structural testing, Cyclomatic Complexity Measures: Control flow graphs, Path testing, Data flow and mutation testing, Unit testing, Integration and system testing, Debugging, Alpha & beta testing, testing tools & standards"
+          ]
+        },
+        {
+          "title": "Unit-6.0 Software Maintenance:",
+          "hours": null,
+          "topics": [
+            "Management of maintenance, Maintenance process, Maintenance models, Regression testing, Reverse engineering, Software reengineering, Configuration management, documentation",
+            "Software Reliability & Quality Management: Introduction to reliability and metrics to reliability measure, Overview of S/W Quality management System ISO 9000, SEI CMM"
+          ]
+        }
+      ]
+    }
+  ]
+}

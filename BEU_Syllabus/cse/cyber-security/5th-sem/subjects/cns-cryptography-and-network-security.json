@@ -1,0 +1,51 @@
+{
+  "title": "Cryptography and Network Security",
+  "code": "CNS",
+  "category": "theory",
+  "unitCount": 6,
+  "units": [
+    {
+      "title": "Unit-1.0:",
+      "hours": null,
+      "topics": [
+        "Security Services, Mechanisms and Attacks, TheOSI Security Architecture, A Model for Network Security",
+        "Symmetric Cipher Model, Substitution Techniques, Transposition Techniques, Rotol Machines, Steganography"
+      ]
+    },
+    {
+      "title": "Unit-2.0:",
+      "hours": null,
+      "topics": [
+        "Simplified DES, Block Cipher Principles, The Data Encryption Standard, The Strength of DES, Differential and Linear Cryptanalysis, Block Cipher Design Principles, Block Cipher Modes of Operation"
+      ]
+    },
+    {
+      "title": "Unit-3.0: Finite Fields and Confidentiality:",
+      "hours": null,
+      "topics": [
+        "Groups, Rings, and Fields, Modular Arithmetic, Euclid’s Algorithm, Finite Fields of the Form GF (p), Polynomial arithmetic, Finite Fields of the Form GF(2”), Placement of Encryption Function, Traffic Confidentially, Key Distribution, Random Number Generation"
+      ]
+    },
+    {
+      "title": "Unit-4.0: Encryption Standard and Ciphers:",
+      "hours": null,
+      "topics": [
+        "Evaluation criteria for AES, AES cipher, Multiple encryption and Triple DES, Block cipher Modes of operation, Stream ciphers and RCG"
+      ]
+    },
+    {
+      "title": "Unit-5.0: Number Theory and Public-Key Cryptography:",
+      "hours": null,
+      "topics": [
+        "Prime Numbers, Fermat’s and Euler’s Theorems, Testing for Primality, The Chinese Remainder Theorem, Discrete Logarithms, Principles of Public-Key Cryptosystems, The RSA Algorithm"
+      ]
+    },
+    {
+      "title": "Unit-6.0:",
+      "hours": null,
+      "topics": [
+        "Message Authentication, Function, Algorithms and Digital System: Authentication Requirements, Authentication Functions, Message Authentication Codes, Hash Functions, Security of Hash Functions and MACs, Secure Hash Algorithm, HMAC, Digital Signatures, Authentication Protocols"
+      ]
+    }
+  ]
+}

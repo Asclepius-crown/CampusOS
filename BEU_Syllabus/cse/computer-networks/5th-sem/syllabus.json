@@ -1,0 +1,1007 @@
+{
+  "branch": "Computer Science & Eng. (CSE)",
+  "branchSlug": "cse",
+  "track": "Computer Networks",
+  "trackSlug": "computer-networks",
+  "semester": "5th Semester",
+  "semesterSlug": "5th-sem",
+  "url": "https://www.beuconnect.in/syllabus/cse/5th-sem?track=Computer%20Networks",
+  "scrapedAt": "2026-12-09T10:32:14.311Z",
+  "creditsTable": [
+    {
+      "title": "Database Management System",
+      "code": "156501",
+      "l": "3",
+      "t": "0",
+      "p": "0",
+      "credits": "3"
+    },
+    {
+      "title": "Computer Network",
+      "code": "156502",
+      "l": "3",
+      "t": "0",
+      "p": "0",
+      "credits": "3"
+    },
+    {
+      "title": "Automata Theory & Compiler Design",
+      "code": "156503",
+      "l": "3",
+      "t": "0",
+      "p": "0",
+      "credits": "3"
+    },
+    {
+      "title": "Cryptography and Network Security",
+      "code": "156504",
+      "l": "3",
+      "t": "0",
+      "p": "0",
+      "credits": "3"
+    },
+    {
+      "title": "Seminar",
+      "code": "156505",
+      "l": "0",
+      "t": "1",
+      "p": "0",
+      "credits": "1"
+    },
+    {
+      "title": "Program Electives Courses-I",
+      "code": "156506-156510",
+      "l": "3",
+      "t": "0",
+      "p": "0",
+      "credits": "3"
+    },
+    {
+      "title": "Professional Practice, Law & Ethics",
+      "code": "-",
+      "l": "0",
+      "t": "3",
+      "p": "0",
+      "credits": "0"
+    },
+    {
+      "title": "Summer Entrepreneurship-II",
+      "code": "156511P",
+      "l": "-",
+      "t": "-",
+      "p": "-",
+      "credits": "6"
+    },
+    {
+      "title": "NPTEL Course",
+      "code": "156512P",
+      "l": "0",
+      "t": "0",
+      "p": "4",
+      "credits": "2"
+    },
+    {
+      "title": "Database Management System Lab",
+      "code": "156501P",
+      "l": "0",
+      "t": "0",
+      "p": "4",
+      "credits": "2"
+    },
+    {
+      "title": "Computer Network Lab",
+      "code": "156502P",
+      "l": "0",
+      "t": "0",
+      "p": "2",
+      "credits": "1"
+    }
+  ],
+  "totalCredits": 27,
+  "courses": [
+    {
+      "title": "Database Management System",
+      "code": "156501",
+      "category": "theory",
+      "unitCount": 6,
+      "units": [
+        {
+          "title": "Unit 1.0: Database system architecture",
+          "hours": null,
+          "topics": [
+            "Data Abstraction",
+            "Data Independence",
+            "Data Definition Language (DDL)",
+            "Data Manipulation Language (DML)",
+            "Data models: Entity-relationship model",
+            "Network model",
+            "Relational and object oriented data models",
+            "Integrity constraints",
+            "Data manipulation operations"
+          ]
+        },
+        {
+          "title": "Unit 2.0: Relational query languages",
+          "hours": null,
+          "topics": [
+            "Relational algebra",
+            "Tuple and domain relational calculus",
+            "SQL3",
+            "DDL and DML constructs",
+            "Open source and Commercial DBMS - MYSQL, ORACLE, DB2, SQL server",
+            "Relational database design: Domain and data dependency",
+            "Armstrong's axioms",
+            "Normal forms",
+            "Dependency preservation",
+            "Lossless design",
+            "Query processing and optimization: Evaluation of relational algebra expressions",
+            "Query equivalence",
+            "Join strategies",
+            "Query optimization algorithms"
+          ]
+        },
+        {
+          "title": "Unit 3.0: Storage strategies",
+          "hours": null,
+          "topics": [
+            "Indices",
+            "B-trees",
+            "Hashing"
+          ]
+        },
+        {
+          "title": "Unit 4.0: Transaction processing",
+          "hours": null,
+          "topics": [
+            "Concurrency control",
+            "ACID property",
+            "Serializability of scheduling",
+            "Locking and timestamp based schedulers",
+            "Multi-version and optimistic Concurrency Control schemes",
+            "Database recovery"
+          ]
+        },
+        {
+          "title": "Unit 5.0: Database Security",
+          "hours": null,
+          "topics": [
+            "Authentication",
+            "Authorization and access control",
+            "DAC",
+            "MAC and RBAC models",
+            "Intrusion detection",
+            "SQL injection"
+          ]
+        },
+        {
+          "title": "Unit 6.0: Advanced topics",
+          "hours": null,
+          "topics": [
+            "Object oriented and object relational databases",
+            "Logical databases",
+            "Web databases",
+            "Distributed databases",
+            "Data warehousing and data mining"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Computer Network",
+      "code": "156502",
+      "category": "theory",
+      "unitCount": 6,
+      "units": [
+        {
+          "title": "Unit 1.0",
+          "hours": null,
+          "topics": [
+            "Overview of Data Communication and Networking: OSI Reference Model",
+            "TCP/IP Protocol Suite",
+            "Network Architecture and Physical Topology"
+          ]
+        },
+        {
+          "title": "Unit 2.0",
+          "hours": null,
+          "topics": [
+            "Physical Layer: Analog and Digital Signals",
+            "Transmission Impairment",
+            "Data Rate Limits",
+            "Performance Analysis of a Network",
+            "Representation and Synchronization of Bits",
+            "Analog and Digital Transmission",
+            "Multiplexing and Spreading Techniques",
+            "Guided Transmission Media",
+            "Circuit",
+            "Packet and Virtual Circuit Switching"
+          ]
+        },
+        {
+          "title": "Unit 3.0",
+          "hours": null,
+          "topics": [
+            "Data Link Layer: Framing",
+            "Flow and Error Control (Noiseless and Noisy Channels Protocols)",
+            "PointToPoint Protocol",
+            "Random Access protocols (Pure/slotted ALOHA, CSMA/CD, CSMA/CA)",
+            "Controlled Access Protocol (Bit-Map, Polling and Token Passing)",
+            "Channelization (TDMA, FDMA, CDMA)",
+            "Physical Addressing and Ethernet",
+            "Connecting LANs and Virtual LANs"
+          ]
+        },
+        {
+          "title": "Unit 4.0",
+          "hours": null,
+          "topics": [
+            "Network Layer: Internet Protocol version 4 and 6",
+            "Address Mapping (ARP, RARP, BOOTP and DHCP)",
+            "ICMP and IGMP",
+            "Routing Algorithms"
+          ]
+        },
+        {
+          "title": "Unit 5.0",
+          "hours": null,
+          "topics": [
+            "Transport Layer: UDP",
+            "TCP",
+            "Congestion Control and QoS",
+            "Client-Server Model and Socket Interface"
+          ]
+        },
+        {
+          "title": "Unit 6.0",
+          "hours": null,
+          "topics": [
+            "Application Layer: DNS",
+            "Remote Logging",
+            "Electronic Mail (SMTP, POP)",
+            "FTP",
+            "Introduction to WWW and HTTP"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Automata Theory & Compiler Design",
+      "code": "156503",
+      "category": "theory",
+      "unitCount": 6,
+      "units": [
+        {
+          "title": "Unit 1.0",
+          "hours": null,
+          "topics": [
+            "Formal Language and Regular Expressions: Languages",
+            "Definition Languages regular expressions",
+            "Finite Automata - DFA",
+            "NFA",
+            "Conversion of regular expression to NFA",
+            "NFA to DFA"
+          ]
+        },
+        {
+          "title": "Unit 2.0",
+          "hours": null,
+          "topics": [
+            "Applications of Finite Automata to lexical analysis",
+            "Lex tools",
+            "Context Free grammars and parsing: Context free grammars",
+            "Derivation",
+            "Parse trees",
+            "Ambiguity LL(K) grammars and LL(1) parsing"
+          ]
+        },
+        {
+          "title": "Unit 3.0",
+          "hours": null,
+          "topics": [
+            "Bottom up parsing handle pruning LR Grammar Parsing",
+            "LALR parsing",
+            "Parsing ambiguous grammars",
+            "YACC programming specification",
+            "Semantics: Syntax directed translation",
+            "S-attributed and L-attributed grammars",
+            "Intermediate code - abstract syntax tree",
+            "Translation of simple statements and control flow statements"
+          ]
+        },
+        {
+          "title": "Unit 4.0",
+          "hours": null,
+          "topics": [
+            "Context Sensitive features Chomsky hierarchy of languages and recognizers",
+            "Type checking",
+            "Type conversions",
+            "Equivalence of type expressions",
+            "Overloading of functions and operations"
+          ]
+        },
+        {
+          "title": "Unit 5.0",
+          "hours": null,
+          "topics": [
+            "Run time storage: Storage organization",
+            "Storage allocation strategies scope access to now local names",
+            "Parameters",
+            "Language facilities for dynamics storage allocation",
+            "Code optimization: Principal sources of optimization",
+            "Optimization of basic blocks",
+            "Peephole optimization",
+            "Flow graphs",
+            "Data flow analysis of flow graphs"
+          ]
+        },
+        {
+          "title": "Unit 6.0",
+          "hours": null,
+          "topics": [
+            "Code generation: Machine dependent code generation",
+            "Object code forms",
+            "Generic code generation algorithm",
+            "Register allocation and assignment",
+            "Using DAG representation of Blocks"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Cryptography and Network Security",
+      "code": "156504",
+      "category": "theory",
+      "unitCount": 6,
+      "units": [
+        {
+          "title": "Unit 1.0: Classical Encryption Techniques and Security Concepts",
+          "hours": null,
+          "topics": [
+            "Security Concepts: Introduction",
+            "The need for security",
+            "Security approaches",
+            "Principles of security",
+            "Types of Security attacks",
+            "Security services",
+            "Security Mechanisms",
+            "A model for Network Security",
+            "Cryptography Concepts and Techniques: Introduction",
+            "Plain text and cipher text",
+            "Substitution techniques",
+            "Transposition techniques",
+            "Encryption and decryption",
+            "Symmetric and asymmetric key cryptography",
+            "Stenography",
+            "Key range and key size",
+            "Possible types of attacks"
+          ]
+        },
+        {
+          "title": "Unit 2.0: Block Ciphers and Symmetric Key Cryptography",
+          "hours": null,
+          "topics": [
+            "Symmetric key Ciphers: Block Cipher principles- DES",
+            "AES",
+            "Blowfish",
+            "RC5",
+            "International Data Encryption Algorithm (IDEA)",
+            "Block Cipher Operation Modes",
+            "Stream ciphers - RC4"
+          ]
+        },
+        {
+          "title": "Unit 3.0: Number Theory and Asymmetric Key Cryptography",
+          "hours": null,
+          "topics": [
+            "Number Theory: Prime and Relatively Prime Numbers",
+            "Modular Arithmetic",
+            "Fermat's and Euler's Theorems",
+            "Testing for Primality",
+            "The Chinese Remainder Theorem",
+            "Discrete Logarithms",
+            "Asymmetric key Ciphers: Principles of Public Key Cryptosystems",
+            "The RSA Algorithm",
+            "Diffie Hellman Key Exchange",
+            "Elgamal encryption & decryption",
+            "Knapsack Algorithm"
+          ]
+        },
+        {
+          "title": "Unit 4.0: Cryptographic Hash Functions, Authentication, and Digital Signatures",
+          "hours": null,
+          "topics": [
+            "Cryptographic Hash Functions: Message Authentication",
+            "Secure Hash Algorithm (SHA-512)",
+            "Message authentication codes: Authentication requirements",
+            "HMAC",
+            "CMAC",
+            "Digital signatures",
+            "Elgamal Digital Signature Scheme",
+            "Key Management and Distribution: Symmetric Key Distribution Using Symmetric & Asymmetric Encryption",
+            "Distribution of Public Keys",
+            "Kerberos",
+            "X.509 Authentication Service",
+            "Public Key Infrastructure"
+          ]
+        },
+        {
+          "title": "Unit 5.0: Transport Layer Security and Wireless Network Security",
+          "hours": null,
+          "topics": [
+            "Transport-level Security: Web security considerations",
+            "Secure Socket Layer and Transport Layer Security",
+            "HTTPS",
+            "Secure Shell (SSH)",
+            "Wireless Network Security: Wireless Security",
+            "Mobile Device Security",
+            "IEEE 802.11 Wireless LAN",
+            "IEEE 802.11i Wireless LAN Security"
+          ]
+        },
+        {
+          "title": "Unit 6.0: E-Mail and IP Security: Concepts and Applications",
+          "hours": null,
+          "topics": [
+            "E-Mail Security: Pretty Good Privacy",
+            "S/MIME",
+            "IP Security: IP Security overview",
+            "IP Security architecture",
+            "Authentication Header",
+            "Encapsulating security payload",
+            "Combining security associations",
+            "Internet Key Exchange",
+            "Case Studies on Cryptography and security: Secure Multiparty Calculation",
+            "Virtual Elections",
+            "Single sign On",
+            "Secure Inter-branch Payment Transactions",
+            "Cross site Scripting Vulnerability"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Program Electives Courses-I",
+      "code": "156506-156510",
+      "category": "elective",
+      "unitCount": 5,
+      "units": [],
+      "electiveOptions": [
+        {
+          "title": "Program Elective-I: Software Engineering",
+          "code": "156506",
+          "modules": [
+            {
+              "title": "Unit 1.0: Introduction",
+              "hours": null,
+              "topics": [
+                "What is Software Engineering and its history",
+                "Software crisis",
+                "Evolution of a Programming System Product",
+                "Characteristics of Software",
+                "Brooks' No Silver Bullet",
+                "Software Myths",
+                "Software Development Life Cycles: Software Development Process",
+                "The Code-and-Fix model",
+                "The Waterfall model",
+                "The Evolutionary Model",
+                "The Incremental Implementation",
+                "Prototyping",
+                "The Spiral Model",
+                "Software Reuse",
+                "Critical Comparisons of SDLC models",
+                "An Introduction to Non-Traditional Software Development Process: Rational Unified Process",
+                "Rapid Application Development",
+                "Agile Development Process"
+              ]
+            },
+            {
+              "title": "Unit 2.0: Requirements",
+              "hours": null,
+              "topics": [
+                "Importance of Requirement Analysis",
+                "User Needs",
+                "Software Features and Software Requirements",
+                "Classes of User Requirements: Enduring and Volatile",
+                "Sub phases of Requirement Analysis",
+                "Functional and Nonfunctional requirements",
+                "Barriers to Eliciting User requirements",
+                "The software requirements document and SRS standards",
+                "Requirements engineering",
+                "Case Study of SRS for a Real Time System",
+                "Tools for Requirements Gathering: Document Flow Chart",
+                "Decision Table",
+                "Decision Tree",
+                "Introduction to nontraditional Requirements"
+              ]
+            },
+            {
+              "title": "Unit 3.0: Software Design",
+              "hours": null,
+              "topics": [
+                "Goals of good software design",
+                "Design strategies and methodologies",
+                "Data oriented software design",
+                "Coupling",
+                "Cohesion",
+                "Modular structure",
+                "Packaging",
+                "Structured Analysis: DFD",
+                "Data Dictionary",
+                "Structured Design: Structure chart",
+                "Object oriented design",
+                "Top-down and bottom-up approach",
+                "UML",
+                "UML Diagrams",
+                "Design patterns"
+              ]
+            },
+            {
+              "title": "Unit 4.0: Software Project Management",
+              "hours": null,
+              "topics": [
+                "Overview of Project Manager Responsibilities & project planning",
+                "Software Measurement and Metrics: Line of Code (LOC)",
+                "Function Point (FP) based measures",
+                "Various Size Oriented Measures: Halstead's software science",
+                "Project Size estimation Metrics Project Estimation",
+                "Techniques",
+                "COCOMO",
+                "Staffing Level Estimation",
+                "Scheduling",
+                "Organization & Team Structures Staffing",
+                "Risk Management"
+              ]
+            },
+            {
+              "title": "Unit 5.0: Software Coding & Testing",
+              "hours": null,
+              "topics": [
+                "Development: Selecting a language",
+                "Coding guidelines",
+                "Writing code",
+                "Code documentation",
+                "Testing process",
+                "Design of test cases",
+                "Functional Testing: Boundary value analysis",
+                "Equivalence class testing",
+                "Decision table testing",
+                "Cause effect graphing",
+                "Structural testing",
+                "Cyclomatic Complexity Measures: Control flow graphs",
+                "Path testing",
+                "Data flow and mutation testing",
+                "Integration and system testing",
+                "Debugging",
+                "Alpha & beta testing",
+                "Testing tools & standards"
+              ]
+            },
+            {
+              "title": "Unit 6.0: Software Maintenance",
+              "hours": null,
+              "topics": [
+                "Management of maintenance",
+                "Maintenance process",
+                "Maintenance models",
+                "Regression testing",
+                "Reverse engineering",
+                "Software reengineering",
+                "Configuration management",
+                "Documentation",
+                "Software Reliability & Quality Management: Introduction to reliability and metrics to reliability measure",
+                "Overview of S/W Quality management System ISO 9000",
+                "SEI CMM"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Program Elective-I: Pattern Recognition",
+          "code": "156507",
+          "modules": [
+            {
+              "title": "Unit 1.0: Introduction to Pattern Recognition",
+              "hours": null,
+              "topics": [
+                "Definition",
+                "Applications of Pattern Recognition",
+                "Supervised vs. Unsupervised Learning",
+                "Statistical vs. Structural Pattern Recognition",
+                "Pattern Recognition System Design",
+                "Overview of Feature Extraction and Selection"
+              ]
+            },
+            {
+              "title": "Unit 2.0: Statistical Pattern Recognition",
+              "hours": null,
+              "topics": [
+                "Bayes Decision Theory",
+                "Maximum Likelihood Estimation",
+                "Bayesian Classifier",
+                "Naïve Bayes Classifier",
+                "Parametric and Non-Parametric Approaches",
+                "K-Nearest Neighbors (KNN)",
+                "Probabilistic Graphical Models"
+              ]
+            },
+            {
+              "title": "Unit 3.0: Feature Extraction and Dimensionality Reduction",
+              "hours": null,
+              "topics": [
+                "Feature Selection Techniques",
+                "Principal Component Analysis (PCA)",
+                "Linear Discriminant Analysis (LDA)",
+                "Independent Component Analysis (ICA)",
+                "Singular Value Decomposition (SVD)",
+                "Feature Engineering for Pattern Recognition"
+              ]
+            },
+            {
+              "title": "Unit 4.0: Machine Learning for Pattern Recognition",
+              "hours": null,
+              "topics": [
+                "Support Vector Machines (SVM)",
+                "Decision Trees",
+                "Random Forest",
+                "Neural Networks (MLP, CNNs)",
+                "Deep Learning Approaches",
+                "Autoencoders",
+                "Performance Evaluation Metrics (Precision, Recall, F1-score, ROC Curve)"
+              ]
+            },
+            {
+              "title": "Unit 5.0: Clustering and Unsupervised Learning",
+              "hours": null,
+              "topics": [
+                "K-Means Clustering",
+                "Hierarchical Clustering",
+                "DBSCAN",
+                "Gaussian Mixture Models (GMM)",
+                "Self-Organizing Maps (SOM)",
+                "Hidden Markov Models (HMM)",
+                "Applications of Clustering in Pattern Recognition"
+              ]
+            },
+            {
+              "title": "Unit 6.0: Applications and Emerging Trends",
+              "hours": null,
+              "topics": [
+                "Pattern Recognition in Image Processing",
+                "Speech Recognition",
+                "Biometrics",
+                "Natural Language Processing (NLP)",
+                "Object Detection and Recognition",
+                "Al-driven Pattern Recognition",
+                "Ethical Considerations in Pattern Recognition"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Program Elective-I: Digital Signal Processing",
+          "code": "156508",
+          "modules": [
+            {
+              "title": "Unit 1.0: Discrete Fourier Transform (DFT)",
+              "hours": null,
+              "topics": [
+                "Z-transform and DTFT",
+                "Frequency domain sampling (Sampling of DTFT)",
+                "DFT and its inverse",
+                "Zero padding",
+                "DFT as a linear transformation (matrix method)",
+                "Properties",
+                "Spectrum analysis using DFT",
+                "Filtering of long data sequences using DFT: overlap save method",
+                "Overlap add method"
+              ]
+            },
+            {
+              "title": "Unit 2.0: Fast Fourier Transform (FFT)- Radix-2 FFT algorithms",
+              "hours": null,
+              "topics": [
+                "Decimation-in-time (DIT-FFT) algorithm",
+                "Decimation-in-frequency (DIF-FFT) algorithm",
+                "Inverse DFT using FFT algorithms",
+                "Goertzel algorithm",
+                "Chirp-z transform algorithm"
+              ]
+            },
+            {
+              "title": "Unit 3.0: Filter Concepts",
+              "hours": null,
+              "topics": [
+                "Frequency response and filter characteristics",
+                "Phase delay and group delay",
+                "Zero-phase filter",
+                "Linear-phase filter",
+                "Simple FIR filters",
+                "Simple IIR filters",
+                "All pass filter",
+                "Minimum-phase system",
+                "Averaging filter",
+                "Comb filter",
+                "Digital resonator",
+                "Notch filter",
+                "Digital sinusoidal oscillator"
+              ]
+            },
+            {
+              "title": "Unit 4.0: FIR and IIR Digital Filter",
+              "hours": null,
+              "topics": [
+                "Desirability of linear-phase filters",
+                "Frequency response of linear phase FIR filters",
+                "Filter specifications: absolute specifications",
+                "Relative specifications",
+                "Analog filter specifications",
+                "Design techniques: windowing",
+                "Frequency sampling method",
+                "Digital Hilbert transformer",
+                "Analog filters",
+                "Butterworth and Chebyshev approximation",
+                "Bilinear transformation method",
+                "Warping effect",
+                "Spectral transformation",
+                "Design of low pass",
+                "High pass",
+                "Band pass and band elimination filter"
+              ]
+            },
+            {
+              "title": "Unit 5.0: Realizations of Digital Filters",
+              "hours": null,
+              "topics": [
+                "FIR filter structures: direct form",
+                "Cascade form",
+                "Linear-phase form",
+                "FIR Lattice structure",
+                "IIR filter structures: direct form-I",
+                "Direct form-II",
+                "Cascade form",
+                "Parallel form",
+                "All pole lattice structure",
+                "Lattice-ladder (pole-zero) lattice structure"
+              ]
+            },
+            {
+              "title": "Unit 6.0: Multirate Signal Processing",
+              "hours": null,
+              "topics": [
+                "Decimation",
+                "Interpolation",
+                "The polyphase decomposition",
+                "Digital filter banks",
+                "Nyquist filters",
+                "Two-channel QMF"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Program Elective-I: Randomized Algorithms",
+          "code": "156509",
+          "modules": [
+            {
+              "title": "Unit 1.0: Basic Probability Theory",
+              "hours": null,
+              "topics": [
+                "Basic probability theory",
+                "Random variables",
+                "Expectation of a Random variable",
+                "Linearity of Expectation",
+                "Randomized complexity classes",
+                "Independent events",
+                "Limited independence"
+              ]
+            },
+            {
+              "title": "Unit 2.0: Simple Randomized Algorithms",
+              "hours": null,
+              "topics": [
+                "A simple Randomized algorithm for Min-cut problem and analysis",
+                "Randomized quicksort and analysis"
+              ]
+            },
+            {
+              "title": "Unit 3.0: Randomized Complexity Classes And Some More Randomized Algorithms",
+              "hours": null,
+              "topics": [
+                "Randomized Complexity Classes BPP and RP",
+                "Adleman's theorem",
+                "Randomization applied in Game theory",
+                "Minimax Principle",
+                "Lower bounds",
+                "Coupon collecting problem",
+                "Stable marriage problem",
+                "Proposal algorithm",
+                "Analysis"
+              ]
+            },
+            {
+              "title": "Unit 4.0: Analyzing Deviation From Expectation",
+              "hours": null,
+              "topics": [
+                "Calculating deviation from expectation: Tail bounds",
+                "Markov and Chebyshev inequalities",
+                "Chernoff's bounds",
+                "Algorithm for kth smallest element",
+                "Analysis"
+              ]
+            },
+            {
+              "title": "Unit 5.0: Derandomization Techniques",
+              "hours": null,
+              "topics": [
+                "Randomized algorithm for MAX-SAT and Max-cut problems",
+                "Derandomization using method of conditional probabilities and expectations"
+              ]
+            },
+            {
+              "title": "Unit 6.0: Probabilistic Method",
+              "hours": null,
+              "topics": [
+                "Hypercube routing algorithm",
+                "Probabilistic Method",
+                "The basic counting argument",
+                "The Expectation argument",
+                "Lovasz Local Lemma Proof",
+                "Explicit Constructions using the Local Lemma",
+                "Illustration and Applications"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Program Elective-I: Internet of Things",
+          "code": "156510",
+          "modules": [
+            {
+              "title": "Unit 1.0",
+              "hours": null,
+              "topics": [
+                "Introduction to IoT: Architectural Overview",
+                "Design principles and needed capabilities",
+                "IoT Applications",
+                "Sensing",
+                "Actuation",
+                "Basics of Networking",
+                "M2M and IoT Technology Fundamentals- Devices and gateways"
+              ]
+            },
+            {
+              "title": "Unit 2.0",
+              "hours": null,
+              "topics": [
+                "Data management",
+                "Business processes in IoT",
+                "Everything as a Service (XaaS)",
+                "Role of Cloud in IoT",
+                "Security aspects in IoT"
+              ]
+            },
+            {
+              "title": "Unit 3.0",
+              "hours": null,
+              "topics": [
+                "Elements of IoT: Hardware Components Computing (Arduino, Raspberry Pi)",
+                "Communication",
+                "Sensing",
+                "Actuation",
+                "I/O interfaces"
+              ]
+            },
+            {
+              "title": "Unit 4.0",
+              "hours": null,
+              "topics": [
+                "Software Components- Programming API's (using Python/Node.js/Arduino) for Communication",
+                "Protocols-MQTT",
+                "ZigBee",
+                "Bluetooth",
+                "CoAP",
+                "UDP",
+                "TCP"
+              ]
+            },
+            {
+              "title": "Unit 5.0",
+              "hours": null,
+              "topics": [
+                "IoT Application Development: Solution framework for IoT applications- Implementation of Device integration",
+                "Data acquisition and integration",
+                "Device data storage- Unstructured data storage on cloud/local server",
+                "Authentication",
+                "Authorization of devices"
+              ]
+            },
+            {
+              "title": "Unit 6.0",
+              "hours": null,
+              "topics": [
+                "IoT Case Studies: IoT case studies and mini projects based on Industrial automation",
+                "Transportation",
+                "Agriculture",
+                "Healthcare",
+                "Home Automation"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Database Management System Lab",
+      "code": "156501P",
+      "category": "lab",
+      "unitCount": 2,
+      "units": [
+        {
+          "title": "Topics Part 1",
+          "hours": null,
+          "topics": [
+            "Student should decide on a case study and formulate the problem statement.",
+            "Conceptual Designing using ER Diagrams (Identifying entities, attributes, keys and relationships between entities, cardinalities, generalization, specialization etc.) Note: Student is required to submit a document by drawing ER Diagram to the Lab teacher.",
+            "Converting ER Model to Relational Model (Represent entities and relationships in Tabular form, Represent attributes as columns, identifying keys) Note: Student is required to submit a document showing the database tables created from ER Model.",
+            "Normalization -To remove the redundancies and anomalies in the above relational tables, Normalize up to Third Normal Form.",
+            "Creation of Tables using SQL- Overview of using SQL tool, Data types in SQL, Creating Tables (along with Primary and Foreign keys), Altering Tables and Dropping Tables.",
+            "Practicing DML commands- Insert, Select, Update, Delete.",
+            "Practicing Queries using ANY, ALL, IN, EXISTS, NOT EXISTS, UNION, INTERSECT, CONSTRAINTS etc.",
+            "Practicing Sub queries (Nested, Correlated) and Joins (Inner, Outer and Equi).",
+            "Practice Queries using COUNT, SUM, AVG, MAX, MIN, GROUP BY, HAVING, VIEWS Creation and Dropping.",
+            "Practicing on Triggers - creation of trigger, Insertion using trigger, Deletion using trigger, Updating using trigger."
+          ]
+        },
+        {
+          "title": "Prescribed Experiments",
+          "hours": null,
+          "topics": []
+        }
+      ]
+    },
+    {
+      "title": "Computer Network Lab",
+      "code": "156502P",
+      "category": "lab",
+      "unitCount": 2,
+      "units": [
+        {
+          "title": "Topics Part 1",
+          "hours": null,
+          "topics": [
+            "Write a report that includes a diagram showing the topology, type of connection devices, and speed of the wired and wireless LAN in your organization. Also find out the MAC and IP addresses and the subnet mask of your computer.",
+            "Install and run a network diagnosis tool such as TCP dump or Wireshark. Start capturing packets on an active interface, open a browser and type the address of your favourite search engine. Wait till the page loads and stop capture. List out the type and number of each type of packets captured.",
+            "Write a program to create a server that listens to port 53 using stream sockets. Write a simple client program to connect to the server. Send a simple text message \"Hello\" from the client to the server and the server to the client and close the connection.",
+            "Write a program to create a chat server that listens to port 54 using stream sockets. Write a simple client program to connect to the server. Send multiple text messages from the client to the server and vice versa. When either party types \"Bye\", close the connection.",
+            "Write a program to create a server that listens to port 55 using stream sockets. Write a simple client program to connect to the server. The client should request for a text file and the server should return the file before terminating the connection.",
+            "Write a program to create a server that listens to port 56 using stream sockets. Write a simple client program to connect to the server. Run multiple clients that request the server for binary files. The server should service each client one after the other before terminating the connection.",
+            "Write a program to create a server that listens to port 57 using stream sockets. Write a simple client program to connect to the server. Run multiple clients that request the server for text files. The server should service all clients concurrently.",
+            "Write a program to create a server that listens to port 59 using datagram sockets. Write a simple client program that requests the server for a binary file. The server should service multiple clients concurrently and send the requested files in response.",
+            "Creation of sample network topologies using CISCO packet tracer.",
+            "Creation of a subnet, assignment of addresses and communication within and outside the subnet.",
+            "Error Detection using CRC (Python/Java): Implement the Cyclic Redundancy Check (CRC) algorithm for error detection in data transmission.",
+            "Hamming Code for Error Correction (Python/Java): Implement the Hamming Code algorithm to detect and correct single-bit errors in transmitted data.",
+            "Sliding Window Protocol (Python/Java): Simulate Stop-and-Wait and Go-Back-N ARQ protocols to demonstrate flow control in a network.",
+            "Selective Repeat ARQ (Python/Java): Implement the Selective Repeat ARQ protocol for reliable data transmission.",
+            "CSMA/CD and CSMA/CA Simulation (Python/Java): Simulate Carrier Sense Multiple Access with Collision Detection (CSMA/CD) and Collision Avoidance (CSMA/CA).",
+            "IPv4 and IPv6 Addressing (Python/Java): Implement a program to validate and classify IP addresses as IPv4 or IPv6.",
+            "ARP and RARP Implementation (Python/Java): Simulate Address Resolution Protocol (ARP) and Reverse Address Resolution Protocol (RARP).",
+            "BOOTP and DHCP Simulation (Python/Java): Implement the BOOTP and DHCP mechanisms for dynamic IP address allocation.",
+            "Routing Algorithms (Python/Java): Implement the Distance Vector Routing (DVR) and Link State Routing (LSR) algorithms.",
+            "TCP and UDP Simulation (Python/Java): Implement a client-server model to demonstrate TCP and UDP socket programming.",
+            "Congestion Control using Leaky Bucket Algorithm (Python/Java): Simulate the Leaky Bucket algorithm for congestion control.",
+            "Congestion Control using Token Bucket Algorithm (Python/Java): Implement the Token Bucket algorithm to regulate network traffic.",
+            "FTP and HTTP Simulation (Python/Java): Implement a program to simulate FTP file transfer and send HTTP GET/POST requests.",
+            "DNS Query Resolution (Python/Java): Write a program to perform DNS resolution and retrieve IP addresses for given domain names.",
+            "Email Client Simulation (Python/Java): Implement a basic email client that can send and receive messages using SMTP and POP3 protocols."
+          ]
+        },
+        {
+          "title": "Prescribed Experiments",
+          "hours": null,
+          "topics": []
+        }
+      ]
+    }
+  ]
+}

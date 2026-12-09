@@ -1,0 +1,348 @@
+{
+  "title": "Program Elective-II",
+  "code": "1197XX",
+  "category": "elective",
+  "unitCount": 6,
+  "units": [],
+  "electiveOptions": [
+    {
+      "title": "Computer Application in Construction Engineering and Management",
+      "code": "119702",
+      "modules": [
+        {
+          "title": "Unit 1.0 (7 hrs): Introduction to Computer Applications and Project Planning",
+          "hours": "7 hrs",
+          "topics": [
+            "Overview: Role of computers in the modern construction industry; impact of information technology",
+            "Fundamentals: Computer basics, hardware/software, operating systems overview as relevant to construction applications",
+            "Project Management Fundamentals: Introduction to project phases, stakeholders, and management functions (planning, scheduling, cost, quality, safety)",
+            "Scheduling Techniques: Manual methods of bar charts and Network diagrams (CPM/PERT) as a basis for computer application",
+            "Software Introduction: Overview of common construction management software (e.g., MS Project, Primavera P6)"
+          ]
+        },
+        {
+          "title": "Unit 2.0 (7 hrs): Project Planning and Scheduling Software",
+          "hours": "7 hrs",
+          "topics": [
+            "Software Application: Detailed exposure to planning and scheduling software (e.g., MS Project, Primavera)",
+            "Key Functions: Creating project networks, defining activities, assigning durations, estimating activity times, and identifying the critical path",
+            "Outputs and Analysis: Generating Gantt charts, network diagrams, and reports",
+            "Optimization: Calculating floats, analyzing project duration, and understanding time-cost trade-offs"
+          ]
+        },
+        {
+          "title": "Unit 3.0 (7 hrs): Resource Management and Cost Estimation",
+          "hours": "7 hrs",
+          "topics": [
+            "Resource Planning: Resource identification, allocation, leveling, and management using software tools",
+            "Cost Estimation: Principles of cost estimation and control; use of spreadsheets and dedicated software for quantity take-off and cost estimation",
+            "Financial Management: Introduction to construction accounting, cost control techniques, and management information systems (MIS)",
+            "Earned Value Management: Using software to track and control project costs and performance"
+          ]
+        },
+        {
+          "title": "Unit 4.0 (7 hrs): Specialized Software Applications in Construction",
+          "hours": "7 hrs",
+          "topics": [
+            "Building Information Modeling (BIM): Fundamentals of BIM, creating building information models, and its role in project management",
+            "Structural and Design Software: Overview and application of software like STAAD Pro or similar for structural analysis and design simulation",
+            "CAD Applications: Use of Computer-Aided Design in construction documentation and planning"
+          ]
+        },
+        {
+          "title": "Unit 5.0 (7 hrs): Legal and Risk Management, Data & Systems",
+          "hours": "7 hrs",
+          "topics": [
+            "Contract and Legal Aspects: Understanding the legal implications of contracts in the construction context, aided by information systems",
+            "Risk Management: Application of software in identifying, analyzing, and mitigating project risks",
+            "Database Management: Fundamentals of databases in managing large-scale construction data sets; data management in a networked environment",
+            "Emerging Technologies: Introduction to advanced topics like geographic information systems (GIS), GPS, and automation in construction"
+          ]
+        },
+        {
+          "title": "Unit 6.0 (7 hrs): Case Studies and Lab Exercises",
+          "hours": "7 hrs",
+          "topics": [
+            "Integrated Project Exercise: Hands-on application of learned software for a complete case study project (planning, scheduling, resource, cost, and BIM modeling)",
+            "Software Integration: Understanding data exchange and integration between different software platforms",
+            "Evaluation: Analyzing various project scenarios, updating project plans based on progress, and generating comprehensive reports for decision-making"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Internet of Things",
+      "code": "119703",
+      "modules": [
+        {
+          "title": "Unit 1.0: Introduction to IoT",
+          "hours": null,
+          "topics": [
+            "Architectural Overview, Design principles and needed capabilities",
+            "IoT Applications, Sensing, Actuation, Basics of Networking",
+            "M2M and IoT Technology Fundamentals- Devices and gateways, Data management, Business processes in IoT",
+            "Everything as a Service (XaaS), Role of Cloud in IoT, Security aspects in IoT"
+          ]
+        },
+        {
+          "title": "Unit 2.0: Elements of IoT",
+          "hours": null,
+          "topics": [
+            "Hardware Components - Computing (Arduino, Raspberry Pi), Communication, Sensing, Actuation, I/O interfaces",
+            "Software Components- Programming API's (using Python/Node.js/Arduino) for Communication",
+            "Protocols- MQTT, ZigBee, Bluetooth, CoAP, UDP, TCP"
+          ]
+        },
+        {
+          "title": "Unit 3.0: Networking and Protocols for IoT",
+          "hours": null,
+          "topics": [
+            "IPv4, IPv6, IP addressing in IoT Protocol Stack: Application, Transport, Network, Link layers",
+            "Application Layer Protocols: MQTT, CoAP, HTTP/HTTPS",
+            "Transport and Network Layer: TCP/UDP, 6LoWPAN",
+            "Data formats: JSON, XML"
+          ]
+        },
+        {
+          "title": "Unit 4.0: IoT Application Development",
+          "hours": null,
+          "topics": [
+            "Solution framework for IoT applications- Implementation of Device integration, Data acquisition and integration",
+            "Device data storage- Unstructured data storage on cloud/local server",
+            "Authentication, authorization of devices"
+          ]
+        },
+        {
+          "title": "Unit 5.0: IoT Security & Application Development",
+          "hours": null,
+          "topics": [
+            "Threats (DDoS, spoofing), encryption (AES), authentication (OAuth, JWT)",
+            "Device integration, Data acquisition, Storage Analytics",
+            "Certificate-based security, role-based access control (RBAC)"
+          ]
+        },
+        {
+          "title": "Unit 6.0: IoT Case Studies",
+          "hours": null,
+          "topics": [
+            "IoT case studies and mini projects based on Industrial automation, Transportation, Agriculture, Healthcare, Home Automation"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Optimization Techniques",
+      "code": "119704",
+      "modules": [
+        {
+          "title": "Unit 1.0 (7 hrs): Introduction to Optimization Techniques",
+          "hours": "7 hrs",
+          "topics": [
+            "Overview of optimization problems- unconstrained vs. constrained, Single variable vs multivariable Optimization",
+            "Types of optimizations - linear, nonlinear, discrete, continuous",
+            "Linear Programming: Formulation of linear programming problems, Graphical method for solving LP problems, Simplex method and its applications, Two Phase method"
+          ]
+        },
+        {
+          "title": "Unit 2.0 (7 hrs): Convex Functions",
+          "hours": "7 hrs",
+          "topics": [
+            "Definition and Basic Properties, First-order and Second-order Conditions, Epigraph and Sublevel Sets",
+            "Concave Functions, Definition and Basic Properties, First-order and Second-order Conditions, Hypograph and Superlevel Sets"
+          ]
+        },
+        {
+          "title": "Unit 3.0 (7 hrs): Hessian Matrix and Eigenvalues",
+          "hours": "7 hrs",
+          "topics": [
+            "Computation of Hessian Matrix, Eigenvalues and Definiteness, Using Eigenvalues to Determine Convexity or Concavity",
+            "Bordered Hessian Matrix- Second-order Conditions for Constrained Optimization",
+            "convex optimization problems, Quadratic Programming"
+          ]
+        },
+        {
+          "title": "Unit 4.0 (7 hrs): Introduction to nonlinear optimization problems",
+          "hours": "7 hrs",
+          "topics": [
+            "Types of nonlinear programming problems",
+            "Single variable optimization: Unimodal Function, Elimination Methods- Unrestricted search, Exhaustive Search",
+            "Multivariable optimization with no constraints, Multivariable Optimization with Equality Constraints, Multivariable Optimization with Inequality constraints"
+          ]
+        },
+        {
+          "title": "Unit 5.0 (7 hrs): Unconstrained Optimization Techniques",
+          "hours": "7 hrs",
+          "topics": [
+            "Introduction, Direct Search Methods, Random Search Methods",
+            "Indirect search (Descent) methods, Gradient of a function, Steepest Descent(Cauchy) Method, Newton's Method"
+          ]
+        },
+        {
+          "title": "Unit 6.0 (7 hrs): Modern Methods of Optimization",
+          "hours": "7 hrs",
+          "topics": [
+            "Introduction, Genetic Algorithms- Use case, Simulated Annealing- Use case",
+            "Particle Swarm Optimization- Use case, Ant Colony Optimization- Use case",
+            "Optimization of Fuzzy Systems- Use case, Neural-Network-Based Optimization- Use case"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "High Performance Computing",
+      "code": "119705",
+      "modules": [
+        {
+          "title": "Unit 1.0 (6 hrs): Overview of Grid Computing Technology",
+          "hours": "6 hrs",
+          "topics": [
+            "History of Grid Computing, High Performance Computing, Cluster Computing",
+            "Peer-to-Peer Computing, Internet Computing"
+          ]
+        },
+        {
+          "title": "Unit 2.0 (6 hrs): Grid Computing Model and Protocols",
+          "hours": "6 hrs",
+          "topics": [
+            "Types of Grids: Desktop Grids, Cluster Grids, Data Grids, High-Performance Grids",
+            "Applications and Architectures of High Performance Grids, High Performance Application Development Environment"
+          ]
+        },
+        {
+          "title": "Unit 3.0 (7 hrs): Open Grid Services Architecture",
+          "hours": "7 hrs",
+          "topics": [
+            "Introduction, Requirements, Capabilities, Security Considerations",
+            "GLOBUS Toolkit"
+          ]
+        },
+        {
+          "title": "Unit 4.0 (8 hrs): Overview of Cluster Computing",
+          "hours": "8 hrs",
+          "topics": [
+            "Cluster Computer and its Architecture, Clusters Classifications",
+            "Components for Clusters, Cluster Middleware and SSI, Resource Management and Scheduling",
+            "Programming, Environments and Tools, Cluster Applications, Cluster Systems"
+          ]
+        },
+        {
+          "title": "Unit 5.0 (8 hrs): Beowulf Cluster",
+          "hours": "8 hrs",
+          "topics": [
+            "The Beowulf Model, Application Domains, Beowulf System Architecture",
+            "Software Practices, Parallel Programming with MPL, Parallel Virtual Machine (PVM)"
+          ]
+        },
+        {
+          "title": "Unit 6.0 (7 hrs): Overview of Cloud Computing",
+          "hours": "7 hrs",
+          "topics": [
+            "Types of Cloud, Cyber infrastructure, Service Oriented Architecture",
+            "Cloud Computing Components: Infrastructure, Storage, Platform, Application, Services, Clients, Cloud Computing Architecture"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Operation Research",
+      "code": "119706",
+      "modules": [
+        {
+          "title": "Unit 1.0 (7 hrs): Features of O.R",
+          "hours": "7 hrs",
+          "topics": [
+            "Modeling in Operations Research, Classification of Models, General Solution Methods for O.R Models",
+            "Scientific Method in O.R, Methodology of O.R., Applications, Opportunities and Shortcomings of O.R"
+          ]
+        },
+        {
+          "title": "Unit 2.0 (7 hrs): Applications of operation research in economics",
+          "hours": "7 hrs",
+          "topics": [
+            "Finance and decision making, Formulation of Mathematical Model of Linear Programming Problem"
+          ]
+        },
+        {
+          "title": "Unit 3.0 (7 hrs): Graphical Solution",
+          "hours": "7 hrs",
+          "topics": [
+            "Solution of Linear Programming Problem by Graphical Method, Special Cases: (i) Alternate Optima (ii) Unbounded Solution (iii) Infeasible Solution",
+            "Simplex Method: Introduction to Simplex Method- Maximization and Minimization, Duality, primal to dual conversion only"
+          ]
+        },
+        {
+          "title": "Unit 4.0 (6 hrs): Game Theory",
+          "hours": "6 hrs",
+          "topics": [
+            "Two-Person Zero sum Games, Some Basic Terms, The Maximin-Minimax Principle, Games without Saddle Points (Mixed Strategies), Graphical solution of \\(2 \\times \\mathrm{n}\\) and \\(\\mathrm{m} \\times 2\\) Games, algebraic method",
+            "Queuing Theory: Introduction; Basic Definitions and Notations; Axiomatic Derivation of the Arrival & Departure (Poisson Queue). Pure Birth and Death Models; Poisson Queue Models: \\(\\mathrm{M} / \\mathrm{M} / 1: \\infty /\\mathrm{FIFO}\\) and \\(\\mathrm{M} / \\mathrm{M} / 1: \\mathrm{N} / \\mathrm{FIFO}\\)"
+          ]
+        },
+        {
+          "title": "Unit 5.0 (9 hrs): Resource Access Control, Synchronization & Advanced Topics",
+          "hours": "9 hrs",
+          "topics": [
+            "Schedulability of fixed-priority end-to-end periodic Tasks, Predictability & Validation of dynamic multiprocessor system, Scheduling flexible computations and tasks with temporal distance constraints"
+          ]
+        },
+        {
+          "title": "Unit 6.0 (6 hrs): Shortest Path",
+          "hours": "6 hrs",
+          "topics": [
+            "Dijkstra Algorithm; Floyd Algorithm; Maximal Flow Problem (Ford Fulkerson); PERT- CPM (Cost Analysis, Crashing, Resource Allocation excluded)"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Data Analytics",
+      "code": "119707",
+      "modules": [
+        {
+          "title": "Unit 1.0 (7 hrs): Data Management",
+          "hours": "7 hrs",
+          "topics": [
+            "Design Data Architecture and manage the data for analysis, understand various sources of Data like Sensors/Signals/GPS etc",
+            "Data Management, Data Quality(noise, outliers, missing values, duplicate data) and Data Processing & Processing"
+          ]
+        },
+        {
+          "title": "Unit 2.0 (8 hrs): Data Analytics",
+          "hours": "8 hrs",
+          "topics": [
+            "Introduction to Analytics, Introduction to Tools and Environment, Application of Modeling in Business, Databases & Types of Data and Variables, Data Modeling Techniques, Missing Imputations etc. Need for Business Modeling"
+          ]
+        },
+        {
+          "title": "Unit 3.0 (9 hrs): Regression - Concepts",
+          "hours": "9 hrs",
+          "topics": [
+            "Blue property assumptions, Least Square Estimation, Variable Rationalization, and Model Building etc",
+            "Logistic Regression: Model Theory, Model fit Statistics, Model Construction, Analytics applications to various Business Domains etc"
+          ]
+        },
+        {
+          "title": "Unit 4.0 (5 hrs): Object Segmentation",
+          "hours": "5 hrs",
+          "topics": [
+            "Regression Vs Segmentation - Supervised and Unsupervised Learning, Tree Building - Regression, Classification, Overfitting, Pruning and Complexity, Multiple Decision Trees etc"
+          ]
+        },
+        {
+          "title": "Unit 5.0 (5 hrs): Time Series Methods",
+          "hours": "5 hrs",
+          "topics": [
+            "Arima, Measures of Forecast Accuracy, STL approach, Extract features from generated model as Height, Average Energy etc and Analyze for prediction"
+          ]
+        },
+        {
+          "title": "Unit 6.0 (8 hrs): Data Visualization",
+          "hours": "8 hrs",
+          "topics": [
+            "Pixel-Oriented Visualization Techniques, Geometric Projection Visualization Techniques, Icon-Based Visualization Techniques, Hierarchical Visualization Techniques, Visualizing Complex Data and Relations"
+          ]
+        }
+      ]
+    }
+  ]
+}

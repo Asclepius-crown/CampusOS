@@ -1,0 +1,91 @@
+# Python Programming (100218)
+
+- **Branch:** Computer Science & Eng. (CSE)
+- **Track:** All Specializations Track
+- **Semester:** 2nd Semester
+- **Category:** theory
+- **Units:** 6
+- **Source:** https://www.beuconnect.in/syllabus/cse/2nd-sem?track=All%20Specializations%20Track
+
+## Module 1: Input and Output
+
+- Identifiers
+- Keywords
+- Statements and Expressions
+- Variables
+- Operators
+- Precedence and Associativity
+- Data Types
+- Indentation
+- Comments
+- Reading Input
+- Print Output
+- Type Conversions
+- The type() Function and Is Operator
+- Dynamic and Strongly Typed Language
+
+## Module 2: Control Flow statements, Function and Loops
+
+- Control Flow Statements
+- The if Decision Control Flow Statement
+- The if...else Decision Control Flow Statement
+- The if...elseif...else Decision Control Statement
+- Nested if Statement
+- Built-In Functions
+- Commonly Used Modules
+- Function Definition and Calling the Function
+- The return Statement and void Function
+- Scope and Lifetime of Variables
+- Default Parameters
+- The while Loop
+- The for Loop
+- The continue and break Statements
+
+## Module 3: Strings
+
+- Creating and Storing Strings
+- Basic String Operations
+- Accessing Characters in String by Index Number
+- String Slicing and Joining
+- String Methods
+- Formatting Strings
+
+## Module 4: Lists
+
+- Creating Lists
+- Basic List Operations
+- Indexing and Slicing in Lists
+- Built-In Functions Used on Lists
+- List Methods
+- The del Statement
+
+## Module 5: Dictionaries, Tuples and Sets
+
+- Creating Dictionary
+- Accessing and Modifying key value Pairs in Dictionaries
+- Built-In Functions Used on Dictionaries
+- Dictionary Methods
+- The del Statement
+- Tuples and Sets
+- Creating Tuples
+- Basic Tuple Operations
+- Indexing and Slicing in Tuples
+- Built-In Functions Used on Tuples
+- Relation between Tuples and Lists
+- Relation between Tuples and Dictionaries
+- Tuple Methods
+- Using zip() Function
+- Sets
+- Set Methods
+- Traversing of Sets
+- Frozen set
+
+## Module 6: Files
+
+- Types of Files
+- Creating and Reading Text Data
+- File Methods to Read and Write Data
+- Reading and Writing Binary Files
+- The Pickle Module
+- Reading and Writing CSV Files
+- Python os and os.path Modules

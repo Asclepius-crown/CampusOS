@@ -136,7 +136,7 @@ async function collectSemestersFromPage(
         linkResults.push({
           slug: remainder.toLowerCase(),
           name,
-          url: `${baseUrlInner}${resolved.pathname}`,
+          url: `${baseUrlInner}${resolved.pathname}${resolved.search}`,
         });
       }
 
@@ -331,6 +331,65 @@ export async function discoverTracksAndSemesters(
         semesters,
       });
     }
+    return tracks;
+  }
+
+  // Check for button-based curriculum/specialization track switchers (e.g. Core Curriculum / Specialization Track)
+  const buttonTracks = await page.evaluate(() => {
+    const clean = (value: string | null | undefined): string =>
+      (value ?? "").replace(/\s+/g, " ").trim();
+
+    const buttons = Array.from(document.querySelectorAll("button"));
+    const found: Array<{ index: number; isCore: boolean; name: string }> = [];
+
+    buttons.forEach((btn, index) => {
+      const text = clean(btn.textContent);
+      if (/^Core Curriculum/i.test(text)) {
+        const name = text.replace(/^Core Curriculum\s*/i, "").trim() || "Core / Standard Curriculum";
+        found.push({ index, isCore: true, name });
+      } else if (/^Specialization Track/i.test(text)) {
+        const name = text.replace(/^Specialization Track\s*/i, "").trim();
+        if (name) {
+          found.push({ index, isCore: false, name });
+        }
+      }
+    });
+
+    return found;
+  });
+
+  if (buttonTracks.length > 0) {
+    const tracks: TrackInfo[] = [];
+    const seenSlugs = new Set<string>();
+
+    for (const bt of buttonTracks) {
+      const slug = bt.isCore ? "core" : slugify(bt.name);
+      if (!slug || seenSlugs.has(slug)) continue;
+      seenSlugs.add(slug);
+
+      await page.locator("button").nth(bt.index).click();
+      await page.waitForTimeout(150);
+
+      const semesters = await collectSemestersFromPage(
+        page,
+        branch.slug,
+        branchUrl,
+        base,
+      );
+
+      const trackUrl =
+        bt.isCore
+          ? branchUrl
+          : `${branchUrl}?track=${encodeURIComponent(bt.name)}`;
+
+      tracks.push({
+        slug,
+        name: bt.name,
+        url: trackUrl,
+        semesters,
+      });
+    }
+
     return tracks;
   }
 

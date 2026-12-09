@@ -1,0 +1,59 @@
+{
+  "title": "IoT Architecture & Design",
+  "code": "IoTAD",
+  "category": "theory",
+  "unitCount": 6,
+  "units": [
+    {
+      "title": "Unit-1.0 IoT – An Architectural Overview:",
+      "hours": null,
+      "topics": [
+        "Definition, characteristics, evolution, applications, architectures, conceptual framework, enabling technologies, wireless networks, M2M communication, IoT system layers, design principles, communication technologies, IoT protocols, business processes, Everything as a Service (XaaS), role of cloud, security, and privacy aspects"
+      ]
+    },
+    {
+      "title": "Unit-2.0 Elements of IoT:",
+      "hours": null,
+      "topics": [
+        "Hardware Components: Sensors, digital sensors, actuators, RFID technology, wireless sensor networks, participatory sensing technology",
+        "Embedded Platforms for IoT: Introduction to Arduino (configuration and use), Raspberry Pi (basic functionality of Raspberry Pi B+ board, setup, configuration, and use)",
+        "Software Components: Programming APIs (Python/Node.js/Arduino) for communication protocols – MQTT, ZigBee, Bluetooth, CoAP, UDP, TCP"
+      ]
+    },
+    {
+      "title": "Unit-3.0 Sensors and Actuators in IoT",
+      "hours": null,
+      "topics": [
+        "Introduction to Sensors: Sensor vs",
+        "Transducer, nature of sensors, sensor output characteristics, sensing technologies, digital output sensors",
+        "Types of Sensors and Actuators: Humidity sensors, ultrasonic sensors, temperature sensors, industrial sensors – description & characteristics",
+        "Evolution of IoT Sensors: First-generation, advanced generation, integrated IoT sensors, Polytronics systems, sensors' swarm"
+      ]
+    },
+    {
+      "title": "Unit-4.0 IoT Architecture",
+      "hours": null,
+      "topics": [
+        "Introduction to IoT Architecture: Overview, key components, and importance",
+        "IoT Reference Architecture: Functional view, information view, deployment and operational view, other relevant architectural views"
+      ]
+    },
+    {
+      "title": "Unit-5.0 IoT APIs",
+      "hours": null,
+      "topics": [
+        "Representational State Transfer (REST), Uniform Resource Identifiers (URIs).types of APIs and WebSocket"
+      ]
+    },
+    {
+      "title": "Unit-6.0 IoT Challenges, Applications, and Case Studies",
+      "hours": null,
+      "topics": [
+        "Challenges in IoT: Design challenges, development challenges, security challenges, and other challenges",
+        "IoT Applications & Case Studies: Smart Agriculture: Smart irrigation system, temperature controller",
+        "Smart Home & Automation: Home automation, smart metering",
+        "Healthcare: E-health"
+      ]
+    }
+  ]
+}

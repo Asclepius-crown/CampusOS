@@ -1,0 +1,53 @@
+{
+  "title": "Database Management System",
+  "code": "151502",
+  "category": "theory",
+  "unitCount": 6,
+  "units": [
+    {
+      "title": "Unit 1.0: Database System Architecture (8 hrs)",
+      "hours": "8 hrs",
+      "topics": [
+        "Data Abstraction, Data Independence, Data Definition Language (DDL), Data Manipulation Language (DML)",
+        "Data Models: Entity-Relationship Model, Network Model, Relational And Object Oriented Data Models, Integrity Constraints, Data Manipulation Operations"
+      ]
+    },
+    {
+      "title": "Unit 2.0: Relational Query Languages (10 hrs)",
+      "hours": "10 hrs",
+      "topics": [
+        "Relational Algebra, Tuple And Domain Relational Calculus, SQL3, DDL And DML Constructs, Open Source And Commercial DBMS - MYSQL, ORACLE, DB2, SQL Server",
+        "Relational Database Design: Domain And Data Dependency, Armstrong's Axioms, Normal Forms, Dependency Preservation, Lossless Design",
+        "Query Processing And Optimization: Evaluation Of Relational Algebra Expressions, Query Equivalence, Join Strategies, Query Optimization Algorithms"
+      ]
+    },
+    {
+      "title": "Unit 3.0: Storage Strategies (4 hrs)",
+      "hours": "4 hrs",
+      "topics": [
+        "Indices, B- Trees, Hashing"
+      ]
+    },
+    {
+      "title": "Unit 4.0: Transaction Processing (8 hrs)",
+      "hours": "8 hrs",
+      "topics": [
+        "Concurrency Control, ACID Property, Serializability Of Scheduling, Locking And Timestamp Based Schedulers, Multi-Version And Optimistic Concurrency Control Schemes, Database Recovery"
+      ]
+    },
+    {
+      "title": "Unit 5.0: Database Security (6 hrs)",
+      "hours": "6 hrs",
+      "topics": [
+        "Authentication, Authorization And Access Control, DAC, MAC And RBAC Models, Intrusion Detection, SQL Injection"
+      ]
+    },
+    {
+      "title": "Unit 6.0: Advanced Topics (6 hrs)",
+      "hours": "6 hrs",
+      "topics": [
+        "Object Oriented And Object Relational Databases, Logical Databases, Web Databases, Distributed Databases, Data Warehousing And Data Mining"
+      ]
+    }
+  ]
+}

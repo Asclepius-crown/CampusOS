@@ -1,0 +1,259 @@
+{
+  "title": "Program Elective-I",
+  "code": "PE-I",
+  "category": "elective",
+  "unitCount": 5,
+  "units": [],
+  "electiveOptions": [
+    {
+      "title": "Software Engineering",
+      "code": "SE",
+      "modules": [
+        {
+          "title": "Unit-1.0 Introduction:",
+          "hours": null,
+          "topics": [
+            "Propositional Logic: Statements, Connectives, Well-formed Formulas, Truth Tables, Tautologies What is Software Engineering and its history, software crisis, Evolution of a Programming System Product, Characteristics of Software, Brooks’ No Silver Bullet, and Software Myths, Software Development Life Cycles: Software Development Process, The Code-and-Fix model, The Waterfall model, The Evolutionary Model, The Incremental Implementation, Prototyping, The Spiral Model, Software Reuse, Critical Comparisons of SDLC models, An Introduction to Non-Traditional Software Development Process: Rational Unified Process, Rapid Application Development, Agile Development Process"
+          ]
+        },
+        {
+          "title": "Unit-2.0 Requirements:",
+          "hours": null,
+          "topics": [
+            "Importance of Requirement Analysis, User Needs, Software Features and Software Requirements, Classes of User Requirements: Enduring and Volatile, Sub phases of Requirement Analysis, Functional and Nonfunctional requirements, Barriers to Eliciting User requirements, The software requirements document and SRS standards, Requirements ngineering, Case Study of SRS for a Real Time System",
+            "Tools for Requirements Gathering: Document Flow Chart, Decision Table, Decision Tree, Introduction to nontraditional Requirements"
+          ]
+        },
+        {
+          "title": "Unit-3.0 Software Design:",
+          "hours": null,
+          "topics": [
+            "Goals of good software design, Design strategies and methodologies, Data oriented software design, Coupling, Cohesion, Modular structure, Packaging, Structured Analysis: DFD, Data Dictionary, Structured Design: Structure chart, Object oriented design, Top-down and bottom-up approach, UML, UML Diagrams, Design patterns"
+          ]
+        },
+        {
+          "title": "Unit-4.0 Software Project Management:",
+          "hours": null,
+          "topics": [
+            "Overview of Project Manager Responsibilities & project planning, Software Measurement and Metrics: Line of Code (LOC), Function Point (FP) based measures, Various Size Oriented Measures: Halstead's software science, Project Size estimation Metrics Project Estimation, Techniques, COCOMO, Staffing Level Estimation, Scheduling, Organization & Team Structures Staffing, Risk Management"
+          ]
+        },
+        {
+          "title": "Unit-5.0 Software Coding & Testing:",
+          "hours": null,
+          "topics": [
+            "Recurrence Relations: Generating Functions, Function of Sequences, Partial Fractions, Calculating Development: Selecting a language, Coding guidelines, Writing code, Code documentation",
+            "Testing process, Design of test cases, Functional Testing: Boundary value analysis, Equivalence class testing, Decision table testing, Cause effect graphing, Structural testing, Cyclomatic Complexity Measures: Control flow graphs, Path testing, Data flow and mutation testing, Unit testing, Integration and system testing, Debugging, Alpha & beta testing, testing tools & standards"
+          ]
+        },
+        {
+          "title": "Unit-6.0 Software Maintenance:",
+          "hours": null,
+          "topics": [
+            "Management of maintenance, Maintenance process, Maintenance models, Regression testing, Reverse engineering, Software reengineering, Configuration management, documentation",
+            "Software Reliability & Quality Management: Introduction to reliability and metrics to reliability measure, Overview of S/W Quality management System ISO 9000, SEI CMM"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Embedded System",
+      "code": "ES",
+      "modules": [
+        {
+          "title": "UNIT – 1: Introduction to Embedded Systems",
+          "hours": null,
+          "topics": [
+            "Introduction to Embedded Systems, Embedded Computing, Embedded System Trends, Complex Systems and Microprocessors, Embedded System Design Process, Formalization for System Design, Embedded System Architecture and Applications"
+          ]
+        },
+        {
+          "title": "UNIT – 2: Embedded Processors and Instruction Sets",
+          "hours": null,
+          "topics": [
+            "Instruction Set Architecture, Instruction Set Preliminaries, ARM and SHARC Processors, CPU Architecture, Programming I/O, CPU Performance, Power Consumption and Processor Selection"
+          ]
+        },
+        {
+          "title": "UNIT – 3: Embedded Computing Platforms and Interfacing",
+          "hours": null,
+          "topics": [
+            "Embedded Computing Platforms, CPU Bus Architecture, Component Interfacing, Designing with Microprocessors, Memory and I/O Interfacing, Embedded System Development, Testing and Debugging"
+          ]
+        },
+        {
+          "title": "UNIT – 4: Embedded Programming and Program Analysis",
+          "hours": null,
+          "topics": [
+            "Introduction to Program Design, Assembly Language Programming, Linking, Basic Compilation Techniques, Program Analysis, Execution-Time Optimization, Performance Analysis and Power Optimization"
+          ]
+        },
+        {
+          "title": "UNIT – 5: Embedded Systems Security",
+          "hours": null,
+          "topics": [
+            "Introduction to Embedded Systems Security, Software Security, Buffer Overflow Exploits and Mitigation, Return-to-libc Attacks, Secret-Key and Public-Key Cryptography, Hash Functions, Authentication Techniques, Key Management, Data- in-Motion and Data-at-Rest Protection, IP-Based Network Security"
+          ]
+        },
+        {
+          "title": "UNIT – 6: Hardware Security and Emerging Applications",
+          "hours": null,
+          "topics": [
+            "Hardware Trojans, IC Trust and Detection, VLSI Design and Testing, Side-Channel Attacks, PCB Security, Counterfeit Detection, Hardware Metering, Watermarking of Hardware IPs, Physical Attacks and Tamper Resistance, Fault Injection Attacks, RFID Security, Smart Home Security, Medical Device Security, In-Car Wireless Security, GPS Spoofing, Jamming and Anti-Jamming Techniques, Smartphone Security"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Data Mining",
+      "code": "DM",
+      "modules": [
+        {
+          "title": "UNIT – 1: Data Warehousing and Business Analysis",
+          "hours": null,
+          "topics": [
+            "Data Warehousing Components, Building a Data Warehouse, Data Warehouse Architecture, DBMS Schemas for Decision Support, Data Extraction, Data Cleaning and Transformation Tools, Metadata, Reporting, Query Tools and Applications, Online Analytical Processing (OLAP), OLAP and Multidimensional Data Analysis"
+          ]
+        },
+        {
+          "title": "UNIT – 2: Introduction to Data Mining and Data Preprocessing",
+          "hours": null,
+          "topics": [
+            "Data Mining Functionalities, Data Preprocessing, Data Cleaning, Data Integration and Transformation, Data Reduction, Data Discretization, Concept Hierarchy Generation, Architecture of a Typical Data Mining System, Classification of Data Mining Systems"
+          ]
+        },
+        {
+          "title": "UNIT – 3: Association Rule Mining",
+          "hours": null,
+          "topics": [
+            "Efficient and Scalable Frequent Itemset Mining Methods, Mining Various Kinds of Association Rules, Association Mining to Correlation Analysis, Constraint-Based Association Mining"
+          ]
+        },
+        {
+          "title": "UNIT – 4: Classification and Prediction",
+          "hours": null,
+          "topics": [
+            "Issues Regarding Classification and Prediction, Decision Tree Classification, Bayesian Classification, Rule-Based Classification, Classification by Backpropagation, Support Vector Machines, Associative Classification, Lazy Learners, Other Classification Methods, Prediction, Accuracy and Error Measures, Evaluation of Classifier and Predictor Accuracy, Ensemble Methods, Model Selection"
+          ]
+        },
+        {
+          "title": "UNIT –5: Cluster Analysis and Outlier Detection (7 Hours)Types of Data in",
+          "hours": "7 Hours",
+          "topics": [
+            "Cluster Analysis, Categorization of Major Clustering Methods, Partitioning Methods, Hierarchical Methods, Density-Based Methods, Grid-Based Methods, Model-Based Clustering Methods, Clustering High-Dimensional Data, Constraint-Based Cluster Analysis, Outlier Analysis"
+          ]
+        },
+        {
+          "title": "UNIT – 6: Mining Complex Data and Web Data",
+          "hours": null,
+          "topics": [
+            "Multidimensional Analysis and Descriptive Mining of Complex Data Objects, Spatial Data Mining, Multimedia Data Mining, Text Mining, Mining the World Wide Web"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Compiler Design",
+      "code": "CD",
+      "modules": [
+        {
+          "title": "Unit-1.0: Introduction: Phases of compilation and overview. Lexical Analysis (scanner):",
+          "hours": null,
+          "topics": [
+            "Regular languages, finite automata, regular expressions, from regular expressions to finite automata, scanner generator (lex, flex)"
+          ]
+        },
+        {
+          "title": "Unit-2.0: Syntax Analysis (Parser):",
+          "hours": null,
+          "topics": [
+            "Context-free languages and grammars, push-down automata, LL(1) grammars and top-down parsing, operator grammars, LR(O), SLR(1), LR(1), LALR(1) grammars and bottom-up parsing, ambiguity and LR parsing, LALR(1) parser generator (yacc, bison)"
+          ]
+        },
+        {
+          "title": "Unit-3.0: Semantic Analysis:",
+          "hours": null,
+          "topics": [
+            "Attribute grammars, syntax directed definition, evaluation and flow of attribute in a syntax tree",
+            "Symbol Table: Its structure, symbol attributes and management",
+            "Run-time environment: Procedure activation, parameter passing, value return, memory allocation, and scope"
+          ]
+        },
+        {
+          "title": "Unit-4.0: Intermediate Code Generation:",
+          "hours": null,
+          "topics": [
+            "Translation of different language features, different types of intermediate forms",
+            "Code Improvement (optimization) Analysis: control-flow, data-flow dependence etc, Code improvement local optimization, global optimization, loop optimization and peep-hole optimization"
+          ]
+        },
+        {
+          "title": "Unit-5.0: Architecture dependent code improvement:",
+          "hours": null,
+          "topics": [
+            "instruction scheduling (for pipeline) and loop optimization (for cache memory)",
+            "Register allocation and target code generation"
+          ]
+        },
+        {
+          "title": "Unit-6.0: Advanced topics:",
+          "hours": null,
+          "topics": [
+            "Type systems, data abstraction, compilation of Object Oriented features and non- imperative programming languages"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Cyber Security",
+      "code": "CS",
+      "modules": [
+        {
+          "title": "UNIT – I: Introduction to Cyber Security:",
+          "hours": null,
+          "topics": [
+            "Basic Cyber Security Concepts, layers of security, Vulnerability, threat, Harmful acts, Internet Governance – Challenges and Constraints, Computer Criminals, CIA Triad, Assets and Threat, motive of attackers, active attacks, passive attacks, Software attacks, hardware attacks"
+          ]
+        },
+        {
+          "title": "UNIT – II:",
+          "hours": null,
+          "topics": [
+            "Cyber Threats-Cyber Warfare, Cyber Crime, Cyber terrorism, Cyber Espionage, etc, Comprehensive Cyber Security Policy"
+          ]
+        },
+        {
+          "title": "UNIT – III: Cyberspace and the Law & Cyber Forensics:",
+          "hours": null,
+          "topics": [
+            "Introduction, Cyber Security Regulations, Roles of International Law",
+            "The INDIAN Cyberspace, National Cyber Security Policy",
+            "Introduction, Historical background of Cyber forensics, Digital Forensics Science, The Need for Computer Forensics, Cyber Forensics and Digital evidence, Forensics Analysis of Email, Digital Forensics Lifecycle, Forensics Investigation, Challenges in Computer Forensics"
+          ]
+        },
+        {
+          "title": "UNIT – IV: Cybercrime: Mobile and Wireless Devices:",
+          "hours": null,
+          "topics": [
+            "Introduction, Proliferation of Mobile and Wireless Devices, Trends in Mobility, Credit card Frauds in Mobile and Wireless Computing Era, Security Challenges Posed by Mobile Devices, Registry Settings for Mobile Devices, Authentication service Security, Attacks on Mobile/Cell Phones, Organizational security Policies and Measures in Mobile Computing Era, Laptops"
+          ]
+        },
+        {
+          "title": "UNIT- V: Cyber Security: Organizational Implications:",
+          "hours": null,
+          "topics": [
+            "Introduction, cost of cybercrimes and IPR issues, web threats for organizations, security and privacy implications, social media marketing: security risks and perils for organizations, social computing and the associated challenges for organizations"
+          ]
+        },
+        {
+          "title": "UNIT – VI: Privacy Issues: Basic Data Privacy Concepts:",
+          "hours": null,
+          "topics": [
+            "Fundamental Concepts, Data Privacy Attacks, Data linking and profiling, privacy policies and their specifications, privacy policy languages, privacy in different domains- medical, financial, etc Cybercrime: Examples and Mini-Cases Examples: Official Website of Maharashtra Government Hacked, Indian Banks Lose Millions of Rupees, Parliament Attack, Pune City Police Bust Nigerian Racket, e-mail spoofing instances",
+            "MiniCases: The Indian Case of online Gambling, An Indian Case of Intellectual Property Crime, Financial Frauds in Cyber Domain"
+          ]
+        }
+      ]
+    }
+  ]
+}

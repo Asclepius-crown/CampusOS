@@ -1,0 +1,75 @@
+{
+  "title": "Geo Informatics",
+  "code": "119303",
+  "category": "theory",
+  "unitCount": 6,
+  "units": [
+    {
+      "title": "Unit-1.0 Fundamentals of GIS",
+      "hours": null,
+      "topics": [
+        "Introduction",
+        "Data models (raster/vector)",
+        "Spatial analysis",
+        "Geodatabases",
+        "Topology"
+      ]
+    },
+    {
+      "title": "Unit-2.0 Remote Sensing Principles & Applications",
+      "hours": null,
+      "topics": [
+        "EM spectrum",
+        "Sensors",
+        "Platforms",
+        "Image processing",
+        "Classification",
+        "Corrections"
+      ]
+    },
+    {
+      "title": "Unit-3.0 Cartography and Map Projections",
+      "hours": null,
+      "topics": [
+        "Map design",
+        "Types of maps",
+        "Coordinate systems",
+        "Datums",
+        "Digital mapping",
+        "Visualization"
+      ]
+    },
+    {
+      "title": "Unit-4.0 GNSS (GPS) & Surveying",
+      "hours": null,
+      "topics": [
+        "GPS, GLONASS, Galileo",
+        "Data collection methods",
+        "Accuracy, error sources",
+        "Modern surveying techniques"
+      ]
+    },
+    {
+      "title": "Unit-5.0 Geospatial Programming & Databases",
+      "hours": null,
+      "topics": [
+        "Python programming (ArcPy)",
+        "Spatial SQL",
+        "Database management systems",
+        "Automation",
+        "Web GIS basics"
+      ]
+    },
+    {
+      "title": "Unit-6.0 Applications",
+      "hours": null,
+      "topics": [
+        "Case studies in urban planning",
+        "Disaster management",
+        "Agriculture",
+        "Forestry",
+        "EIA"
+      ]
+    }
+  ]
+}

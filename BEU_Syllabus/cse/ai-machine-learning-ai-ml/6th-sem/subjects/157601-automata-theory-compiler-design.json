@@ -1,0 +1,86 @@
+{
+  "title": "Automata Theory & Compiler Design",
+  "code": "157601",
+  "category": "theory",
+  "unitCount": 6,
+  "units": [
+    {
+      "title": "Unit-1.0",
+      "hours": null,
+      "topics": [
+        "Formal language and regular expressions",
+        "Languages",
+        "Definition languages regular expressions",
+        "Finite Automata - DFA",
+        "NFA",
+        "Conversion of regular expression to NFA",
+        "NFA to DFA"
+      ]
+    },
+    {
+      "title": "Unit-2.0",
+      "hours": null,
+      "topics": [
+        "Applications of Finite Automata to lexical analysis",
+        "Lex tools",
+        "Context Free grammars and parsing",
+        "Context free grammars",
+        "Derivation",
+        "Parse trees",
+        "Ambiguity LL(K) grammars and LL(1) parsing"
+      ]
+    },
+    {
+      "title": "Unit-3.0",
+      "hours": null,
+      "topics": [
+        "Bottom up parsing handle pruning LR Grammar Parsing",
+        "LALR parsing",
+        "Parsing ambiguous grammars",
+        "YACC programming specification",
+        "Semantics: Syntax directed translation",
+        "S-attributed and L-attributed grammars",
+        "Intermediate code - abstract syntax tree",
+        "Translation of simple statements and control flow statements"
+      ]
+    },
+    {
+      "title": "Unit-4.0",
+      "hours": null,
+      "topics": [
+        "Context Sensitive features - Chomsky hierarchy of languages and recognizers",
+        "Type checking",
+        "Type conversions",
+        "Equivalence of type expressions",
+        "Overloading of functions and operations"
+      ]
+    },
+    {
+      "title": "Unit-5.0",
+      "hours": null,
+      "topics": [
+        "Run time storage",
+        "Storage organization",
+        "Storage allocation strategies scope access to now local names",
+        "Parameters",
+        "Language facilities for dynamics storage allocation",
+        "Code optimization: Principal sources of optimization",
+        "Optimization of basic blocks",
+        "Peephole optimization",
+        "Flow graphs",
+        "Data flow analysis of flow graphs"
+      ]
+    },
+    {
+      "title": "Unit-6.0",
+      "hours": null,
+      "topics": [
+        "Code generation: Machine dependent code generation",
+        "Object code forms",
+        "Generic code generation algorithm",
+        "Register allocation and assignment",
+        "Using DAG representation of Blocks"
+      ]
+    }
+  ]
+}

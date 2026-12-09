@@ -1,0 +1,67 @@
+{
+  "title": "Fundamentals of Data Science",
+  "code": "119404",
+  "category": "theory",
+  "unitCount": 6,
+  "units": [
+    {
+      "title": "Unit-1.0",
+      "hours": null,
+      "topics": [
+        "Introduction to data science: The Data Science process: Roles in a data science project",
+        "Stages of a data science project",
+        "Managing Data: Cleaning data",
+        "Sampling for modeling and validation"
+      ]
+    },
+    {
+      "title": "Unit-2.0",
+      "hours": null,
+      "topics": [
+        "Modelling Methods: Choosing evaluating models: Problems to machinelearning tasks",
+        "Evaluating models"
+      ]
+    },
+    {
+      "title": "Unit-3.0",
+      "hours": null,
+      "topics": [
+        "Linear Regression: Understanding Linear regression",
+        "Building a linear regression model",
+        "Making Predictions"
+      ]
+    },
+    {
+      "title": "Unit-4.0",
+      "hours": null,
+      "topics": [
+        "Logistic Regression: Understanding Logistic Regression",
+        "Building a Logistic regression model",
+        "Making Predictions"
+      ]
+    },
+    {
+      "title": "Unit-5.0",
+      "hours": null,
+      "topics": [
+        "Unsupervised methods: Clustering Analysis: Preparing Data",
+        "K-Means Algorithm",
+        "Association Rules: Overview of Association rules",
+        "Mining Associations rules"
+      ]
+    },
+    {
+      "title": "Unit-6.0",
+      "hours": null,
+      "topics": [
+        "Web Mining: Web Content mining",
+        "Web structure mining",
+        "Web usage mining",
+        "Text mining",
+        "Unstructured Text",
+        "Episode rule discovery for text",
+        "Text Clustering"
+      ]
+    }
+  ]
+}

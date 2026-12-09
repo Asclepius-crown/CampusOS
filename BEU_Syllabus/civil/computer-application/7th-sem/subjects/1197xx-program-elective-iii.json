@@ -1,0 +1,461 @@
+{
+  "title": "Program Elective-III",
+  "code": "1197XX",
+  "category": "elective",
+  "unitCount": 9,
+  "units": [],
+  "electiveOptions": [
+    {
+      "title": "Design of Structural Systems",
+      "code": "119708",
+      "modules": [
+        {
+          "title": "Unit 1.0 (7 hrs): Functional Requirements",
+          "hours": "7 hrs",
+          "topics": [
+            "Defining the purpose of the structure, user needs, architectural constraints, and performance criteria (safety, serviceability)"
+          ]
+        },
+        {
+          "title": "Unit 2.0 (7 hrs): Structural Scheme Selection",
+          "hours": "7 hrs",
+          "topics": [
+            "Evaluating alternative structural systems (frame, truss, shell, etc.), material selection (steel, concrete, wood), and overall configuration"
+          ]
+        },
+        {
+          "title": "Unit 3.0 (7 hrs): Formulation of Design Criteria",
+          "hours": "7 hrs",
+          "topics": [
+            "Establishing design loads (dead, live, wind, seismic, etc.) based on codes, defining acceptable safety factors, and material properties"
+          ]
+        },
+        {
+          "title": "Unit 4.0 (7 hrs): Preliminary Proportioning & Modeling",
+          "hours": "7 hrs",
+          "topics": [
+            "Initial sizing of structural elements (beams, columns, slabs) and creating the structural model for analysis, including computer-aided formulation"
+          ]
+        },
+        {
+          "title": "Unit 5.0 (7 hrs): Analysis of Response",
+          "hours": "7 hrs",
+          "topics": [
+            "Application of structural analysis methods (manual and computer-aided) to determine internal forces, stresses, deflections, and stability"
+          ]
+        },
+        {
+          "title": "Unit 6.0 (7 hrs): Cost, Value & Optimization",
+          "hours": "7 hrs",
+          "topics": [
+            "Economic analysis of different schemes, value engineering, whole-life costing, and achieving an optimal, safe, and economical final design"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Structural Dynamics",
+      "code": "119709",
+      "modules": [
+        {
+          "title": "Unit 1.0 (7 hrs): Single-Degree-of-Freedom Systems",
+          "hours": "7 hrs",
+          "topics": [
+            "Analysis of dynamic response of structures and structural components to transient loads and foundation excitation for SDOF systems"
+          ]
+        },
+        {
+          "title": "Unit 2.0 (7 hrs): Multi-Degree-of-Freedom Systems",
+          "hours": "7 hrs",
+          "topics": [
+            "Analysis of dynamic response for MDOF systems, including formulation of equations of motion and free vibration analysis"
+          ]
+        },
+        {
+          "title": "Unit 3.0 (7 hrs): Response to Transient Loads",
+          "hours": "7 hrs",
+          "topics": [
+            "Detailed analysis of structural response to various transient loads using time-history methods"
+          ]
+        },
+        {
+          "title": "Unit 4.0 (7 hrs): Response Spectrum Concepts",
+          "hours": "7 hrs",
+          "topics": [
+            "Introduction and application of response spectrum concepts for earthquake engineering and dynamic analysis"
+          ]
+        },
+        {
+          "title": "Unit 5.0 (7 hrs): Inelastic Structural Systems",
+          "hours": "7 hrs",
+          "topics": [
+            "Analysis and behavior of simple inelastic structural systems under dynamic loads"
+          ]
+        },
+        {
+          "title": "Unit 6.0 (7 hrs): Distributed Mass and Flexibility",
+          "hours": "7 hrs",
+          "topics": [
+            "Introduction to systems with distributed mass and flexibility, and their dynamic analysis"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Construction Equipment & Automation",
+      "code": "119710",
+      "modules": [
+        {
+          "title": "Unit 1.0 (7 hrs): Introduction",
+          "hours": "7 hrs",
+          "topics": [
+            "Unique features of construction equipment, Need of construction Equipment, past history"
+          ]
+        },
+        {
+          "title": "Unit 2.0 (7 hrs): Construction Equipment",
+          "hours": "7 hrs",
+          "topics": [
+            "Capacity, Feasibility, owning and operating cost and Productivity of Different Equipment: Excavators, Pavers, Plastering machines; Pre-stressing jacks and grouting equipment; Cranes and Hoists, Concrete Batching Plants, etc"
+          ]
+        },
+        {
+          "title": "Unit 3.0 (7 hrs): Automation in Construction Industry",
+          "hours": "7 hrs",
+          "topics": [
+            "Need and Benefit of automation: Automation in Canal lining, Automation in Construction of Highway, Automation in concrete technology"
+          ]
+        },
+        {
+          "title": "Unit 4.0 (7 hrs): Drones",
+          "hours": "7 hrs",
+          "topics": [
+            "Photogrammetry, Project Monitoring- real time data, aerial mapping, land survey, quantity survey, quality survey, structural health monitoring survey, under water survey"
+          ]
+        },
+        {
+          "title": "Unit 5.0 (7 hrs): Robotics in Construction",
+          "hours": "7 hrs",
+          "topics": [
+            "Introduction, Benefits of robots in construction industry with respect to time, cost, quality, safety",
+            "Use of robots for construction activities like Brick laying, Demolition, Material Handling, Structural steel cutting, Rebar tying/bending, Form work mould making, 3D printing- print complex, layered, parts and objects of homes, buildings, bridges and roads",
+            "3D Scanner for surveying and project management"
+          ]
+        },
+        {
+          "title": "Unit 6.0 (7 hrs): Introduction to Advanced Technologies",
+          "hours": "7 hrs",
+          "topics": [
+            "Virtual Reality, Augmented Reality, Building Information Modeling (BIM)"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Hydrographic surveying",
+      "code": "119711",
+      "modules": [
+        {
+          "title": "Unit 1.0 (7 hrs): Basic & Geodetic Surveying",
+          "hours": "7 hrs",
+          "topics": [
+            "Principles of land surveying, measurements (linear, angular, height), leveling, traversing, triangulation",
+            "Introduction to Geodesy, Earth models, coordinate systems, and map projections"
+          ]
+        },
+        {
+          "title": "Unit 2.0 (7 hrs): Satellite Positioning (GNSS/GPS)",
+          "hours": "7 hrs",
+          "topics": [
+            "Theory and operation of Global Navigation Satellite Systems (GPS, GLONASS, Galileo, etc.), differential GPS (DGPS), post-processing, and error sources"
+          ]
+        },
+        {
+          "title": "Unit 3.0 (7 hrs): Hydrographic Principles & Methods",
+          "hours": "7 hrs",
+          "topics": [
+            "Introduction to hydrographic surveying applications, planning a survey, methods for depth determination (lead lines to echo sounders), positioning techniques for marine environments, and tidal theory"
+          ]
+        },
+        {
+          "title": "Unit 4.0 (7 hrs): Acoustic & Sonar Systems",
+          "hours": "7 hrs",
+          "topics": [
+            "Principles of underwater acoustics, operation and application of single beam echo sounders (SBES), multibeam echo sounders (MBES), and side scan sonar (SSS) for seafloor mapping and object detection"
+          ]
+        },
+        {
+          "title": "Unit 5.0 (7 hrs): Acoustic & Sonar Systems (continued)",
+          "hours": "7 hrs",
+          "topics": [
+            "Principles of underwater acoustics, operation and application of single beam echo sounders (SBES), multibeam echo sounders (MBES), and side scan sonar (SSS) for seafloor mapping and object detection"
+          ]
+        },
+        {
+          "title": "Unit 6.0 (7 hrs): Remote Sensing & GIS",
+          "hours": "7 hrs",
+          "topics": [
+            "Fundamentals of Remote Sensing and Geographic Information Systems, image interpretation, spatial analysis, and their integration with hydrographic data for marine spatial data infrastructure"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Industrial Waste water Management",
+      "code": "119712",
+      "modules": [
+        {
+          "title": "Unit 1.0 (7 hrs): Fundamentals & Characterization",
+          "hours": "7 hrs",
+          "topics": [
+            "Sources of industrial waste, physical & chemical characteristics, environmental impacts, and regulatory standards"
+          ]
+        },
+        {
+          "title": "Unit 2.0 (7 hrs): Preliminary & Primary Treatment",
+          "hours": "7 hrs",
+          "topics": [
+            "Waste minimization strategies, equalization, neutralization, oil-water separation, and primary sedimentation"
+          ]
+        },
+        {
+          "title": "Unit 3.0 (7 hrs): Biological Treatment Processes",
+          "hours": "7 hrs",
+          "topics": [
+            "Aerobic & anaerobic treatment kinetics, activated sludge systems, trickling filters, biofilters, ponds, and lagoons"
+          ]
+        },
+        {
+          "title": "Unit 4.0 (7 hrs): Physico-Chemical Treatment",
+          "hours": "7 hrs",
+          "topics": [
+            "Coagulation, flocculation, precipitation, adsorption, ion exchange, membrane processes (RO, UF, NF, etc.), and advanced oxidation"
+          ]
+        },
+        {
+          "title": "Unit 5.0 (7 hrs): Industry-Specific & Sludge Management",
+          "hours": "7 hrs",
+          "topics": [
+            "Treatment for key industries (textile, dairy, refinery, etc.), sludge generation, treatment, thickening, dewatering, and disposal"
+          ]
+        },
+        {
+          "title": "Unit 6.0 (7 hrs): Reuse, Recycling & ZLD",
+          "hours": "7 hrs",
+          "topics": [
+            "Wastewater reclamation and reuse technologies, Zero Liquid Discharge (ZLD) systems, and related environmental audits and impact assessments"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Integrated water resource management",
+      "code": "119713",
+      "modules": [
+        {
+          "title": "Unit 1.0 (7 hrs): Engineering Foundations & Surveying",
+          "hours": "7 hrs",
+          "topics": [
+            "Basic sciences, engineering mechanics, fluid mechanics, surveying techniques, computational tools"
+          ]
+        },
+        {
+          "title": "Unit 2.0 (7 hrs): Hydrology & Water Quality",
+          "hours": "7 hrs",
+          "topics": [
+            "Hydrologic cycle, precipitation, runoff, groundwater flow, water quality parameters, treatment fundamentals"
+          ]
+        },
+        {
+          "title": "Unit 3.0 (7 hrs): Hydraulic Structures & Irrigation",
+          "hours": "7 hrs",
+          "topics": [
+            "Design of dams, canals, hydraulic jump, irrigation systems, crop water requirements, soil-water-plant relationships"
+          ]
+        },
+        {
+          "title": "Unit 4.0 (7 hrs): Watershed & Environmental Management",
+          "hours": "7 hrs",
+          "topics": [
+            "Soil and water conservation, erosion control, environmental impact assessment (EIA) of water projects, ecological sustainability"
+          ]
+        },
+        {
+          "title": "Unit 5.0 (7 hrs): Remote Sensing, GIS & Modelling",
+          "hours": "7 hrs",
+          "topics": [
+            "Principles of RS and GIS, application in water resources planning, numerical modelling techniques for water flow and quality"
+          ]
+        },
+        {
+          "title": "Unit 6.0 (7 hrs): IWRM Planning, Policy & Economics",
+          "hours": "7 hrs",
+          "topics": [
+            "Principles of IWRM, water resource systems planning, optimization models, water law, policy, governance, and economics"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Basics of computational hydraulics",
+      "code": "119714",
+      "modules": [
+        {
+          "title": "Unit 1.0 (7 hrs): Derivation of governing equations",
+          "hours": "7 hrs",
+          "topics": [
+            "For flow and transport in surface and sub-surface (saturated and unsaturated flow)"
+          ]
+        },
+        {
+          "title": "Unit 2.0 (7 hrs): Equations for reactive transport",
+          "hours": "7 hrs",
+          "topics": [
+            "Coupled surface and sub-surface flow models"
+          ]
+        },
+        {
+          "title": "Unit 3.0 (7 hrs): Basics of finite difference, finite element and finite volume methods",
+          "hours": "7 hrs",
+          "topics": [
+            "Consistency, stability, convergence, order of accuracy, computational efficiency"
+          ]
+        },
+        {
+          "title": "Unit 4.0 (7 hrs): Application of numerical methods",
+          "hours": "7 hrs",
+          "topics": [
+            "For solving flow and transport equations, fully coupled and iteratively coupled models"
+          ]
+        },
+        {
+          "title": "Unit 5.0 (7 hrs): Model simplification, Parameter estimation",
+          "hours": "7 hrs",
+          "topics": [
+            "Model calibration and validation"
+          ]
+        },
+        {
+          "title": "Unit 6.0 (7 hrs): Computational Fluid Dynamics (CFD) software",
+          "hours": "7 hrs",
+          "topics": [
+            "For three-dimensional turbulent flow modeling, Software for sub-surface flow simulation"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Coastal Zone Management and Remote Sensing",
+      "code": "119715",
+      "modules": [
+        {
+          "title": "Unit 1.0 (7 hrs): Coastal Environment & Processes",
+          "hours": "7 hrs",
+          "topics": [
+            "Coastal landforms (beaches, mangroves, coral reefs), waves, tides, currents, sediment dynamics, and coastal water properties"
+          ]
+        },
+        {
+          "title": "Unit 2.0 (7 hrs): Remote Sensing Principles",
+          "hours": "7 hrs",
+          "topics": [
+            "Electromagnetic spectrum, platforms and sensors (active/passive), data acquisition (satellites like OCEANSAT), image interpretation"
+          ]
+        },
+        {
+          "title": "Unit 3.0 (7 hrs): Geographic Information Systems (GIS)",
+          "hours": "7 hrs",
+          "topics": [
+            "Principles of GIS, data structures (raster/vector), spatial analysis, map projections, and GIS software applications"
+          ]
+        },
+        {
+          "title": "Unit 4.0 (7 hrs): Coastal Engineering & Structures",
+          "hours": "7 hrs",
+          "topics": [
+            "Design of breakwaters, seawalls, groynes, ports and harbors; corrosion in marine environments; coastal protection methods"
+          ]
+        },
+        {
+          "title": "Unit 5.0 (7 hrs): CZM Applications of RS & GIS",
+          "hours": "7 hrs",
+          "topics": [
+            "Mapping coastal ecosystems, monitoring shoreline changes, bathymetric surveys, disaster management (tsunami, cyclone) applications"
+          ]
+        },
+        {
+          "title": "Unit 6.0 (7 hrs): Integrated Coastal Zone Management (ICZM)",
+          "hours": "7 hrs",
+          "topics": [
+            "ICZM frameworks, legal policies, socioeconomic aspects, community participation, sustainable development, national/international case studies"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "RS and GIS Application in Civil Engineering",
+      "code": "119716",
+      "modules": [
+        {
+          "title": "Unit 1.0 (7 hrs): Fundamentals of Remote Sensing",
+          "hours": "7 hrs",
+          "topics": [
+            "Basic concepts, elements involved (energy source, atmosphere, ground features, sensors, platforms)",
+            "Electromagnetic Spectrum (EMS), atmospheric windows, energy interactions with atmosphere and earth surface features (vegetation, water, soil)",
+            "Resolutions: spatial, spectral, radiometric, and temporal"
+          ]
+        },
+        {
+          "title": "Unit 2.0 (7 hrs): Data Acquisition and Interpretation",
+          "hours": "7 hrs",
+          "topics": [
+            "Types of platforms (airborne, spaceborne) and sensors (optical, thermal, microwave)",
+            "Data products and formats",
+            "Principles of aerial photography and photogrammetry (types of photographs, scale, stereoscopy, parallax measurement)",
+            "Visual interpretation techniques and keys"
+          ]
+        },
+        {
+          "title": "Unit 3.0 (7 hrs): Geographic Information Systems (GIS) Principles",
+          "hours": "7 hrs",
+          "topics": [
+            "Introduction to GIS, definitions, components (hardware, software, data, users, procedures)",
+            "Spatial and non-spatial (attribute) data",
+            "Types of maps, map projections, and coordinate systems",
+            "Raster and vector data structures, advantages and disadvantages"
+          ]
+        },
+        {
+          "title": "Unit 4.0 (7 hrs): GIS Data Input, Analysis, and Output",
+          "hours": "7 hrs",
+          "topics": [
+            "Data input methods (digitizing, scanning, GPS data)",
+            "Data editing and topology creation",
+            "Spatial analysis methods (retrieval, reclassification, overlay analysis, buffering)",
+            "Data output (printers, plotters, digital formats)",
+            "Introduction to Global Positioning System (GPS) fundamentals"
+          ]
+        },
+        {
+          "title": "Unit 5.0 (7 hrs): Digital Image Processing (DIP)",
+          "hours": "7 hrs",
+          "topics": [
+            "Principles of DIP, pre-processing (radiometric and geometric corrections, image registration)",
+            "Image enhancement techniques (contrast manipulation, filtering)",
+            "Image classification (supervised, unsupervised, hybrid) and accuracy assessment"
+          ]
+        },
+        {
+          "title": "Unit 6.0 (7 hrs): Applications in Civil Engineering",
+          "hours": "7 hrs",
+          "topics": [
+            "Specific applications in: Water Resources (watershed management, flood monitoring, groundwater assessment, irrigation management)",
+            "Urban Planning (land use/land cover mapping, site selection, urban sprawl analysis)",
+            "Transportation (route alignment, traffic management)",
+            "Disaster Management (drought assessment, environmental impact analysis)"
+          ]
+        }
+      ]
+    }
+  ]
+}

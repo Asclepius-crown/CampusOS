@@ -397,4 +397,60 @@ describe("discover", () => {
       await browser.close();
     }
   });
+
+  it("discovers button-based curriculum and specialization tracks with query params", async () => {
+    const browser = await chromium.launch({ headless: true });
+    try {
+      const page = await browser.newPage();
+      await page.route(`${BASE_URL}/**`, async (route) => {
+        const url = new URL(route.request().url());
+        if (url.pathname === "/syllabus/cse") {
+          await route.fulfill({
+            status: 200,
+            contentType: "text/html",
+            body: `
+              <html>
+                <body>
+                  <main>
+                    <button type="button" onclick="setTrack('')">Core CurriculumCore / Standard Curriculum</button>
+                    <button type="button" onclick="setTrack('Artificial Intelligence (AI)')">Specialization TrackArtificial Intelligence (AI)</button>
+                    <a id="sem5" href="/syllabus/cse/5th-sem">5th Semester</a>
+                  </main>
+                  <script>
+                    function setTrack(track) {
+                      const link = document.getElementById('sem5');
+                      link.setAttribute('href', track ? '/syllabus/cse/5th-sem?track=' + encodeURIComponent(track) : '/syllabus/cse/5th-sem');
+                    }
+                  </script>
+                </body>
+              </html>`,
+          });
+          return;
+        }
+        await route.fulfill({ status: 404, body: "Not found" });
+      });
+
+      const tracks = await discoverTracksAndSemesters(
+        page,
+        {
+          slug: "cse",
+          name: "Computer Science & Eng.",
+          url: `${BASE_URL}/syllabus/cse`,
+        },
+        BASE_URL,
+      );
+
+      assert.equal(tracks.length, 2);
+      assert.equal(tracks[0].slug, "core");
+      assert.equal(tracks[0].semesters[0].url, `${BASE_URL}/syllabus/cse/5th-sem`);
+      assert.equal(tracks[1].slug, "artificial-intelligence-ai");
+      assert.equal(tracks[1].name, "Artificial Intelligence (AI)");
+      assert.equal(
+        tracks[1].semesters[0].url,
+        `${BASE_URL}/syllabus/cse/5th-sem?track=Artificial%20Intelligence%20(AI)`,
+      );
+    } finally {
+      await browser.close();
+    }
+  });
 });

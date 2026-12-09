@@ -1,0 +1,65 @@
+{
+  "title": "Machine Learning",
+  "code": "119305",
+  "category": "theory",
+  "unitCount": 5,
+  "units": [
+    {
+      "title": "Unit 1.0 Python Fundamentals",
+      "hours": null,
+      "topics": [
+        "Fundamental Data Types in Python",
+        "Looping and Decision-making constructs",
+        "Functions",
+        "Classes",
+        "File handling",
+        "Database access",
+        "Output formatting",
+        "Modules",
+        "Statistics module",
+        "Numpy",
+        "Introduction to popular machine learning libraries Tensor Flow & Keras"
+      ]
+    },
+    {
+      "title": "Unit 3.0 Unsupervised Learning",
+      "hours": null,
+      "topics": [
+        "Clustering",
+        "K-means",
+        "GMM & EM Algorithm",
+        "Eigen values and Eigen vectors",
+        "PCA - unsupervised dimensionality reduction technique"
+      ]
+    },
+    {
+      "title": "Unit 4.0 Supervised Learning",
+      "hours": null,
+      "topics": [
+        "Classification: KNN, Bayes, Decision Tree",
+        "SVM: soft and hard margin, kernel trick",
+        "LDA - supervised dimensionality reduction technique"
+      ]
+    },
+    {
+      "title": "Unit 5.0 Ensemble and Reinforcement Learning",
+      "hours": null,
+      "topics": [
+        "Bagging, Random Forest and Boosting",
+        "Q-learning and SARSA algorithms"
+      ]
+    },
+    {
+      "title": "Unit 6.0 Neural Networks",
+      "hours": null,
+      "topics": [
+        "Introduction",
+        "Perceptron model",
+        "Learning rules and activation functions",
+        "Multi-layer feed forward",
+        "Back-propagation",
+        "Introduction to feed-back networks"
+      ]
+    }
+  ]
+}

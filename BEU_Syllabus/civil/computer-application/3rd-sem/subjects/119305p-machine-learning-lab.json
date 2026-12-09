@@ -1,0 +1,33 @@
+{
+  "title": "Machine Learning Lab",
+  "code": "119305P",
+  "category": "lab",
+  "unitCount": 2,
+  "units": [
+    {
+      "title": "Topics Part 1",
+      "hours": null,
+      "topics": [
+        "Implementation of Python Basic Libraries such as Statistics, Math, Numpy and Scipy",
+        "Implementation of Python Libraries for ML application such as Pandas and Matplotlib",
+        "Creation and Loading different datasets in Python",
+        "Write a python program to compute Mean, Median, Mode, Variance, Standard Deviation using Datasets",
+        "Write a Python program to implement Simple Linear Regression and plot the graph",
+        "Implementation of Multiple Linear Regression for House Price Prediction using sklearn",
+        "Implementation of Logistic Regression for iris using sklearn",
+        "Implementation of random forest algorithm",
+        "Implementation of naive bayes classifier algorithm and plot the graph",
+        "Implementation of SVM classification and plot the graph",
+        "Implementation of PCA",
+        "Implementation of LDA",
+        "Implementation of k-means clustering",
+        "Implementation of hierarchical clustering"
+      ]
+    },
+    {
+      "title": "Prescribed Experiments",
+      "hours": null,
+      "topics": []
+    }
+  ]
+}

@@ -1,0 +1,763 @@
+{
+  "branch": "Computer Science & Eng. (CSE)",
+  "branchSlug": "cse",
+  "track": "Artificial Intelligence (AI)",
+  "trackSlug": "artificial-intelligence-ai",
+  "semester": "4th Semester",
+  "semesterSlug": "4th-sem",
+  "url": "https://www.beuconnect.in/syllabus/cse/4th-sem?track=Artificial%20Intelligence%20(AI)",
+  "scrapedAt": "2026-12-09T10:31:24.354Z",
+  "creditsTable": [
+    {
+      "title": "Computer Organization and Architecture",
+      "code": "105401",
+      "l": "3",
+      "t": "0",
+      "p": "0",
+      "credits": "3"
+    },
+    {
+      "title": "Formal Language and Automata Theory",
+      "code": "105402",
+      "l": "3",
+      "t": "1",
+      "p": "0",
+      "credits": "4"
+    },
+    {
+      "title": "Design and Analysis of Algorithms",
+      "code": "105403",
+      "l": "3",
+      "t": "0",
+      "p": "0",
+      "credits": "3"
+    },
+    {
+      "title": "Database Management System",
+      "code": "105404",
+      "l": "3",
+      "t": "0",
+      "p": "0",
+      "credits": "3"
+    },
+    {
+      "title": "Effective Technical Communication",
+      "code": "105405",
+      "l": "3",
+      "t": "0",
+      "p": "0",
+      "credits": "3"
+    },
+    {
+      "title": "Computer Networks",
+      "code": "105406",
+      "l": "3",
+      "t": "0",
+      "p": "0",
+      "credits": "3"
+    },
+    {
+      "title": "Computer Organization and Architecture Lab",
+      "code": "105401P",
+      "l": "0",
+      "t": "0",
+      "p": "2",
+      "credits": "1"
+    },
+    {
+      "title": "Design and Analysis of Algorithms Lab",
+      "code": "105403P",
+      "l": "0",
+      "t": "0",
+      "p": "2",
+      "credits": "1"
+    },
+    {
+      "title": "Database Management System Lab",
+      "code": "105404P",
+      "l": "0",
+      "t": "0",
+      "p": "2",
+      "credits": "1"
+    },
+    {
+      "title": "Computer Networks Lab",
+      "code": "105406P",
+      "l": "0",
+      "t": "0",
+      "p": "2",
+      "credits": "1"
+    },
+    {
+      "title": "NPTEL-I (Open Course)",
+      "code": "105407",
+      "l": "-",
+      "t": "-",
+      "p": "-",
+      "credits": "3"
+    }
+  ],
+  "totalCredits": 26,
+  "courses": [
+    {
+      "title": "Computer Organization & Architecture",
+      "code": "105401",
+      "category": "theory",
+      "unitCount": 6,
+      "units": [
+        {
+          "title": "Unit-1.0",
+          "hours": null,
+          "topics": [
+            "Functional blocks of a computer: CPU",
+            "Memory",
+            "Input-output subsystems",
+            "Control unit",
+            "Instruction set architecture of a CPU-registers",
+            "Instruction execution cycle",
+            "RTL interpretation of instructions",
+            "Addressing modes",
+            "Instruction set",
+            "Case study instruction sets of some common CPUs"
+          ]
+        },
+        {
+          "title": "Unit-2.0",
+          "hours": null,
+          "topics": [
+            "Data representation: Signed number representation",
+            "Fixed and floating point representations",
+            "Character representation",
+            "Computer arithmetic - Integer addition and subtraction",
+            "Ripple carry adder",
+            "Carry look-ahead adder",
+            "Etc. Multiplication shift-and-add",
+            "Booth multiplier",
+            "Carry save multiplier",
+            "Etc. Division restoring and non-restoring techniques",
+            "Floating point arithmetic"
+          ]
+        },
+        {
+          "title": "Unit-3.0",
+          "hours": null,
+          "topics": [
+            "Introduction to x86 architecture",
+            "CPU control unit design: Hardwired and micro- programmed design approaches",
+            "Case study design of a simple hypothetical CPU",
+            "Memory system design: Semiconductor memory technologies",
+            "Memory organization"
+          ]
+        },
+        {
+          "title": "Unit-4.0",
+          "hours": null,
+          "topics": [
+            "Peripheral devices and their characteristics: Input-output subsystems",
+            "I/O device interface",
+            "I/O transfers-program controlled",
+            "Interrupt driven and DMA",
+            "Privileged and non- privileged instructions",
+            "Software interrupts and exceptions",
+            "Programs and processes-role of interrupts in process state transitions",
+            "I/O device interfaces SCII",
+            "USB"
+          ]
+        },
+        {
+          "title": "Unit-5.0",
+          "hours": null,
+          "topics": [
+            "Pipelining: Basic concepts of pipelining",
+            "Throughput and speedup",
+            "Pipeline hazards",
+            "Parallel Processors: Introduction to parallel processors",
+            "Concurrent access to memory and cache coherency"
+          ]
+        },
+        {
+          "title": "Unit-6.0",
+          "hours": null,
+          "topics": [
+            "Memory organization: Memory interleaving",
+            "Concept of hierarchical memory organization",
+            "Cache memory",
+            "Cache size vs. Block size",
+            "Mapping functions",
+            "Replacement algorithms",
+            "Write policies"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Formal Language and Automata Theory",
+      "code": "105402",
+      "category": "theory",
+      "unitCount": 6,
+      "units": [
+        {
+          "title": "Unit- 1.0: Introduction",
+          "hours": null,
+          "topics": [
+            "Alphabet",
+            "Languages and grammars",
+            "Productions and derivation",
+            "Chomsky hierarchy of languages"
+          ]
+        },
+        {
+          "title": "Unit- 2.0: Regular languages and finite automata",
+          "hours": null,
+          "topics": [
+            "Regular expressions and languages",
+            "Deterministic finite automata (DFA) and equivalence with regular expressions",
+            "Nondeterministic finite automata (NFA) and equivalence with DFA",
+            "Regular grammars and equivalence with finite automata",
+            "Properties of regular languages",
+            "Pumping lemma for regular languages",
+            "Minimization of finite automata"
+          ]
+        },
+        {
+          "title": "Unit- 3.0: Context-free languages and pushdown automata",
+          "hours": null,
+          "topics": [
+            "Context-free grammars (CFG) and Context-free languages (CFL)",
+            "Chomsky and Greibach normal forms",
+            "Nondeterministic pushdown automata (PDA) and equivalence with CFG",
+            "Parse trees",
+            "Ambiguity in CFG",
+            "Pumping lemma for context-free languages",
+            "Deterministic pushdown automata",
+            "Closure properties of CFLs"
+          ]
+        },
+        {
+          "title": "Unit- 4.0: Context-sensitive languages",
+          "hours": null,
+          "topics": [
+            "Context-sensitive grammars (CSG) and Context-sensitive languages",
+            "Linear bounded automata and equivalence with CSG"
+          ]
+        },
+        {
+          "title": "Unit- 5.0: Turing machines",
+          "hours": null,
+          "topics": [
+            "The basic model for Turing machines (TM)",
+            "Turing recognizable (Recursively enumerable) and Turing-decidable (recursive) languages and their closure properties",
+            "Variants of Turing machines",
+            "Nondeterministic TMs and equivalence with deterministic TMs",
+            "Unrestricted grammars and equivalence with Turing machines",
+            "TMs as enumerators"
+          ]
+        },
+        {
+          "title": "Unit-6.0: Undecidability",
+          "hours": null,
+          "topics": [
+            "Church-Turing thesis",
+            "Universal Turing machine",
+            "The universal and diagonalization languages",
+            "Reduction between languages and Rice's theorem",
+            "Undecidable problems about languages"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Design and Analysis of Algorithms",
+      "code": "105403",
+      "category": "theory",
+      "unitCount": 6,
+      "units": [
+        {
+          "title": "Unit-1.0",
+          "hours": null,
+          "topics": [
+            "Introduction: Characteristics of algorithm",
+            "Analysis of algorithm: Asymptotic analysis of complexity bounds best",
+            "Average and worst-case behavior",
+            "Performance measurements of Algorithm",
+            "Time and space trade-offs",
+            "Analysis of recursive algorithms through recurrence relations: Substitution method",
+            "Recursion tree method and Masters' theorem"
+          ]
+        },
+        {
+          "title": "Unit-2.0",
+          "hours": null,
+          "topics": [
+            "Introduction to Divide and Conquer paradigm: Binary Search",
+            "Quick and Merge sorting techniques",
+            "Linear time selection algorithm",
+            "Strassen's Matrix Multiplication",
+            "Karatsuba Algorithm for fast multiplication etc.",
+            "Introduction to Heap: Min and Max Heap",
+            "Build Heap",
+            "Heap Sort"
+          ]
+        },
+        {
+          "title": "Unit-3.0",
+          "hours": null,
+          "topics": [
+            "Overview of Brute-Force",
+            "GreedyProgramming",
+            "Dynamic Programming",
+            "Branch-and-Bound and Backtrackingmethodologies",
+            "Greedy paradigm examples of exact optimization solution: Minimum Cost Spanning Tree",
+            "Knapsack problem",
+            "Job Sequencing Problem",
+            "Huffman Coding",
+            "Single source shortest path problem"
+          ]
+        },
+        {
+          "title": "Unit-4.0",
+          "hours": null,
+          "topics": [
+            "Dynamic Programming",
+            "Difference between dynamic programming and divide and conquer",
+            "Applications: Fibonacci Series",
+            "Matrix Chain Multiplication",
+            "0-1 Knapsack Problem",
+            "Longest Common Subsequence",
+            "Travelling Salesman Problem",
+            "Rod Cutting",
+            "Bin Packing",
+            "Heuristics characteristics and their application domains"
+          ]
+        },
+        {
+          "title": "Unit-5.0",
+          "hours": null,
+          "topics": [
+            "Graph and Tree Algorithms: Representational issues in graphs",
+            "Traversal algorithms: Depth First Search (DFS) and Breadth First Search (BFS)",
+            "Shortest path algorithms: Bellman- Ford algorithm",
+            "Dijkstra's algorithm & Analysis of Dijkstra's algorithm using heaps",
+            "Floyd-Warshall's all pairs shortest path algorithm",
+            "Transitive closure",
+            "Topological sorting",
+            "Network Flow Algorithm",
+            "Connected Component"
+          ]
+        },
+        {
+          "title": "Unit-6.0",
+          "hours": null,
+          "topics": [
+            "Tractable and Intractable Problems: Computability of Algorithms",
+            "Computability classes P",
+            "NP-complete and NP-hard",
+            "Cook's theorem",
+            "Standard NP-complete problems and Reduction techniques",
+            "Approximation algorithms",
+            "Randomized algorithms"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Database Management System",
+      "code": "105404",
+      "category": "theory",
+      "unitCount": 6,
+      "units": [
+        {
+          "title": "Unit 1.0- Database system architecture",
+          "hours": null,
+          "topics": [
+            "Data Abstraction",
+            "Data Independence",
+            "Data Definition Language (DDL)",
+            "Data Manipulation Language (DML)",
+            "Data models: Entity-relationship model",
+            "Network model",
+            "Relational and object oriented data models",
+            "Integrity constraints",
+            "Data manipulation operations"
+          ]
+        },
+        {
+          "title": "Unit 2.0- Relational query languages",
+          "hours": null,
+          "topics": [
+            "Relational algebra",
+            "Tuple and domain relational calculus",
+            "SQL3",
+            "DDL and DML constructs",
+            "Open source and Commercial DBMS - MYSQL",
+            "ORACLE",
+            "DB2",
+            "SQL server",
+            "Relational database design: Domain and data dependency",
+            "Armstrong's axioms",
+            "Normal forms",
+            "Dependency preservation",
+            "Lossless design",
+            "Query processing and optimization: Evaluation of relational algebra expressions",
+            "Query equivalence",
+            "Join strategies",
+            "Query optimization algorithms"
+          ]
+        },
+        {
+          "title": "Unit 3.0-Storage strategies",
+          "hours": null,
+          "topics": [
+            "Indices",
+            "B-trees",
+            "Hashing"
+          ]
+        },
+        {
+          "title": "Unit 4.0- Transaction processing",
+          "hours": null,
+          "topics": [
+            "Concurrency control",
+            "ACID property",
+            "Serializability of scheduling",
+            "Locking and timestamp based schedulers",
+            "Multi-version and optimistic Concurrency Control schemes",
+            "Database recovery"
+          ]
+        },
+        {
+          "title": "Unit 5.0-Database Security",
+          "hours": null,
+          "topics": [
+            "Authentication",
+            "Authorization and access control",
+            "DAC",
+            "MAC and RBAC models",
+            "Intrusion detection",
+            "SQL injection"
+          ]
+        },
+        {
+          "title": "Unit 6.0- Advanced topics",
+          "hours": null,
+          "topics": [
+            "Object oriented and object relational databases",
+            "Logical databases",
+            "Web databases",
+            "Distributed databases",
+            "Data warehousing and data mining"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Effective Technical Communication",
+      "code": "105405",
+      "category": "theory",
+      "unitCount": 6,
+      "units": [
+        {
+          "title": "Unit 1.0- Information Design and Development",
+          "hours": null,
+          "topics": [
+            "Different kinds of technical documents",
+            "Information development life cycle",
+            "Organization structures",
+            "Factors affecting information and document design",
+            "Strategies for organization",
+            "Information design and writing for print and for online media"
+          ]
+        },
+        {
+          "title": "Unit 2.0- Technical Writing, Grammar and Editing",
+          "hours": null,
+          "topics": [
+            "Technical writing process",
+            "Forms of discourse",
+            "Writing drafts and revising",
+            "Collaborative writing",
+            "Creating indexes",
+            "Technical writing style and language",
+            "Basics of grammar",
+            "Study of advanced grammar",
+            "Editing strategies to achieve appropriate technical style",
+            "Introduction to advanced technical communication",
+            "Usability",
+            "Human factors",
+            "Managing technical communication projects",
+            "Time estimation",
+            "Single sourcing",
+            "Localization"
+          ]
+        },
+        {
+          "title": "Unit 3.0-Self-development and Assessment",
+          "hours": null,
+          "topics": [
+            "Self assessment",
+            "Awareness",
+            "Perception and Attitudes",
+            "Values and belief",
+            "Personal goal setting",
+            "Career planning",
+            "Self-esteem. Managing Time",
+            "Personal memory",
+            "Rapid reading",
+            "Taking notes",
+            "Complex problem solving",
+            "Creativity"
+          ]
+        },
+        {
+          "title": "Unit 4.0- Communication",
+          "hours": null,
+          "topics": [
+            "Public speaking",
+            "Group discussion",
+            "Oral presentation",
+            "Interviews",
+            "Graphic presentation",
+            "Presentation aids",
+            "Personality Development"
+          ]
+        },
+        {
+          "title": "Unit 5.0-Technical Writing",
+          "hours": null,
+          "topics": [
+            "Writing reports",
+            "Project proposals",
+            "Brochures",
+            "Newsletters",
+            "Technical articles",
+            "Manuals",
+            "Official notes",
+            "Business letters",
+            "Memos",
+            "Progress reports",
+            "Minutes of meetings",
+            "Event report"
+          ]
+        },
+        {
+          "title": "Unit 6.0- Ethics",
+          "hours": null,
+          "topics": [
+            "Business ethics",
+            "Etiquettes in social and office settings",
+            "Email etiquettes",
+            "Telephone Etiquettes",
+            "Engineering ethics",
+            "Managing time",
+            "Role and responsibility of engineer",
+            "Work culture in jobs",
+            "Personal memo"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Computer Networks",
+      "code": "105406",
+      "category": "theory",
+      "unitCount": 6,
+      "units": [
+        {
+          "title": "Unit-1.0",
+          "hours": null,
+          "topics": [
+            "Overview of Data Communication and Networking: OSI Reference Model",
+            "TCP/IP Protocol Suite",
+            "Network Architecture and Physical Topology"
+          ]
+        },
+        {
+          "title": "Unit-2.0",
+          "hours": null,
+          "topics": [
+            "Physical Layer: Analog and Digital Signals",
+            "Transmission Impairment",
+            "Data Rate Limits",
+            "Performance Analysis of a Network",
+            "Representation and Synchronization of Bits",
+            "Analog and Digital Transmission Multiplexing and Spreading Techniques",
+            "Guided Transmission Media",
+            "Circuit",
+            "Packet and Virtual Circuit Switching"
+          ]
+        },
+        {
+          "title": "Unit-3.0",
+          "hours": null,
+          "topics": [
+            "Data Link Layer: Framing",
+            "Flow and Error Control (Noiseless and Noisy Channels Protocols)",
+            "PointToPoint Protocol",
+            "Random Access protocols (Pure/slotted ALOHA, CSMA/CD, CSMA/CA)",
+            "Controlled Access Protocol (Bit-Map, Polling and Token Passing)",
+            "Channelization (TDMA, FDMA, CDMA)",
+            "Physical Addressing and Ethernet",
+            "Connecting LANs and Virtual LANs"
+          ]
+        },
+        {
+          "title": "Unit-4.0",
+          "hours": null,
+          "topics": [
+            "Network Layer: Internet Protocol version 4 and 6",
+            "Address Mapping (ARP, RARP, BOOTP and DHCP)",
+            "ICMP and IGMP",
+            "Routing Algorithms"
+          ]
+        },
+        {
+          "title": "Unit-5.0",
+          "hours": null,
+          "topics": [
+            "Transport Layer: UDP",
+            "TCP",
+            "Congestion Control and QoS",
+            "Client-Server Model and Socket Interface"
+          ]
+        },
+        {
+          "title": "Unit-6.0",
+          "hours": null,
+          "topics": [
+            "Application Layer: DNS",
+            "Remote Logging",
+            "Electronic Mail (SMTP, POP)",
+            "FTP",
+            "Introduction to WWW and HTTP"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "NPTEL-I (Open Course)",
+      "code": "105407",
+      "category": "theory",
+      "unitCount": 1,
+      "units": [
+        {
+          "title": "12 Weeks (3 Credits)",
+          "hours": null,
+          "topics": [
+            "NPTEL (Open Course) Guidelines: NPTEL (Open Course) should be taken from the course other than core subjects of the branch."
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Computer Organization and Architecture Lab",
+      "code": "105401P",
+      "category": "lab",
+      "unitCount": 0,
+      "units": []
+    },
+    {
+      "title": "Design and Analysis of Algorithms Lab",
+      "code": "105403P",
+      "category": "lab",
+      "unitCount": 2,
+      "units": [
+        {
+          "title": "Topics Part 1",
+          "hours": null,
+          "topics": [
+            "Sort a given set of elements using the Quick sort method and determine the time required to sort the elements. Repeat the experiment for different values of n, the number of elements in the list to be sorted. The elements can be read from a file or can be generated using the random number generator.",
+            "Implement a Merge Sort algorithm to sort a given set of elements and determine the time required to sort the elements. Repeat the experiment for different values of n, the number of elements in the list to be sorted.The elements can be read from a file or can be generated using the random number generator.",
+            "Compute the transitive closure of a given directed graph using Warshall's algorithm.",
+            "Implement 0/1 Knapsack problem using Dynamic Programming.",
+            "From a given vertex in a weighted connected graph, find shortest paths to other vertices using Dijikstra's algorithm.",
+            "Find Minimum Cost Spanning Tree of a given undirected graph using Kruskal's algorithm.",
+            "Print all the nodes reachable from a given starting node in a digraph using the BFS method.",
+            "Check whether a given graph is connected or not using the DFS method.",
+            "Find a subset of a given set S={s1,s2,.....,sN} of n positive integers whose sum is equal to a given positive integer d. For example, if S={1,2,5,6,8} and d=9 there are two solutions {1,2,6} and {1,8}.A suitable message is to be displayed if the given problem instance doesn't have a solution.",
+            "Implement any scheme to find the optimal solution for the Travelling Salesperson problem and then solve the same problem instance using any approximation algorithm and determine the error in the approximation.",
+            "Find Minimum Cost Spanning Tree of a given undirected graph using Prim's algorithm.",
+            "Implement N Queen's problem using Backtracking."
+          ]
+        },
+        {
+          "title": "Prescribed Experiments",
+          "hours": null,
+          "topics": []
+        }
+      ]
+    },
+    {
+      "title": "Database Management System Lab",
+      "code": "105404P",
+      "category": "lab",
+      "unitCount": 2,
+      "units": [
+        {
+          "title": "Topics Part 1",
+          "hours": null,
+          "topics": [
+            "Student should decide on a case study and formulate the problem statement.",
+            "Conceptual Designing using ER Diagrams (Identifying entities, attributes, keys and relationships between entities, cardinalities, generalization, specialization etc.) Note: Student is required to submit a document by drawing ER Diagram to the Lab teacher.",
+            "Converting ER Model to Relational Model (Represent entities and relationships in Tabular form, Represent attributes as columns, identifying keys) Note: Student is required to submit a document showing the database tables created from ER Model.",
+            "Normalization -To remove the redundancies and anomalies in the above relational tables, Normalize up to Third Normal Form.",
+            "Creation of Tables using SQL- Overview of using SQL tool, Data types in SQL, Creating Tables (along with Primary and Foreign keys), Altering Tables and Dropping Tables.",
+            "Practicing DML commands- Insert, Select, Update, Delete.",
+            "Practicing Queries using ANY, ALL, IN, EXISTS, NOT EXISTS, UNION, INTERSECT, CONSTRAINTS etc.",
+            "Practicing Sub queries (Nested, Correlated) and Joins (Inner, Outer and Equi).",
+            "Practice Queries using COUNT, SUM, AVG, MAX, MIN, GROUP BY, HAVING, VIEWS Creation and Dropping.",
+            "Practicing on Triggers creation of trigger, Insertion using trigger, Deletion using trigger, Updating using trigger."
+          ]
+        },
+        {
+          "title": "Prescribed Experiments",
+          "hours": null,
+          "topics": []
+        }
+      ]
+    },
+    {
+      "title": "Computer Networks Lab",
+      "code": "105406P",
+      "category": "lab",
+      "unitCount": 2,
+      "units": [
+        {
+          "title": "Topics Part 1",
+          "hours": null,
+          "topics": [
+            "Write a report that includes a diagram showing the topology, type of connection devices, and speed of the wired and wireless LAN in your organization. Also find out the MAC and IP addresses and the subnet mask of your computer.",
+            "Install and run a network diagnosis tool such as TCP dump or Wireshark. Start capturing packets on an active interface, open a browser and type the address of your favourite search engine. Wait till the page loads and stop capture. List out the type and number of each type of packets captured.",
+            "Write a program to create a server that listens to port 53 using stream sockets. Write a simple client program to connect to the server. Send a simple text message \"Hello\" from the client to the server and the server to the client and close the connection.",
+            "Write a program to create a chat server that listens to port 54 using stream sockets. Write a simple client program to connect to the server. Send multiple text messages from the client to the server and vice versa. When either party types \"Bye\", close the connection.",
+            "Write a program to create a server that listens to port 55 using stream sockets. Write a simple client program to connect to the server. The client should request for a text file and the server should return the file before terminating the connection.",
+            "Write a program to create a server that listens to port 56 using stream sockets. Write a simple client program to connect to the server. Run multiple clients that request the server for binary files. The server should service each client one after the other before terminating the connection",
+            "Write a program to create a server that listens to port 57 using stream sockets. Write a simple client program to connect to the server. Run multiple clients that request the server for text files. The server should service all clients concurrently.",
+            "Write a program to create a server that listens to port 59 using datagram sockets. Write a simple client program that requests the server for a binary file. The server should service multiple clients concurrently and send the requested files in response.",
+            "Creation of sample network topologies using CISCO packet tracer.",
+            "Creation of a subnet, assignment of addresses and communication within and outside the subnet.",
+            "Error Detection using CRC (Python/Java): Implement the Cyclic Redundancy Check (CRC) algorithm for error detection in data transmission.",
+            "Hamming Code for Error Correction (Python/Java): Implement the Hamming Code algorithm to detect and correct single-bit errors in transmitted data.",
+            "Sliding Window Protocol (Python/Java): Simulate Stop-and-Wait and Go-Back-N ARQ protocols to demonstrate flow control in a network.",
+            "Selective Repeat ARQ (Python/Java): Implement the Selective Repeat ARQ protocol for reliable data transmission.",
+            "CSMA/CD and CSMA/CA Simulation (Python/Java): Simulate Carrier Sense Multiple Access with Collision Detection (CSMA/CD) and Collision Avoidance (CSMA/CA).",
+            "IPv4 and IPv6 Addressing (Python/Java): Implement a program to validate and classify IP addresses as IPv4 or IPv6.",
+            "ARP and RARP Implementation (Python/Java): Simulate Address Resolution Protocol (ARP) and Reverse Address Resolution Protocol (RARP).",
+            "BOOTP and DHCP Simulation (Python/Java): Implement the BOOTP and DHCP mechanisms for dynamic IP address allocation.",
+            "Routing Algorithms (Python/Java): Implement the Distance Vector Routing (DVR) and Link State Routing (LSR) algorithms.",
+            "TCP and UDP Simulation (Python/Java): Implement a client-server model to demonstrate TCP and UDP socket programming.",
+            "Congestion Control using Leaky Bucket Algorithm (Python/Java): Simulate the Leaky Bucket algorithm for congestion control.",
+            "Congestion Control using Token Bucket Algorithm (Python/Java): Implement the Token Bucket algorithm to regulate network traffic.",
+            "FTP and HTTP Simulation (Python/Java): Implement a program to simulate FTP file transfer and send HTTP GET/POST requests.",
+            "DNS Query Resolution (Python/Java): Write a program to perform DNS resolution and retrieve IP addresses for given domain names.",
+            "Email Client Simulation (Python/Java): Implement a basic email client that can send and receive messages using SMTP and POP3 protocols."
+          ]
+        },
+        {
+          "title": "Prescribed Experiments",
+          "hours": null,
+          "topics": []
+        }
+      ]
+    }
+  ]
+}

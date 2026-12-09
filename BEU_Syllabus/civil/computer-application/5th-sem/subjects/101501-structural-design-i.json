@@ -1,0 +1,75 @@
+{
+  "title": "Structural Design-I",
+  "code": "101501",
+  "category": "theory",
+  "unitCount": 8,
+  "units": [
+    {
+      "title": "Topics Part 1",
+      "hours": null,
+      "topics": [
+        "Concepts of Reinforced Concrete: Introduction to RC, stress-strain characteristics of concrete and steel, and the elastic theory.",
+        "Working Stress Method: Design philosophy and assumptions of the method.",
+        "Singly Reinforced Beam Analysis and Design: Analysis and design of balanced, under-reinforced, and over-reinforced rectangular sections using the WSM."
+      ]
+    },
+    {
+      "title": "Topics Part 2",
+      "hours": null,
+      "topics": [
+        "Concepts of Limit State Method: Principles of probability and reliability, characteristic loads and strengths, partial safety factors for loads and materials, and the different limit states of collapse and serviceability.",
+        "Design of Beams for Flexure: Design of singly reinforced, doubly reinforced, rectangular, and T-sections.",
+        "Design for Shear and Bond: Principles of shear resistance, design of shear reinforcement, and ensuring proper bond and anchorage."
+      ]
+    },
+    {
+      "title": "Topics Part 3",
+      "hours": null,
+      "topics": [
+        "Design for Bending and Torsion: Design of beams subjected to combined bending and torsion as per IS Code recommendations."
+      ]
+    },
+    {
+      "title": "Topics Part 4",
+      "hours": null,
+      "topics": [
+        "Design for Axial Loads: Design of short columns subjected to direct compression.",
+        "Design for Uni-axial Bending: Design of columns subjected to combined axial load and uni-axial bending moment as per IS Code methods.",
+        "Design for Bi-axial Bending: Design of columns for axial load and bi-axial bending moment."
+      ]
+    },
+    {
+      "title": "Topics Part 5",
+      "hours": null,
+      "topics": [
+        "Design of Slabs: Design of one-way and two-way slabs.",
+        "Design of Flat Slabs: Design considerations for flat slabs.",
+        "Design of Staircases: Design of dog-legged and open-well type staircases."
+      ]
+    },
+    {
+      "title": "Topics Part 6",
+      "hours": null,
+      "topics": [
+        "Design of Isolated Footings: Design of square and rectangular isolated footings subjected to axial load and moments.",
+        "Design of Combined Foundations: Design of combined footings for supporting multiple columns."
+      ]
+    },
+    {
+      "title": "Topics Part 7",
+      "hours": null,
+      "topics": [
+        "Principles of Prestressed Concrete: Basic principles, materials, and methods of prestressing (pre-tensioning and post-tensioning).",
+        "Losses in Prestress: Analysis of various types of losses, including elastic shortening, creep, shrinkage, and friction.",
+        "Analysis of Prestressed Sections: Analysis of various types of sections (rectangular, T-section, box section, and girders) subjected to prestress and external loads."
+      ]
+    },
+    {
+      "title": "Topics Part 8",
+      "hours": null,
+      "topics": [
+        "Design of Slabs: Design of post-tensioned slabs."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "title": "Web application Security Lab",
+  "code": "152603P",
+  "category": "lab",
+  "unitCount": 2,
+  "units": [
+    {
+      "title": "Topics Part 1",
+      "hours": null,
+      "topics": [
+        "1. Install wireshark and explore the various protocolsa. Analyze the difference between HTTP vs HTTPSb. Analyze the various security mechanisms embedded with different protocols.",
+        "2. Identify the vulnerabilities using OWASP ZAP tool",
+        "3. Create simple REST API using python for following operation.GETa. PUSHb. POSTc. DELETE",
+        "4. Install Burp Suite to do following vulnerabilities: SQL injectiona. cross-site scripting (XSS)",
+        "5. Attack the website using Social Engineering method"
+      ]
+    },
+    {
+      "title": "Prescribed Experiments",
+      "hours": null,
+      "topics": []
+    }
+  ]
+}

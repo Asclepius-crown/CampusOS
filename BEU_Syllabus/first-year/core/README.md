@@ -1,4 +1,4 @@
-# First Year (Common) (FIRST-YEAR) — Core / Standard Curriculum
+# First Year (Common) (FIRST-YEAR) — All First Year Groups
 
 | Semester | Status | Courses | Credits |
 | --- | --- | --- | --- |

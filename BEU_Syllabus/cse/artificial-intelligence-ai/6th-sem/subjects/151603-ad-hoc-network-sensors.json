@@ -1,0 +1,89 @@
+{
+  "title": "Ad hoc & Network Sensors",
+  "code": "151603",
+  "category": "theory",
+  "unitCount": 6,
+  "units": [
+    {
+      "title": "Unit 1.0: Introduction to Ad Hoc and Sensor Networks",
+      "hours": null,
+      "topics": [
+        "Characteristics of ad hoc wireless networks",
+        "Applications of ad hoc networks",
+        "Challenges in ad hoc networks",
+        "Wireless sensor networks (WSN) - Characteristics and applications",
+        "Design issues in WSN",
+        "Sensor network architecture - Layered architecture",
+        "Cross-layer design"
+      ]
+    },
+    {
+      "title": "Unit 2.0: MAC Protocols for Ad Hoc and Sensor Networks",
+      "hours": null,
+      "topics": [
+        "Fundamentals of MAC design",
+        "Issues in designing MAC protocols",
+        "MAC protocols for ad hoc networks Contention-based protocols (Aloha, CSMA, MACA, MACAW)",
+        "Scheduling-based MAC protocols",
+        "MAC protocols for WSN - S-MAC, T-MAC, B-MAC, X-MAC",
+        "Energy-efficient MAC protocols"
+      ]
+    },
+    {
+      "title": "Unit 3.0: Routing Protocols in Ad Hoc and Sensor Networks",
+      "hours": null,
+      "topics": [
+        "Challenges in routing",
+        "Proactive vs. Reactive routing",
+        "Ad hoc routing protocols - AODV, DSR, DSDV, OLSR",
+        "Hybrid routing (ZRP)",
+        "Hierarchical routing",
+        "Geographic routing",
+        "Routing protocols for WSN Flooding, SPIN, LEACH, TEEN",
+        "Directed diffusion",
+        "Geographic and Energy-Aware Routing (GEAR)"
+      ]
+    },
+    {
+      "title": "Unit 4.0: Transport and Energy Management in Wireless Sensor Networks",
+      "hours": null,
+      "topics": [
+        "Issues in transport protocols",
+        "TCP over ad hoc networks",
+        "Transport protocols for WSN - CODA, RMST, PSFQ, ESRT",
+        "Energy-efficient routing in WSN",
+        "Data aggregation",
+        "Clustering techniques for WSN",
+        "Energy harvesting in sensor networks",
+        "Sleep-wake scheduling algorithms"
+      ]
+    },
+    {
+      "title": "Unit 5.0: Localization, Synchronization, and Data Dissemination in WSN",
+      "hours": null,
+      "topics": [
+        "Localization techniques - GPS-based localization",
+        "Range-based localization (RSSI, TOA, TDOA, AOA)",
+        "Range-free localization (Centroid, DV-Hop, APIT)",
+        "Time synchronization in WSN - RBS, TPSN",
+        "Data dissemination and query processing in WSN",
+        "Mobile sink-based data collection"
+      ]
+    },
+    {
+      "title": "Unit 6.0: Security and Emerging Trends in Ad Hoc and Sensor Networks",
+      "hours": null,
+      "topics": [
+        "Security issues in ad hoc and sensor networks",
+        "Attack models - Eavesdropping, Sybil attack, Blackhole, Wormhole",
+        "Intrusion detection in WSN",
+        "Secure routing in ad hoc networks",
+        "Privacy-preserving techniques",
+        "Emerging trends Mobile ad hoc networks (MANETs)",
+        "Vehicular ad hoc networks (VANETS)",
+        "Cognitive radio sensor networks (CRSN)",
+        "AI/ML applications in WSN"
+      ]
+    }
+  ]
+}

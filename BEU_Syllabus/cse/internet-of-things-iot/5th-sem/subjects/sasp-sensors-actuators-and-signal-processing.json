@@ -1,0 +1,72 @@
+{
+  "title": "Sensors, Actuators and Signal Processing",
+  "code": "SASP",
+  "category": "lab",
+  "unitCount": 7,
+  "units": [
+    {
+      "title": "Unit-1.0 Introduction to Sensors:",
+      "hours": null,
+      "topics": [
+        "Definition of sensor and transducer, measurement system (block diagram), classification of sensors: active/passive, analog/digital",
+        "Sensor characteristics: range, accuracy, precision, resolution, sensitivity, linearity, hysteresis, drift, response time",
+        "Errors and noise in measurement, basics of calibration, sensor selection criteria for IoT applications"
+      ]
+    },
+    {
+      "title": "Unit-2.0 Physical and Environmental Sensors:",
+      "hours": null,
+      "topics": [
+        "Working principles: resistive, capacitive, inductive, piezoelectric, optical",
+        "Temperature sensors (thermistor, RTD, thermocouple, LM35), humidity sensor (DHT22), proximity and distance sensors (IR, ultrasonic), position sensors (potentiometer, encoder), force/pressure sensors (strain gauge, load cell), light sensor (LDR), gas sensors (MQ series)"
+      ]
+    },
+    {
+      "title": "Unit-3.0 MEMS, Smart and Emerging Sensors:",
+      "hours": null,
+      "topics": [
+        "Introduction to MEMS sensors: accelerometer, gyroscope, IMU (MPU6050)",
+        "Smart sensors: features and architecture",
+        "Wearable and biomedical sensors (heart-rate, SpO₂), image sensor (CMOS camera module), LiDAR basics",
+        "Introduction to sensor fusion"
+      ]
+    },
+    {
+      "title": "Unit-4.0 Actuators:",
+      "hours": null,
+      "topics": [
+        "Introduction and classification of actuators",
+        "DC motor, stepper motor, servo motor, BLDC motor (basic working)",
+        "Relays and solenoids",
+        "Motor driver (H-bridge, L298N), PWM speed control",
+        "Open-loop vs",
+        "closed-loop control",
+        "Emerging actuators: piezoelectric actuator, Shape Memory Alloy (SMA), soft actuators (overview)"
+      ]
+    },
+    {
+      "title": "Unit-5.0 Signal Conditioning and Interfacing:",
+      "hours": null,
+      "topics": [
+        "Need for signal conditioning, amplification using op-amp, Wheatstone bridge, filters (low-pass, high- pass), sampling theorem and aliasing",
+        "ADC and DAC: resolution and quantization",
+        "Sensor interfacing with microcontrollers (Arduino/ESP32), communication protocols: I2C, SPI, UART"
+      ]
+    },
+    {
+      "title": "Unit-6.0 Signal Processing and Applications:",
+      "hours": null,
+      "topics": [
+        "Basic signal processing: averaging, moving average filter, thresholding, peak detection",
+        "Introduction to FFT and digital filters (FIR/IIR, concept only)",
+        "Edge processing of sensor data, introduction to TinyML",
+        "Applications and case studies: smart agriculture, wearable health monitoring, predictive maintenance (Industry 4.0), autonomous robot"
+      ]
+    },
+    {
+      "title": "Prescribed Experiments",
+      "hours": null,
+      "topics": []
+    }
+  ]
+}

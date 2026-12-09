@@ -1,0 +1,93 @@
+{
+  "title": "Environmental Engineering-I",
+  "code": "101502",
+  "category": "theory",
+  "unitCount": 10,
+  "units": [
+    {
+      "title": "Topics Part 1",
+      "hours": null,
+      "topics": [
+        "Sources of Water and quality issues.",
+        "Water quality requirement for different beneficial uses.",
+        "Water quality standards, water quality indices, water safety plans."
+      ]
+    },
+    {
+      "title": "Topics Part 2",
+      "hours": null,
+      "topics": [
+        "Water Supply systems; need for planned water supply schemes.",
+        "Water demand: industrial and agricultural water requirements.",
+        "Components of water supply system; transmission of water."
+      ]
+    },
+    {
+      "title": "Topics Part 3",
+      "hours": null,
+      "topics": [
+        "Distribution system; various valves used in W/S systems.",
+        "Service reservoirs and design."
+      ]
+    },
+    {
+      "title": "Topics Part 4",
+      "hours": null,
+      "topics": [
+        "Aeration, sedimentation.",
+        "Coagulation flocculation, filtration, disinfection.",
+        "Advanced treatments like adsorption, ion exchange, membrane processes."
+      ]
+    },
+    {
+      "title": "Topics Part 5",
+      "hours": null,
+      "topics": [
+        "Composition and properties of air.",
+        "Quantification of air pollutants, monitoring of air pollutants.",
+        "Air pollution- occupational hazards."
+      ]
+    },
+    {
+      "title": "Topics Part 6",
+      "hours": null,
+      "topics": [
+        "Urban air pollution, automobile pollution.",
+        "Chemistry of combustion."
+      ]
+    },
+    {
+      "title": "Topics Part 7",
+      "hours": null,
+      "topics": [
+        "Automobile engines, quality of fuel, operating conditions and interrelationship.",
+        "Air quality standards.",
+        "Control measures for Air pollution, construction and limitations."
+      ]
+    },
+    {
+      "title": "Topics Part 8",
+      "hours": null,
+      "topics": [
+        "Basic concept, measurement and various control methods."
+      ]
+    },
+    {
+      "title": "Topics Part 9",
+      "hours": null,
+      "topics": [
+        "Introduction to various types of home plumbing systems for water supply and waste water disposal.",
+        "High rise building plumbing.",
+        "Pressure reducing valves, Break pressure tanks, Storage tanks."
+      ]
+    },
+    {
+      "title": "Topics Part 10",
+      "hours": null,
+      "topics": [
+        "Building drainage for high rise buildings.",
+        "Various kinds of fixtures and fittings used."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "title": "Artificial Intelligence",
+  "code": "151503",
+  "category": "theory",
+  "unitCount": 6,
+  "units": [
+    {
+      "title": "Unit 1.0: Introduction (7 hrs)",
+      "hours": "7 hrs",
+      "topics": [
+        "Overview, Turing Test, Intelligent Agents"
+      ]
+    },
+    {
+      "title": "Unit 2.0: Problem Solving (7 hrs)",
+      "hours": "7 hrs",
+      "topics": [
+        "Solving Problems By Searching: Uninformed Search - Depth First Search, Breadth First Search, DFID",
+        "Heuristic Search - Generate And Test, Best First Search, Beam Search, Hill Climbing, A*"
+      ]
+    },
+    {
+      "title": "Unit 3.0: Advanced Search and Game Playing (7 hrs)",
+      "hours": "7 hrs",
+      "topics": [
+        "Problem Reduction Search - AND/OR Graphs, AO*, Constraint Satisfaction, Means-Ends Analysis",
+        "Stochastic Search Methods - Simulated Annealing, Particle Swarm Optimization",
+        "Game Playing - Minimax Algorithm, Alpha-Beta Pruning"
+      ]
+    },
+    {
+      "title": "Unit 4.0: Knowledge and Reasoning (7 hrs)",
+      "hours": "7 hrs",
+      "topics": [
+        "Building A Knowledge Base - Propositional Logic, First Order Logic",
+        "Inference In First Order Logic, Resolution - Refutation Proofs, Theorem Proving In First Order Logic; Planning, Partial Order Planning, Uncertain Knowledge And Reasoning, Probabilities, Bayesian Networks"
+      ]
+    },
+    {
+      "title": "Unit 5.0: Learning (7 hrs)",
+      "hours": "7 hrs",
+      "topics": [
+        "Overview Of Different Forms Of Learning: Unsupervised, Supervised, Semi-Supervised",
+        "K-Means Clustering Algorithm, Decision Trees, Neural Networks, Deep Learning"
+      ]
+    },
+    {
+      "title": "Unit 6.0: Advanced Topics (7 hrs)",
+      "hours": "7 hrs",
+      "topics": [
+        "Introduction To Computer Vision, Natural Language Processing, Expert Systems, Robotics, Genetic Algorithm"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "title": "Cyber Security Laws",
+  "code": "CSL",
+  "category": "theory",
+  "unitCount": 6,
+  "units": [
+    {
+      "title": "UNIT – I: Introduction to Cyber Law (4 hrs )",
+      "hours": null,
+      "topics": [
+        "History of Internet and World Wide Web, Need for cyber law, Cybercrime on the rise, Important terms related to cyber law"
+      ]
+    },
+    {
+      "title": "UNIT – II: Cyber Law in India",
+      "hours": null,
+      "topics": [
+        "Need for cyber law in India, History of cyber law in India, Information Technology Act, 2000, Overview of other laws amended by the IT Act, National Policy on Information Technology 2012"
+      ]
+    },
+    {
+      "title": "UNIT – III: Overview of the Information Technology Act, 2000",
+      "hours": null,
+      "topics": [
+        "Applicability of the Act, Important provisions of the Act: Digital signature and Electronic signature, Digital Signature under the IT Act, 2000, E-Governance, Attribution, Acknowledgement and Dispatch of Electronic Records, Certifying Authorities, Electronic Signature Certificates, Duties of Subscribers, Penalties and Offences, Intermediaries"
+      ]
+    },
+    {
+      "title": "UNIT – IV: Rules, Electronic Commerce and Cybercrime",
+      "hours": null,
+      "topics": [
+        "Overview of Rules Issued Under The IT Act, 2000, Electronic Commerce, Electronic Contracts, Cyber Crimes, Cyber Frauds"
+      ]
+    },
+    {
+      "title": "UNIT – V: Regulatory Authorities and Emerging Technologies",
+      "hours": null,
+      "topics": [
+        "Department of Electronics and Information Technology, Controller of Certifying Authorities (CCA), Cyber Appellate Tribunal, Indian Computer Emergency Response Team (ICERT), Cloud Computing, Case Laws"
+      ]
+    },
+    {
+      "title": "UNIT – VI: Cybercrime Reporting and Legal Remedies",
+      "hours": null,
+      "topics": [
+        "Introduction To Cybercrime And Procedure To Report Cybercrime: Procedure To Report Cyber Crime, Some Basic Rules For Safe Operations Of The Computer And Internet, The Criminal Law (Amendment) Act, 2013: Legislative Remedies For Online Harassment And Cyberstalking In India"
+      ]
+    }
+  ]
+}

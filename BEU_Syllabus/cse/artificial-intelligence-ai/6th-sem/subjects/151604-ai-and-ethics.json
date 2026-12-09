@@ -1,0 +1,73 @@
+{
+  "title": "AI and Ethics",
+  "code": "151604",
+  "category": "theory",
+  "unitCount": 6,
+  "units": [
+    {
+      "title": "Unit 1.0: Introduction",
+      "hours": null,
+      "topics": [
+        "Definition of morality and ethics in AI",
+        "And society"
+      ]
+    },
+    {
+      "title": "Unit 2.0: Impact of AI",
+      "hours": null,
+      "topics": [
+        "Impact on society",
+        "Impact on human psychology",
+        "Impact on the legal system",
+        "Impact on the environment and the planet",
+        "And Impact on trust"
+      ]
+    },
+    {
+      "title": "Unit 3.0: Ethical Initiatives in AI",
+      "hours": null,
+      "topics": [
+        "International ethical initiatives",
+        "Ethical harms",
+        "And concerns",
+        "Case study: healthcare robots",
+        "Autonomous Vehicles",
+        "Warfare",
+        "And weaponization"
+      ]
+    },
+    {
+      "title": "Unit 4.0: AI Standards And Regulation",
+      "hours": null,
+      "topics": [
+        "Model Process for Addressing Ethical Concerns During System Design",
+        "Transparency of Autonomous Systems",
+        "Data Privacy Process",
+        "Algorithmic Bias Considerations",
+        "Ontological Standard for Ethically Driven Robotics and Automation Systems"
+      ]
+    },
+    {
+      "title": "Unit 5.0: Rob ethics: Social and Ethical Implication of Robotics",
+      "hours": null,
+      "topics": [
+        "Robotics- Ethics and Morality",
+        "Moral Theories-Ethics in Science and Technology",
+        "Ethical Issues in an ICT Society",
+        "Harmonization of Principles",
+        "Ethics and Professional Responsibility",
+        "Robotics Taxonomy"
+      ]
+    },
+    {
+      "title": "Unit 6.0: Challenges and Opportunities",
+      "hours": null,
+      "topics": [
+        "Ethical issues in artificial intelligence",
+        "Societal Issues Concerning the Application of Artificial Intelligence in Medicine",
+        "Decision-making role in industries",
+        "And National and International Strategies on AI"
+      ]
+    }
+  ]
+}

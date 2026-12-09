@@ -1,0 +1,87 @@
+{
+  "title": "Communicative English",
+  "code": "100216",
+  "category": "theory",
+  "unitCount": 6,
+  "units": [
+    {
+      "title": "Unit 1.0: Vocabulary Building",
+      "hours": null,
+      "topics": [
+        "Nature of Word Formation",
+        "Root Word and Morpheme",
+        "Prefix and Suffix",
+        "Foreign Expressions in English",
+        "Synonym and Antonym",
+        "Homophone and Homograph",
+        "Abbreviation and Acronym"
+      ]
+    },
+    {
+      "title": "Unit 2.0: Basic Writing Skills",
+      "hours": null,
+      "topics": [
+        "Parts of Speech: Types of Words",
+        "Structures of Sentence",
+        "Kind of Sentence",
+        "Phrase and Clause",
+        "Punctuation Marks",
+        "Capitalization",
+        "Tenses: Present, Past and Future",
+        "Voices: Active and Passive",
+        "Formation of Questions using Primary Auxiliaries, Modals and Wh-Words"
+      ]
+    },
+    {
+      "title": "Unit 3.0: Common Errors in English",
+      "hours": null,
+      "topics": [
+        "Articles",
+        "Prepositions",
+        "Modifiers",
+        "Subject-Verb Agreement",
+        "Noun-Pronoun agreement",
+        "Redundancies",
+        "Cliches",
+        "Spelling Error"
+      ]
+    },
+    {
+      "title": "Unit 4.0: Principles of Appropriate Writing",
+      "hours": null,
+      "topics": [
+        "Defining: Describing, Classifying and Exemplifying",
+        "Introduction, Body, and Conclusion",
+        "References, Quotations and Illustrations",
+        "Organizing the Paragraphs in a Document",
+        "7Cs of the Professional Writing: Clear, Concise, Concrete, Correct, Coherent, Complete and Courteous"
+      ]
+    },
+    {
+      "title": "Unit 5.0: Practices of Formal Writing",
+      "hours": null,
+      "topics": [
+        "Formal Letter: Cover-Letter and Application",
+        "Resume Writing",
+        "Report Writing",
+        "Minutes of Meeting",
+        "Memorandum",
+        "Notice",
+        "Essay Writing: Personal and Impersonal",
+        "Email Writing Etiquettes",
+        "Article Writing",
+        "Writing for Current Social Media"
+      ]
+    },
+    {
+      "title": "Unit 6.0: Comprehension of Written English",
+      "hours": null,
+      "topics": [
+        "Of Studies (Essay) by Sir Francis Bacon",
+        "The Sun Rising (Poem) by John Donne",
+        "The Last Leaf (Story) by O Henry",
+        "Unseen/Untaught Passage"
+      ]
+    }
+  ]
+}

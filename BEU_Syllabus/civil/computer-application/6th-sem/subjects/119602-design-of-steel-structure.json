@@ -1,0 +1,70 @@
+{
+  "title": "Design of Steel Structure",
+  "code": "119602",
+  "category": "theory",
+  "unitCount": 6,
+  "units": [
+    {
+      "title": "Unit 1.0: Introduction",
+      "hours": null,
+      "topics": [
+        "Steel structures",
+        "Material properties",
+        "Limit states and design philosophies",
+        "Analysis and design methods",
+        "Loads, partial safety factors and load combinations",
+        "Analysis of roof for wind loads",
+        "Codes and standards",
+        "Section Classification: Plastic, compact, semi- compact, and slender sections"
+      ]
+    },
+    {
+      "title": "Unit 2.0: Connections",
+      "hours": null,
+      "topics": [
+        "Structural fasteners - Rivets, bolts and welds",
+        "Strength under combined stresses",
+        "Bolted and Welded Connections - Simple and Eccentric and Column bases"
+      ]
+    },
+    {
+      "title": "Unit 3.0: Tension members",
+      "hours": null,
+      "topics": [
+        "Design based on net section including shear lag effects and block shear",
+        "Lug angles",
+        "Compression members"
+      ]
+    },
+    {
+      "title": "Unit 4.0: Design for flexural and flexural- torsional buckling",
+      "hours": null,
+      "topics": [
+        "Effective length factor: Sway and Nonsway frames",
+        "Local buckling",
+        "Built- up columns - Battens and lacings",
+        "Laterally Supported and Unsupported Beams"
+      ]
+    },
+    {
+      "title": "Unit 5.0: Design strength using shear- moment interaction",
+      "hours": null,
+      "topics": [
+        "Built- up beams",
+        "Shear buckling strength",
+        "Plate girders and design of stiffeners",
+        "Lateral torsional buckling",
+        "Effect of restraints and effective length"
+      ]
+    },
+    {
+      "title": "Unit 6.0: Beam- Columns",
+      "hours": null,
+      "topics": [
+        "Effect of axial load on flexure behaviour",
+        "P- M interaction and moment amplification",
+        "Flexural torsional buckling and Bi- axial bending"
+      ]
+    }
+  ]
+}
