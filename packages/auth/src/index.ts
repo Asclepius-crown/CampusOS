@@ -51,6 +51,30 @@ export function createAuth(
             return { data: { ...user, ...rollNo } };
           },
         },
+        update: {
+          before: async (user) => {
+            const data = { ...user };
+            if (data.name !== undefined) {
+              const name = data.name.trim();
+              if (name.length < 2 || name.length > 100) {
+                throw new APIError("BAD_REQUEST", {
+                  message: "Name must be between 2 and 100 characters",
+                });
+              }
+              data.name = name;
+            }
+            if (data.rollNo !== undefined) {
+              const rollNo = typeof data.rollNo === "string" ? parseRollNumber(data.rollNo) : null;
+              if (!rollNo) {
+                throw new APIError("BAD_REQUEST", {
+                  message: "Enter a roll number like 23CS10",
+                });
+              }
+              Object.assign(data, rollNo);
+            }
+            return { data };
+          },
+        },
       },
     },
     secret: env.BETTER_AUTH_SECRET,

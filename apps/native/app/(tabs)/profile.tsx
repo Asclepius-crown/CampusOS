@@ -1,6 +1,17 @@
 import { Ionicons } from "@expo/vector-icons";
 import { useState } from "react";
-import { ActivityIndicator, Alert, Pressable, ScrollView, Text, View } from "react-native";
+import {
+  ActivityIndicator,
+  Alert,
+  KeyboardAvoidingView,
+  Modal,
+  Platform,
+  Pressable,
+  ScrollView,
+  Text,
+  TextInput,
+  View,
+} from "react-native";
 import { useSafeAreaInsets } from "react-native-safe-area-context";
 
 import { authClient } from "@/lib/auth-client";
@@ -18,10 +29,18 @@ const settings = [
 ] as const;
 
 export default function ProfileScreen() {
-  const { data: session } = authClient.useSession();
+  const { data: session, refetch: refetchSession } = authClient.useSession();
   const insets = useSafeAreaInsets();
   const [isSigningOut, setIsSigningOut] = useState(false);
   const [signOutError, setSignOutError] = useState("");
+  const [activeModal, setActiveModal] = useState<"profile" | "password" | null>(null);
+  const [isSaving, setIsSaving] = useState(false);
+  const [formError, setFormError] = useState("");
+  const [editName, setEditName] = useState("");
+  const [editRollNo, setEditRollNo] = useState("");
+  const [currentPassword, setCurrentPassword] = useState("");
+  const [newPassword, setNewPassword] = useState("");
+  const [confirmPassword, setConfirmPassword] = useState("");
 
   const user = session?.user;
   const name = user?.name?.trim() || "CampusOS user";
@@ -77,7 +96,91 @@ export default function ProfileScreen() {
     }
   };
 
+  const openProfileEditor = () => {
+    setEditName(user?.name ?? "");
+    setEditRollNo(user?.rollNo ?? "");
+    setFormError("");
+    setActiveModal("profile");
+  };
+
+  const saveProfile = async () => {
+    const name = editName.trim();
+    const rollNo = editRollNo.trim().toUpperCase();
+    if (name.length < 2 || name.length > 100) {
+      setFormError("Name must be between 2 and 100 characters.");
+      return;
+    }
+    if (!/^\d{2}[A-Z]+\d+$/.test(rollNo)) {
+      setFormError("Enter a valid roll number, for example 23CS10.");
+      return;
+    }
+
+    setIsSaving(true);
+    setFormError("");
+    try {
+      const { error } = await authClient.updateUser({ name, rollNo });
+      if (error) {
+        setFormError(error.message || "Unable to update your profile.");
+        return;
+      }
+      await refetchSession();
+      queryClient.invalidateQueries();
+      setActiveModal(null);
+      Alert.alert("Profile updated", "Your profile changes have been saved.");
+    } catch {
+      setFormError("Unable to save changes. Check your connection and try again.");
+    } finally {
+      setIsSaving(false);
+    }
+  };
+
+  const savePassword = async () => {
+    if (!currentPassword) {
+      setFormError("Enter your current password.");
+      return;
+    }
+    if (newPassword.length < 8) {
+      setFormError("New password must be at least 8 characters.");
+      return;
+    }
+    if (newPassword !== confirmPassword) {
+      setFormError("New passwords do not match.");
+      return;
+    }
+
+    setIsSaving(true);
+    setFormError("");
+    try {
+      const { error } = await authClient.changePassword({
+        currentPassword,
+        newPassword,
+        revokeOtherSessions: true,
+      });
+      if (error) {
+        setFormError(error.message || "Unable to change your password.");
+        return;
+      }
+      setCurrentPassword("");
+      setNewPassword("");
+      setConfirmPassword("");
+      setActiveModal(null);
+      Alert.alert("Password changed", "Your password has been updated.");
+    } catch {
+      setFormError("Unable to change password. Check your connection and try again.");
+    } finally {
+      setIsSaving(false);
+    }
+  };
+
   const showSetting = (title: (typeof settings)[number]["title"]) => {
+    if (title === "Change Password") {
+      setCurrentPassword("");
+      setNewPassword("");
+      setConfirmPassword("");
+      setFormError("");
+      setActiveModal("password");
+      return;
+    }
     if (title === "About CampusOS") {
       Alert.alert("About CampusOS", "CampusOS helps you stay organized throughout campus life.");
       return;
@@ -97,6 +200,170 @@ export default function ProfileScreen() {
         gap: 16,
       }}
     >
+      <Modal
+        visible={activeModal !== null}
+        transparent
+        animationType="slide"
+        onRequestClose={() => {
+          if (!isSaving) setActiveModal(null);
+        }}
+      >
+        <KeyboardAvoidingView
+          behavior={Platform.OS === "ios" ? "padding" : undefined}
+          style={{
+            flex: 1,
+            justifyContent: "center",
+            padding: 20,
+            backgroundColor: "rgba(0,0,0,0.35)",
+          }}
+        >
+          <ScrollView
+            keyboardShouldPersistTaps="handled"
+            contentContainerStyle={{ flexGrow: 1, justifyContent: "center" }}
+          >
+            <View
+              style={{
+                gap: 16,
+                padding: 20,
+                borderRadius: 22,
+                borderCurve: "continuous",
+                backgroundColor: colors.white,
+              }}
+            >
+              <View
+                style={{
+                  flexDirection: "row",
+                  alignItems: "center",
+                  justifyContent: "space-between",
+                }}
+              >
+                <Text style={{ fontSize: 20, fontWeight: "800", color: colors.ink }}>
+                  {activeModal === "profile" ? "Edit Profile" : "Change Password"}
+                </Text>
+                <Pressable
+                  accessibilityRole="button"
+                  accessibilityLabel="Close"
+                  disabled={isSaving}
+                  onPress={() => setActiveModal(null)}
+                  hitSlop={8}
+                >
+                  <Ionicons name="close" size={24} color={colors.muted} />
+                </Pressable>
+              </View>
+
+              {activeModal === "profile" ? (
+                <>
+                  <View style={{ gap: 7 }}>
+                    <Text style={{ fontSize: 13, fontWeight: "600", color: colors.ink }}>
+                      Full name
+                    </Text>
+                    <TextInput
+                      accessibilityLabel="Full name"
+                      value={editName}
+                      onChangeText={setEditName}
+                      autoCapitalize="words"
+                      maxLength={100}
+                      placeholder="Your full name"
+                      style={formInputStyle}
+                    />
+                  </View>
+                  <View style={{ gap: 7 }}>
+                    <Text style={{ fontSize: 13, fontWeight: "600", color: colors.ink }}>
+                      Roll number
+                    </Text>
+                    <TextInput
+                      accessibilityLabel="Roll number"
+                      value={editRollNo}
+                      onChangeText={setEditRollNo}
+                      autoCapitalize="characters"
+                      maxLength={20}
+                      placeholder="23CS10"
+                      style={formInputStyle}
+                    />
+                  </View>
+                </>
+              ) : (
+                <>
+                  <View style={{ gap: 7 }}>
+                    <Text style={{ fontSize: 13, fontWeight: "600", color: colors.ink }}>
+                      Current password
+                    </Text>
+                    <TextInput
+                      accessibilityLabel="Current password"
+                      value={currentPassword}
+                      onChangeText={setCurrentPassword}
+                      secureTextEntry
+                      autoComplete="current-password"
+                      autoCapitalize="none"
+                      style={formInputStyle}
+                    />
+                  </View>
+                  <View style={{ gap: 7 }}>
+                    <Text style={{ fontSize: 13, fontWeight: "600", color: colors.ink }}>
+                      New password
+                    </Text>
+                    <TextInput
+                      accessibilityLabel="New password"
+                      value={newPassword}
+                      onChangeText={setNewPassword}
+                      secureTextEntry
+                      autoComplete="new-password"
+                      autoCapitalize="none"
+                      style={formInputStyle}
+                    />
+                  </View>
+                  <View style={{ gap: 7 }}>
+                    <Text style={{ fontSize: 13, fontWeight: "600", color: colors.ink }}>
+                      Confirm new password
+                    </Text>
+                    <TextInput
+                      accessibilityLabel="Confirm new password"
+                      value={confirmPassword}
+                      onChangeText={setConfirmPassword}
+                      secureTextEntry
+                      autoComplete="new-password"
+                      autoCapitalize="none"
+                      style={formInputStyle}
+                    />
+                  </View>
+                </>
+              )}
+
+              {formError ? (
+                <Text selectable style={{ fontSize: 13, lineHeight: 18, color: "#C62828" }}>
+                  {formError}
+                </Text>
+              ) : null}
+
+              <Pressable
+                accessibilityRole="button"
+                disabled={isSaving}
+                onPress={() => void (activeModal === "profile" ? saveProfile() : savePassword())}
+                style={{
+                  minHeight: 50,
+                  flexDirection: "row",
+                  alignItems: "center",
+                  justifyContent: "center",
+                  gap: 8,
+                  borderRadius: 14,
+                  backgroundColor: colors.green,
+                  opacity: isSaving ? 0.7 : 1,
+                }}
+              >
+                {isSaving ? <ActivityIndicator color={colors.white} /> : null}
+                <Text style={{ color: colors.white, fontSize: 14, fontWeight: "700" }}>
+                  {isSaving
+                    ? "Saving..."
+                    : activeModal === "profile"
+                      ? "Save Profile"
+                      : "Change Password"}
+                </Text>
+              </Pressable>
+            </View>
+          </ScrollView>
+        </KeyboardAvoidingView>
+      </Modal>
+
       <View
         style={{
           flexDirection: "row",
@@ -139,9 +406,7 @@ export default function ProfileScreen() {
         <Pressable
           accessibilityRole="button"
           accessibilityLabel="Edit profile"
-          onPress={() =>
-            Alert.alert("Edit Profile", "Profile editing isn't available from this screen yet.")
-          }
+          onPress={openProfileEditor}
           style={{
             alignSelf: "flex-end",
             flexDirection: "row",
@@ -332,3 +597,13 @@ export default function ProfileScreen() {
     </ScrollView>
   );
 }
+
+const formInputStyle = {
+  minHeight: 50,
+  borderWidth: 1,
+  borderColor: "#DDEDE3",
+  borderRadius: 13,
+  paddingHorizontal: 13,
+  color: colors.ink,
+  backgroundColor: "#FAFCFB",
+};

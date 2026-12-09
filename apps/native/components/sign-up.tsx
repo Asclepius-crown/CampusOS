@@ -19,6 +19,10 @@ import { queryClient } from "@/utils/trpc";
 
 const signUpSchema = z.object({
   name: z.string().trim().min(1, "Name is required").min(2, "Name must be at least 2 characters"),
+  rollNo: z
+    .string()
+    .trim()
+    .regex(/^\d{2}[a-z]+\d+$/i, "Enter a roll number like 23CS10"),
   email: z.string().trim().min(1, "Email is required").email("Enter a valid email address"),
   password: z.string().min(1, "Password is required").min(8, "Use at least 8 characters"),
 });
@@ -58,6 +62,7 @@ export function SignUp() {
   const form = useForm({
     defaultValues: {
       name: "",
+      rollNo: "",
       email: "",
       password: "",
     },
@@ -68,6 +73,7 @@ export function SignUp() {
       await authClient.signUp.email(
         {
           name: value.name.trim(),
+          rollNo: value.rollNo.trim().toUpperCase(),
           email: value.email.trim(),
           password: value.password,
         },
@@ -127,6 +133,24 @@ export function SignUp() {
                         onSubmitEditing={() => {
                           emailInputRef.current?.focus();
                         }}
+                      />
+                    </TextField>
+                  )}
+                </form.Field>
+
+                <form.Field name="rollNo">
+                  {(field) => (
+                    <TextField>
+                      <Label>Roll number</Label>
+                      <Input
+                        value={field.state.value}
+                        onBlur={field.handleBlur}
+                        onChangeText={field.handleChange}
+                        placeholder="23CS10"
+                        autoCapitalize="characters"
+                        returnKeyType="next"
+                        blurOnSubmit={false}
+                        onSubmitEditing={() => emailInputRef.current?.focus()}
                       />
                     </TextField>
                   )}
