@@ -51,6 +51,10 @@ function StackLayout() {
         <Stack.Screen name="(tabs)" />
         <Stack.Screen name="subject-details" />
         <Stack.Screen name="syllabus" options={{ headerShown: true, title: "Syllabus" }} />
+        <Stack.Screen
+          name="previous-year-questions"
+          options={{ headerShown: true, title: "Previous Year Questions" }}
+        />
       </Stack.Protected>
       <Stack.Screen name="modal" options={{ headerShown: true, title: "Modal", presentation: "modal" }} />
     </Stack>

@@ -179,51 +179,68 @@ export default function SubjectDetailsScreen() {
               </View>
             </Pressable>
 
-            <View
-              style={{
-                flexDirection: "row",
-                alignItems: "flex-start",
-                gap: 12,
-                padding: 16,
-                borderRadius: 16,
-                borderCurve: "continuous",
-                backgroundColor: subjectPurpleSoft,
-              }}
+            <Pressable
+              accessibilityRole="button"
+              accessibilityLabel="View previous year questions"
+              onPress={() =>
+                router.push({
+                  pathname: "/previous-year-questions",
+                  params: {
+                    name: name || "Compiler Design",
+                    code: code || "CS-701",
+                  },
+                })
+              }
+              style={{ borderRadius: 16, borderCurve: "continuous" }}
             >
               <View
                 style={{
-                  width: 40,
-                  height: 40,
-                  borderRadius: 12,
-                  backgroundColor: "rgba(91, 91, 214, 0.15)",
-                  alignItems: "center",
-                  justifyContent: "center",
+                  flexDirection: "row",
+                  alignItems: "flex-start",
+                  gap: 12,
+                  padding: 16,
+                  borderRadius: 16,
+                  borderCurve: "continuous",
+                  backgroundColor: subjectPurpleSoft,
                 }}
               >
-                <Ionicons name="document-text-outline" size={22} color={subjectPurple} />
+                <View
+                  style={{
+                    width: 40,
+                    height: 40,
+                    borderRadius: 12,
+                    backgroundColor: "rgba(91, 91, 214, 0.15)",
+                    alignItems: "center",
+                    justifyContent: "center",
+                  }}
+                >
+                  <Ionicons name="document-text-outline" size={22} color={subjectPurple} />
+                </View>
+                <View style={{ flex: 1 }}>
+                  <Text
+                    style={{ marginBottom: 4, fontSize: 15, fontWeight: "800", color: colors.ink }}
+                  >
+                    Previous Year Questions
+                  </Text>
+                  <Text style={{ fontSize: 12.5, lineHeight: 18, color: colors.muted }}>
+                    Practice with previous-year examination papers.
+                  </Text>
+                </View>
+                <View
+                  style={{
+                    width: 28,
+                    height: 28,
+                    borderRadius: 14,
+                    backgroundColor: subjectGreen,
+                    alignItems: "center",
+                    justifyContent: "center",
+                    alignSelf: "center",
+                  }}
+                >
+                  <Ionicons name="arrow-forward" size={14} color="#FFFFFF" />
+                </View>
               </View>
-              <View style={{ flex: 1 }}>
-                <Text style={{ marginBottom: 4, fontSize: 15, fontWeight: "800", color: colors.ink }}>
-                  Previous Year Questions
-                </Text>
-                <Text style={{ fontSize: 12.5, lineHeight: 18, color: colors.muted }}>
-                  Practice with previous-year examination papers.
-                </Text>
-              </View>
-              <View
-                style={{
-                  width: 28,
-                  height: 28,
-                  borderRadius: 14,
-                  backgroundColor: subjectGreen,
-                  alignItems: "center",
-                  justifyContent: "center",
-                  alignSelf: "center",
-                }}
-              >
-                <Ionicons name="arrow-forward" size={14} color="#FFFFFF" />
-              </View>
-            </View>
+            </Pressable>
           </View>
 
           <View
