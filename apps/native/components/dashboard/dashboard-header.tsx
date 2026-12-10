@@ -1,6 +1,4 @@
-import { Ionicons } from "@expo/vector-icons";
-import { useState } from "react";
-import { Pressable, Text, View } from "react-native";
+import { Text, View } from "react-native";
 
 import { colors } from "@/constants/theme";
 
@@ -9,17 +7,27 @@ type Student = {
   initials: string;
 };
 
+type CourseSummary =
+  | { status: "loading" }
+  | { status: "error" }
+  | { status: "success"; count: number };
+
 type Props = {
   student: Student;
-  classCount: number;
+  courseSummary: CourseSummary;
   onOpenProfile: () => void;
 };
 
-export function DashboardHeader({ student, classCount, onOpenProfile }: Props) {
-  const classLabel =
-    classCount === 0
-      ? "no classes today"
-      : `${classCount} ${classCount === 1 ? "class" : "classes"} today`;
+export function DashboardHeader({ student, courseSummary }: Props) {
+  const courseLabel =
+    courseSummary.status === "loading"
+      ? "loading courses…"
+      : courseSummary.status === "error"
+        ? "courses unavailable"
+        : courseSummary.count === 0
+          ? "no courses yet"
+          : `${courseSummary.count} ${courseSummary.count === 1 ? "course" : "courses"}`;
+  const hasCourses = courseSummary.status === "success" && courseSummary.count > 0;
 
   return (
     <View className="p-4">
@@ -37,13 +45,12 @@ export function DashboardHeader({ student, classCount, onOpenProfile }: Props) {
             style={{
               lineHeight: 32,
               letterSpacing: -1,
-              color: classCount > 0 ? colors.green : colors.muted,
+              color: hasCourses ? colors.green : colors.muted,
             }}
           >
-            {classLabel}
+            {courseLabel}
           </Text>
         </View>
-
       </View>
     </View>
   );
