@@ -18,7 +18,9 @@ const quickAccessItems: readonly QuickAccessItem[] = [
     label: "SUBJECTS",
     title: "My Subjects",
     icon: "school-outline",
-    color: colors.pink,
+    color: colors.surface,
+    textColor: colors.ink,
+    chipColor: colors.labelPeach,
     route: "/classroom",
   },
   {
@@ -26,7 +28,9 @@ const quickAccessItems: readonly QuickAccessItem[] = [
     label: "CURRICULUM",
     title: "BEU Syllabus",
     icon: "book-outline",
-    color: colors.orange,
+    color: colors.surfaceMidnight,
+    textColor: colors.onPrimary,
+    chipColor: "rgba(255, 255, 255, 0.14)",
     route: "/syllabus",
   },
   {
@@ -34,7 +38,9 @@ const quickAccessItems: readonly QuickAccessItem[] = [
     label: "TIMETABLE",
     title: "Class Schedule",
     icon: "calendar-outline",
-    color: colors.purple,
+    color: colors.surfaceBlack,
+    textColor: colors.onPrimary,
+    chipColor: "rgba(255, 255, 255, 0.14)",
     route: "/class",
   },
   {
@@ -42,7 +48,9 @@ const quickAccessItems: readonly QuickAccessItem[] = [
     label: "EXAMS",
     title: "Question Papers",
     icon: "document-text-outline",
-    color: colors.cyan,
+    color: colors.labelMint,
+    textColor: colors.ink,
+    chipColor: "rgba(33, 33, 35, 0.08)",
     route: "/previous-year-questions",
   },
 ];
@@ -79,7 +87,7 @@ export default function HomeScreen() {
       : "ST";
 
   return (
-    <View className="flex-1 bg-white">
+    <View className="flex-1" style={{ backgroundColor: colors.canvas }}>
       <ScrollView
         className="flex-1"
         showsVerticalScrollIndicator={false}

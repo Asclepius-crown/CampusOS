@@ -1,6 +1,6 @@
 import { Text, View } from "react-native";
 
-import { colors } from "@/constants/theme";
+import { colors, fonts } from "@/constants/theme";
 
 type Student = {
   firstName: string;
@@ -33,22 +33,30 @@ export function DashboardHeader({ student, courseSummary }: Props) {
     <View className="p-4">
       <View className="flex-row items-start justify-between">
         <View className="flex-1">
-          <Text className="text-sm text-[#858585]">Hello, {student.firstName}</Text>
-          <Text
-            className="mt-1 text-[28px] font-semibold text-[#171717]"
-            style={{ lineHeight: 32, letterSpacing: -1 }}
+          <View
+            className="mb-3 self-start rounded-full px-3 py-1"
+            style={{ backgroundColor: colors.labelPeach }}
           >
-            You've got
-          </Text>
+            <Text
+              className="text-[11px] font-semibold uppercase"
+              style={{ color: colors.inkMuted, letterSpacing: 0.8 }}
+            >
+              Hello, {student.firstName}
+            </Text>
+          </View>
           <Text
-            className="text-[28px] font-semibold"
+            className="text-[32px] font-medium"
             style={{
-              lineHeight: 32,
-              letterSpacing: -1,
-              color: hasCourses ? colors.green : colors.muted,
+              fontFamily: fonts.serif,
+              lineHeight: 38,
+              letterSpacing: -0.8,
+              color: colors.ink,
             }}
           >
-            {courseLabel}
+            You&apos;ve got{" "}
+            <Text style={{ color: hasCourses ? colors.ink : colors.inkMuted }}>
+              {courseLabel}
+            </Text>
           </Text>
         </View>
       </View>

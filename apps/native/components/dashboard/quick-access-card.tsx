@@ -10,6 +10,8 @@ export type QuickAccessItem = {
   title: string;
   icon: keyof typeof Ionicons.glyphMap;
   color: string;
+  textColor?: string;
+  chipColor?: string;
   route: Href;
 };
 
@@ -18,43 +20,40 @@ type Props = {
   onSelect: (item: QuickAccessItem) => void;
 };
 
-/** Renders a dashboard quick-access shortcut using the same card layout as CourseCard. */
+/** Renders a dashboard quick-access shortcut in Sketch's 20px bento card style. */
 export function QuickAccessCard({ item, onSelect }: Props) {
+  const foreground = item.textColor ?? colors.onPrimary;
+  const chipBg = item.chipColor ?? "rgba(255, 255, 255, 0.16)";
+
   return (
     <Pressable
       accessibilityRole="button"
       accessibilityLabel={`Open ${item.title}`}
       onPress={() => onSelect(item)}
-      className="relative h-[172px] w-[150px] justify-between overflow-hidden rounded-[28px] p-4"
+      className="relative h-[172px] w-[154px] justify-between overflow-hidden rounded-[20px] p-4"
       style={({ pressed }) => [
         { backgroundColor: item.color },
         pressed && { transform: [{ scale: 0.97 }] },
       ]}
     >
       <View
-        className="absolute h-28 w-28 rounded-full bg-white/10"
-        style={{ top: -40, right: -40 }}
-      />
-      <View
-        className="absolute inset-0"
-        style={{
-          backgroundImage:
-            "linear-gradient(to top, rgba(0, 0, 0, 0.55) 0%, rgba(0, 0, 0, 0.18) 45%, rgba(0, 0, 0, 0.06) 100%)",
-        }}
-      />
-
-      <View className="h-11 w-11 items-center justify-center rounded-2xl bg-white/15">
-        <Ionicons name={item.icon} size={22} color={colors.white} />
+        className="h-10 w-10 items-center justify-center rounded-[12px]"
+        style={{ backgroundColor: chipBg }}
+      >
+        <Ionicons name={item.icon} size={20} color={foreground} />
       </View>
 
       <View>
         <Text
-          className="text-[10px] font-semibold text-white"
-          style={{ letterSpacing: 1.2, opacity: 0.8 }}
+          className="text-[11px] font-semibold uppercase"
+          style={{ letterSpacing: 0.8, color: foreground, opacity: 0.65 }}
         >
           {item.label}
         </Text>
-        <Text className="mt-1 text-[15px] font-semibold text-white" style={{ lineHeight: 19 }}>
+        <Text
+          className="mt-1 text-[16px] font-semibold"
+          style={{ lineHeight: 20, color: foreground }}
+        >
           {item.title}
         </Text>
       </View>

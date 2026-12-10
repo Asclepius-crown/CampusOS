@@ -3,7 +3,7 @@ import { Pressable, StyleSheet, Text, View } from "react-native";
 import { Ionicons } from "@expo/vector-icons";
 import { router } from "expo-router";
 
-import { colors } from "@/constants/theme";
+import { colors, fonts } from "@/constants/theme";
 
 export default function AuthHeader({ title, description, showBack = false, onBack }) {
   return (
@@ -21,7 +21,7 @@ export default function AuthHeader({ title, description, showBack = false, onBac
       ) : (
         <View style={styles.brandRow}>
           <View style={styles.brandMark}>
-            <Ionicons name="shield-checkmark" size={18} color={colors.white} />
+            <Ionicons name="diamond-outline" size={17} color={colors.onPrimary} />
           </View>
           <Text style={styles.brand}>CampusOS</Text>
         </View>
@@ -45,7 +45,9 @@ const styles = StyleSheet.create({
     borderRadius: 22,
     alignItems: "center",
     justifyContent: "center",
-    backgroundColor: colors.soft,
+    backgroundColor: colors.surface,
+    borderWidth: 1,
+    borderColor: colors.hairline,
   },
   pressed: {
     opacity: 0.7,
@@ -54,36 +56,37 @@ const styles = StyleSheet.create({
     height: 44,
     flexDirection: "row",
     alignItems: "center",
-    gap: 9,
+    gap: 10,
   },
   brandMark: {
     width: 34,
     height: 34,
-    borderRadius: 11,
+    borderRadius: 12,
     alignItems: "center",
     justifyContent: "center",
-    backgroundColor: colors.green,
+    backgroundColor: colors.primary,
   },
   brand: {
-    fontSize: 18,
-    fontWeight: "700",
+    fontSize: 17,
+    fontWeight: "600",
     color: colors.ink,
   },
   headingBlock: {
     paddingTop: 34,
   },
   title: {
-    fontSize: 32,
-    lineHeight: 38,
-    fontWeight: "700",
-    letterSpacing: -1,
+    fontFamily: fonts.serif,
+    fontSize: 34,
+    lineHeight: 40,
+    fontWeight: "500",
+    letterSpacing: -0.8,
     color: colors.ink,
   },
   description: {
-    marginTop: 8,
+    marginTop: 10,
     maxWidth: 420,
-    fontSize: 14,
-    lineHeight: 21,
-    color: colors.muted,
+    fontSize: 15,
+    lineHeight: 22,
+    color: colors.inkMuted,
   },
 });

@@ -1,7 +1,7 @@
 import React from "react";
 import { ActivityIndicator, Pressable, StyleSheet, Text, View } from "react-native";
 
-import { colors } from "@/constants/theme";
+import { colors, radii } from "@/constants/theme";
 
 export default function AuthButton({ title, onPress, loading = false, disabled = false, icon }) {
   const isDisabled = disabled || loading;
@@ -19,7 +19,7 @@ export default function AuthButton({ title, onPress, loading = false, disabled =
       ]}
     >
       {loading ? (
-        <ActivityIndicator color={colors.white} />
+        <ActivityIndicator color={colors.onPrimary} />
       ) : (
         <View style={styles.content}>
           {icon}
@@ -32,18 +32,21 @@ export default function AuthButton({ title, onPress, loading = false, disabled =
 
 const styles = StyleSheet.create({
   button: {
-    height: 56,
-    borderRadius: 16,
+    height: 52,
+    borderRadius: radii.xl,
     justifyContent: "center",
     alignItems: "center",
-    backgroundColor: colors.green,
-    boxShadow: "0 8px 20px rgba(32, 200, 120, 0.18)",
+    backgroundColor: colors.primary,
+    borderTopWidth: 1,
+    borderTopColor: "rgba(255, 255, 255, 0.22)",
+    boxShadow: "0 2px 6px rgba(0, 0, 0, 0.16)",
   },
   pressed: {
-    opacity: 0.82,
+    opacity: 0.88,
+    transform: [{ scale: 0.99 }],
   },
   disabled: {
-    opacity: 0.55,
+    opacity: 0.5,
   },
   content: {
     flexDirection: "row",
@@ -51,9 +54,9 @@ const styles = StyleSheet.create({
     gap: 8,
   },
   text: {
-    color: colors.white,
+    color: colors.onPrimary,
     fontSize: 16,
-    lineHeight: 22,
-    fontWeight: "700",
+    lineHeight: 24,
+    fontWeight: "600",
   },
 });

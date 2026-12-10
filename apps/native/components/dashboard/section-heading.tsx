@@ -1,5 +1,7 @@
 import { Text, View } from "react-native";
 
+import { colors, fonts } from "@/constants/theme";
+
 type Props = {
   title: string;
   caption?: string;
@@ -7,15 +9,23 @@ type Props = {
 
 export function SectionHeading({ title, caption }: Props) {
   return (
-    <View className="flex-row items-center justify-between">
+    <View className="flex-row items-baseline justify-between">
       <Text
-        className="text-[19px] font-semibold text-[#171717]"
-        style={{ letterSpacing: -0.4 }}
+        className="text-[22px] font-medium"
+        style={{
+          fontFamily: fonts.serif,
+          letterSpacing: -0.5,
+          color: colors.ink,
+        }}
         accessibilityRole="header"
       >
         {title}
       </Text>
-      {caption ? <Text className="text-[12px] font-medium text-[#858585]">{caption}</Text> : null}
+      {caption ? (
+        <Text className="text-[12px] font-medium" style={{ color: colors.inkMuted }}>
+          {caption}
+        </Text>
+      ) : null}
     </View>
   );
 }
