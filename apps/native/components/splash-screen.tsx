@@ -31,11 +31,11 @@ const CRADLE_PIVOT_DY = (43 - 32) * SCALE;
 const NODE_PIVOT_DY = (31.5 - 32) * SCALE;
 
 const BRAND_COLORS = {
-  greenPrimary: "#20C878",
-  greenDark: "#159B5B",
-  textPrimary: "#171717",
-  textSecondary: "#858585",
-  white: "#FFFFFF",
+  greenPrimary: "#151515",
+  greenDark: "#212123",
+  textPrimary: "#212123",
+  textSecondary: "#5C5C5C",
+  white: "#F5F5F5",
 } as const;
 
 const EASE_OUT_EXPO = Easing.bezier(0.16, 1, 0.3, 1);

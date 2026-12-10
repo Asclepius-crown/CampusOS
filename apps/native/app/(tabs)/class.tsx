@@ -9,18 +9,11 @@ import { useSafeAreaInsets } from "react-native-safe-area-context";
 import WebView, { type WebViewMessageEvent } from "react-native-webview";
 
 import { ClassCard } from "@/components/dashboard/class-card";
-import { SectionHeading } from "@/components/dashboard/section-heading";
-import { colors } from "@/constants/theme";
+import { colors, fonts } from "@/constants/theme";
 import type { Weekday } from "@/data/dashboard-data";
 import { OCRIA_WEBVIEW_HTML } from "@/utils/ocria-webview";
 import { readOcriaAsset } from "@/utils/ocria-model-assets";
-import {
-  WEEKDAYS,
-  WEEKDAY_LABELS,
-  getClassStatus,
-  groupClassesByWeekday,
-  sortClassesByTime,
-} from "@/utils/timetable";
+import { WEEKDAYS, WEEKDAY_LABELS, getClassStatus, sortClassesByTime } from "@/utils/timetable";
 import { parseTimetable } from "@/utils/timetable-parser";
 import { readTimetable, saveTimetable } from "@/utils/timetable-storage";
 
@@ -37,7 +30,6 @@ export default function ClassScreen() {
     chunkIndex: number;
     chunkCount: number;
   } | null>(null);
-  const [uploadedFile, setUploadedFile] = useState<DocumentPicker.DocumentPickerAsset | null>(null);
   const [isProcessing, setIsProcessing] = useState(false);
   const [ocrMessage, setOcrMessage] = useState("");
   const [ocrWebViewMounted, setOcrWebViewMounted] = useState(false);
@@ -52,7 +44,6 @@ export default function ClassScreen() {
     queryFn: readTimetable,
   });
   const allClasses = timetableQuery.data ?? [];
-  const groupedDays = groupClassesByWeekday(allClasses);
   const todayWeekday = now
     .toLocaleDateString("en-US", { weekday: "long" })
     .toLowerCase() as Weekday;
@@ -90,7 +81,6 @@ export default function ClassScreen() {
         return;
       }
 
-      setUploadedFile(file);
       setIsProcessing(true);
       setOcrMessage("Starting on-device OCR.");
       pendingBase64.current = await new File(file.uri).base64();
@@ -218,146 +208,151 @@ export default function ClassScreen() {
     stream.chunkIndex += 1;
   }
 
-  const openTimetable = () => {
-    if (isProcessing) {
-      Alert.alert("Timetable", ocrMessage);
-      return;
-    }
-    if (allClasses.length > 0) {
-      Alert.alert(
-        uploadedFile?.name ?? "Saved Timetable",
-        `${allClasses.length} ${allClasses.length === 1 ? "class" : "classes"} scheduled across ${groupedDays.length} ${groupedDays.length === 1 ? "day" : "days"}.`,
-      );
-      return;
-    }
-    if (uploadedFile) {
-      Alert.alert("Timetable", uploadedFile.name);
-      return;
-    }
-
-    void handleUpload();
-  };
-
   return (
-    <View className="flex-1 bg-white">
+    <View className="flex-1" style={{ backgroundColor: colors.canvas }}>
       <StatusBar style="dark" />
 
       <ScrollView
         className="flex-1"
+        contentInsetAdjustmentBehavior="never"
         showsVerticalScrollIndicator={false}
-        contentContainerStyle={{ paddingTop: insets.top + 4, paddingBottom: 24 }}
+        contentContainerStyle={{
+          paddingTop: insets.top + 8,
+          paddingBottom: Math.max(insets.bottom, 24) + 8,
+          paddingHorizontal: Math.max(insets.left, insets.right, 0),
+        }}
       >
-        <View className="w-full self-center" style={{ maxWidth: 480 }}>
+        <View className="w-full self-center" style={{ maxWidth: 520 }}>
           <View className="px-6 pt-3">
-            <View>
-              <Text className="text-[30px] font-extrabold text-[#171717]">Class</Text>
-              <Text className="mt-1 text-[15px] text-[#858585]">Your academic class resources</Text>
-            </View>
-          </View>
-
-          <Pressable
-            accessibilityRole="button"
-            onPress={openTimetable}
-            className="mx-5 mt-7 flex-row items-center rounded-[22px] border border-[#E5F5EC] bg-[#EAFBF2] p-4"
-          >
-            <View className="h-[68px] w-[68px] items-center justify-center rounded-2xl bg-[#D7F8E6]">
-              <Ionicons name="calendar-outline" size={39} color={colors.green} />
-            </View>
-            <View className="ml-4 flex-1">
-              <Text className="text-[18px] font-bold text-[#171717]">Timetable</Text>
-              <Text className="mt-1 text-[14px] leading-5 text-[#555B60]">
-                View, upload or update{"\n"}your class timetable
-              </Text>
-            </View>
-            <Ionicons name="chevron-forward" size={25} color={colors.ink} />
-          </Pressable>
-
-          <View className="mx-5 mt-3 flex-row items-center rounded-[22px] border border-[#E5E7EB] bg-[#F7F8FA] p-4">
-            <View className="h-[68px] w-[68px] items-center justify-center rounded-2xl bg-[#E3F9EC]">
-              <Ionicons name="cloud-upload-outline" size={39} color={colors.green} />
-            </View>
-            <View className="ml-4 flex-1">
-              <Text className="text-[17px] font-bold text-[#171717]">Upload Timetable</Text>
-              <Text
-                numberOfLines={2}
-                className="mt-1 text-[13px] leading-5 text-[#666666]"
-                selectable
-              >
-                {isProcessing
-                  ? ocrMessage
-                  : (uploadedFile?.name ?? "Upload or replace your semester timetable")}
-              </Text>
-            </View>
-            <Pressable
-              accessibilityRole="button"
-              disabled={isProcessing}
-              onPress={() => void handleUpload()}
-              className="ml-2 flex-row items-center rounded-xl border border-[#20C878] bg-white px-3 py-2.5"
+            <View
+              className="mb-2.5 self-start rounded-full px-3 py-1"
+              style={{ backgroundColor: colors.labelSky }}
             >
-              <Ionicons name="cloud-upload-outline" size={17} color={colors.green} />
-              <Text className="ml-1.5 text-[13px] font-semibold text-[#20C878]">
-                {isProcessing ? "Parsing" : "Upload"}
+              <Text
+                className="text-[11px] font-semibold uppercase"
+                style={{ color: colors.inkMuted, letterSpacing: 0.8 }}
+              >
+                Schedule
               </Text>
-            </Pressable>
+            </View>
+            <View>
+              <Text
+                className="text-[32px] font-medium"
+                style={{ fontFamily: fonts.serif, letterSpacing: -0.8, color: colors.ink }}
+              >
+                Classes
+              </Text>
+              <Text className="mt-1 text-[15px]" style={{ color: colors.inkMuted }}>
+                Your academic class resources
+              </Text>
+            </View>
           </View>
 
-          <Pressable
-            accessibilityRole="link"
-            onPress={() => {
-              void Linking.openURL(
-                "https://huggingface.co/llamaindex/OCRia-nano-1/blob/main/LICENSE",
-              ).catch(() => Alert.alert("Link Error", "Could not open the OCRia model license."));
-            }}
-            className="mx-6 mt-3"
-          >
-            <Text className="text-[11px] text-[#858585]" selectable>
-              OCRia-nano-1 by LlamaIndex · timetable stays on this device · model license
-            </Text>
-          </Pressable>
-
-          <View className="mt-7">
-            <View className="px-5">
-              <SectionHeading
-                title="All Classes"
-                caption={
-                  timetableQuery.isError
-                    ? "Unavailable"
-                    : timetableQuery.isPending
-                      ? "Loading"
-                      : allClasses.length === 0
-                        ? "No classes"
-                        : `${selectedDayClasses.length} ${selectedDayClasses.length === 1 ? "class" : "classes"}`
-                }
-              />
-            </View>
-
+          <View className="mt-5">
             {timetableQuery.isError ? (
-              <View className="mx-5 mt-3 rounded-[26px] bg-[#F6F7F9] px-6 py-6">
-                <Text className="text-[15px] font-semibold text-[#171717]" selectable>
+              <View className="mx-5 mt-3 rounded-[20px] bg-white px-6 py-6">
+                <Text
+                  className="text-[15px] font-semibold"
+                  style={{ color: colors.ink }}
+                  selectable
+                >
                   Timetable unavailable
                 </Text>
-                <Text className="mt-1 text-[12px] text-[#858585]" selectable>
-                  Re-upload your timetable above to restore your class schedule.
+                <Text className="mt-1 text-[12px]" style={{ color: colors.inkMuted }} selectable>
+                  {isProcessing
+                    ? ocrMessage
+                    : "Upload your timetable to restore your class schedule."}
                 </Text>
+                <Pressable
+                  accessibilityRole="button"
+                  disabled={isProcessing}
+                  onPress={() => void handleUpload()}
+                  className="mt-4 flex-row items-center self-start rounded-full px-4 py-2.5"
+                  style={{
+                    backgroundColor: colors.primary,
+                    borderTopWidth: 1,
+                    borderTopColor: "rgba(255,255,255,0.2)",
+                  }}
+                >
+                  <Ionicons name="cloud-upload-outline" size={16} color={colors.onPrimary} />
+                  <Text
+                    className="ml-1.5 text-[13px] font-semibold"
+                    style={{ color: colors.onPrimary }}
+                  >
+                    {isProcessing ? "Parsing" : "Upload Timetable"}
+                  </Text>
+                </Pressable>
               </View>
             ) : timetableQuery.isPending ? (
-              <Text className="mx-5 mt-4 text-[13px] text-[#858585]">Loading classes…</Text>
+              <Text className="mx-5 mt-4 text-[13px]" style={{ color: colors.inkMuted }}>
+                Loading classes…
+              </Text>
             ) : allClasses.length === 0 ? (
-              <View className="mx-5 mt-3 items-center rounded-[26px] bg-[#F6F7F9] px-6 py-8">
-                <View className="h-12 w-12 items-center justify-center rounded-2xl bg-white">
-                  <Ionicons name="calendar-outline" size={22} color={colors.muted} />
+              <>
+                <View
+                  className="mx-5 mt-3 items-center rounded-[20px] bg-white px-6 py-8"
+                  style={{ boxShadow: "0 0 4px rgba(0,0,0,0.02), 0 4px 8px rgba(0,0,0,0.06)" }}
+                >
+                  <View
+                    className="h-12 w-12 items-center justify-center rounded-[14px]"
+                    style={{ backgroundColor: colors.labelPeach }}
+                  >
+                    <Ionicons name="cloud-upload-outline" size={24} color={colors.ink} />
+                  </View>
+                  <Text className="mt-3 text-[16px] font-semibold" style={{ color: colors.ink }}>
+                    No timetable uploaded
+                  </Text>
+                  <Text
+                    className="mt-1 text-center text-[13px] leading-5"
+                    style={{ color: colors.inkMuted }}
+                    selectable
+                  >
+                    {isProcessing
+                      ? ocrMessage
+                      : "Upload your semester timetable to view your classes day by day."}
+                  </Text>
+                  <Pressable
+                    accessibilityRole="button"
+                    disabled={isProcessing}
+                    onPress={() => void handleUpload()}
+                    className="mt-4 flex-row items-center rounded-full px-5 py-2.5"
+                    style={{
+                      backgroundColor: colors.primary,
+                      borderTopWidth: 1,
+                      borderTopColor: "rgba(255,255,255,0.2)",
+                    }}
+                  >
+                    <Ionicons name="cloud-upload-outline" size={16} color={colors.onPrimary} />
+                    <Text
+                      className="ml-1.5 text-[13px] font-semibold"
+                      style={{ color: colors.onPrimary }}
+                    >
+                      {isProcessing ? "Parsing" : "Upload Timetable"}
+                    </Text>
+                  </Pressable>
                 </View>
-                <Text className="mt-3 text-[15px] font-semibold text-[#171717]">
-                  No classes uploaded yet
-                </Text>
-                <Text className="mt-1 text-center text-[12px] text-[#858585]">
-                  Upload your timetable above to see every class across the week.
-                </Text>
-              </View>
+
+                <Pressable
+                  accessibilityRole="link"
+                  onPress={() => {
+                    void Linking.openURL(
+                      "https://huggingface.co/llamaindex/OCRia-nano-1/blob/main/LICENSE",
+                    ).catch(() =>
+                      Alert.alert("Link Error", "Could not open the OCRia model license."),
+                    );
+                  }}
+                  className="mx-6 mt-3"
+                >
+                  <Text className="text-[11px] text-[#858585]" selectable>
+                    OCRia-nano-1 by LlamaIndex · timetable stays on this device · model license
+                  </Text>
+                </Pressable>
+              </>
             ) : (
               <>
                 <ScrollView
                   horizontal
+                  decelerationRate="fast"
                   showsHorizontalScrollIndicator={false}
                   contentContainerStyle={{ paddingHorizontal: 20, paddingTop: 12, gap: 8 }}
                 >
@@ -371,12 +366,12 @@ export default function ClassScreen() {
                         onPress={() => setSelectedDay(weekday)}
                         className="rounded-full px-3.5 py-1.5"
                         style={{
-                          backgroundColor: active ? colors.ink : colors.soft,
+                          backgroundColor: active ? colors.primary : colors.surface,
                         }}
                       >
                         <Text
                           className="text-[12px] font-semibold"
-                          style={{ color: active ? colors.white : colors.ink }}
+                          style={{ color: active ? colors.onPrimary : colors.ink }}
                         >
                           {WEEKDAY_LABELS[weekday].slice(0, 3)}
                           {count > 0 ? ` (${count})` : ""}
@@ -387,40 +382,46 @@ export default function ClassScreen() {
                 </ScrollView>
 
                 <View className="px-5 pt-5">
-                  <View className="flex-row items-center justify-between">
-                    <View className="flex-row items-center" style={{ gap: 8 }}>
-                      <Text className="text-[15px] font-bold text-[#171717]">
+                  <View className="flex-row items-center justify-between gap-2">
+                    <View className="min-w-0 flex-1 flex-row items-center" style={{ gap: 8 }}>
+                      <Text className="text-[15px] font-semibold" style={{ color: colors.ink }}>
                         {selectedDayLabel}
                       </Text>
                       {selectedDay === todayWeekday ? (
                         <View
-                          className="rounded-full px-2 py-0.5"
-                          style={{ backgroundColor: "rgba(32, 200, 120, 0.14)" }}
+                          className="rounded-full px-2.5 py-0.5"
+                          style={{ backgroundColor: colors.labelMint }}
                         >
-                          <Text
-                            className="text-[10px] font-semibold"
-                            style={{ color: colors.green }}
-                          >
+                          <Text className="text-[10px] font-semibold" style={{ color: colors.ink }}>
                             Today
                           </Text>
                         </View>
                       ) : null}
                     </View>
-                    <Text className="text-[12px] font-medium text-[#858585]">
+                    <Text className="text-[12px] font-medium" style={{ color: colors.inkMuted }}>
                       {selectedDayClasses.length}{" "}
                       {selectedDayClasses.length === 1 ? "class" : "classes"}
                     </Text>
                   </View>
 
                   {selectedDayClasses.length === 0 ? (
-                    <View className="mt-3 items-center rounded-[26px] bg-[#F6F7F9] px-6 py-8">
-                      <View className="h-12 w-12 items-center justify-center rounded-2xl bg-white">
-                        <Ionicons name="calendar-clear-outline" size={22} color={colors.muted} />
+                    <View className="mt-3 items-center rounded-[20px] bg-white px-6 py-8">
+                      <View
+                        className="h-12 w-12 items-center justify-center rounded-[14px]"
+                        style={{ backgroundColor: colors.canvas }}
+                      >
+                        <Ionicons name="calendar-clear-outline" size={22} color={colors.inkMuted} />
                       </View>
-                      <Text className="mt-3 text-[15px] font-semibold text-[#171717]">
+                      <Text
+                        className="mt-3 text-[15px] font-semibold"
+                        style={{ color: colors.ink }}
+                      >
                         No classes on {selectedDayLabel}
                       </Text>
-                      <Text className="mt-1 text-center text-[12px] text-[#858585]">
+                      <Text
+                        className="mt-1 text-center text-[12px]"
+                        style={{ color: colors.inkMuted }}
+                      >
                         Select another day above to view your scheduled classes.
                       </Text>
                     </View>
@@ -449,19 +450,19 @@ export default function ClassScreen() {
           {allClasses.length === 0 ? (
             <View className="mt-8 items-center justify-center">
               <View className="relative h-[180px] w-[230px] items-center justify-center">
-                <View className="h-[125px] w-[165px] overflow-hidden rounded-[24px] border-[5px] border-[#B7F2D1] bg-[#E8FAF0]">
-                  <View className="h-7 w-full bg-[#20C878]" />
+                <View className="h-[125px] w-[165px] overflow-hidden rounded-[20px] border border-[#E6E6E6] bg-white">
+                  <View className="h-7 w-full bg-[#151515]" />
                   <View className="flex-row flex-wrap justify-center gap-2 px-3 py-3">
                     {Array.from({ length: 12 }, (_, index) => (
-                      <View key={index} className="h-5 w-6 rounded-md bg-[#D1F5E1]" />
+                      <View key={index} className="h-5 w-6 rounded-md bg-[#F0F0F0]" />
                     ))}
                   </View>
                 </View>
 
-                <View className="absolute left-[55px] top-3 h-8 w-3 rounded-full border-[4px] border-[#20C878] bg-white" />
-                <View className="absolute right-[55px] top-3 h-8 w-3 rounded-full border-[4px] border-[#20C878] bg-white" />
-                <View className="absolute bottom-1 right-4 h-[75px] w-[75px] items-center justify-center rounded-full border-[6px] border-[#20C878] bg-white">
-                  <Ionicons name="time-outline" size={45} color={colors.green} />
+                <View className="absolute left-[55px] top-3 h-8 w-3 rounded-full border-[3px] border-[#151515] bg-white" />
+                <View className="absolute right-[55px] top-3 h-8 w-3 rounded-full border-[3px] border-[#151515] bg-white" />
+                <View className="absolute bottom-1 right-4 h-[72px] w-[72px] items-center justify-center rounded-full border-[4px] border-[#151515] bg-white">
+                  <Ionicons name="time-outline" size={38} color={colors.primary} />
                 </View>
               </View>
             </View>

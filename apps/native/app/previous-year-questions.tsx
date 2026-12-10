@@ -2,15 +2,16 @@ import { Ionicons } from "@expo/vector-icons";
 import { useLocalSearchParams } from "expo-router";
 import { useState } from "react";
 import { Alert, Pressable, ScrollView, Text, View } from "react-native";
+import { useSafeAreaInsets } from "react-native-safe-area-context";
 
 import { colors } from "@/constants/theme";
 
-const questionGreen = "#22B55E";
-const questionGreenDark = "#12904A";
-const questionGreenSoft = "#E3F5EA";
-const questionBorder = "#E3ECE7";
-const questionMuted = "#5D6B64";
-const questionRed = "#E5484D";
+const questionGreen = colors.primary;
+const questionGreenDark = colors.ink;
+const questionGreenSoft = colors.surface;
+const questionBorder = colors.hairline;
+const questionMuted = colors.inkMuted;
+const questionRed = "#C93B3B";
 const questionRedSoft = "#FDE8E8";
 
 const filters = ["All", "Regular", "Backlog", "Other"] as const;
@@ -26,6 +27,7 @@ const papers: { type: PaperType; date: string; size: string }[] = [
 
 export default function PreviousYearQuestionsScreen() {
   const { name, code } = useLocalSearchParams<{ name?: string; code?: string }>();
+  const insets = useSafeAreaInsets();
   const [activeFilter, setActiveFilter] = useState<(typeof filters)[number]>("All");
 
   const visiblePapers = papers.filter(
@@ -45,12 +47,16 @@ export default function PreviousYearQuestionsScreen() {
   return (
     <ScrollView
       contentInsetAdjustmentBehavior="automatic"
-      style={{ flex: 1, backgroundColor: colors.white }}
+      showsVerticalScrollIndicator={false}
+      style={{ flex: 1, backgroundColor: colors.canvas }}
       contentContainerStyle={{
-        paddingHorizontal: 16,
+        paddingHorizontal: Math.max(insets.left, insets.right, 16),
         paddingTop: 16,
-        paddingBottom: 28,
+        paddingBottom: Math.max(insets.bottom, 24) + 12,
         gap: 14,
+        width: "100%",
+        maxWidth: 560,
+        alignSelf: "center",
       }}
     >
       <View
@@ -70,12 +76,12 @@ export default function PreviousYearQuestionsScreen() {
             height: 44,
             borderRadius: 12,
             borderCurve: "continuous",
-            backgroundColor: "#C9EBD6",
+            backgroundColor: colors.labelSky,
             alignItems: "center",
             justifyContent: "center",
           }}
         >
-          <Ionicons name="document-text-outline" size={24} color={questionGreen} />
+          <Ionicons name="document-text-outline" size={24} color={colors.ink} />
         </View>
         <View style={{ flex: 1 }}>
           <Text selectable style={{ fontSize: 15, fontWeight: "800", color: colors.ink }}>

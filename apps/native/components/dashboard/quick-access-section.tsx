@@ -20,7 +20,7 @@ export function QuickAccessSection({ items, onSelect }: Props) {
         horizontal
         showsHorizontalScrollIndicator={false}
         decelerationRate="fast"
-        snapToInterval={162}
+        snapToInterval={166}
         contentContainerStyle={{ paddingHorizontal: 20, paddingTop: 14, paddingBottom: 2, gap: 12 }}
       >
         {items.map((item) => (

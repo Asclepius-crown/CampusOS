@@ -27,25 +27,25 @@ export const SUBJECT_THEME_STYLES: Record<
   indigo: {
     label: "Systems",
     icon: "console",
-    iconColor: "#5B5CE6",
-    iconBg: "#EEF0FF",
+    iconColor: "#212123",
+    iconBg: "#DCEEFE",
   },
   green: {
     label: "AI / ML",
     icon: "brain",
-    iconColor: "#18B86A",
-    iconBg: "#E7F8EE",
+    iconColor: "#212123",
+    iconBg: "#B9E8DE",
   },
   amber: {
     label: "Network",
     icon: "graph-outline",
-    iconColor: "#E88B1D",
-    iconBg: "#FFF4E5",
+    iconColor: "#212123",
+    iconBg: "#F7E5C6",
   },
   rose: {
     label: "Code",
     icon: "code-tags",
-    iconColor: "#E03E6B",
+    iconColor: "#212123",
     iconBg: "#FDEBF0",
   },
 };
@@ -75,10 +75,10 @@ export function SubjectCard({ subject, onPress, onLongPress }: Props) {
           borderRadius: 20,
           borderCurve: "continuous",
           borderWidth: 1,
-          borderColor: "#EFEFEF",
+          borderColor: "#E6E6E6",
           paddingHorizontal: 14,
           paddingVertical: 14,
-          boxShadow: "0 2px 10px rgba(23, 23, 23, 0.04)",
+          boxShadow: "0 0 4px rgba(0, 0, 0, 0.02), 0 4px 8px rgba(0, 0, 0, 0.06)",
         },
         pressed && { transform: [{ scale: 0.99 }], backgroundColor: "#FAFAFA" },
       ]}
@@ -103,7 +103,7 @@ export function SubjectCard({ subject, onPress, onLongPress }: Props) {
           style={{
             fontSize: 16,
             fontWeight: "600",
-            color: "#171717",
+            color: "#212123",
             letterSpacing: -0.2,
           }}
         >
@@ -115,7 +115,7 @@ export function SubjectCard({ subject, onPress, onLongPress }: Props) {
             marginTop: 2,
             fontSize: 13,
             fontWeight: "400",
-            color: "#858585",
+            color: "#5C5C5C",
           }}
         >
           {subject.code}

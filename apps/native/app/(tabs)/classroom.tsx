@@ -4,7 +4,9 @@ import { useRouter } from "expo-router";
 import { useMemo, useRef, useState } from "react";
 import {
   ActivityIndicator,
+  KeyboardAvoidingView,
   Modal,
+  Platform,
   Pressable,
   RefreshControl,
   ScrollView,
@@ -21,7 +23,7 @@ import {
   type ClassroomSubject,
   type SubjectTheme,
 } from "@/components/classroom/subject-card";
-import { colors } from "@/constants/theme";
+import { colors, fonts } from "@/constants/theme";
 import { authClient } from "@/lib/auth-client";
 import {
   beuBranches,
@@ -304,26 +306,28 @@ export default function ClassroomScreen() {
   const isInitialError = data === undefined && Boolean(classroomQuery.error);
 
   return (
-    <View style={{ flex: 1, backgroundColor: colors.white }}>
+    <View style={{ flex: 1, backgroundColor: colors.canvas }}>
       <ScrollView
         style={{ flex: 1 }}
+        contentInsetAdjustmentBehavior="never"
         showsVerticalScrollIndicator={false}
+        keyboardDismissMode="on-drag"
         keyboardShouldPersistTaps="handled"
         refreshControl={
           <RefreshControl
             refreshing={classroomQuery.isRefetching}
             onRefresh={() => classroomQuery.refetch()}
-            tintColor={colors.green}
-            colors={[colors.green]}
+            tintColor={colors.primary}
+            colors={[colors.primary]}
           />
         }
         contentContainerStyle={{
           paddingTop: insets.top + 12,
-          paddingBottom: 28,
-          paddingHorizontal: 20,
+          paddingBottom: Math.max(insets.bottom, 24) + 12,
+          paddingHorizontal: Math.max(insets.left, insets.right, 20),
         }}
       >
-        <View style={{ width: "100%", maxWidth: 480, alignSelf: "center" }}>
+        <View style={{ width: "100%", maxWidth: 520, alignSelf: "center" }}>
           {/* Header */}
           <View
             style={{
@@ -334,13 +338,36 @@ export default function ClassroomScreen() {
             }}
           >
             <View style={{ flex: 1 }}>
+              <View
+                style={{
+                  alignSelf: "flex-start",
+                  backgroundColor: colors.labelMint,
+                  borderRadius: 9999,
+                  paddingHorizontal: 12,
+                  paddingVertical: 4,
+                  marginBottom: 10,
+                }}
+              >
+                <Text
+                  style={{
+                    fontSize: 11,
+                    fontWeight: "600",
+                    letterSpacing: 0.8,
+                    color: colors.inkMuted,
+                    textTransform: "uppercase",
+                  }}
+                >
+                  Subjects
+                </Text>
+              </View>
               <Text
                 accessibilityRole="header"
                 style={{
-                  fontSize: 28,
-                  lineHeight: 34,
-                  fontWeight: "700",
-                  letterSpacing: -0.7,
+                  fontFamily: fonts.serif,
+                  fontSize: 32,
+                  lineHeight: 38,
+                  fontWeight: "500",
+                  letterSpacing: -0.8,
                   color: colors.ink,
                 }}
               >
@@ -349,8 +376,8 @@ export default function ClassroomScreen() {
               <Text
                 style={{
                   marginTop: 4,
-                  fontSize: 13.5,
-                  color: colors.muted,
+                  fontSize: 14,
+                  color: colors.inkMuted,
                 }}
               >
                 Your semester subjects in one place.
@@ -421,7 +448,7 @@ export default function ClassroomScreen() {
                   borderRadius: 14,
                   borderCurve: "continuous",
                   borderWidth: 1,
-                  borderColor: semesterDropdownOpen ? "#159B5B" : colors.border,
+                  borderColor: semesterDropdownOpen ? colors.primary : colors.hairline,
                   backgroundColor: colors.white,
                   paddingHorizontal: 14,
                   flexDirection: "row",
@@ -432,7 +459,7 @@ export default function ClassroomScreen() {
               ]}
             >
               <View style={{ flexDirection: "row", alignItems: "center", gap: 10 }}>
-                <MaterialCommunityIcons name="calendar-check-outline" size={20} color="#159B5B" />
+                <MaterialCommunityIcons name="calendar-check-outline" size={20} color={colors.primary} />
                 <Text
                   style={{
                     fontSize: 15,
@@ -554,7 +581,7 @@ export default function ClassroomScreen() {
                   style={{
                     fontSize: 12,
                     fontWeight: "700",
-                    color: "#159B5B",
+                    color: colors.ink,
                     fontVariant: ["tabular-nums"],
                   }}
                 >
@@ -584,8 +611,8 @@ export default function ClassroomScreen() {
                 pressed && { opacity: 0.75 },
               ]}
             >
-              <Ionicons name="add" size={16} color="#159B5B" />
-              <Text style={{ fontSize: 12.5, fontWeight: "600", color: "#159B5B" }}>Add</Text>
+              <Ionicons name="add" size={16} color={colors.ink} />
+              <Text style={{ fontSize: 12.5, fontWeight: "600", color: colors.ink }}>Add</Text>
             </Pressable>
           </View>
 
@@ -757,7 +784,7 @@ export default function ClassroomScreen() {
                   paddingVertical: 8,
                 }}
               >
-                <Text style={{ fontSize: 13, fontWeight: "600", color: "#159B5B" }}>
+                <Text style={{ fontSize: 13, fontWeight: "600", color: colors.primary }}>
                   Clear search
                 </Text>
               </Pressable>
@@ -809,7 +836,7 @@ export default function ClassroomScreen() {
                   paddingVertical: 8,
                 }}
               >
-                <Text style={{ fontSize: 13, fontWeight: "600", color: "#159B5B" }}>
+                <Text style={{ fontSize: 13, fontWeight: "600", color: colors.primary }}>
                   Add Subject
                 </Text>
               </Pressable>
@@ -872,7 +899,7 @@ export default function ClassroomScreen() {
                         paddingVertical: 10,
                         borderRadius: 12,
                         borderCurve: "continuous",
-                        backgroundColor: isSelected ? "#E7F8EE" : "transparent",
+                        backgroundColor: isSelected ? colors.chipFill : "transparent",
                       },
                       pressed && !isSelected && { backgroundColor: "#F5F6F8" },
                     ]}
@@ -882,7 +909,7 @@ export default function ClassroomScreen() {
                         style={{
                           fontSize: 14.5,
                           fontWeight: isSelected ? "700" : "500",
-                          color: isSelected ? "#159B5B" : colors.ink,
+                          color: isSelected ? colors.primary : colors.ink,
                         }}
                       >
                         {semester.label}
@@ -892,7 +919,7 @@ export default function ClassroomScreen() {
                       </Text>
                     </View>
                     {isSelected ? (
-                      <Ionicons name="checkmark-circle" size={18} color="#159B5B" />
+                      <Ionicons name="checkmark-circle" size={18} color={colors.primary} />
                     ) : null}
                   </Pressable>
                 );
@@ -949,7 +976,7 @@ export default function ClassroomScreen() {
                   disabled={markReadMutation.isPending}
                   onPress={() => markReadMutation.mutate()}
                 >
-                  <Text style={{ fontSize: 12.5, fontWeight: "600", color: "#159B5B" }}>
+                  <Text style={{ fontSize: 12.5, fontWeight: "600", color: colors.primary }}>
                     {markReadMutation.isPending ? "Updating..." : "Mark all read"}
                   </Text>
                 </Pressable>
@@ -1150,12 +1177,18 @@ export default function ClassroomScreen() {
           if (!createSubjectMutation.isPending) setAddModalOpen(false);
         }}
       >
+        <KeyboardAvoidingView
+          behavior={Platform.OS === "ios" ? "padding" : "height"}
+          style={{ flex: 1 }}
+        >
         <Pressable
           style={{
             flex: 1,
             backgroundColor: "rgba(23, 23, 23, 0.35)",
             justifyContent: "center",
             paddingHorizontal: 20,
+            paddingTop: insets.top + 12,
+            paddingBottom: insets.bottom + 12,
           }}
           onPress={() => {
             if (!createSubjectMutation.isPending) setAddModalOpen(false);
@@ -1367,7 +1400,7 @@ export default function ClassroomScreen() {
                 onPress={() => setAddModalOpen(false)}
                 style={{
                   flex: 1,
-                  borderRadius: 14,
+                  borderRadius: 24,
                   borderCurve: "continuous",
                   backgroundColor: colors.soft,
                   paddingVertical: 12,
@@ -1383,9 +1416,9 @@ export default function ClassroomScreen() {
                 onPress={handleCreateSubject}
                 style={{
                   flex: 1,
-                  borderRadius: 14,
+                  borderRadius: 24,
                   borderCurve: "continuous",
-                  backgroundColor: colors.green,
+                  backgroundColor: colors.primary,
                   paddingVertical: 12,
                   alignItems: "center",
                   flexDirection: "row",
@@ -1404,6 +1437,7 @@ export default function ClassroomScreen() {
             </View>
           </Pressable>
         </Pressable>
+        </KeyboardAvoidingView>
       </Modal>
     </View>
   );

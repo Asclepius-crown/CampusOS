@@ -30,7 +30,7 @@ export function QuickAccessCard({ item, onSelect }: Props) {
       accessibilityRole="button"
       accessibilityLabel={`Open ${item.title}`}
       onPress={() => onSelect(item)}
-      className="relative h-[172px] w-[154px] justify-between overflow-hidden rounded-[20px] p-4"
+      className="relative min-h-[168px] w-[154px] justify-between overflow-hidden rounded-[20px] p-4"
       style={({ pressed }) => [
         { backgroundColor: item.color },
         pressed && { transform: [{ scale: 0.97 }] },

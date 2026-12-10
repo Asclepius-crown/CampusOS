@@ -90,10 +90,15 @@ export default function HomeScreen() {
     <View className="flex-1" style={{ backgroundColor: colors.canvas }}>
       <ScrollView
         className="flex-1"
+        contentInsetAdjustmentBehavior="never"
         showsVerticalScrollIndicator={false}
-        contentContainerStyle={{ paddingTop: insets.top + 4, paddingBottom: 28 }}
+        contentContainerStyle={{
+          paddingTop: insets.top + 8,
+          paddingBottom: Math.max(insets.bottom, 24) + 8,
+          paddingHorizontal: Math.max(insets.left, insets.right, 0),
+        }}
       >
-        <View className="w-full self-center" style={{ maxWidth: 480 }}>
+        <View className="w-full self-center" style={{ maxWidth: 520 }}>
           <DashboardHeader
             student={{ firstName: studentName, initials: studentInitials }}
             courseSummary={courseSummary}
