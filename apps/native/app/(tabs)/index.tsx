@@ -45,6 +45,22 @@ const quickAccessItems: readonly QuickAccessItem[] = [
     color: colors.cyan,
     route: "/previous-year-questions",
   },
+  {
+    id: "results",
+    label: "ACADEMICS",
+    title: "Result",
+    icon: "ribbon-outline",
+    color: colors.green,
+    route: "/result",
+  },
+  {
+    id: "attendance",
+    label: "ACADEMICS",
+    title: "Attendance",
+    icon: "checkmark-done-outline",
+    color: colors.purple,
+    route: "/attendance",
+  },
 ];
 
 export default function HomeScreen() {

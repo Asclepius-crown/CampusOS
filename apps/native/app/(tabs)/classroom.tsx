@@ -90,18 +90,6 @@ function getBeuSubjectsForSemester(
   }));
 }
 
-function formatNotificationTime(isoString: string) {
-  if (!isoString) return "Recently";
-  const diffMs = Date.now() - new Date(isoString).getTime();
-  const minutes = Math.max(0, Math.floor(diffMs / 60000));
-  if (minutes < 1) return "Just now";
-  if (minutes < 60) return `${minutes}m ago`;
-  const hours = Math.floor(minutes / 60);
-  if (hours < 24) return `${hours}h ago`;
-  const days = Math.floor(hours / 24);
-  return `${days}d ago`;
-}
-
 export default function ClassroomScreen() {
   const router = useRouter();
   const insets = useSafeAreaInsets();
@@ -121,7 +109,6 @@ export default function ClassroomScreen() {
     width: number;
   } | null>(null);
   const semesterButtonRef = useRef<View>(null);
-  const [notificationsOpen, setNotificationsOpen] = useState(false);
   const [selectedSubject, setSelectedSubject] = useState<ClassroomListItem | null>(null);
   const [addModalOpen, setAddModalOpen] = useState(false);
 
@@ -192,14 +179,6 @@ export default function ClassroomScreen() {
     }),
   );
 
-  const markReadMutation = useMutation(
-    trpc.classroom.markNotificationsRead.mutationOptions({
-      onSuccess: () => {
-        invalidateClassroom();
-      },
-    }),
-  );
-
   const data = classroomQuery.data;
   const activeSemester =
     selectedSemester ?? studentAcademics.defaultSemester ?? data?.activeSemester ?? 7;
@@ -250,9 +229,6 @@ export default function ClassroomScreen() {
     }
     return merged;
   }, [data?.subjects, activeSemester, beuSubjectsBySemester]);
-
-  const notifications = data?.notifications ?? [];
-  const unreadCount = data?.unreadCount ?? 0;
 
   const normalizedQuery = searchQuery.trim().toLowerCase();
   const filteredSubjects = normalizedQuery
@@ -357,40 +333,6 @@ export default function ClassroomScreen() {
               </Text>
             </View>
 
-            <Pressable
-              accessibilityRole="button"
-              accessibilityLabel="Subject notifications"
-              onPress={() => setNotificationsOpen(true)}
-              hitSlop={8}
-              style={({ pressed }) => [
-                {
-                  width: 40,
-                  height: 40,
-                  borderRadius: 20,
-                  alignItems: "center",
-                  justifyContent: "center",
-                  position: "relative",
-                },
-                pressed && { backgroundColor: colors.soft },
-              ]}
-            >
-              <Ionicons name="notifications-outline" size={24} color={colors.ink} />
-              {unreadCount > 0 ? (
-                <View
-                  style={{
-                    position: "absolute",
-                    top: 7,
-                    right: 7,
-                    width: 9,
-                    height: 9,
-                    borderRadius: 4.5,
-                    backgroundColor: colors.green,
-                    borderWidth: 1.5,
-                    borderColor: colors.white,
-                  }}
-                />
-              ) : null}
-            </Pressable>
           </View>
 
           {/* Semester Selector */}
@@ -900,104 +842,6 @@ export default function ClassroomScreen() {
             </ScrollView>
           </View>
         </View>
-      </Modal>
-
-      {/* Notifications Modal */}
-      <Modal
-        visible={notificationsOpen}
-        transparent
-        animationType="fade"
-        onRequestClose={() => setNotificationsOpen(false)}
-      >
-        <Pressable
-          style={{
-            flex: 1,
-            backgroundColor: "rgba(23, 23, 23, 0.35)",
-            justifyContent: "center",
-            paddingHorizontal: 24,
-          }}
-          onPress={() => setNotificationsOpen(false)}
-        >
-          <Pressable
-            onPress={() => {}}
-            style={{
-              width: "100%",
-              maxWidth: 420,
-              maxHeight: "75%",
-              alignSelf: "center",
-              backgroundColor: colors.white,
-              borderRadius: 24,
-              borderCurve: "continuous",
-              padding: 20,
-              gap: 14,
-              boxShadow: "0 18px 40px rgba(23, 23, 23, 0.16)",
-            }}
-          >
-            <View
-              style={{
-                flexDirection: "row",
-                alignItems: "center",
-                justifyContent: "space-between",
-              }}
-            >
-              <Text style={{ fontSize: 17, fontWeight: "700", color: colors.ink }}>
-                Subject Updates
-              </Text>
-              {unreadCount > 0 ? (
-                <Pressable
-                  accessibilityRole="button"
-                  disabled={markReadMutation.isPending}
-                  onPress={() => markReadMutation.mutate()}
-                >
-                  <Text style={{ fontSize: 12.5, fontWeight: "600", color: "#159B5B" }}>
-                    {markReadMutation.isPending ? "Updating..." : "Mark all read"}
-                  </Text>
-                </Pressable>
-              ) : null}
-            </View>
-
-            {notifications.length > 0 ? (
-              <ScrollView showsVerticalScrollIndicator={false} contentContainerStyle={{ gap: 10 }}>
-                {notifications.map((item) => (
-                  <View
-                    key={item.id}
-                    style={{
-                      borderRadius: 14,
-                      borderCurve: "continuous",
-                      backgroundColor: item.read ? colors.soft : "#E7F8EE",
-                      padding: 12,
-                    }}
-                  >
-                    <Text style={{ fontSize: 13.5, fontWeight: "500", color: colors.ink }}>
-                      {item.title}
-                    </Text>
-                    <Text style={{ fontSize: 11.5, color: colors.muted, marginTop: 4 }}>
-                      {formatNotificationTime(item.createdAt)}
-                    </Text>
-                  </View>
-                ))}
-              </ScrollView>
-            ) : (
-              <Text style={{ fontSize: 13.5, color: colors.muted, paddingVertical: 8 }}>
-                No subject updates yet.
-              </Text>
-            )}
-
-            <Pressable
-              accessibilityRole="button"
-              onPress={() => setNotificationsOpen(false)}
-              style={{
-                borderRadius: 14,
-                borderCurve: "continuous",
-                backgroundColor: colors.ink,
-                paddingVertical: 12,
-                alignItems: "center",
-              }}
-            >
-              <Text style={{ fontSize: 14, fontWeight: "600", color: colors.white }}>Close</Text>
-            </Pressable>
-          </Pressable>
-        </Pressable>
       </Modal>
 
       {/* Subject Details Modal */}
