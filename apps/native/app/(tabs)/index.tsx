@@ -1,31 +1,68 @@
 import { router } from "expo-router";
-import { Ionicons } from "@expo/vector-icons";
 import { useQuery } from "@tanstack/react-query";
-import { Alert, ActivityIndicator, Pressable, ScrollView, Text, View } from "react-native";
+import { Alert, ScrollView, View } from "react-native";
 import { useSafeAreaInsets } from "react-native-safe-area-context";
 import { authClient } from "@/lib/auth-client";
 
-import { CourseSection } from "@/components/dashboard/course-section";
 import { DashboardHeader } from "@/components/dashboard/dashboard-header";
-import { SectionHeading } from "@/components/dashboard/section-heading";
+import type { QuickAccessItem } from "@/components/dashboard/quick-access-card";
+import { QuickAccessSection } from "@/components/dashboard/quick-access-section";
+import { TodaysClasses } from "@/components/dashboard/todays-classes";
 import { colors } from "@/constants/theme";
-import type { Course } from "@/data/dashboard-data";
+import { readTimetable } from "@/utils/timetable-storage";
 import { trpc } from "@/utils/trpc";
+
+const quickAccessItems: readonly QuickAccessItem[] = [
+  {
+    id: "subjects",
+    label: "SUBJECTS",
+    title: "My Subjects",
+    icon: "school-outline",
+    color: colors.pink,
+    route: "/classroom",
+  },
+  {
+    id: "syllabus",
+    label: "CURRICULUM",
+    title: "BEU Syllabus",
+    icon: "book-outline",
+    color: colors.orange,
+    route: "/syllabus",
+  },
+  {
+    id: "timetable",
+    label: "TIMETABLE",
+    title: "Class Schedule",
+    icon: "calendar-outline",
+    color: colors.purple,
+    route: "/class",
+  },
+  {
+    id: "pyqs",
+    label: "EXAMS",
+    title: "Question Papers",
+    icon: "document-text-outline",
+    color: colors.cyan,
+    route: "/previous-year-questions",
+  },
+];
 
 export default function HomeScreen() {
   const insets = useSafeAreaInsets();
 
   const { data: session } = authClient.useSession();
   const classroomQuery = useQuery(trpc.classroom.list.queryOptions());
-  const courses: Course[] = (classroomQuery.data?.subjects ?? []).map((subject, index) => ({
-    id: subject.id,
-    code: subject.code,
-    name: subject.name,
-    color: [colors.pink, colors.orange, colors.purple, colors.cyan][index % 4]!,
-  }));
+  const timetableQuery = useQuery({
+    queryKey: ["timetable"],
+    queryFn: readTimetable,
+  });
+  const today = new Date().toLocaleDateString("en-US", { weekday: "long" }).toLowerCase();
+  const todaysClasses =
+    timetableQuery.data?.filter((classItem) => classItem.weekday === today) ?? [];
+  const courseCount = classroomQuery.data?.subjects.length ?? 0;
   const courseSummary =
     classroomQuery.data !== undefined
-      ? { status: "success" as const, count: courses.length }
+      ? { status: "success" as const, count: courseCount }
       : classroomQuery.isPending
         ? { status: "loading" as const }
         : { status: "error" as const };
@@ -56,57 +93,24 @@ export default function HomeScreen() {
           />
 
           <View className="mt-8">
-            {classroomQuery.isPending ? (
-              <View className="px-5">
-                <SectionHeading title="Your Courses" caption="Loading" />
-                <View
-                  accessibilityLabel="Loading your courses"
-                  className="mt-4 items-center rounded-[26px] bg-[#F6F7F9] px-6 py-8"
-                >
-                  <ActivityIndicator color={colors.muted} />
-                  <Text className="mt-3 text-[13px] text-[#858585]">Loading your courses…</Text>
-                </View>
-              </View>
-            ) : classroomQuery.isError && classroomQuery.data === undefined ? (
-              <View className="px-5">
-                <SectionHeading title="Your Courses" caption="Unavailable" />
-                <View className="mt-4 items-center rounded-[26px] bg-[#F6F7F9] px-6 py-8">
-                  <Ionicons name="cloud-offline-outline" size={24} color={colors.muted} />
-                  <Text className="mt-3 text-center text-[15px] font-semibold text-[#171717]">
-                    Your courses couldn’t be loaded
-                  </Text>
-                  <Text className="mt-1 text-center text-[12px] text-[#858585]">
-                    Check your connection and try again.
-                  </Text>
-                  <Pressable
-                    accessibilityRole="button"
-                    accessibilityLabel="Retry loading your courses"
-                    onPress={() => void classroomQuery.refetch()}
-                    className="mt-4 rounded-full bg-white px-5 py-3"
-                  >
-                    <Text className="text-[13px] font-semibold text-[#171717]">Try again</Text>
-                  </Pressable>
-                </View>
-              </View>
-            ) : courses.length === 0 ? (
-              <View className="px-5">
-                <SectionHeading title="Your Courses" caption="0 courses" />
-                <View className="mt-4 items-center rounded-[26px] bg-[#F6F7F9] px-6 py-8">
-                  <Ionicons name="book-outline" size={24} color={colors.muted} />
-                  <Text className="mt-3 text-center text-[15px] font-semibold text-[#171717]">
-                    No courses added yet
-                  </Text>
-                  <Text className="mt-1 text-center text-[12px] text-[#858585]">
-                    Add your subjects in Classroom to see them here.
-                  </Text>
-                </View>
-              </View>
-            ) : (
-              <CourseSection
-                courses={courses}
-                onCourseSelect={(course) => Alert.alert(course.name, course.code)}
-              />
-            )}
+            <QuickAccessSection
+              items={quickAccessItems}
+              onSelect={(item) => router.push(item.route)}
+            />
+          </View>
+
+          <View className="mt-8">
+            <TodaysClasses
+              classes={todaysClasses}
+              isLoading={timetableQuery.isPending}
+              error={timetableQuery.isError ? "Re-upload your timetable from Class." : undefined}
+              onClassSelect={(classItem) =>
+                Alert.alert(
+                  classItem.name,
+                  `${classItem.start}–${classItem.end} · ${classItem.location}`,
+                )
+              }
+            />
           </View>
         </View>
       </ScrollView>
