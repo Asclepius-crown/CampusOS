@@ -5,8 +5,18 @@ export type Course = {
   color: string;
 };
 
+export type Weekday =
+  | "monday"
+  | "tuesday"
+  | "wednesday"
+  | "thursday"
+  | "friday"
+  | "saturday"
+  | "sunday";
+
 export type ClassSession = {
   id: string;
+  weekday: Weekday;
   code: string;
   name: string;
   faculty: string;
