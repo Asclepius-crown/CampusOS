@@ -29,4 +29,4 @@ export {
   type ClassroomNotificationDoc,
   type ClassroomSubjectDoc,
   type SubjectTheme,
-} from "./models/classroom.model";
+} from "./models/classroom.model.ts";

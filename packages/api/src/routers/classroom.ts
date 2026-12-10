@@ -8,11 +8,9 @@ import { TRPCError } from "@trpc/server";
 import mongoose from "mongoose";
 import { z } from "zod";
 
-import { publicProcedure, router } from "../index";
+import { protectedProcedure, router } from "../index.ts";
 
-const INITIAL_NOTIFICATIONS = [
-  { title: "Welcome to CampusOS Classroom", read: false },
-];
+const INITIAL_NOTIFICATIONS = [{ title: "Welcome to CampusOS Classroom", read: false }];
 
 async function ensureWorkspace(ownerKey: string) {
   let workspace = await ClassroomWorkspace.findOne({ ownerKey }).lean();
@@ -52,7 +50,7 @@ function escapeRegex(value: string) {
 }
 
 export const classroomRouter = router({
-  list: publicProcedure
+  list: protectedProcedure
     .input(
       z
         .object({
@@ -62,7 +60,7 @@ export const classroomRouter = router({
         .optional(),
     )
     .query(async ({ ctx, input }) => {
-      const ownerKey = ctx.session?.user?.id ?? "default";
+      const ownerKey = ctx.session.user.id;
       const workspace = await ensureWorkspace(ownerKey);
       const activeSemester = input?.semester ?? workspace.activeSemester;
 
@@ -127,10 +125,10 @@ export const classroomRouter = router({
       };
     }),
 
-  setActiveSemester: publicProcedure
+  setActiveSemester: protectedProcedure
     .input(z.object({ semester: z.number().int().min(1).max(8) }))
     .mutation(async ({ ctx, input }) => {
-      const ownerKey = ctx.session?.user?.id ?? "default";
+      const ownerKey = ctx.session.user.id;
       await ensureWorkspace(ownerKey);
       await ClassroomWorkspace.updateOne(
         { ownerKey },
@@ -139,7 +137,7 @@ export const classroomRouter = router({
       return { activeSemester: input.semester };
     }),
 
-  createSubject: publicProcedure
+  createSubject: protectedProcedure
     .input(
       z.object({
         semester: z.number().int().min(1).max(8),
@@ -153,7 +151,7 @@ export const classroomRouter = router({
       }),
     )
     .mutation(async ({ ctx, input }) => {
-      const ownerKey = ctx.session?.user?.id ?? "default";
+      const ownerKey = ctx.session.user.id;
       await ensureWorkspace(ownerKey);
 
       const normalizedCode = input.code.toUpperCase();
@@ -188,13 +186,13 @@ export const classroomRouter = router({
       };
     }),
 
-  deleteSubject: publicProcedure
+  deleteSubject: protectedProcedure
     .input(z.object({ id: z.string().min(1) }))
     .mutation(async ({ ctx, input }) => {
       if (!mongoose.Types.ObjectId.isValid(input.id)) {
         throw new TRPCError({ code: "BAD_REQUEST", message: "Invalid subject ID" });
       }
-      const ownerKey = ctx.session?.user?.id ?? "default";
+      const ownerKey = ctx.session.user.id;
       const deleted = await ClassroomSubject.findOneAndDelete({
         _id: input.id,
         ownerKey,
@@ -206,12 +204,9 @@ export const classroomRouter = router({
       return { id: input.id };
     }),
 
-  markNotificationsRead: publicProcedure.mutation(async ({ ctx }) => {
-    const ownerKey = ctx.session?.user?.id ?? "default";
-    await ClassroomNotification.updateMany(
-      { ownerKey, read: false },
-      { $set: { read: true } },
-    );
+  markNotificationsRead: protectedProcedure.mutation(async ({ ctx }) => {
+    const ownerKey = ctx.session.user.id;
+    await ClassroomNotification.updateMany({ ownerKey, read: false }, { $set: { read: true } });
     return { ok: true };
   }),
 });
