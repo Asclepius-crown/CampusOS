@@ -5,42 +5,40 @@ import { colors } from "@/constants/theme";
 import type { ClassSession } from "@/data/dashboard-data";
 import { formatClassTime, type ClassStatus } from "@/utils/timetable";
 
-const statusStyles: Record<
-  ClassStatus,
-  { label: string; color: string; backgroundColor: string }
-> = {
-  upcoming: {
-    label: "Upcoming",
-    color: colors.green,
-    backgroundColor: "rgba(32, 200, 120, 0.1)",
-  },
-  ongoing: {
-    label: "Ongoing",
-    color: colors.white,
-    backgroundColor: colors.green,
-  },
-  completed: {
-    label: "Completed",
-    color: colors.muted,
-    backgroundColor: colors.soft,
-  },
-};
+const statusStyles: Record<ClassStatus, { label: string; color: string; backgroundColor: string }> =
+  {
+    upcoming: {
+      label: "Upcoming",
+      color: colors.green,
+      backgroundColor: "rgba(32, 200, 120, 0.1)",
+    },
+    ongoing: {
+      label: "Ongoing",
+      color: colors.white,
+      backgroundColor: colors.green,
+    },
+    completed: {
+      label: "Completed",
+      color: colors.muted,
+      backgroundColor: colors.soft,
+    },
+  };
 
 type Props = {
   classItem: ClassSession;
-  status: ClassStatus;
+  status?: ClassStatus;
   onSelect: (classItem: ClassSession) => void;
 };
 
 export function ClassCard({ classItem, status, onSelect }: Props) {
   const { time, period } = formatClassTime(classItem.start);
-  const statusStyle = statusStyles[status];
+  const statusStyle = status ? statusStyles[status] : null;
   const isCompleted = status === "completed";
 
   return (
     <Pressable
       accessibilityRole="button"
-      accessibilityLabel={`${classItem.name}, ${time} ${period}, ${statusStyle.label}. ${classItem.faculty}, ${classItem.location}`}
+      accessibilityLabel={`${classItem.name}, ${time} ${period}${statusStyle ? `, ${statusStyle.label}` : ""}. ${classItem.faculty}, ${classItem.location}`}
       onPress={() => onSelect(classItem)}
       className="mt-3 flex-row items-center rounded-[26px] bg-white p-3.5"
       style={({ pressed }) => [
@@ -68,20 +66,19 @@ export function ClassCard({ classItem, status, onSelect }: Props) {
           <Text className="text-[10px] font-semibold text-[#858585]" style={{ letterSpacing: 1 }}>
             {classItem.code}
           </Text>
-          <View
-            className="rounded-full px-2 py-0.5"
-            style={{ backgroundColor: statusStyle.backgroundColor }}
-          >
-            <Text className="text-[10px] font-semibold" style={{ color: statusStyle.color }}>
-              {statusStyle.label}
-            </Text>
-          </View>
+          {statusStyle ? (
+            <View
+              className="rounded-full px-2 py-0.5"
+              style={{ backgroundColor: statusStyle.backgroundColor }}
+            >
+              <Text className="text-[10px] font-semibold" style={{ color: statusStyle.color }}>
+                {statusStyle.label}
+              </Text>
+            </View>
+          ) : null}
         </View>
 
-        <Text
-          className="mt-1 text-[15px] font-semibold text-[#171717]"
-          numberOfLines={1}
-        >
+        <Text className="mt-1 text-[15px] font-semibold text-[#171717]" numberOfLines={1}>
           {classItem.name}
         </Text>
 
