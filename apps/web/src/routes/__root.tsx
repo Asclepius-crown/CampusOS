@@ -4,6 +4,7 @@ import { ReactQueryDevtools } from "@tanstack/react-query-devtools";
 import { HeadContent, Outlet, createRootRouteWithContext } from "@tanstack/react-router";
 import { TanStackRouterDevtools } from "@tanstack/react-router-devtools";
 
+import Footer from "@/components/footer";
 import Header from "@/components/header";
 import { ThemeProvider } from "@/components/theme-provider";
 import type { trpc } from "@/utils/trpc";
@@ -20,11 +21,11 @@ export const Route = createRootRouteWithContext<RouterAppContext>()({
   head: () => ({
     meta: [
       {
-        title: "CampusOS",
+        title: "CampusOS — Calm Academic Workspace",
       },
       {
         name: "description",
-        content: "CampusOS is a web application",
+        content: "CampusOS brings syllabi, previous year questions, and classroom sync into one calm workspace.",
       },
     ],
     links: [
@@ -42,13 +43,16 @@ function RootComponent() {
       <HeadContent />
       <ThemeProvider
         attribute="class"
-        defaultTheme="dark"
+        defaultTheme="light"
         disableTransitionOnChange
         storageKey="vite-ui-theme"
       >
-        <div className="grid grid-rows-[auto_1fr] h-svh">
+        <div className="flex min-h-svh flex-col bg-background text-foreground">
           <Header />
-          <Outlet />
+          <main className="flex-1">
+            <Outlet />
+          </main>
+          <Footer />
         </div>
         <Toaster richColors />
       </ThemeProvider>
