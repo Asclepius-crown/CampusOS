@@ -1,8 +1,9 @@
 import { Ionicons } from "@expo/vector-icons";
 import { Pressable, Text, View } from "react-native";
 
-import { colors, radii } from "@/constants/theme";
+import { colors } from "@/constants/theme";
 import type { ClassSession } from "@/data/dashboard-data";
+import { getStackedCardStyle } from "@/utils/stacked-card";
 import { formatClassTime, type ClassStatus } from "@/utils/timetable";
 
 const statusStyles: Record<ClassStatus, { label: string; color: string; backgroundColor: string }> =
@@ -36,8 +37,6 @@ export function ClassCard({ classItem, status, isFirst = true, isLast = true, on
   const { time, period } = formatClassTime(classItem.start);
   const statusStyle = status ? statusStyles[status] : null;
   const isCompleted = status === "completed";
-  const topRadius = isFirst ? radii.lg : 0;
-  const bottomRadius = isLast ? radii.lg : 0;
 
   return (
     <Pressable
@@ -48,15 +47,7 @@ export function ClassCard({ classItem, status, isFirst = true, isLast = true, on
       style={({ pressed }) => [
         {
           gap: 12,
-          borderTopLeftRadius: topRadius,
-          borderTopRightRadius: topRadius,
-          borderBottomLeftRadius: bottomRadius,
-          borderBottomRightRadius: bottomRadius,
-          borderCurve: "continuous",
-        },
-        !isFirst && {
-          borderTopWidth: 1,
-          borderTopColor: colors.hairline,
+          ...getStackedCardStyle(isFirst, isLast),
         },
         isCompleted && { opacity: 0.72 },
         status === "ongoing" && { borderWidth: 1, borderColor: colors.primary },

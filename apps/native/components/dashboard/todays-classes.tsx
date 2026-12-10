@@ -6,6 +6,7 @@ import { ClassCard } from "@/components/dashboard/class-card";
 import { SectionHeading } from "@/components/dashboard/section-heading";
 import { colors } from "@/constants/theme";
 import type { ClassSession } from "@/data/dashboard-data";
+import { getStackedCardGroupStyle } from "@/utils/stacked-card";
 import { getClassStatus, getCurrentAndNextClasses } from "@/utils/timetable";
 
 type Props = {
@@ -74,14 +75,7 @@ export function TodaysClasses({ classes, onClassSelect, isLoading, error }: Prop
             </Text>
           </View>
         ) : (
-          <View
-            className="mt-3"
-            style={{
-              borderRadius: 20,
-              borderCurve: "continuous",
-              boxShadow: "0 0 4px rgba(0, 0, 0, 0.02), 0 4px 8px rgba(0, 0, 0, 0.06)",
-            }}
-          >
+          <View className="mt-3" style={getStackedCardGroupStyle()}>
             {visibleClasses.map((classItem, index) => (
               <ClassCard
                 key={classItem.id}

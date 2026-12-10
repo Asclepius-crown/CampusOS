@@ -6,6 +6,7 @@ import { useSafeAreaInsets } from "react-native-safe-area-context";
 
 import { colors } from "@/constants/theme";
 import { authClient } from "@/lib/auth-client";
+import { getStackedCardGroupStyle, getStackedCardStyle } from "@/utils/stacked-card";
 import {
   beuBranches,
   findBeuCourse,
@@ -137,7 +138,15 @@ export default function SyllabusScreen() {
       branchSlug: effectiveBranchSlug,
       trackSlug: trackParam,
     });
-  }, [selectedCourseId, activeCourseId, name, code, effectiveSemester, effectiveBranchSlug, trackParam]);
+  }, [
+    selectedCourseId,
+    activeCourseId,
+    name,
+    code,
+    effectiveSemester,
+    effectiveBranchSlug,
+    trackParam,
+  ]);
 
   const [branchOverride, setBranchOverride] = useState<string | undefined>(undefined);
   const [trackOverride, setTrackOverride] = useState<string | undefined>(undefined);
@@ -400,8 +409,14 @@ export default function SyllabusScreen() {
         </View>
 
         {catalogCourses.length > 0 ? (
-          <View style={{ gap: 10 }}>
-            {catalogCourses.map((entry) => {
+          <View
+            style={{
+              ...getStackedCardGroupStyle(),
+              borderWidth: 1,
+              borderColor: syllabusBorder,
+            }}
+          >
+            {catalogCourses.map((entry, index) => {
               const meta = CATEGORY_META[entry.course.category];
               const optionCount = entry.course.electiveOptions?.length ?? 0;
 
@@ -417,12 +432,13 @@ export default function SyllabusScreen() {
                       alignItems: "center",
                       gap: 12,
                       padding: 13,
-                      borderRadius: 16,
-                      borderCurve: "continuous",
-                      borderWidth: 1,
-                      borderColor: syllabusBorder,
                       backgroundColor: colors.white,
-                      boxShadow: "0 2px 10px rgba(30, 80, 50, 0.06)",
+                      ...getStackedCardStyle(
+                        index === 0,
+                        index === catalogCourses.length - 1,
+                        undefined,
+                        syllabusBorder,
+                      ),
                     },
                     pressed && { opacity: 0.75 },
                   ]}
@@ -552,7 +568,14 @@ export default function SyllabusScreen() {
         <Text selectable style={{ fontSize: 12.5, color: colors.muted }}>
           {formatBeuCourseContext(match)}
         </Text>
-        <View style={{ flexDirection: "row", alignItems: "center", justifyContent: "space-between", gap: 8 }}>
+        <View
+          style={{
+            flexDirection: "row",
+            alignItems: "center",
+            justifyContent: "space-between",
+            gap: 8,
+          }}
+        >
           <View style={{ flexDirection: "row", alignItems: "center", gap: 8 }}>
             <View
               style={{
@@ -658,109 +681,115 @@ export default function SyllabusScreen() {
             {activeOption ? activeOption.title : "Course Syllabus"}
           </Text>
 
-          {units.map((unit, index) => {
-            const isExpanded = expandedUnits.includes(index);
-            const topics = unit.topics.filter((topic) => topic.trim().length > 0);
+          <View
+            style={{
+              ...getStackedCardGroupStyle(),
+              borderWidth: 1,
+              borderColor: syllabusBorder,
+            }}
+          >
+            {units.map((unit, index) => {
+              const isExpanded = expandedUnits.includes(index);
+              const topics = unit.topics.filter((topic) => topic.trim().length > 0);
+              const isFirst = index === 0;
+              const isLast = index === units.length - 1;
 
-            return (
-              <View
-                key={`${unit.title}-${index}`}
-                style={{
-                  overflow: "hidden",
-                  borderWidth: 1,
-                  borderColor: isExpanded ? "#CFEADB" : syllabusBorder,
-                  borderRadius: 14,
-                  borderCurve: "continuous",
-                  backgroundColor: colors.white,
-                  boxShadow: "0 2px 10px rgba(30, 80, 50, 0.08)",
-                }}
-              >
-                <Pressable
-                  accessibilityRole="button"
-                  accessibilityLabel={unit.title}
-                  accessibilityState={{ expanded: isExpanded }}
-                  onPress={() => toggleUnit(index)}
+              return (
+                <View
+                  key={`${unit.title}-${index}`}
                   style={{
-                    minHeight: 54,
-                    flexDirection: "row",
-                    alignItems: "center",
-                    justifyContent: "space-between",
-                    gap: 12,
-                    paddingHorizontal: 14,
-                    paddingVertical: 15,
-                    backgroundColor: isExpanded ? syllabusGreenSoft : colors.white,
+                    overflow: "hidden",
+                    backgroundColor: colors.white,
+                    ...getStackedCardStyle(isFirst, isLast, undefined, syllabusBorder),
                   }}
                 >
-                  <Text
+                  <Pressable
+                    accessibilityRole="button"
+                    accessibilityLabel={unit.title}
+                    accessibilityState={{ expanded: isExpanded }}
+                    onPress={() => toggleUnit(index)}
                     style={{
-                      flex: 1,
-                      fontSize: 13.5,
-                      fontWeight: "700",
-                      color: colors.ink,
+                      minHeight: 54,
+                      flexDirection: "row",
+                      alignItems: "center",
+                      justifyContent: "space-between",
+                      gap: 12,
+                      paddingHorizontal: 14,
+                      paddingVertical: 15,
+                      backgroundColor: isExpanded ? syllabusGreenSoft : colors.white,
                     }}
                   >
-                    {unit.title}
-                  </Text>
-                  <Ionicons
-                    name={isExpanded ? "chevron-up" : "chevron-down"}
-                    size={18}
-                    color={colors.ink}
-                  />
-                </Pressable>
+                    <Text
+                      style={{
+                        flex: 1,
+                        fontSize: 13.5,
+                        fontWeight: "700",
+                        color: colors.ink,
+                      }}
+                    >
+                      {unit.title}
+                    </Text>
+                    <Ionicons
+                      name={isExpanded ? "chevron-up" : "chevron-down"}
+                      size={18}
+                      color={colors.ink}
+                    />
+                  </Pressable>
 
-                {isExpanded ? (
-                  <View
-                    style={{
-                      paddingHorizontal: 18,
-                      paddingTop: 8,
-                      paddingBottom: 14,
-                      gap: 4,
-                    }}
-                  >
-                    {topics.length > 0 ? (
-                      topics.map((topic, topicIndex) => (
-                        <View
-                          key={`${topic}-${topicIndex}`}
-                          style={{
-                            flexDirection: "row",
-                            alignItems: "flex-start",
-                            gap: 12,
-                            paddingHorizontal: 4,
-                            paddingVertical: 6,
-                          }}
-                        >
+                  {isExpanded ? (
+                    <View
+                      style={{
+                        paddingHorizontal: 18,
+                        paddingTop: 8,
+                        paddingBottom: 14,
+                        gap: 4,
+                      }}
+                    >
+                      {topics.length > 0 ? (
+                        topics.map((topic, topicIndex) => (
                           <View
+                            key={`${topic}-${topicIndex}`}
                             style={{
-                              width: 7,
-                              height: 7,
-                              marginTop: 6,
-                              borderRadius: 4,
-                              backgroundColor: syllabusGreen,
-                            }}
-                          />
-                          <Text
-                            selectable
-                            style={{
-                              flex: 1,
-                              fontSize: 12.5,
-                              lineHeight: 19,
-                              color: "#26362E",
+                              flexDirection: "row",
+                              alignItems: "flex-start",
+                              gap: 12,
+                              paddingHorizontal: 4,
+                              paddingVertical: 6,
                             }}
                           >
-                            {topic}
-                          </Text>
-                        </View>
-                      ))
-                    ) : (
-                      <Text selectable style={{ fontSize: 12.5, color: colors.muted }}>
-                        No topics listed for this unit.
-                      </Text>
-                    )}
-                  </View>
-                ) : null}
-              </View>
-            );
-          })}
+                            <View
+                              style={{
+                                width: 7,
+                                height: 7,
+                                marginTop: 6,
+                                borderRadius: 4,
+                                backgroundColor: syllabusGreen,
+                              }}
+                            />
+                            <Text
+                              selectable
+                              style={{
+                                flex: 1,
+                                fontSize: 12.5,
+                                lineHeight: 19,
+                                color: "#26362E",
+                              }}
+                            >
+                              {topic}
+                            </Text>
+                          </View>
+                        ))
+                      ) : (
+                        <Text selectable style={{ fontSize: 12.5, color: colors.muted }}>
+                          No topics listed for this unit.
+                        </Text>
+                      )}
+                    </View>
+                  ) : null}
+                </View>
+              );
+            })}
+          </View>
         </View>
       ) : (
         <View
@@ -777,9 +806,7 @@ export default function SyllabusScreen() {
           <Text style={{ fontSize: 13, fontWeight: "700", color: colors.ink }}>
             No detailed units available
           </Text>
-          <Text
-            style={{ fontSize: 12, lineHeight: 18, color: colors.muted, textAlign: "center" }}
-          >
+          <Text style={{ fontSize: 12, lineHeight: 18, color: colors.muted, textAlign: "center" }}>
             BEU lists this course in the credit structure but does not publish unit-wise topics for
             it.
           </Text>

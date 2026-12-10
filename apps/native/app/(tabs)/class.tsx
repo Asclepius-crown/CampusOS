@@ -13,6 +13,7 @@ import { colors, fonts, radii } from "@/constants/theme";
 import type { Weekday } from "@/data/dashboard-data";
 import { OCRIA_WEBVIEW_HTML } from "@/utils/ocria-webview";
 import { readOcriaAsset } from "@/utils/ocria-model-assets";
+import { getStackedCardGroupStyle } from "@/utils/stacked-card";
 import { WEEKDAYS, WEEKDAY_LABELS, getClassStatus, sortClassesByTime } from "@/utils/timetable";
 import { parseTimetable } from "@/utils/timetable-parser";
 import { readTimetable, saveTimetable } from "@/utils/timetable-storage";
@@ -461,14 +462,7 @@ export default function ClassScreen() {
                       </Text>
                     </View>
                   ) : (
-                    <View
-                      className="mt-3"
-                      style={{
-                        borderRadius: radii.lg,
-                        borderCurve: "continuous",
-                        boxShadow: "0 0 4px rgba(0, 0, 0, 0.02), 0 4px 8px rgba(0, 0, 0, 0.06)",
-                      }}
-                    >
+                    <View className="mt-3" style={getStackedCardGroupStyle()}>
                       {selectedDayClasses.map((classItem, index) => (
                         <ClassCard
                           key={classItem.id}
