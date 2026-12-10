@@ -7,17 +7,27 @@ type Student = {
   initials: string;
 };
 
+type CourseSummary =
+  | { status: "loading" }
+  | { status: "error" }
+  | { status: "success"; count: number };
+
 type Props = {
   student: Student;
-  courseCount: number;
+  courseSummary: CourseSummary;
   onOpenProfile: () => void;
 };
 
-export function DashboardHeader({ student, courseCount }: Props) {
+export function DashboardHeader({ student, courseSummary }: Props) {
   const courseLabel =
-    courseCount === 0
-      ? "no courses yet"
-      : `${courseCount} ${courseCount === 1 ? "course" : "courses"}`;
+    courseSummary.status === "loading"
+      ? "loading courses…"
+      : courseSummary.status === "error"
+        ? "courses unavailable"
+        : courseSummary.count === 0
+          ? "no courses yet"
+          : `${courseSummary.count} ${courseSummary.count === 1 ? "course" : "courses"}`;
+  const hasCourses = courseSummary.status === "success" && courseSummary.count > 0;
 
   return (
     <View className="p-4">
@@ -35,7 +45,7 @@ export function DashboardHeader({ student, courseCount }: Props) {
             style={{
               lineHeight: 32,
               letterSpacing: -1,
-              color: courseCount > 0 ? colors.green : colors.muted,
+              color: hasCourses ? colors.green : colors.muted,
             }}
           >
             {courseLabel}

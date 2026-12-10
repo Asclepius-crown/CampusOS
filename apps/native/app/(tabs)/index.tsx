@@ -23,6 +23,12 @@ export default function HomeScreen() {
     name: subject.name,
     color: [colors.pink, colors.orange, colors.purple, colors.cyan][index % 4]!,
   }));
+  const courseSummary =
+    classroomQuery.data !== undefined
+      ? { status: "success" as const, count: courses.length }
+      : classroomQuery.isPending
+        ? { status: "loading" as const }
+        : { status: "error" as const };
 
   const nameParts = (session?.user?.name ?? "").trim().split(/\s+/).filter(Boolean);
   const studentName = nameParts[0] || "Student";
@@ -45,7 +51,7 @@ export default function HomeScreen() {
         <View className="w-full self-center" style={{ maxWidth: 480 }}>
           <DashboardHeader
             student={{ firstName: studentName, initials: studentInitials }}
-            courseCount={courses.length}
+            courseSummary={courseSummary}
             onOpenProfile={() => router.push("/profile")}
           />
 
