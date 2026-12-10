@@ -20,7 +20,7 @@
   - Example: `pnpm --filter web check-types`
 - Build one package/app: `pnpm --filter <name> build`
   - Example: `pnpm --filter web build`
-- No automated test runner or test files are currently configured; do not assume `test` or `test:single` scripts exist.
+- Run the Node.js test suite with `pnpm run test`; current tests cover only the syllabus scraper, not app or auth flows.
 - Generated Varlock modules come from `.env.schema`. Run `pnpm run env:generate` after changing an environment schema. Commit the schema, not generated modules or secret `.env` files.
 
 ## Architecture

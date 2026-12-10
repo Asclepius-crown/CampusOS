@@ -113,6 +113,7 @@ CampusOS/
 - `pnpm run dev:web`: Start only the web application
 - `pnpm run dev:server`: Start only the server
 - `pnpm run check-types`: Check TypeScript types across all apps
+- `pnpm run test`: Run the syllabus scraper tests
 - `pnpm run dev:native`: Start the React Native/Expo development server
 - `pnpm run check`: Run Vite+ format/lint checks and workspace TypeScript checks
 - `pnpm run lint`: Run Vite+ lint checks
