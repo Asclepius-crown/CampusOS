@@ -18,7 +18,7 @@ test("parses classes from weekday-column timetable tables", () => {
   );
 });
 
-test("parses OCR cell positions when the timetable uses time columns", () => {
+test("parses OCR cell positions and course names from timetable details", () => {
   const centers = [66, 122, 174, 222, 267, 315, 400];
   const ranges = [
     "10 AM - 11 AM",
@@ -45,6 +45,7 @@ test("parses OCR cell positions when the timetable uses time columns", () => {
     ...[
       ["Mon", [["CS", 66], ["BE", 124], ["IP", 175], ["PROJECT-I", 293], ["GC (RK)", 401]]],
       ["Tue", [["SSIC", 67], ["CS", 124], ["DS", 175], ["PROJECT-I", 293], ["GC (CS)", 401]]],
+      ["Wed", [["GC (SP)", 401]]],
       ["Sat", [["LIBRARY", 376.6]]],
     ].flatMap(([day, subjects], rowIndex) => {
       const y = 76 + rowIndex * 12;
@@ -53,6 +54,11 @@ test("parses OCR cell positions when the timetable uses time columns", () => {
         ...subjects.map(([text, x]) => ({ text, x: x - 15, y, width: 30, height: 9 })),
       ];
     }),
+    { text: "Subjectwise Faculty Details", x: 180, y: 150, width: 110, height: 10 },
+    { text: "IP", x: 50, y: 170, width: 15, height: 9 },
+    { text: "Induction Program", x: 97, y: 170, width: 45, height: 9 },
+    { text: "GC", x: 50, y: 180, width: 15, height: 9 },
+    { text: "GATE Classes", x: 97, y: 180, width: 40, height: 9 },
   ];
 
   const classes = parseTimetable("", items);
@@ -71,6 +77,10 @@ test("parses OCR cell positions when the timetable uses time columns", () => {
     library && [library.weekday, library.start, library.end],
     ["saturday", "15:00", "17:00"],
   );
+  const gateClass = classes.find(({ weekday, code }) => weekday === "wednesday" && code === "GC");
+  assert.equal(gateClass?.name, "GATE Classes");
+  const induction = classes.find(({ code }) => code === "IP");
+  assert.equal(induction?.name, "Induction Program");
 });
 
 test("parses OCR rows when time headers follow weekday items and text is slightly skewed", () => {

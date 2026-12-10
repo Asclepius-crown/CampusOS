@@ -119,10 +119,24 @@ export default function ClassScreen() {
         ocrRuntimeReady.current = true;
         startPendingParse();
       } else if (message.type === "result") {
-        const classes = parseTimetable(message.text ?? "", message.textItems);
+        const textItems = message.textItems ?? [];
+        const weekdayCount = new Set(
+          textItems
+            .map((item) =>
+              item.text.match(/\b(mon|tue|wed|thu|fri|sat|sun)(?:day)?\b/i)?.[1]?.toLowerCase(),
+            )
+            .filter(Boolean),
+        ).size;
+        const timeRangeCount = textItems.reduce(
+          (count, item) =>
+            count +
+            (item.text.match(/\b\d{1,2}\s*(?:am|pm)\s*[-–—]\s*\d{1,2}\s*(?:am|pm)\b/gi)?.length ?? 0),
+          0,
+        );
+        const classes = parseTimetable(message.text ?? "", textItems);
         if (classes.length === 0) {
           throw new Error(
-            "No classes found. Use a timetable table with weekday names and class time ranges.",
+            `OCR found ${textItems.length} text items, ${weekdayCount} weekday labels, and ${timeRangeCount} time ranges, but couldn't match any classes. Use a clear, straight-on photo of the full timetable.`,
           );
         }
         await saveTimetable(classes);
