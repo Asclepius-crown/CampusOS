@@ -74,14 +74,25 @@ export function TodaysClasses({ classes, onClassSelect, isLoading, error }: Prop
             </Text>
           </View>
         ) : (
-          visibleClasses.map((classItem) => (
-            <ClassCard
-              key={classItem.id}
-              classItem={classItem}
-              status={getClassStatus(classItem, now)}
-              onSelect={onClassSelect}
-            />
-          ))
+          <View
+            className="mt-3"
+            style={{
+              borderRadius: 20,
+              borderCurve: "continuous",
+              boxShadow: "0 0 4px rgba(0, 0, 0, 0.02), 0 4px 8px rgba(0, 0, 0, 0.06)",
+            }}
+          >
+            {visibleClasses.map((classItem, index) => (
+              <ClassCard
+                key={classItem.id}
+                classItem={classItem}
+                status={getClassStatus(classItem, now)}
+                isFirst={index === 0}
+                isLast={index === visibleClasses.length - 1}
+                onSelect={onClassSelect}
+              />
+            ))}
+          </View>
         )}
       </View>
     </View>

@@ -1,7 +1,7 @@
 import { Ionicons } from "@expo/vector-icons";
 import { Pressable, Text, View } from "react-native";
 
-import { colors } from "@/constants/theme";
+import { colors, radii } from "@/constants/theme";
 import type { ClassSession } from "@/data/dashboard-data";
 import { formatClassTime, type ClassStatus } from "@/utils/timetable";
 
@@ -27,25 +27,40 @@ const statusStyles: Record<ClassStatus, { label: string; color: string; backgrou
 type Props = {
   classItem: ClassSession;
   status?: ClassStatus;
+  isFirst?: boolean;
+  isLast?: boolean;
   onSelect: (classItem: ClassSession) => void;
 };
 
-export function ClassCard({ classItem, status, onSelect }: Props) {
+export function ClassCard({ classItem, status, isFirst = true, isLast = true, onSelect }: Props) {
   const { time, period } = formatClassTime(classItem.start);
   const statusStyle = status ? statusStyles[status] : null;
   const isCompleted = status === "completed";
+  const topRadius = isFirst ? radii.lg : 0;
+  const bottomRadius = isLast ? radii.lg : 0;
 
   return (
     <Pressable
       accessibilityRole="button"
       accessibilityLabel={`${classItem.name}, ${time} ${period}${statusStyle ? `, ${statusStyle.label}` : ""}. ${classItem.faculty}, ${classItem.location}`}
       onPress={() => onSelect(classItem)}
-      className="mt-3 flex-row items-center rounded-[20px] bg-white p-3.5"
+      className="flex-row items-center bg-white p-3.5"
       style={({ pressed }) => [
-        { gap: 12, boxShadow: "0 0 4px rgba(0, 0, 0, 0.02), 0 4px 8px rgba(0, 0, 0, 0.06)" },
+        {
+          gap: 12,
+          borderTopLeftRadius: topRadius,
+          borderTopRightRadius: topRadius,
+          borderBottomLeftRadius: bottomRadius,
+          borderBottomRightRadius: bottomRadius,
+          borderCurve: "continuous",
+        },
+        !isFirst && {
+          borderTopWidth: 1,
+          borderTopColor: colors.hairline,
+        },
         isCompleted && { opacity: 0.72 },
         status === "ongoing" && { borderWidth: 1, borderColor: colors.primary },
-        pressed && { transform: [{ scale: 0.99 }] },
+        pressed && { backgroundColor: colors.canvasSoft },
       ]}
     >
       <View
