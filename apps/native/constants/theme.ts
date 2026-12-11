@@ -13,6 +13,8 @@ export const colors = {
   labelMint: "#B9E8DE",
   labelSky: "#DCEEFE",
   flagAmber: "#D5910C",
+  success: "#16A765",
+  danger: "#E54861",
 
   // Sketch Surfaces
   canvas: "#F5F5F5",
@@ -26,6 +28,8 @@ export const colors = {
   mist: "#EBEBEB",
   hairline: "#E6E6E6",
   keycapLine: "#CCCCCC",
+  successSoft: "#DDF8EA",
+  dangerSoft: "#FCE5EA",
 
   // Sketch Text
   ink: "#212123",

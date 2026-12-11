@@ -1,6 +1,9 @@
+import { useCallback, useMemo } from "react";
 import { router } from "expo-router";
 import { useQuery } from "@tanstack/react-query";
 import { Alert, ScrollView, View } from "react-native";
+import { Gesture, GestureDetector } from "react-native-gesture-handler";
+import { runOnJS } from "react-native-reanimated";
 import { useSafeAreaInsets } from "react-native-safe-area-context";
 import { authClient } from "@/lib/auth-client";
 
@@ -73,6 +76,19 @@ const quickAccessItems: readonly QuickAccessItem[] = [
 
 export default function HomeScreen() {
   const insets = useSafeAreaInsets();
+  const openAttendance = useCallback(() => router.push("/attendance"), []);
+  const attendanceEdgeGesture = useMemo(
+    () =>
+      Gesture.Pan()
+        .activeOffsetX(15)
+        .failOffsetY([-20, 20])
+        .onEnd((event) => {
+          if (event.translationX > 65) {
+            runOnJS(openAttendance)();
+          }
+        }),
+    [openAttendance],
+  );
 
   const { data: session } = authClient.useSession();
   const classroomQuery = useQuery(trpc.classroom.list.queryOptions());
@@ -143,6 +159,20 @@ export default function HomeScreen() {
           </View>
         </View>
       </ScrollView>
+      <View
+        style={{
+          position: "absolute",
+          top: 0,
+          left: 0,
+          width: 48,
+          height: 150,
+          zIndex: 20,
+        }}
+      >
+        <GestureDetector gesture={attendanceEdgeGesture}>
+          <View style={{ flex: 1 }} />
+        </GestureDetector>
+      </View>
     </View>
   );
 }

@@ -51,7 +51,7 @@ function StackLayout() {
         <Stack.Screen name="(tabs)" />
         <Stack.Screen name="subject-details" />
         <Stack.Screen name="result" options={{ headerShown: true, title: "Result" }} />
-        <Stack.Screen name="attendance" options={{ headerShown: true, title: "Attendance" }} />
+        <Stack.Screen name="attendance" options={{ headerShown: false }} />
         <Stack.Screen name="syllabus" options={{ headerShown: true, title: "Syllabus" }} />
         <Stack.Screen
           name="previous-year-questions"
