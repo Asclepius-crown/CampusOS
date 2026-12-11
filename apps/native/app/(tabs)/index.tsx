@@ -66,8 +66,8 @@ const quickAccessItems: readonly QuickAccessItem[] = [
   },
   {
     id: "attendance",
-    label: "ACADEMICS",
-    title: "Attendance",
+    label: "FACULTY",
+    title: "Faculty Attendance",
     icon: "checkmark-done-outline",
     color: colors.purple,
     route: "/attendance",
@@ -76,7 +76,7 @@ const quickAccessItems: readonly QuickAccessItem[] = [
 
 export default function HomeScreen() {
   const insets = useSafeAreaInsets();
-  const openAttendance = useCallback(() => router.push("/attendance"), []);
+  const openSelfAttendance = useCallback(() => router.push("/self-attendance"), []);
   const attendanceEdgeGesture = useMemo(
     () =>
       Gesture.Pan()
@@ -84,10 +84,10 @@ export default function HomeScreen() {
         .failOffsetY([-20, 20])
         .onEnd((event) => {
           if (event.translationX > 65) {
-            runOnJS(openAttendance)();
+            runOnJS(openSelfAttendance)();
           }
         }),
-    [openAttendance],
+    [openSelfAttendance],
   );
 
   const { data: session } = authClient.useSession();

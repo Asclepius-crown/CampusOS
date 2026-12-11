@@ -52,6 +52,7 @@ function StackLayout() {
         <Stack.Screen name="subject-details" />
         <Stack.Screen name="result" options={{ headerShown: true, title: "Result" }} />
         <Stack.Screen name="attendance" options={{ headerShown: false }} />
+        <Stack.Screen name="self-attendance" options={{ headerShown: false }} />
         <Stack.Screen name="syllabus" options={{ headerShown: true, title: "Syllabus" }} />
         <Stack.Screen
           name="previous-year-questions"
