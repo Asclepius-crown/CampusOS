@@ -40,7 +40,7 @@ export const OCRIA_WEBVIEW_HTML = `<!doctype html>
                 },
               });
               const parser = LiteParse.withOcriaNano(
-                { ocrEnabled: true, outputFormat: "markdown", maxPages: 30, quiet: true, dpi: 140 },
+                { ocrEnabled: true, outputFormat: "markdown", maxPages: 30, quiet: true, dpi: 150 },
                 model,
               );
               window.parseTimetable = async (base64) => {
@@ -48,22 +48,37 @@ export const OCRIA_WEBVIEW_HTML = `<!doctype html>
                   const binary = atob(base64);
                   const bytes = Uint8Array.from(binary, (character) => character.charCodeAt(0));
                   const result = await parser.parse(bytes);
-                  const page = result.pages.find((candidate) =>
-                    candidate.textItems.some((item) =>
-                      /\b(?:mon|tue|wed|thu|fri|sat|sun)(?:day)?\b/i.test(item.text),
-                    ),
+                  const scorePage = (candidate) => {
+                    const weekdays = new Set(
+                      candidate.textItems
+                        .map((item) => item.text.match(/\b(mon|tue|wed|thu|fri|sat|sun)(?:day)?\b/i)?.[1]?.toLowerCase())
+                        .filter(Boolean),
+                    ).size;
+                    const timeRanges = candidate.textItems.reduce(
+                      (count, item) =>
+                        count +
+                        (item.text.match(/\b\d{1,2}\s*(?:am|pm)\s*[-–—]\s*\d{1,2}\s*(?:am|pm)\b/gi)?.length ?? 0),
+                      0,
+                    );
+                    return weekdays * 10 + timeRanges;
+                  };
+                  const page = result.pages.reduce(
+                    (best, candidate) =>
+                      !best || scorePage(candidate) > scorePage(best) ? candidate : best,
+                    undefined,
                   );
                   send({
                     type: "result",
                     text: result.text,
-                    textItems: page?.textItems.map(({ text, x, y, width, height, words }) => ({
-                      text,
-                      x,
-                      y,
-                      width,
-                      height,
-                      words: words?.map(({ text, x, width }) => ({ text, x, width })),
-                    })),
+                    textItems:
+                      page?.textItems.map(({ text, x, y, width, height, words }) => ({
+                        text,
+                        x,
+                        y,
+                        width,
+                        height,
+                        words: words?.map(({ text, x, width }) => ({ text, x, width })),
+                      })) ?? [],
                   });
                 } catch (error) {
                   send({

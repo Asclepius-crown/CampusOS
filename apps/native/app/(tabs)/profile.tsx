@@ -18,7 +18,7 @@ import { authClient } from "@/lib/auth-client";
 import { formatSemesterLabel, resolveStudentAcademics } from "@/lib/beu-syllabus";
 import { queryClient } from "@/utils/trpc";
 import { router } from "expo-router";
-import { colors } from "@/constants/theme";
+import { colors, fonts } from "@/constants/theme";
 
 const settings = [
   { title: "Change Password", icon: "lock-closed-outline" },
@@ -191,15 +191,18 @@ export default function ProfileScreen() {
 
   return (
     <ScrollView
-      contentInsetAdjustmentBehavior="automatic"
-      style={{ flex: 1, backgroundColor: colors.white }}
+      contentInsetAdjustmentBehavior="never"
+      keyboardShouldPersistTaps="handled"
+      showsVerticalScrollIndicator={false}
+      style={{ flex: 1, backgroundColor: colors.canvas }}
       contentContainerStyle={{
-        paddingHorizontal: 18,
-        paddingTop: 16,
+        paddingHorizontal: Math.max(insets.left, insets.right, 18),
+        paddingTop: insets.top + 12,
         paddingBottom: Math.max(insets.bottom, 24) + 12,
         gap: 16,
       }}
     >
+      <View style={{ width: "100%", maxWidth: 520, alignSelf: "center", gap: 16 }}>
       <Modal
         visible={activeModal !== null}
         transparent
@@ -224,10 +227,11 @@ export default function ProfileScreen() {
             <View
               style={{
                 gap: 16,
-                padding: 20,
-                borderRadius: 22,
+                padding: 22,
+                borderRadius: 28,
                 borderCurve: "continuous",
                 backgroundColor: colors.white,
+                boxShadow: "0 12px 24px rgba(92, 52, 130, 0.12)",
               }}
             >
               <View
@@ -237,7 +241,15 @@ export default function ProfileScreen() {
                   justifyContent: "space-between",
                 }}
               >
-                <Text style={{ fontSize: 20, fontWeight: "800", color: colors.ink }}>
+                <Text
+                  style={{
+                    fontFamily: fonts.serif,
+                    fontSize: 24,
+                    fontWeight: "500",
+                    letterSpacing: -0.5,
+                    color: colors.ink,
+                  }}
+                >
                   {activeModal === "profile" ? "Edit Profile" : "Change Password"}
                 </Text>
                 <Pressable
@@ -345,13 +357,13 @@ export default function ProfileScreen() {
                   alignItems: "center",
                   justifyContent: "center",
                   gap: 8,
-                  borderRadius: 14,
-                  backgroundColor: colors.green,
+                  borderRadius: 24,
+                  backgroundColor: colors.primary,
                   opacity: isSaving ? 0.7 : 1,
                 }}
               >
-                {isSaving ? <ActivityIndicator color={colors.white} /> : null}
-                <Text style={{ color: colors.white, fontSize: 14, fontWeight: "700" }}>
+                {isSaving ? <ActivityIndicator color={colors.onPrimary} /> : null}
+                <Text style={{ color: colors.onPrimary, fontSize: 15, fontWeight: "600" }}>
                   {isSaving
                     ? "Saving..."
                     : activeModal === "profile"
@@ -373,10 +385,19 @@ export default function ProfileScreen() {
         }}
       >
         <View>
-          <Text style={{ fontSize: 24, fontWeight: "800", letterSpacing: -0.3, color: colors.ink }}>
+          <Text
+            style={{
+              fontFamily: fonts.serif,
+              fontSize: 30,
+              lineHeight: 36,
+              fontWeight: "500",
+              letterSpacing: -0.7,
+              color: colors.ink,
+            }}
+          >
             My Profile
           </Text>
-          <Text style={{ marginTop: 3, fontSize: 12, color: colors.muted }}>
+          <Text style={{ marginTop: 3, fontSize: 13, color: colors.inkMuted }}>
             View and manage your account
           </Text>
         </View>
@@ -394,13 +415,11 @@ export default function ProfileScreen() {
       <View
         style={{
           overflow: "hidden",
-          padding: 16,
-          borderWidth: 1,
-          borderColor: "#DDEDE3",
+          padding: 18,
           borderRadius: 20,
           borderCurve: "continuous",
-          backgroundColor: "#F1FBF5",
-          boxShadow: "0 2px 10px rgba(30, 80, 50, 0.08)",
+          backgroundColor: colors.surface,
+          boxShadow: "0 0 4px rgba(0, 0, 0, 0.02), 0 4px 8px rgba(0, 0, 0, 0.06)",
         }}
       >
         <Pressable
@@ -412,35 +431,32 @@ export default function ProfileScreen() {
             flexDirection: "row",
             alignItems: "center",
             gap: 5,
-            paddingHorizontal: 11,
+            paddingHorizontal: 12,
             paddingVertical: 6,
-            borderWidth: 1,
-            borderColor: "#A7DDBB",
             borderRadius: 999,
-            backgroundColor: colors.white,
+            backgroundColor: colors.canvas,
           }}
         >
-          <Ionicons name="create-outline" size={14} color={colors.green} />
-          <Text style={{ fontSize: 11, fontWeight: "700", color: colors.green }}>Edit Profile</Text>
+          <Ionicons name="create-outline" size={14} color={colors.ink} />
+          <Text style={{ fontSize: 12, fontWeight: "600", color: colors.ink }}>Edit Profile</Text>
         </Pressable>
 
         <View style={{ flexDirection: "row", alignItems: "center", gap: 14, marginTop: 12 }}>
           <View
             style={{
               position: "relative",
-              width: 82,
-              height: 82,
+              width: 80,
+              height: 80,
               flexShrink: 0,
               alignItems: "center",
               justifyContent: "center",
               borderWidth: 3,
-              borderColor: colors.white,
-              borderRadius: 41,
-              backgroundColor: "#B7D3C3",
-              boxShadow: "0 4px 12px rgba(20, 80, 50, 0.16)",
+              borderColor: colors.surface,
+              borderRadius: 40,
+              backgroundColor: colors.labelPeach,
             }}
           >
-            <Text selectable style={{ fontSize: 26, fontWeight: "800", color: "#315A43" }}>
+            <Text selectable style={{ fontSize: 24, fontWeight: "700", color: colors.ink }}>
               {initials}
             </Text>
             <Pressable
@@ -457,19 +473,19 @@ export default function ProfileScreen() {
                 height: 30,
                 alignItems: "center",
                 justifyContent: "center",
-                borderWidth: 3,
-                borderColor: colors.white,
+                borderWidth: 2.5,
+                borderColor: colors.surface,
                 borderRadius: 15,
-                backgroundColor: colors.green,
+                backgroundColor: colors.primary,
               }}
             >
-              <Ionicons name="camera-outline" size={14} color={colors.white} />
+              <Ionicons name="camera-outline" size={14} color={colors.onPrimary} />
             </Pressable>
           </View>
           <View style={{ flex: 1, minWidth: 0, gap: 6 }}>
             <Text
               selectable
-              style={{ fontSize: 18, lineHeight: 23, fontWeight: "800", color: colors.ink }}
+              style={{ fontSize: 18, lineHeight: 23, fontWeight: "700", color: colors.ink }}
             >
               {name}
             </Text>
@@ -479,14 +495,14 @@ export default function ProfileScreen() {
                 flexDirection: "row",
                 alignItems: "center",
                 gap: 5,
-                paddingHorizontal: 9,
+                paddingHorizontal: 10,
                 paddingVertical: 4,
                 borderRadius: 999,
-                backgroundColor: "#DDF3E5",
+                backgroundColor: colors.labelSky,
               }}
             >
-              <Ionicons name="school-outline" size={13} color={colors.green} />
-              <Text style={{ fontSize: 11, fontWeight: "700", color: colors.green }}>Student</Text>
+              <Ionicons name="school-outline" size={13} color={colors.ink} />
+              <Text style={{ fontSize: 11, fontWeight: "600", color: colors.ink }}>Student</Text>
             </View>
           </View>
         </View>
@@ -497,10 +513,10 @@ export default function ProfileScreen() {
               <Ionicons
                 name="mail-outline"
                 size={16}
-                color={colors.green}
+                color={colors.inkMuted}
                 style={{ marginTop: 1 }}
               />
-              <Text selectable style={{ flex: 1, fontSize: 12, lineHeight: 17, color: "#26362E" }}>
+              <Text selectable style={{ flex: 1, fontSize: 13, lineHeight: 18, color: colors.inkSoft }}>
                 {user.email}
               </Text>
             </View>
@@ -513,10 +529,10 @@ export default function ProfileScreen() {
               <Ionicons
                 name={detail.icon}
                 size={16}
-                color={colors.green}
+                color={colors.inkMuted}
                 style={{ marginTop: 1 }}
               />
-              <Text selectable style={{ flex: 1, fontSize: 12, lineHeight: 17, color: "#26362E" }}>
+              <Text selectable style={{ flex: 1, fontSize: 13, lineHeight: 18, color: colors.inkSoft }}>
                 {detail.label}: {detail.value}
               </Text>
             </View>
@@ -527,13 +543,11 @@ export default function ProfileScreen() {
       <View
         style={{
           overflow: "hidden",
-          paddingHorizontal: 14,
-          borderWidth: 1,
-          borderColor: "#E3ECE7",
-          borderRadius: 17,
+          paddingHorizontal: 16,
+          borderRadius: 20,
           borderCurve: "continuous",
-          backgroundColor: colors.white,
-          boxShadow: "0 2px 10px rgba(30, 80, 50, 0.08)",
+          backgroundColor: colors.surface,
+          boxShadow: "0 0 4px rgba(0, 0, 0, 0.02), 0 4px 8px rgba(0, 0, 0, 0.06)",
         }}
       >
         {settings.map((setting, index) => (
@@ -547,14 +561,14 @@ export default function ProfileScreen() {
               alignItems: "center",
               gap: 13,
               borderBottomWidth: index === settings.length - 1 ? 0 : 1,
-              borderBottomColor: "#E3ECE7",
+              borderBottomColor: colors.hairline,
             }}
           >
-            <Ionicons name={setting.icon} size={21} color={colors.green} />
-            <Text style={{ flex: 1, fontSize: 13, fontWeight: "600", color: colors.ink }}>
+            <Ionicons name={setting.icon} size={20} color={colors.ink} />
+            <Text style={{ flex: 1, fontSize: 14, fontWeight: "500", color: colors.ink }}>
               {setting.title}
             </Text>
-            <Ionicons name="chevron-forward" size={17} color={colors.muted} />
+            <Ionicons name="chevron-forward" size={17} color={colors.inkMuted} />
           </Pressable>
         ))}
       </View>
@@ -577,9 +591,7 @@ export default function ProfileScreen() {
           justifyContent: "center",
           gap: 9,
           padding: 13,
-          borderWidth: 1,
-          borderColor: "#F6C4C9",
-          borderRadius: 15,
+          borderRadius: 24,
           borderCurve: "continuous",
           backgroundColor: "#FDE8E9",
           opacity: isSigningOut ? 0.7 : 1,
@@ -594,6 +606,7 @@ export default function ProfileScreen() {
           {isSigningOut ? "Logging out..." : "Log Out"}
         </Text>
       </Pressable>
+      </View>
     </ScrollView>
   );
 }
@@ -601,9 +614,9 @@ export default function ProfileScreen() {
 const formInputStyle = {
   minHeight: 50,
   borderWidth: 1,
-  borderColor: "#DDEDE3",
-  borderRadius: 13,
-  paddingHorizontal: 13,
+  borderColor: colors.hairline,
+  borderRadius: 16,
+  paddingHorizontal: 14,
   color: colors.ink,
-  backgroundColor: "#FAFCFB",
+  backgroundColor: colors.field,
 };

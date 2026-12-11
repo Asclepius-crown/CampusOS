@@ -26,8 +26,8 @@ function StackLayout() {
 
   if (isPending) {
     return (
-      <View style={{ flex: 1, alignItems: "center", justifyContent: "center" }}>
-        <ActivityIndicator color={colors.green} />
+      <View style={{ flex: 1, alignItems: "center", justifyContent: "center", backgroundColor: colors.canvas }}>
+        <ActivityIndicator color={colors.primary} />
       </View>
     );
   }
@@ -36,7 +36,7 @@ function StackLayout() {
     <Stack
       screenOptions={{
         headerShown: false,
-        contentStyle: { backgroundColor: "#FFFFFF" },
+        contentStyle: { backgroundColor: colors.canvas },
       }}
     >
       <Stack.Protected guard={!session} redirectTo="/(tabs)">

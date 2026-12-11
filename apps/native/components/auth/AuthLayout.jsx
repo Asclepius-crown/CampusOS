@@ -16,11 +16,16 @@ export default function AuthLayout({ children }) {
       <ScrollView
         bounces={false}
         showsVerticalScrollIndicator={false}
+        keyboardDismissMode="on-drag"
         keyboardShouldPersistTaps="handled"
-        contentInsetAdjustmentBehavior="automatic"
+        contentInsetAdjustmentBehavior="never"
         contentContainerStyle={[
           styles.scroll,
-          { paddingTop: Math.max(insets.top, 16), paddingBottom: Math.max(insets.bottom, 24) },
+          {
+            paddingTop: Math.max(insets.top, 16),
+            paddingBottom: Math.max(insets.bottom, 24),
+            paddingHorizontal: Math.max(insets.left, insets.right, 0),
+          },
         ]}
       >
         <View style={styles.content}>{children}</View>
@@ -32,7 +37,7 @@ export default function AuthLayout({ children }) {
 const styles = StyleSheet.create({
   container: {
     flex: 1,
-    backgroundColor: colors.white,
+    backgroundColor: colors.canvas,
   },
   scroll: {
     flexGrow: 1,

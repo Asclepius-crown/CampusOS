@@ -5,54 +5,52 @@ import { colors } from "@/constants/theme";
 import type { ClassSession } from "@/data/dashboard-data";
 import { formatClassTime, type ClassStatus } from "@/utils/timetable";
 
-const statusStyles: Record<
-  ClassStatus,
-  { label: string; color: string; backgroundColor: string }
-> = {
-  upcoming: {
-    label: "Upcoming",
-    color: colors.green,
-    backgroundColor: "rgba(32, 200, 120, 0.1)",
-  },
-  ongoing: {
-    label: "Ongoing",
-    color: colors.white,
-    backgroundColor: colors.green,
-  },
-  completed: {
-    label: "Completed",
-    color: colors.muted,
-    backgroundColor: colors.soft,
-  },
-};
+const statusStyles: Record<ClassStatus, { label: string; color: string; backgroundColor: string }> =
+  {
+    upcoming: {
+      label: "Upcoming",
+      color: colors.ink,
+      backgroundColor: colors.labelMint,
+    },
+    ongoing: {
+      label: "Ongoing",
+      color: colors.onPrimary,
+      backgroundColor: colors.primary,
+    },
+    completed: {
+      label: "Completed",
+      color: colors.inkMuted,
+      backgroundColor: colors.chipFill,
+    },
+  };
 
 type Props = {
   classItem: ClassSession;
-  status: ClassStatus;
+  status?: ClassStatus;
   onSelect: (classItem: ClassSession) => void;
 };
 
 export function ClassCard({ classItem, status, onSelect }: Props) {
   const { time, period } = formatClassTime(classItem.start);
-  const statusStyle = statusStyles[status];
+  const statusStyle = status ? statusStyles[status] : null;
   const isCompleted = status === "completed";
 
   return (
     <Pressable
       accessibilityRole="button"
-      accessibilityLabel={`${classItem.name}, ${time} ${period}, ${statusStyle.label}. ${classItem.faculty}, ${classItem.location}`}
+      accessibilityLabel={`${classItem.name}, ${time} ${period}${statusStyle ? `, ${statusStyle.label}` : ""}. ${classItem.faculty}, ${classItem.location}`}
       onPress={() => onSelect(classItem)}
-      className="mt-3 flex-row items-center rounded-[26px] bg-white p-3.5"
+      className="mt-3 flex-row items-center rounded-[20px] bg-white p-3.5"
       style={({ pressed }) => [
-        { gap: 12, boxShadow: "0 8px 20px rgba(23, 23, 23, 0.08)" },
+        { gap: 12, boxShadow: "0 0 4px rgba(0, 0, 0, 0.02), 0 4px 8px rgba(0, 0, 0, 0.06)" },
         isCompleted && { opacity: 0.72 },
-        status === "ongoing" && { borderWidth: 1, borderColor: "rgba(32, 200, 120, 0.35)" },
+        status === "ongoing" && { borderWidth: 1, borderColor: colors.primary },
         pressed && { transform: [{ scale: 0.99 }] },
       ]}
     >
       <View
-        className="w-[62px] items-center rounded-2xl py-3"
-        style={{ backgroundColor: isCompleted ? colors.soft : "rgba(32, 200, 120, 0.1)" }}
+        className="w-[62px] items-center rounded-[14px] py-3"
+        style={{ backgroundColor: status === "ongoing" ? colors.labelPeach : colors.canvas }}
       >
         <Text className="text-[17px] font-bold text-[#171717]">{time}</Text>
         <Text
@@ -68,20 +66,19 @@ export function ClassCard({ classItem, status, onSelect }: Props) {
           <Text className="text-[10px] font-semibold text-[#858585]" style={{ letterSpacing: 1 }}>
             {classItem.code}
           </Text>
-          <View
-            className="rounded-full px-2 py-0.5"
-            style={{ backgroundColor: statusStyle.backgroundColor }}
-          >
-            <Text className="text-[10px] font-semibold" style={{ color: statusStyle.color }}>
-              {statusStyle.label}
-            </Text>
-          </View>
+          {statusStyle ? (
+            <View
+              className="rounded-full px-2 py-0.5"
+              style={{ backgroundColor: statusStyle.backgroundColor }}
+            >
+              <Text className="text-[10px] font-semibold" style={{ color: statusStyle.color }}>
+                {statusStyle.label}
+              </Text>
+            </View>
+          ) : null}
         </View>
 
-        <Text
-          className="mt-1 text-[15px] font-semibold text-[#171717]"
-          numberOfLines={1}
-        >
+        <Text className="mt-1 text-[15px] font-semibold text-[#171717]" numberOfLines={1}>
           {classItem.name}
         </Text>
 

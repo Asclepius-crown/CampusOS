@@ -2,6 +2,7 @@ import { Ionicons, MaterialCommunityIcons } from "@expo/vector-icons";
 import { useLocalSearchParams } from "expo-router";
 import { useMemo, useState } from "react";
 import { Pressable, ScrollView, Text, TextInput, View } from "react-native";
+import { useSafeAreaInsets } from "react-native-safe-area-context";
 
 import { colors } from "@/constants/theme";
 import { authClient } from "@/lib/auth-client";
@@ -21,11 +22,11 @@ import {
   type BeuUnit,
 } from "@/lib/beu-syllabus";
 
-const syllabusGreen = "#22B55E";
-const syllabusGreenDark = "#12904A";
-const syllabusGreenSoft = "#E3F5EA";
-const syllabusBorder = "#E3ECE7";
-const syllabusMuted = "#5D6B64";
+const syllabusGreen = colors.primary;
+const syllabusGreenDark = colors.ink;
+const syllabusGreenSoft = colors.labelMint;
+const syllabusBorder = colors.hairline;
+const syllabusMuted = colors.inkMuted;
 
 const CATEGORY_META: Record<
   BeuCourseCategory,
@@ -39,20 +40,20 @@ const CATEGORY_META: Record<
   theory: {
     label: "Theory",
     icon: "book-open-variant",
-    color: "#5B5CE6",
-    background: "#EEF0FF",
+    color: colors.ink,
+    background: colors.labelSky,
   },
   lab: {
     label: "Laboratory",
     icon: "flask-outline",
-    color: "#E88B1D",
-    background: "#FFF4E5",
+    color: colors.ink,
+    background: colors.labelPeach,
   },
   elective: {
     label: "Elective",
     icon: "shape-outline",
-    color: "#E03E6B",
-    background: "#FDEBF0",
+    color: colors.ink,
+    background: colors.labelMint,
   },
 };
 
@@ -103,6 +104,7 @@ export default function SyllabusScreen() {
   const name = paramValue(params.name);
   const code = paramValue(params.code);
   const semesterParam = paramValue(params.semester);
+  const insets = useSafeAreaInsets();
   const branchParam = paramValue(params.branch);
   const trackParam = paramValue(params.track);
 
@@ -188,12 +190,18 @@ export default function SyllabusScreen() {
     return (
       <ScrollView
         contentInsetAdjustmentBehavior="automatic"
-        style={{ flex: 1, backgroundColor: colors.white }}
+        keyboardDismissMode="on-drag"
+        keyboardShouldPersistTaps="handled"
+        showsVerticalScrollIndicator={false}
+        style={{ flex: 1, backgroundColor: colors.canvas }}
         contentContainerStyle={{
-          paddingHorizontal: 18,
+          paddingHorizontal: Math.max(insets.left, insets.right, 18),
           paddingTop: 16,
-          paddingBottom: 30,
+          paddingBottom: Math.max(insets.bottom, 24) + 12,
           gap: 16,
+          width: "100%",
+          maxWidth: 560,
+          alignSelf: "center",
         }}
       >
         <View
@@ -480,12 +488,16 @@ export default function SyllabusScreen() {
   return (
     <ScrollView
       contentInsetAdjustmentBehavior="automatic"
-      style={{ flex: 1, backgroundColor: colors.white }}
+      showsVerticalScrollIndicator={false}
+      style={{ flex: 1, backgroundColor: colors.canvas }}
       contentContainerStyle={{
-        paddingHorizontal: 18,
+        paddingHorizontal: Math.max(insets.left, insets.right, 18),
         paddingTop: 16,
-        paddingBottom: 28,
+        paddingBottom: Math.max(insets.bottom, 24) + 12,
         gap: 14,
+        width: "100%",
+        maxWidth: 560,
+        alignSelf: "center",
       }}
     >
       <View

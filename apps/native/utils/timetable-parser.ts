@@ -93,7 +93,7 @@ function makeClass(
     return null;
   }
 
-  const uppercaseCode = /^[A-Z0-9][A-Z0-9 -]*(?:\s*\([A-Z]+\))?$/.test(cleanedSubject)
+  const uppercaseCode = /^[A-Z0-9][A-Z0-9 -]*(?:\s*\([A-Z0-9-]+\))?$/.test(cleanedSubject)
     ? cleanedSubject.replace(/\s*\([^)]*\)$/, "")
     : undefined;
   const extractedCode =
@@ -102,7 +102,7 @@ function makeClass(
   const name =
     cleanCell(
       !code && extractedCode
-        ? cleanedSubject.replace(extractedCode, "").replace(/^\([^)]*\)$/, "")
+        ? cleanedSubject.replace(extractedCode, "").replace(/\s*\([^)]*\)\s*$/, "")
         : cleanedSubject,
     ) || normalizedCode;
   const id = `${weekday}-${time.start}-${normalizedCode}-${name}`
@@ -172,6 +172,32 @@ function parseClassRows(rows: string[][]) {
     if (session) classes.push(session);
   }
   return classes;
+}
+
+function subjectNamesFromItems(items: OcrTextItem[]) {
+  const names = new Map<string, string>();
+  const heading = items.find((item) => /subjectwise faculty details/i.test(item.text));
+  if (!heading) return names;
+
+  const details = items.filter((item) => item.y > heading.y + heading.height);
+  for (const codeItem of details) {
+    const code = cleanCell(codeItem.text)
+      .replace(/\s*\([^)]*\)\s*$/, "")
+      .replace(/\s*-\s*/g, "-")
+      .toUpperCase();
+    if (!/^[A-Z][A-Z0-9]*(?:[ -][A-Z0-9]+)?$/.test(code)) continue;
+
+    const nameItem = details
+      .filter(
+        (item) =>
+          item.x > codeItem.x &&
+          Math.abs(item.y + item.height / 2 - (codeItem.y + codeItem.height / 2)) <=
+            Math.max(4, codeItem.height * 0.6),
+      )
+      .sort((a, b) => a.x - b.x)[0];
+    if (nameItem) names.set(code.replace(/-/g, " "), cleanCell(nameItem.text));
+  }
+  return names;
 }
 
 function getTimeRanges(item: OcrTextItem) {
@@ -276,7 +302,14 @@ function parseCoordinateTimetable(items: OcrTextItem[]): ClassSession[] {
 
 export function parseTimetable(text: string, textItems: OcrTextItem[] = []): ClassSession[] {
   const coordinateClasses = parseCoordinateTimetable(textItems);
-  if (coordinateClasses.length > 0) return coordinateClasses;
+  if (coordinateClasses.length > 0) {
+    const subjectNames = subjectNamesFromItems(textItems);
+    return coordinateClasses.map((classItem) => ({
+      ...classItem,
+      name:
+        subjectNames.get(classItem.code.toUpperCase().replace(/-/g, " ")) ?? classItem.name,
+    }));
+  }
 
   const tables = text
     .split(/\n\s*\n/)

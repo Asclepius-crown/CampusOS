@@ -19,17 +19,19 @@ export default function TabLayout() {
     <Tabs
       screenOptions={{
         headerShown: false,
-        tabBarActiveTintColor: colors.green,
-        tabBarInactiveTintColor: colors.muted,
+        tabBarActiveTintColor: colors.primary,
+        tabBarInactiveTintColor: colors.inkMuted,
         tabBarStyle: {
-          backgroundColor: colors.nav,
-          borderTopWidth: 0,
-          height: 76 + insets.bottom,
-          paddingTop: 10,
-          paddingBottom: Math.max(insets.bottom, 10),
+          backgroundColor: colors.canvasSoft,
+          borderTopWidth: 1,
+          borderTopColor: colors.hairline,
+          minHeight: 64 + insets.bottom,
+          height: 66 + insets.bottom,
+          paddingTop: 8,
+          paddingBottom: Math.max(insets.bottom, 8),
         },
         tabBarLabelStyle: {
-          fontSize: 10,
+          fontSize: 11,
           lineHeight: 14,
           fontWeight: "600",
         },
@@ -42,7 +44,7 @@ export default function TabLayout() {
           tabBarIcon: ({ color, focused }) => (
             <View
               className="h-7 w-11 items-center justify-center rounded-full"
-              style={{ backgroundColor: focused ? "rgba(32, 200, 120, 0.16)" : "transparent" }}
+              style={{ backgroundColor: focused ? colors.chipFill : "transparent" }}
             >
               <Ionicons
                 name={focused ? icons.index.active : icons.index.inactive}
@@ -60,7 +62,7 @@ export default function TabLayout() {
           tabBarIcon: ({ color, focused }) => (
             <View
               className="h-7 w-11 items-center justify-center rounded-full"
-              style={{ backgroundColor: focused ? "rgba(32, 200, 120, 0.16)" : "transparent" }}
+              style={{ backgroundColor: focused ? colors.chipFill : "transparent" }}
             >
               <Ionicons
                 name={focused ? icons.class.active : icons.class.inactive}
@@ -78,7 +80,7 @@ export default function TabLayout() {
           tabBarIcon: ({ color, focused }) => (
             <View
               className="h-7 w-11 items-center justify-center rounded-full"
-              style={{ backgroundColor: focused ? "rgba(32, 200, 120, 0.16)" : "transparent" }}
+              style={{ backgroundColor: focused ? colors.chipFill : "transparent" }}
             >
               <Ionicons
                 name={focused ? icons.classroom.active : icons.classroom.inactive}
@@ -96,7 +98,7 @@ export default function TabLayout() {
           tabBarIcon: ({ color, focused }) => (
             <View
               className="h-7 w-11 items-center justify-center rounded-full"
-              style={{ backgroundColor: focused ? "rgba(32, 200, 120, 0.16)" : "transparent" }}
+              style={{ backgroundColor: focused ? colors.chipFill : "transparent" }}
             >
               <Ionicons
                 name={focused ? icons.profile.active : icons.profile.inactive}

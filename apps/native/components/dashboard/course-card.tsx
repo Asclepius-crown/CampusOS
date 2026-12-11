@@ -22,7 +22,7 @@ export function CourseCard({ course, onSelect }: Props) {
       accessibilityRole="button"
       accessibilityLabel={`Open ${course.name}`}
       onPress={() => onSelect(course)}
-      className="relative h-[172px] w-[150px] justify-between overflow-hidden rounded-[28px] p-4"
+      className="relative min-h-[168px] w-[154px] justify-between overflow-hidden rounded-[20px] p-4"
       style={({ pressed }) => [
         { backgroundColor: course.color },
         pressed && { transform: [{ scale: 0.97 }] },
