@@ -5,6 +5,8 @@ import {
 } from "@expo-google-fonts/inter";
 import { Newsreader_500Medium } from "@expo-google-fonts/newsreader";
 import { Ionicons } from "@expo/vector-icons";
+import { useQuery, useQueryClient } from "@tanstack/react-query";
+import { File, Paths } from "expo-file-system";
 import { useFonts } from "expo-font";
 import * as Haptics from "expo-haptics";
 import { router } from "expo-router";
@@ -40,20 +42,40 @@ import Animated, {
 import { useSafeAreaInsets } from "react-native-safe-area-context";
 
 import { colors, fonts as fallbackFonts, radii } from "@/constants/theme";
+import type { Weekday } from "@/data/dashboard-data";
+import { formatClassTime, sortClassesByTime } from "@/utils/timetable";
+import { readTimetable } from "@/utils/timetable-storage";
 
 type TabKey = "you" | "buddy";
 type AttendanceStatus = "pending" | "present" | "absent";
+type AttendanceRecords = Record<string, Record<string, "present" | "absent">>;
 
-interface MonthData {
-  label: string;
-  year: number;
-  month: number;
-  daysInMonth: number;
-  startDay: number;
-  attended: number[];
+const attendanceFile = new File(Paths.document, "self-attendance.json");
+
+async function readSelfAttendance(): Promise<AttendanceRecords> {
+  if (!attendanceFile.exists) return {};
+  try {
+    const raw: unknown = JSON.parse(await attendanceFile.text());
+    if (raw && typeof raw === "object" && !Array.isArray(raw)) {
+      return raw as AttendanceRecords;
+    }
+  } catch {
+    // Ignore corrupted cache and start fresh
+  }
+  return {};
+}
+
+async function saveSelfAttendance(records: AttendanceRecords) {
+  if (!attendanceFile.exists) attendanceFile.create();
+  await attendanceFile.write(JSON.stringify(records));
+}
+
+function toDateKey(year: number, monthIndex: number, day: number) {
+  return `${year}-${String(monthIndex + 1).padStart(2, "0")}-${String(day).padStart(2, "0")}`;
 }
 
 interface SubjectItem {
+  key: string;
   code: string;
   name: string;
   time: string;
@@ -71,74 +93,6 @@ interface BuddyItem {
   avatarBg: string;
   streakActive: boolean;
 }
-
-const MONTHS: MonthData[] = [
-  {
-    label: "NOVEMBER 2026",
-    year: 2026,
-    month: 10,
-    daysInMonth: 30,
-    startDay: 0,
-    attended: [
-      2, 3, 4, 5, 6, 9, 10, 11, 12, 13, 16, 17, 18, 19, 20, 23, 24, 25, 30,
-    ],
-  },
-  {
-    label: "DECEMBER 2026",
-    year: 2026,
-    month: 11,
-    daysInMonth: 31,
-    startDay: 2,
-    attended: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11],
-  },
-  {
-    label: "JANUARY 2027",
-    year: 2027,
-    month: 0,
-    daysInMonth: 31,
-    startDay: 5,
-    attended: [],
-  },
-];
-
-const INITIAL_SUBJECTS: SubjectItem[] = [
-  {
-    code: "CS 301",
-    name: "Algorithms & Data",
-    time: "09:00 AM",
-    room: "Hall B · Prof. R. Nair",
-    attended: 22,
-    total: 25,
-    status: "pending",
-  },
-  {
-    code: "DES 210",
-    name: "Design Systems Studio",
-    time: "11:00 AM",
-    room: "Studio 4B · Prof. E. Vance",
-    attended: 17,
-    total: 18,
-    status: "pending",
-  },
-  {
-    code: "MATH 240",
-    name: "Linear Algebra",
-    time: "01:30 PM",
-    room: "Room 204 · Dr. K. Zhou",
-    attended: 18,
-    total: 22,
-    status: "pending",
-  },
-  {
-    code: "HIST 115",
-    name: "Modern Architecture",
-    time: "03:30 PM",
-    room: "Aud. 1 · Prof. M. Solis",
-    attended: 19,
-    total: 21,
-    status: "pending",
-  },
-];
 
 const BUDDIES: BuddyItem[] = [
   {
@@ -289,7 +243,10 @@ function SubjectStackCard({
     };
   });
 
-  const pct = Math.round((subject.attended / subject.total) * 100);
+  const pct =
+    subject.total > 0
+      ? Math.round((subject.attended / subject.total) * 100)
+      : 0;
   const statusConfig =
     subject.status === "present"
       ? { label: "Present", bg: colors.labelMint, text: colors.ink }
@@ -410,15 +367,83 @@ export function SelfAttendanceView({ onClose }: { onClose?: () => void }) {
         label: fallbackFonts.sans ?? "sans-serif",
       };
 
+  const queryClient = useQueryClient();
+  const [today] = useState(() => new Date());
+  const todayYear = today.getFullYear();
+  const todayMonth = today.getMonth();
+  const todayDay = today.getDate();
+  const todayKey = toDateKey(todayYear, todayMonth, todayDay);
+  const todayWeekday = today
+    .toLocaleDateString("en-US", { weekday: "long" })
+    .toLowerCase() as Weekday;
+
+  const timetableQuery = useQuery({
+    queryKey: ["timetable"],
+    queryFn: readTimetable,
+  });
+  const attendanceQuery = useQuery({
+    queryKey: ["self-attendance"],
+    queryFn: readSelfAttendance,
+  });
+
+  const allClasses = timetableQuery.data ?? [];
+  const records = attendanceQuery.data ?? {};
+
+  const subjects: SubjectItem[] = useMemo(() => {
+    const todaysSessions = sortClassesByTime(
+      allClasses.filter((session) => session.weekday === todayWeekday),
+    );
+    return todaysSessions.map((session) => {
+      const subjectKey = session.code.trim() || session.id;
+      let attended = 0;
+      let total = 0;
+      for (const dayRecords of Object.values(records)) {
+        const dayStatus = dayRecords[subjectKey];
+        if (dayStatus === "present") {
+          attended += 1;
+          total += 1;
+        } else if (dayStatus === "absent") {
+          total += 1;
+        }
+      }
+      const formatted = formatClassTime(session.start);
+      const metaParts = [session.location, session.faculty].filter((part) =>
+        part.trim().length > 0,
+      );
+      return {
+        key: session.id,
+        code: subjectKey,
+        name: session.name,
+        time: `${formatted.time} ${formatted.period}`,
+        room: metaParts.length > 0 ? metaParts.join(" · ") : "Scheduled class",
+        attended,
+        total,
+        status: records[todayKey]?.[subjectKey] ?? "pending",
+      };
+    });
+  }, [allClasses, records, todayKey, todayWeekday]);
+
   const [activeTab, setActiveTab] = useState<TabKey>("you");
-  const [currentMonthIdx, setCurrentMonthIdx] = useState(1);
-  const [dec12Checked, setDec12Checked] = useState(false);
-  const [subjects, setSubjects] = useState<SubjectItem[]>(INITIAL_SUBJECTS);
+  const [viewDate, setViewDate] = useState(
+    () => new Date(todayYear, todayMonth, 1),
+  );
   const [activeSubjectIdx, setActiveSubjectIdx] = useState(0);
   const [toastMessage, setToastMessage] = useState<string | null>(null);
 
   const activeIdxSV = useSharedValue(0);
   const dragY = useSharedValue(0);
+
+  useEffect(() => {
+    if (subjects.length === 0) {
+      activeIdxSV.value = 0;
+      dragY.value = 0;
+      setActiveSubjectIdx(0);
+    } else if (activeSubjectIdx >= subjects.length) {
+      activeIdxSV.value = 0;
+      dragY.value = 0;
+      setActiveSubjectIdx(0);
+    }
+  }, [subjects.length, activeSubjectIdx, activeIdxSV, dragY]);
 
   const toastTimerRef = useRef<ReturnType<typeof setTimeout> | null>(null);
   const autoAdvanceTimerRef = useRef<ReturnType<typeof setTimeout> | null>(
@@ -478,6 +503,7 @@ export function SelfAttendanceView({ onClose }: { onClose?: () => void }) {
   const stepStack = useCallback(
     (delta: number) => {
       const total = subjects.length;
+      if (total <= 1) return;
       const step = delta > 0 ? 1 : -1;
       dragY.value = withTiming(
         -step * CARD_STEP_DISTANCE,
@@ -509,6 +535,7 @@ export function SelfAttendanceView({ onClose }: { onClose?: () => void }) {
   const stackPanGesture = useMemo(() => {
     const total = subjects.length;
     return Gesture.Pan()
+      .enabled(total > 1)
       .activeOffsetY([-4, 4])
       .failOffsetX([-25, 25])
       .onUpdate((event) => {
@@ -553,52 +580,47 @@ export function SelfAttendanceView({ onClose }: { onClose?: () => void }) {
 
   const handleMarkSubject = useCallback(
     (status: "present" | "absent") => {
-      triggerHaptic(Haptics.ImpactFeedbackStyle.Medium);
-
       const targetSubject = subjects[activeSubjectIdx];
       if (!targetSubject) return;
 
-      setSubjects((prev) =>
-        prev.map((subj, idx) => {
-          if (idx !== activeSubjectIdx) return subj;
-          let nextAttended = subj.attended;
-          let nextTotal = subj.total;
-          if (subj.status === "pending") {
-            nextTotal += 1;
-            if (status === "present") nextAttended += 1;
-          } else if (subj.status !== status) {
-            if (status === "present") nextAttended += 1;
-            else nextAttended = Math.max(0, nextAttended - 1);
-          }
-          return {
-            ...subj,
-            attended: nextAttended,
-            total: nextTotal,
-            status,
-          };
-        }),
-      );
+      triggerHaptic(Haptics.ImpactFeedbackStyle.Medium);
 
-      if (status === "present" && !dec12Checked) {
-        setDec12Checked(true);
-        setCurrentMonthIdx(1);
+      const nextRecords: AttendanceRecords = {
+        ...records,
+        [todayKey]: {
+          ...(records[todayKey] ?? {}),
+          [targetSubject.code]: status,
+        },
+      };
+
+      queryClient.setQueryData(["self-attendance"], nextRecords);
+      void saveSelfAttendance(nextRecords).catch(() => {});
+
+      if (status === "present") {
+        setViewDate(new Date(todayYear, todayMonth, 1));
       }
 
       showToast(`${targetSubject.code} marked ${status}`);
 
-      if (autoAdvanceTimerRef.current) {
-        clearTimeout(autoAdvanceTimerRef.current);
+      if (subjects.length > 1) {
+        if (autoAdvanceTimerRef.current) {
+          clearTimeout(autoAdvanceTimerRef.current);
+        }
+        autoAdvanceTimerRef.current = setTimeout(() => {
+          stepStack(1);
+        }, 280);
       }
-      autoAdvanceTimerRef.current = setTimeout(() => {
-        stepStack(1);
-      }, 280);
     },
     [
       activeSubjectIdx,
-      dec12Checked,
+      queryClient,
+      records,
       showToast,
       stepStack,
       subjects,
+      todayKey,
+      todayMonth,
+      todayYear,
       triggerHaptic,
     ],
   );
@@ -615,28 +637,51 @@ export function SelfAttendanceView({ onClose }: { onClose?: () => void }) {
     showToast("Calendar link copied to clipboard");
   }, [showToast, triggerHaptic]);
 
-  const currentMonth = MONTHS[currentMonthIdx];
+  const viewYear = viewDate.getFullYear();
+  const viewMonth = viewDate.getMonth();
+  const monthLabel = useMemo(
+    () =>
+      viewDate
+        .toLocaleDateString("en-US", { month: "long", year: "numeric" })
+        .toUpperCase(),
+    [viewDate],
+  );
+  const daysInMonth = useMemo(
+    () => new Date(viewYear, viewMonth + 1, 0).getDate(),
+    [viewYear, viewMonth],
+  );
+  const startDay = useMemo(
+    () => new Date(viewYear, viewMonth, 1).getDay(),
+    [viewYear, viewMonth],
+  );
+
   const attendedSet = useMemo(() => {
-    const set = new Set(currentMonth.attended);
-    if (currentMonthIdx === 1 && dec12Checked) {
-      set.add(12);
+    const set = new Set<number>();
+    for (let day = 1; day <= daysInMonth; day++) {
+      const dayRecords = records[toDateKey(viewYear, viewMonth, day)];
+      if (
+        dayRecords &&
+        Object.values(dayRecords).some((status) => status === "present")
+      ) {
+        set.add(day);
+      }
     }
     return set;
-  }, [currentMonth, currentMonthIdx, dec12Checked]);
+  }, [daysInMonth, records, viewMonth, viewYear]);
 
   const calendarCells = useMemo(() => {
     const cells: Array<{ key: string; day: number | null }> = [];
-    for (let i = 0; i < currentMonth.startDay; i++) {
+    for (let i = 0; i < startDay; i++) {
       cells.push({ key: `empty-${i}`, day: null });
     }
-    for (let day = 1; day <= currentMonth.daysInMonth; day++) {
+    for (let day = 1; day <= daysInMonth; day++) {
       cells.push({ key: `day-${day}`, day });
     }
     while (cells.length % 7 !== 0) {
       cells.push({ key: `pad-${cells.length}`, day: null });
     }
     return cells;
-  }, [currentMonth]);
+  }, [daysInMonth, startDay]);
 
   const streakLabel =
     attendedSet.size > 0
@@ -841,13 +886,13 @@ export function SelfAttendanceView({ onClose }: { onClose?: () => void }) {
                     accessibilityRole="button"
                     accessibilityLabel="Previous month"
                     onPress={() => {
-                      if (currentMonthIdx > 0) {
-                        triggerHaptic();
-                        setCurrentMonthIdx((prev) => prev - 1);
-                      }
+                      triggerHaptic();
+                      setViewDate(
+                        (prev) =>
+                          new Date(prev.getFullYear(), prev.getMonth() - 1, 1),
+                      );
                     }}
                     className="w-9 h-9 rounded-full items-center justify-center"
-                    style={{ opacity: currentMonthIdx > 0 ? 1 : 0.35 }}
                   >
                     <Ionicons
                       name="chevron-back"
@@ -867,22 +912,20 @@ export function SelfAttendanceView({ onClose }: { onClose?: () => void }) {
                       fontVariant: ["tabular-nums"],
                     }}
                   >
-                    {currentMonth.label}
+                    {monthLabel}
                   </Text>
 
                   <Pressable
                     accessibilityRole="button"
                     accessibilityLabel="Next month"
                     onPress={() => {
-                      if (currentMonthIdx < MONTHS.length - 1) {
-                        triggerHaptic();
-                        setCurrentMonthIdx((prev) => prev + 1);
-                      }
+                      triggerHaptic();
+                      setViewDate(
+                        (prev) =>
+                          new Date(prev.getFullYear(), prev.getMonth() + 1, 1),
+                      );
                     }}
                     className="w-9 h-9 rounded-full items-center justify-center"
-                    style={{
-                      opacity: currentMonthIdx < MONTHS.length - 1 ? 1 : 0.35,
-                    }}
                   >
                     <Ionicons
                       name="chevron-forward"
@@ -926,12 +969,16 @@ export function SelfAttendanceView({ onClose }: { onClose?: () => void }) {
                             }
 
                             const day = cell.day;
-                            const col = (currentMonth.startDay + day - 1) % 7;
+                            const col = (startDay + day - 1) % 7;
+                            const isToday =
+                              viewYear === todayYear &&
+                              viewMonth === todayMonth &&
+                              day === todayDay;
                             const isAttended = attendedSet.has(day);
                             const prevAttended =
                               day > 1 && col !== 0 && attendedSet.has(day - 1);
                             const nextAttended =
-                              day < currentMonth.daysInMonth &&
+                              day < daysInMonth &&
                               col !== 6 &&
                               attendedSet.has(day + 1);
 
@@ -952,11 +999,10 @@ export function SelfAttendanceView({ onClose }: { onClose?: () => void }) {
                               <Pressable
                                 key={cell.key}
                                 accessibilityRole="button"
-                                accessibilityLabel={`${currentMonth.label} ${day}${isAttended ? ", present" : ""}`}
+                                accessibilityLabel={`${monthLabel} ${day}${isAttended ? ", present" : ""}`}
                                 onPress={() => {
                                   triggerHaptic();
-                                  const monthName =
-                                    currentMonth.label.split(" ")[0];
+                                  const monthName = monthLabel.split(" ")[0];
                                   if (isAttended) {
                                     showToast(`Present on ${monthName} ${day}`);
                                   } else {
@@ -970,6 +1016,11 @@ export function SelfAttendanceView({ onClose }: { onClose?: () => void }) {
                                   isAttended && {
                                     backgroundColor: colors.haloAmber,
                                   },
+                                  !isAttended &&
+                                    isToday && {
+                                      borderWidth: 1,
+                                      borderColor: colors.keycapLine,
+                                    },
                                   isAttended &&
                                     nextAttended && {
                                       borderRightWidth: StyleSheet.hairlineWidth,
@@ -980,10 +1031,10 @@ export function SelfAttendanceView({ onClose }: { onClose?: () => void }) {
                               >
                                 <Text
                                   style={{
-                                    color: isAttended
+                                    color: isAttended || isToday
                                       ? colors.ink
                                       : colors.inkMuted,
-                                    fontFamily: isAttended
+                                    fontFamily: isAttended || isToday
                                       ? typeface.label
                                       : typeface.body,
                                     fontSize: 14,
@@ -1046,8 +1097,12 @@ export function SelfAttendanceView({ onClose }: { onClose?: () => void }) {
                   <Pressable
                     accessibilityRole="button"
                     accessibilityLabel="Previous subject"
+                    disabled={subjects.length <= 1}
                     onPress={() => stepStack(-1)}
-                    style={styles.stackArrowButton}
+                    style={[
+                      styles.stackArrowButton,
+                      subjects.length <= 1 && { opacity: 0.4 },
+                    ]}
                   >
                     <Ionicons
                       name="chevron-up"
@@ -1065,14 +1120,20 @@ export function SelfAttendanceView({ onClose }: { onClose?: () => void }) {
                       fontVariant: ["tabular-nums"],
                     }}
                   >
-                    {activeSubjectIdx + 1} / {subjects.length}
+                    {subjects.length > 0
+                      ? `${activeSubjectIdx + 1} / ${subjects.length}`
+                      : "0 / 0"}
                   </Text>
 
                   <Pressable
                     accessibilityRole="button"
                     accessibilityLabel="Next subject"
+                    disabled={subjects.length <= 1}
                     onPress={() => stepStack(1)}
-                    style={styles.stackArrowButton}
+                    style={[
+                      styles.stackArrowButton,
+                      subjects.length <= 1 && { opacity: 0.4 },
+                    ]}
                   >
                     <Ionicons
                       name="chevron-down"
@@ -1083,23 +1144,53 @@ export function SelfAttendanceView({ onClose }: { onClose?: () => void }) {
                 </View>
               </View>
 
-              <GestureDetector gesture={stackPanGesture}>
-                <View style={styles.stackViewport}>
-                  {subjects.map((subj, idx) => (
-                    <SubjectStackCard
-                      key={subj.code}
-                      subject={subj}
-                      index={idx}
-                      activeIndex={activeSubjectIdx}
-                      totalCount={subjects.length}
-                      activeIdxSV={activeIdxSV}
-                      dragY={dragY}
-                      typeface={typeface}
-                      onSelect={selectStackCard}
-                    />
-                  ))}
+              {subjects.length > 0 ? (
+                <GestureDetector gesture={stackPanGesture}>
+                  <View style={styles.stackViewport}>
+                    {subjects.map((subj, idx) => (
+                      <SubjectStackCard
+                        key={subj.key}
+                        subject={subj}
+                        index={idx}
+                        activeIndex={activeSubjectIdx}
+                        totalCount={subjects.length}
+                        activeIdxSV={activeIdxSV}
+                        dragY={dragY}
+                        typeface={typeface}
+                        onSelect={selectStackCard}
+                      />
+                    ))}
+                  </View>
+                </GestureDetector>
+              ) : (
+                <View style={styles.stackCard}>
+                  <Text
+                    style={{
+                      color: colors.ink,
+                      fontFamily: typeface.label,
+                      fontSize: 16,
+                      lineHeight: 22,
+                      marginBottom: 4,
+                    }}
+                  >
+                    {allClasses.length === 0
+                      ? "No timetable uploaded yet"
+                      : "No classes scheduled today"}
+                  </Text>
+                  <Text
+                    style={{
+                      color: colors.inkMuted,
+                      fontFamily: typeface.body,
+                      fontSize: 14,
+                      lineHeight: 20,
+                    }}
+                  >
+                    {allClasses.length === 0
+                      ? "Upload your timetable in the Class tab to track daily subjects here."
+                      : "Check the Class tab to view your weekly timetable."}
+                  </Text>
                 </View>
-              </GestureDetector>
+              )}
             </View>
 
             {/* Present & Absent Action Row */}
@@ -1108,9 +1199,11 @@ export function SelfAttendanceView({ onClose }: { onClose?: () => void }) {
                 <Pressable
                   accessibilityRole="button"
                   accessibilityLabel="Mark Present"
+                  disabled={subjects.length === 0}
                   onPress={() => handleMarkSubject("present")}
                   style={({ pressed }) => [
                     styles.presentButton,
+                    subjects.length === 0 && { opacity: 0.45 },
                     pressed && { opacity: 0.9, transform: [{ scale: 0.985 }] },
                   ]}
                 >
@@ -1134,9 +1227,11 @@ export function SelfAttendanceView({ onClose }: { onClose?: () => void }) {
                 <Pressable
                   accessibilityRole="button"
                   accessibilityLabel="Mark Absent"
+                  disabled={subjects.length === 0}
                   onPress={() => handleMarkSubject("absent")}
                   style={({ pressed }) => [
                     styles.absentButton,
+                    subjects.length === 0 && { opacity: 0.45 },
                     pressed && {
                       backgroundColor: colors.labelPeach,
                       transform: [{ scale: 0.985 }],
