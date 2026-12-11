@@ -1,7 +1,7 @@
 import { Ionicons, MaterialCommunityIcons } from "@expo/vector-icons";
 import { useMutation, useQuery } from "@tanstack/react-query";
 import { useRouter } from "expo-router";
-import { useMemo, useRef, useState } from "react";
+import { useEffect, useMemo, useRef, useState } from "react";
 import {
   ActivityIndicator,
   KeyboardAvoidingView,
@@ -25,6 +25,11 @@ import {
 } from "@/components/classroom/subject-card";
 import { colors, fonts } from "@/constants/theme";
 import { authClient } from "@/lib/auth-client";
+import {
+  readClassroomCache,
+  writeClassroomCache,
+  type ClassroomCache,
+} from "@/utils/classroom-storage";
 import { getStackedCardGroupStyle, getStackedCardStyle } from "@/utils/stacked-card";
 import {
   beuBranches,
@@ -114,6 +119,10 @@ export default function ClassroomScreen() {
   const semesterButtonRef = useRef<View>(null);
   const [selectedSubject, setSelectedSubject] = useState<ClassroomListItem | null>(null);
   const [addModalOpen, setAddModalOpen] = useState(false);
+  const [cachedClassroom, setCachedClassroom] = useState<ClassroomCache | null>(null);
+  const [manualRefreshError, setManualRefreshError] = useState(false);
+  const selectedSemesterRef = useRef<number | undefined>(undefined);
+  selectedSemesterRef.current = selectedSemester;
 
   // Add Subject draft state (preserved on error per offline/save guidelines)
   const [draftName, setDraftName] = useState("");
@@ -126,7 +135,22 @@ export default function ClassroomScreen() {
   const [formError, setFormError] = useState<string | null>(null);
   const [deleteError, setDeleteError] = useState<string | null>(null);
 
-  const requestedSemester = selectedSemester ?? studentAcademics.defaultSemester ?? undefined;
+  const ownerKey = session?.user?.id ?? "default";
+
+  useEffect(() => {
+    let active = true;
+    readClassroomCache(ownerKey).then((loaded) => {
+      if (active) {
+        setCachedClassroom(loaded);
+      }
+    });
+    return () => {
+      active = false;
+    };
+  }, [ownerKey]);
+
+  const requestedSemester =
+    selectedSemester ?? studentAcademics.defaultSemester ?? cachedClassroom?.activeSemester;
 
   const classroomQuery = useQuery(
     trpc.classroom.list.queryOptions(
@@ -134,9 +158,31 @@ export default function ClassroomScreen() {
       {
         placeholderData: (previous) => previous,
         staleTime: 1000 * 60,
+        retry: false,
       },
     ),
   );
+
+  useEffect(() => {
+    const serverData = classroomQuery.data;
+    if (!serverData) return;
+
+    setManualRefreshError(false);
+    setCachedClassroom((prev) => {
+      const next: ClassroomCache = {
+        activeSemester: selectedSemesterRef.current ?? serverData.activeSemester,
+        subjectsBySemester: {
+          ...prev?.subjectsBySemester,
+          [String(serverData.activeSemester)]: serverData.subjects,
+        },
+        semesterCounts: Object.fromEntries(
+          serverData.semesters.map((entry) => [String(entry.semester), entry.count]),
+        ),
+      };
+      void writeClassroomCache(ownerKey, next);
+      return next;
+    });
+  }, [classroomQuery.data, ownerKey]);
 
   const invalidateClassroom = () =>
     queryClient.invalidateQueries({ queryKey: trpc.classroom.list.queryKey() });
@@ -184,7 +230,11 @@ export default function ClassroomScreen() {
 
   const data = classroomQuery.data;
   const activeSemester =
-    selectedSemester ?? studentAcademics.defaultSemester ?? data?.activeSemester ?? 7;
+    selectedSemester ??
+    studentAcademics.defaultSemester ??
+    data?.activeSemester ??
+    cachedClassroom?.activeSemester ??
+    7;
   const activeSemesterLabel = `Semester ${activeSemester}`;
 
   const beuSubjectsBySemester = useMemo(() => {
@@ -197,7 +247,12 @@ export default function ClassroomScreen() {
 
   const semesters = useMemo(() => {
     const backendCounts = new Map<number, number>(
-      (data?.semesters ?? []).map((entry) => [entry.semester, entry.count]),
+      data?.semesters
+        ? data.semesters.map((entry) => [entry.semester, entry.count])
+        : Object.entries(cachedClassroom?.semesterCounts ?? {}).map(([sem, count]) => [
+            Number(sem),
+            count,
+          ]),
     );
     return Array.from({ length: 8 }, (_, index) => {
       const semNumber = index + 1;
@@ -209,10 +264,14 @@ export default function ClassroomScreen() {
         count: Math.max(beuCount, backendCount),
       };
     });
-  }, [data?.semesters, beuSubjectsBySemester]);
+  }, [data?.semesters, cachedClassroom?.semesterCounts, beuSubjectsBySemester]);
 
   const subjects = useMemo(() => {
-    const customSubjects: ClassroomListItem[] = (data?.subjects ?? []).filter(
+    const rawCustomSubjects =
+      data && data.activeSemester === activeSemester
+        ? data.subjects
+        : (cachedClassroom?.subjectsBySemester[String(activeSemester)] ?? []);
+    const customSubjects: ClassroomListItem[] = rawCustomSubjects.filter(
       (subject) => subject.semester === activeSemester && !isLegacyMockSubject(subject),
     );
     const beuSubjects = beuSubjectsBySemester.get(activeSemester) ?? [];
@@ -231,7 +290,7 @@ export default function ClassroomScreen() {
       merged.push(beuItem);
     }
     return merged;
-  }, [data?.subjects, activeSemester, beuSubjectsBySemester]);
+  }, [data, cachedClassroom?.subjectsBySemester, activeSemester, beuSubjectsBySemester]);
 
   const normalizedQuery = searchQuery.trim().toLowerCase();
   const filteredSubjects = normalizedQuery
@@ -246,6 +305,15 @@ export default function ClassroomScreen() {
     setSelectedSemester(semesterNumber);
     setSearchQuery("");
     setSemesterDropdownOpen(false);
+    setCachedClassroom((prev) => {
+      const next: ClassroomCache = {
+        activeSemester: semesterNumber,
+        subjectsBySemester: prev?.subjectsBySemester ?? {},
+        semesterCounts: prev?.semesterCounts ?? {},
+      };
+      void writeClassroomCache(ownerKey, next);
+      return next;
+    });
     setActiveSemesterMutation.mutate({ semester: semesterNumber });
   };
 
@@ -277,9 +345,6 @@ export default function ClassroomScreen() {
     });
   };
 
-  const isInitialLoading = data === undefined && classroomQuery.isLoading;
-  const isInitialError = data === undefined && Boolean(classroomQuery.error);
-
   return (
     <View style={{ flex: 1, backgroundColor: colors.canvas }}>
       <ScrollView
@@ -291,7 +356,10 @@ export default function ClassroomScreen() {
         refreshControl={
           <RefreshControl
             refreshing={classroomQuery.isRefetching}
-            onRefresh={() => classroomQuery.refetch()}
+            onRefresh={async () => {
+              const result = await classroomQuery.refetch();
+              setManualRefreshError(result.isError);
+            }}
             tintColor={colors.primary}
             colors={[colors.primary]}
           />
@@ -358,7 +426,6 @@ export default function ClassroomScreen() {
                 Your semester subjects in one place.
               </Text>
             </View>
-
           </View>
 
           {/* Semester Selector */}
@@ -464,8 +531,8 @@ export default function ClassroomScreen() {
             ) : null}
           </View>
 
-          {/* Non-blocking refresh error banner when stale data is displayed */}
-          {data !== undefined && classroomQuery.error ? (
+          {/* Non-blocking notice only when a manual refresh fails */}
+          {manualRefreshError ? (
             <View
               style={{
                 marginTop: 14,
@@ -481,9 +548,15 @@ export default function ClassroomScreen() {
               }}
             >
               <Text selectable style={{ flex: 1, fontSize: 12.5, color: "#B42318" }}>
-                Could not refresh subjects. Showing cached data.
+                Offline mode. Showing saved and syllabus subjects.
               </Text>
-              <Pressable onPress={() => classroomQuery.refetch()} hitSlop={8}>
+              <Pressable
+                onPress={async () => {
+                  const result = await classroomQuery.refetch();
+                  setManualRefreshError(result.isError);
+                }}
+                hitSlop={8}
+              >
                 <Text style={{ fontSize: 12.5, fontWeight: "700", color: "#B42318" }}>Retry</Text>
               </Pressable>
             </View>
@@ -530,7 +603,7 @@ export default function ClassroomScreen() {
                     fontVariant: ["tabular-nums"],
                   }}
                 >
-                  {isInitialLoading ? "–" : filteredSubjects.length}
+                  {filteredSubjects.length}
                 </Text>
               </View>
             </View>
@@ -561,103 +634,8 @@ export default function ClassroomScreen() {
             </Pressable>
           </View>
 
-          {/* Subjects States: Loading -> Error -> Content / Empty */}
-          {isInitialLoading ? (
-            <View style={{ gap: 12 }}>
-              {[0, 1, 2, 3].map((slot) => (
-                <View
-                  key={slot}
-                  style={{
-                    flexDirection: "row",
-                    alignItems: "center",
-                    gap: 14,
-                    backgroundColor: colors.white,
-                    borderRadius: 20,
-                    borderCurve: "continuous",
-                    borderWidth: 1,
-                    borderColor: "#EFEFEF",
-                    paddingHorizontal: 14,
-                    paddingVertical: 14,
-                  }}
-                >
-                  <View
-                    style={{
-                      width: 52,
-                      height: 52,
-                      borderRadius: 14,
-                      backgroundColor: "#F3F4F6",
-                    }}
-                  />
-                  <View style={{ flex: 1, gap: 8 }}>
-                    <View
-                      style={{
-                        height: 15,
-                        width: "62%",
-                        borderRadius: 6,
-                        backgroundColor: "#F3F4F6",
-                      }}
-                    />
-                    <View
-                      style={{
-                        height: 12,
-                        width: "28%",
-                        borderRadius: 6,
-                        backgroundColor: "#F5F6F8",
-                      }}
-                    />
-                  </View>
-                </View>
-              ))}
-            </View>
-          ) : isInitialError ? (
-            <View
-              style={{
-                borderRadius: 20,
-                borderCurve: "continuous",
-                borderWidth: 1,
-                borderColor: "#FEE4E2",
-                backgroundColor: "#FEF3F2",
-                padding: 24,
-                alignItems: "center",
-              }}
-            >
-              <Ionicons name="cloud-offline-outline" size={28} color="#B42318" />
-              <Text
-                style={{
-                  marginTop: 10,
-                  fontSize: 15,
-                  fontWeight: "600",
-                  color: "#B42318",
-                }}
-              >
-                Unable to load subjects
-              </Text>
-              <Text
-                selectable
-                style={{
-                  marginTop: 4,
-                  fontSize: 13,
-                  color: "#7A271A",
-                  textAlign: "center",
-                }}
-              >
-                {classroomQuery.error?.message || "Check your server connection and try again."}
-              </Text>
-              <Pressable
-                accessibilityRole="button"
-                onPress={() => classroomQuery.refetch()}
-                style={{
-                  marginTop: 14,
-                  borderRadius: 999,
-                  backgroundColor: "#B42318",
-                  paddingHorizontal: 18,
-                  paddingVertical: 9,
-                }}
-              >
-                <Text style={{ fontSize: 13, fontWeight: "600", color: colors.white }}>Retry</Text>
-              </Pressable>
-            </View>
-          ) : filteredSubjects.length > 0 ? (
+          {/* Subjects List / Empty */}
+          {filteredSubjects.length > 0 ? (
             <View
               style={{
                 ...getStackedCardGroupStyle(),
