@@ -5,6 +5,7 @@ import { Alert, Pressable, ScrollView, Text, View } from "react-native";
 import { useSafeAreaInsets } from "react-native-safe-area-context";
 
 import { colors } from "@/constants/theme";
+import { getStackedCardGroupStyle, getStackedCardStyle } from "@/utils/stacked-card";
 
 const questionGreen = colors.primary;
 const questionGreenDark = colors.ink;
@@ -134,8 +135,14 @@ export default function PreviousYearQuestionsScreen() {
       </ScrollView>
 
       {visiblePapers.length > 0 ? (
-        <View style={{ gap: 10 }}>
-          {visiblePapers.map((paper) => (
+        <View
+          style={{
+            ...getStackedCardGroupStyle(),
+            borderWidth: 1,
+            borderColor: questionBorder,
+          }}
+        >
+          {visiblePapers.map((paper, index) => (
             <View
               key={`${paper.type}-${paper.date}`}
               style={{
@@ -143,12 +150,13 @@ export default function PreviousYearQuestionsScreen() {
                 alignItems: "center",
                 gap: 12,
                 padding: 12,
-                borderWidth: 1,
-                borderColor: questionBorder,
-                borderRadius: 14,
-                borderCurve: "continuous",
                 backgroundColor: colors.white,
-                boxShadow: "0 2px 10px rgba(30, 80, 50, 0.08)",
+                ...getStackedCardStyle(
+                  index === 0,
+                  index === visiblePapers.length - 1,
+                  undefined,
+                  questionBorder,
+                ),
               }}
             >
               <View

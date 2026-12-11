@@ -4,6 +4,7 @@ import { ScrollView, Text, View, Pressable } from "react-native";
 import { useSafeAreaInsets } from "react-native-safe-area-context";
 
 import { colors, fonts } from "@/constants/theme";
+import { getStackedCardGroupStyle, getStackedCardStyle } from "@/utils/stacked-card";
 
 export default function SubjectDetailsScreen() {
   const router = useRouter();
@@ -98,7 +99,7 @@ export default function SubjectDetailsScreen() {
             </View>
           </View>
 
-          <View style={{ gap: 14 }}>
+          <View style={getStackedCardGroupStyle()}>
             <View
               accessibilityLabel={`Faculty in-charge: ${faculty || "Faculty TBD"}`}
               style={{
@@ -106,10 +107,8 @@ export default function SubjectDetailsScreen() {
                 alignItems: "center",
                 gap: 12,
                 padding: 16,
-                borderRadius: 20,
-                borderCurve: "continuous",
                 backgroundColor: colors.surface,
-                boxShadow: "0 0 4px rgba(0, 0, 0, 0.02), 0 4px 8px rgba(0, 0, 0, 0.06)",
+                ...getStackedCardStyle(true, false),
               }}
             >
               <View
@@ -151,7 +150,7 @@ export default function SubjectDetailsScreen() {
                   },
                 })
               }
-              style={{ borderRadius: 16, borderCurve: "continuous" }}
+              style={{}}
             >
               <View
                 style={{
@@ -159,10 +158,8 @@ export default function SubjectDetailsScreen() {
                   alignItems: "flex-start",
                   gap: 12,
                   padding: 18,
-                  borderRadius: 20,
-                  borderCurve: "continuous",
                   backgroundColor: colors.surface,
-                  boxShadow: "0 0 4px rgba(0, 0, 0, 0.02), 0 4px 8px rgba(0, 0, 0, 0.06)",
+                  ...getStackedCardStyle(false, false),
                 }}
               >
                 <View
@@ -178,7 +175,9 @@ export default function SubjectDetailsScreen() {
                   <Ionicons name="book-outline" size={20} color={colors.ink} />
                 </View>
                 <View style={{ flex: 1 }}>
-                  <Text style={{ marginBottom: 4, fontSize: 16, fontWeight: "600", color: colors.ink }}>
+                  <Text
+                    style={{ marginBottom: 4, fontSize: 16, fontWeight: "600", color: colors.ink }}
+                  >
                     Syllabus
                   </Text>
                   <Text style={{ fontSize: 13, lineHeight: 18, color: colors.inkMuted }}>
@@ -213,7 +212,7 @@ export default function SubjectDetailsScreen() {
                   },
                 })
               }
-              style={{ borderRadius: 16, borderCurve: "continuous" }}
+              style={{}}
             >
               <View
                 style={{
@@ -221,9 +220,9 @@ export default function SubjectDetailsScreen() {
                   alignItems: "flex-start",
                   gap: 12,
                   padding: 18,
-                  borderRadius: 20,
-                  borderCurve: "continuous",
                   backgroundColor: colors.surfaceMidnight,
+                  ...getStackedCardStyle(false, true),
+                  borderTopWidth: 0,
                 }}
               >
                 <View
@@ -240,11 +239,18 @@ export default function SubjectDetailsScreen() {
                 </View>
                 <View style={{ flex: 1 }}>
                   <Text
-                    style={{ marginBottom: 4, fontSize: 16, fontWeight: "600", color: colors.onPrimary }}
+                    style={{
+                      marginBottom: 4,
+                      fontSize: 16,
+                      fontWeight: "600",
+                      color: colors.onPrimary,
+                    }}
                   >
                     Previous Year Questions
                   </Text>
-                  <Text style={{ fontSize: 13, lineHeight: 18, color: "rgba(255, 255, 255, 0.72)" }}>
+                  <Text
+                    style={{ fontSize: 13, lineHeight: 18, color: "rgba(255, 255, 255, 0.72)" }}
+                  >
                     Practice with previous-year examination papers.
                   </Text>
                 </View>

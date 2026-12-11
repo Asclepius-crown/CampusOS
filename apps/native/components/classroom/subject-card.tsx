@@ -1,6 +1,9 @@
 import { Ionicons, MaterialCommunityIcons } from "@expo/vector-icons";
 import { Pressable, Text, View } from "react-native";
 
+import { colors } from "@/constants/theme";
+import { getStackedCardStyle } from "@/utils/stacked-card";
+
 export type SubjectTheme = "indigo" | "green" | "amber" | "rose";
 
 export type ClassroomSubject = {
@@ -52,11 +55,19 @@ export const SUBJECT_THEME_STYLES: Record<
 
 type Props = {
   subject: ClassroomSubject;
+  isFirst?: boolean;
+  isLast?: boolean;
   onPress: (subject: ClassroomSubject) => void;
   onLongPress?: (subject: ClassroomSubject) => void;
 };
 
-export function SubjectCard({ subject, onPress, onLongPress }: Props) {
+export function SubjectCard({
+  subject,
+  isFirst = true,
+  isLast = true,
+  onPress,
+  onLongPress,
+}: Props) {
   const themeStyle = SUBJECT_THEME_STYLES[subject.theme] ?? SUBJECT_THEME_STYLES.indigo;
 
   return (
@@ -71,16 +82,12 @@ export function SubjectCard({ subject, onPress, onLongPress }: Props) {
           flexDirection: "row",
           alignItems: "center",
           gap: 14,
-          backgroundColor: "#FFFFFF",
-          borderRadius: 20,
-          borderCurve: "continuous",
-          borderWidth: 1,
-          borderColor: "#E6E6E6",
+          backgroundColor: colors.surface,
           paddingHorizontal: 14,
           paddingVertical: 14,
-          boxShadow: "0 0 4px rgba(0, 0, 0, 0.02), 0 4px 8px rgba(0, 0, 0, 0.06)",
+          ...getStackedCardStyle(isFirst, isLast),
         },
-        pressed && { transform: [{ scale: 0.99 }], backgroundColor: "#FAFAFA" },
+        pressed && { backgroundColor: colors.canvasSoft },
       ]}
     >
       <View

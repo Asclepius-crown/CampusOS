@@ -9,10 +9,11 @@ import { useSafeAreaInsets } from "react-native-safe-area-context";
 import WebView, { type WebViewMessageEvent } from "react-native-webview";
 
 import { ClassCard } from "@/components/dashboard/class-card";
-import { colors, fonts } from "@/constants/theme";
+import { colors, fonts, radii } from "@/constants/theme";
 import type { Weekday } from "@/data/dashboard-data";
 import { OCRIA_WEBVIEW_HTML } from "@/utils/ocria-webview";
 import { readOcriaAsset } from "@/utils/ocria-model-assets";
+import { getStackedCardGroupStyle } from "@/utils/stacked-card";
 import { WEEKDAYS, WEEKDAY_LABELS, getClassStatus, sortClassesByTime } from "@/utils/timetable";
 import { parseTimetable } from "@/utils/timetable-parser";
 import { readTimetable, saveTimetable } from "@/utils/timetable-storage";
@@ -354,27 +355,62 @@ export default function ClassScreen() {
                   horizontal
                   decelerationRate="fast"
                   showsHorizontalScrollIndicator={false}
+                  accessibilityRole="tablist"
+                  accessibilityLabel="Filter classes by weekday"
                   contentContainerStyle={{ paddingHorizontal: 20, paddingTop: 12, gap: 8 }}
                 >
                   {WEEKDAYS.map((weekday) => {
                     const active = selectedDay === weekday;
-                    const count = allClasses.filter((item) => item.weekday === weekday).length;
+                    const isToday = weekday === todayWeekday;
+                    const classCount = allClasses.filter((item) => item.weekday === weekday).length;
+                    const hasClasses = classCount > 0;
+
+                    const backgroundColor = active
+                      ? colors.primary
+                      : isToday
+                        ? colors.labelMint
+                        : hasClasses
+                          ? colors.surface
+                          : colors.chipFill;
+                    const borderColor = active
+                      ? colors.primary
+                      : isToday
+                        ? colors.labelMint
+                        : hasClasses
+                          ? colors.hairline
+                          : colors.chipFill;
+                    const textColor = active
+                      ? colors.onPrimary
+                      : hasClasses || isToday
+                        ? colors.ink
+                        : colors.inkMuted;
+
                     return (
                       <Pressable
                         key={weekday}
                         accessibilityRole="button"
+                        accessibilityState={{ selected: active }}
+                        accessibilityLabel={`${WEEKDAY_LABELS[weekday]}, ${classCount} ${classCount === 1 ? "class" : "classes"}`}
                         onPress={() => setSelectedDay(weekday)}
-                        className="rounded-full px-3.5 py-1.5"
-                        style={{
-                          backgroundColor: active ? colors.primary : colors.surface,
-                        }}
+                        className="items-center justify-center px-4 py-2"
+                        style={({ pressed }) => [
+                          {
+                            borderRadius: radii.md,
+                            borderCurve: "continuous",
+                            backgroundColor,
+                            borderWidth: 1,
+                            borderColor,
+                            boxShadow: active
+                              ? "0 2px 6px rgba(0, 0, 0, 0.14)"
+                              : hasClasses
+                                ? "0 1px 3px rgba(0, 0, 0, 0.05)"
+                                : "none",
+                          },
+                          pressed && { transform: [{ scale: 0.97 }] },
+                        ]}
                       >
-                        <Text
-                          className="text-[12px] font-semibold"
-                          style={{ color: active ? colors.onPrimary : colors.ink }}
-                        >
+                        <Text className="text-[13px] font-semibold" style={{ color: textColor }}>
                           {WEEKDAY_LABELS[weekday].slice(0, 3)}
-                          {count > 0 ? ` (${count})` : ""}
                         </Text>
                       </Pressable>
                     );
@@ -426,21 +462,27 @@ export default function ClassScreen() {
                       </Text>
                     </View>
                   ) : (
-                    selectedDayClasses.map((classItem) => (
-                      <ClassCard
-                        key={classItem.id}
-                        classItem={classItem}
-                        status={
-                          selectedDay === todayWeekday ? getClassStatus(classItem, now) : undefined
-                        }
-                        onSelect={(selected) =>
-                          Alert.alert(
-                            selected.name,
-                            `${selectedDayLabel} · ${selected.start}–${selected.end} · ${selected.faculty} · ${selected.location}`,
-                          )
-                        }
-                      />
-                    ))
+                    <View className="mt-3" style={getStackedCardGroupStyle()}>
+                      {selectedDayClasses.map((classItem, index) => (
+                        <ClassCard
+                          key={classItem.id}
+                          classItem={classItem}
+                          isFirst={index === 0}
+                          isLast={index === selectedDayClasses.length - 1}
+                          status={
+                            selectedDay === todayWeekday
+                              ? getClassStatus(classItem, now)
+                              : undefined
+                          }
+                          onSelect={(selected) =>
+                            Alert.alert(
+                              selected.name,
+                              `${selectedDayLabel} · ${selected.start}–${selected.end} · ${selected.faculty} · ${selected.location}`,
+                            )
+                          }
+                        />
+                      ))}
+                    </View>
                   )}
                 </View>
               </>

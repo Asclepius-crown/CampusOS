@@ -25,6 +25,7 @@ import {
 } from "@/components/classroom/subject-card";
 import { colors, fonts } from "@/constants/theme";
 import { authClient } from "@/lib/auth-client";
+import { getStackedCardGroupStyle, getStackedCardStyle } from "@/utils/stacked-card";
 import {
   beuBranches,
   getBeuBranch,
@@ -261,9 +262,7 @@ export default function ClassroomScreen() {
       return;
     }
     const parsedCredits = Number.parseInt(draftCredits, 10);
-    const credits = Number.isFinite(parsedCredits)
-      ? Math.min(12, Math.max(1, parsedCredits))
-      : 3;
+    const credits = Number.isFinite(parsedCredits) ? Math.min(12, Math.max(1, parsedCredits)) : 3;
 
     setFormError(null);
     createSubjectMutation.mutate({
@@ -401,7 +400,11 @@ export default function ClassroomScreen() {
               ]}
             >
               <View style={{ flexDirection: "row", alignItems: "center", gap: 10 }}>
-                <MaterialCommunityIcons name="calendar-check-outline" size={20} color={colors.primary} />
+                <MaterialCommunityIcons
+                  name="calendar-check-outline"
+                  size={20}
+                  color={colors.primary}
+                />
                 <Text
                   style={{
                     fontSize: 15,
@@ -655,11 +658,19 @@ export default function ClassroomScreen() {
               </Pressable>
             </View>
           ) : filteredSubjects.length > 0 ? (
-            <View style={{ gap: 12 }}>
-              {filteredSubjects.map((subject) => (
+            <View
+              style={{
+                ...getStackedCardGroupStyle(),
+                borderWidth: 1,
+                borderColor: colors.hairline,
+              }}
+            >
+              {filteredSubjects.map((subject, index) => (
                 <SubjectCard
                   key={subject.id}
                   subject={subject}
+                  isFirst={index === 0}
+                  isLast={index === filteredSubjects.length - 1}
                   onPress={() => {
                     setDeleteError(null);
                     router.push({
@@ -1025,79 +1036,54 @@ export default function ClassroomScreen() {
           behavior={Platform.OS === "ios" ? "padding" : "height"}
           style={{ flex: 1 }}
         >
-        <Pressable
-          style={{
-            flex: 1,
-            backgroundColor: "rgba(23, 23, 23, 0.35)",
-            justifyContent: "center",
-            paddingHorizontal: 20,
-            paddingTop: insets.top + 12,
-            paddingBottom: insets.bottom + 12,
-          }}
-          onPress={() => {
-            if (!createSubjectMutation.isPending) setAddModalOpen(false);
-          }}
-        >
           <Pressable
-            onPress={() => {}}
             style={{
-              width: "100%",
-              maxWidth: 420,
-              maxHeight: "85%",
-              alignSelf: "center",
-              backgroundColor: colors.white,
-              borderRadius: 24,
-              borderCurve: "continuous",
-              padding: 20,
-              gap: 14,
-              boxShadow: "0 18px 40px rgba(23, 23, 23, 0.16)",
+              flex: 1,
+              backgroundColor: "rgba(23, 23, 23, 0.35)",
+              justifyContent: "center",
+              paddingHorizontal: 20,
+              paddingTop: insets.top + 12,
+              paddingBottom: insets.bottom + 12,
+            }}
+            onPress={() => {
+              if (!createSubjectMutation.isPending) setAddModalOpen(false);
             }}
           >
-            <Text style={{ fontSize: 18, fontWeight: "700", color: colors.ink }}>
-              Add Subject · {activeSemesterLabel}
-            </Text>
-
-            <ScrollView
-              showsVerticalScrollIndicator={false}
-              keyboardShouldPersistTaps="handled"
-              contentContainerStyle={{ gap: 12 }}
+            <Pressable
+              onPress={() => {}}
+              style={{
+                width: "100%",
+                maxWidth: 420,
+                maxHeight: "85%",
+                alignSelf: "center",
+                backgroundColor: colors.white,
+                borderRadius: 24,
+                borderCurve: "continuous",
+                padding: 20,
+                gap: 14,
+                boxShadow: "0 18px 40px rgba(23, 23, 23, 0.16)",
+              }}
             >
-              <View style={{ gap: 6 }}>
-                <Text style={{ fontSize: 12.5, fontWeight: "600", color: colors.ink }}>
-                  Subject Name *
-                </Text>
-                <TextInput
-                  value={draftName}
-                  onChangeText={(value) => {
-                    setDraftName(value);
-                    setFormError(null);
-                  }}
-                  placeholder="e.g. Computer Networks"
-                  placeholderTextColor={colors.muted}
-                  style={{
-                    height: 44,
-                    borderRadius: 12,
-                    backgroundColor: colors.soft,
-                    paddingHorizontal: 12,
-                    fontSize: 14,
-                    color: colors.ink,
-                  }}
-                />
-              </View>
+              <Text style={{ fontSize: 18, fontWeight: "700", color: colors.ink }}>
+                Add Subject · {activeSemesterLabel}
+              </Text>
 
-              <View style={{ flexDirection: "row", gap: 10 }}>
-                <View style={{ flex: 1.4, gap: 6 }}>
+              <ScrollView
+                showsVerticalScrollIndicator={false}
+                keyboardShouldPersistTaps="handled"
+                contentContainerStyle={{ gap: 12 }}
+              >
+                <View style={{ gap: 6 }}>
                   <Text style={{ fontSize: 12.5, fontWeight: "600", color: colors.ink }}>
-                    Course Code *
+                    Subject Name *
                   </Text>
                   <TextInput
-                    value={draftCode}
+                    value={draftName}
                     onChangeText={(value) => {
-                      setDraftCode(value);
+                      setDraftName(value);
                       setFormError(null);
                     }}
-                    placeholder="e.g. CS-705"
-                    autoCapitalize="characters"
+                    placeholder="e.g. Computer Networks"
                     placeholderTextColor={colors.muted}
                     style={{
                       height: 44,
@@ -1110,15 +1096,61 @@ export default function ClassroomScreen() {
                   />
                 </View>
 
-                <View style={{ flex: 0.8, gap: 6 }}>
+                <View style={{ flexDirection: "row", gap: 10 }}>
+                  <View style={{ flex: 1.4, gap: 6 }}>
+                    <Text style={{ fontSize: 12.5, fontWeight: "600", color: colors.ink }}>
+                      Course Code *
+                    </Text>
+                    <TextInput
+                      value={draftCode}
+                      onChangeText={(value) => {
+                        setDraftCode(value);
+                        setFormError(null);
+                      }}
+                      placeholder="e.g. CS-705"
+                      autoCapitalize="characters"
+                      placeholderTextColor={colors.muted}
+                      style={{
+                        height: 44,
+                        borderRadius: 12,
+                        backgroundColor: colors.soft,
+                        paddingHorizontal: 12,
+                        fontSize: 14,
+                        color: colors.ink,
+                      }}
+                    />
+                  </View>
+
+                  <View style={{ flex: 0.8, gap: 6 }}>
+                    <Text style={{ fontSize: 12.5, fontWeight: "600", color: colors.ink }}>
+                      Credits
+                    </Text>
+                    <TextInput
+                      value={draftCredits}
+                      onChangeText={setDraftCredits}
+                      keyboardType="number-pad"
+                      placeholder="4"
+                      placeholderTextColor={colors.muted}
+                      style={{
+                        height: 44,
+                        borderRadius: 12,
+                        backgroundColor: colors.soft,
+                        paddingHorizontal: 12,
+                        fontSize: 14,
+                        color: colors.ink,
+                      }}
+                    />
+                  </View>
+                </View>
+
+                <View style={{ gap: 6 }}>
                   <Text style={{ fontSize: 12.5, fontWeight: "600", color: colors.ink }}>
-                    Credits
+                    Faculty
                   </Text>
                   <TextInput
-                    value={draftCredits}
-                    onChangeText={setDraftCredits}
-                    keyboardType="number-pad"
-                    placeholder="4"
+                    value={draftFaculty}
+                    onChangeText={setDraftFaculty}
+                    placeholder="e.g. Dr. Anjali Singh"
                     placeholderTextColor={colors.muted}
                     style={{
                       height: 44,
@@ -1130,157 +1162,136 @@ export default function ClassroomScreen() {
                     }}
                   />
                 </View>
-              </View>
 
-              <View style={{ gap: 6 }}>
-                <Text style={{ fontSize: 12.5, fontWeight: "600", color: colors.ink }}>
-                  Faculty
-                </Text>
-                <TextInput
-                  value={draftFaculty}
-                  onChangeText={setDraftFaculty}
-                  placeholder="e.g. Dr. Anjali Singh"
-                  placeholderTextColor={colors.muted}
-                  style={{
-                    height: 44,
-                    borderRadius: 12,
-                    backgroundColor: colors.soft,
-                    paddingHorizontal: 12,
-                    fontSize: 14,
-                    color: colors.ink,
-                  }}
-                />
-              </View>
+                <View style={{ flexDirection: "row", gap: 10 }}>
+                  <View style={{ flex: 1, gap: 6 }}>
+                    <Text style={{ fontSize: 12.5, fontWeight: "600", color: colors.ink }}>
+                      Schedule
+                    </Text>
+                    <TextInput
+                      value={draftSchedule}
+                      onChangeText={setDraftSchedule}
+                      placeholder="Mon, Wed · 10 AM"
+                      placeholderTextColor={colors.muted}
+                      style={{
+                        height: 44,
+                        borderRadius: 12,
+                        backgroundColor: colors.soft,
+                        paddingHorizontal: 12,
+                        fontSize: 14,
+                        color: colors.ink,
+                      }}
+                    />
+                  </View>
+
+                  <View style={{ flex: 0.9, gap: 6 }}>
+                    <Text style={{ fontSize: 12.5, fontWeight: "600", color: colors.ink }}>
+                      Room
+                    </Text>
+                    <TextInput
+                      value={draftRoom}
+                      onChangeText={setDraftRoom}
+                      placeholder="Room 304"
+                      placeholderTextColor={colors.muted}
+                      style={{
+                        height: 44,
+                        borderRadius: 12,
+                        backgroundColor: colors.soft,
+                        paddingHorizontal: 12,
+                        fontSize: 14,
+                        color: colors.ink,
+                      }}
+                    />
+                  </View>
+                </View>
+
+                <View style={{ gap: 8 }}>
+                  <Text style={{ fontSize: 12.5, fontWeight: "600", color: colors.ink }}>
+                    Icon & Accent
+                  </Text>
+                  <View style={{ flexDirection: "row", gap: 10 }}>
+                    {THEME_OPTIONS.map((themeKey) => {
+                      const style = SUBJECT_THEME_STYLES[themeKey];
+                      const selected = draftTheme === themeKey;
+                      return (
+                        <Pressable
+                          key={themeKey}
+                          accessibilityRole="button"
+                          onPress={() => setDraftTheme(themeKey)}
+                          style={{
+                            flex: 1,
+                            height: 48,
+                            borderRadius: 14,
+                            borderCurve: "continuous",
+                            backgroundColor: style.iconBg,
+                            borderWidth: selected ? 2 : 1,
+                            borderColor: selected ? style.iconColor : "transparent",
+                            alignItems: "center",
+                            justifyContent: "center",
+                          }}
+                        >
+                          <MaterialCommunityIcons
+                            name={style.icon}
+                            size={22}
+                            color={style.iconColor}
+                          />
+                        </Pressable>
+                      );
+                    })}
+                  </View>
+                </View>
+
+                {formError ? (
+                  <Text selectable style={{ fontSize: 12.5, color: "#B42318" }}>
+                    {formError}
+                  </Text>
+                ) : null}
+              </ScrollView>
 
               <View style={{ flexDirection: "row", gap: 10 }}>
-                <View style={{ flex: 1, gap: 6 }}>
-                  <Text style={{ fontSize: 12.5, fontWeight: "600", color: colors.ink }}>
-                    Schedule
+                <Pressable
+                  accessibilityRole="button"
+                  disabled={createSubjectMutation.isPending}
+                  onPress={() => setAddModalOpen(false)}
+                  style={{
+                    flex: 1,
+                    borderRadius: 24,
+                    borderCurve: "continuous",
+                    backgroundColor: colors.soft,
+                    paddingVertical: 12,
+                    alignItems: "center",
+                  }}
+                >
+                  <Text style={{ fontSize: 14, fontWeight: "600", color: colors.ink }}>Cancel</Text>
+                </Pressable>
+
+                <Pressable
+                  accessibilityRole="button"
+                  disabled={createSubjectMutation.isPending}
+                  onPress={handleCreateSubject}
+                  style={{
+                    flex: 1,
+                    borderRadius: 24,
+                    borderCurve: "continuous",
+                    backgroundColor: colors.primary,
+                    paddingVertical: 12,
+                    alignItems: "center",
+                    flexDirection: "row",
+                    justifyContent: "center",
+                    gap: 6,
+                    opacity: createSubjectMutation.isPending ? 0.7 : 1,
+                  }}
+                >
+                  {createSubjectMutation.isPending ? (
+                    <ActivityIndicator size="small" color={colors.white} />
+                  ) : null}
+                  <Text style={{ fontSize: 14, fontWeight: "600", color: colors.white }}>
+                    {createSubjectMutation.isPending ? "Saving..." : "Save Subject"}
                   </Text>
-                  <TextInput
-                    value={draftSchedule}
-                    onChangeText={setDraftSchedule}
-                    placeholder="Mon, Wed · 10 AM"
-                    placeholderTextColor={colors.muted}
-                    style={{
-                      height: 44,
-                      borderRadius: 12,
-                      backgroundColor: colors.soft,
-                      paddingHorizontal: 12,
-                      fontSize: 14,
-                      color: colors.ink,
-                    }}
-                  />
-                </View>
-
-                <View style={{ flex: 0.9, gap: 6 }}>
-                  <Text style={{ fontSize: 12.5, fontWeight: "600", color: colors.ink }}>
-                    Room
-                  </Text>
-                  <TextInput
-                    value={draftRoom}
-                    onChangeText={setDraftRoom}
-                    placeholder="Room 304"
-                    placeholderTextColor={colors.muted}
-                    style={{
-                      height: 44,
-                      borderRadius: 12,
-                      backgroundColor: colors.soft,
-                      paddingHorizontal: 12,
-                      fontSize: 14,
-                      color: colors.ink,
-                    }}
-                  />
-                </View>
+                </Pressable>
               </View>
-
-              <View style={{ gap: 8 }}>
-                <Text style={{ fontSize: 12.5, fontWeight: "600", color: colors.ink }}>
-                  Icon & Accent
-                </Text>
-                <View style={{ flexDirection: "row", gap: 10 }}>
-                  {THEME_OPTIONS.map((themeKey) => {
-                    const style = SUBJECT_THEME_STYLES[themeKey];
-                    const selected = draftTheme === themeKey;
-                    return (
-                      <Pressable
-                        key={themeKey}
-                        accessibilityRole="button"
-                        onPress={() => setDraftTheme(themeKey)}
-                        style={{
-                          flex: 1,
-                          height: 48,
-                          borderRadius: 14,
-                          borderCurve: "continuous",
-                          backgroundColor: style.iconBg,
-                          borderWidth: selected ? 2 : 1,
-                          borderColor: selected ? style.iconColor : "transparent",
-                          alignItems: "center",
-                          justifyContent: "center",
-                        }}
-                      >
-                        <MaterialCommunityIcons
-                          name={style.icon}
-                          size={22}
-                          color={style.iconColor}
-                        />
-                      </Pressable>
-                    );
-                  })}
-                </View>
-              </View>
-
-              {formError ? (
-                <Text selectable style={{ fontSize: 12.5, color: "#B42318" }}>
-                  {formError}
-                </Text>
-              ) : null}
-            </ScrollView>
-
-            <View style={{ flexDirection: "row", gap: 10 }}>
-              <Pressable
-                accessibilityRole="button"
-                disabled={createSubjectMutation.isPending}
-                onPress={() => setAddModalOpen(false)}
-                style={{
-                  flex: 1,
-                  borderRadius: 24,
-                  borderCurve: "continuous",
-                  backgroundColor: colors.soft,
-                  paddingVertical: 12,
-                  alignItems: "center",
-                }}
-              >
-                <Text style={{ fontSize: 14, fontWeight: "600", color: colors.ink }}>Cancel</Text>
-              </Pressable>
-
-              <Pressable
-                accessibilityRole="button"
-                disabled={createSubjectMutation.isPending}
-                onPress={handleCreateSubject}
-                style={{
-                  flex: 1,
-                  borderRadius: 24,
-                  borderCurve: "continuous",
-                  backgroundColor: colors.primary,
-                  paddingVertical: 12,
-                  alignItems: "center",
-                  flexDirection: "row",
-                  justifyContent: "center",
-                  gap: 6,
-                  opacity: createSubjectMutation.isPending ? 0.7 : 1,
-                }}
-              >
-                {createSubjectMutation.isPending ? (
-                  <ActivityIndicator size="small" color={colors.white} />
-                ) : null}
-                <Text style={{ fontSize: 14, fontWeight: "600", color: colors.white }}>
-                  {createSubjectMutation.isPending ? "Saving..." : "Save Subject"}
-                </Text>
-              </Pressable>
-            </View>
+            </Pressable>
           </Pressable>
-        </Pressable>
         </KeyboardAvoidingView>
       </Modal>
     </View>
