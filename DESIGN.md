@@ -1,6 +1,6 @@
 ---
 version: "DESIGN.md Pro"
-name: Sketch Analysis
+name: CampusOS
 analyzedBy: getdesign.md
 source: "https://getdesign.md/design-md/sketch"
 license: "getdesign.md License — https://getdesign.md/license"
