@@ -12,6 +12,8 @@ import { colors } from "@/constants/theme";
 import { readTimetable } from "@/utils/timetable-storage";
 import { trpc } from "@/utils/trpc";
 
+const TAB_ROUTES = new Set<string>(["/classroom", "/class", "/profile"]);
+
 const quickAccessItems: readonly QuickAccessItem[] = [
   {
     id: "subjects",
@@ -118,13 +120,19 @@ export default function HomeScreen() {
           <DashboardHeader
             student={{ firstName: studentName, initials: studentInitials }}
             courseSummary={courseSummary}
-            onOpenProfile={() => router.push("/profile")}
+            onOpenProfile={() => router.navigate("/profile")}
           />
 
           <View className="mt-8">
             <QuickAccessSection
               items={quickAccessItems}
-              onSelect={(item) => router.push(item.route)}
+              onSelect={(item) => {
+                if (typeof item.route === "string" && TAB_ROUTES.has(item.route)) {
+                  router.navigate(item.route);
+                } else {
+                  router.push(item.route);
+                }
+              }}
             />
           </View>
 

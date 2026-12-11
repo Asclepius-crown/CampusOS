@@ -1,10 +1,17 @@
 import "@/global.css";
+import {
+  Inter_400Regular,
+  Inter_500Medium,
+  Inter_600SemiBold,
+} from "@expo-google-fonts/inter";
+import { Newsreader_500Medium } from "@expo-google-fonts/newsreader";
 import { QueryClientProvider } from "@tanstack/react-query";
+import { useFonts } from "expo-font";
 import { Stack } from "expo-router";
 import * as SplashScreen from "expo-splash-screen";
 import { StatusBar } from "expo-status-bar";
 import { useCallback, useState } from "react";
-import { ActivityIndicator, View } from "react-native";
+import { ActivityIndicator, Platform, View } from "react-native";
 import { GestureHandlerRootView } from "react-native-gesture-handler";
 import { KeyboardProvider } from "react-native-keyboard-controller";
 
@@ -37,6 +44,8 @@ function StackLayout() {
       screenOptions={{
         headerShown: false,
         contentStyle: { backgroundColor: colors.canvas },
+        freezeOnBlur: true,
+        animation: Platform.OS === "android" ? "slide_from_right" : "default",
       }}
     >
       <Stack.Protected guard={!session} redirectTo="/(tabs)">
@@ -74,6 +83,12 @@ function StackLayout() {
 
 export default function Layout() {
   const [showSplash, setShowSplash] = useState(true);
+  useFonts({
+    Inter_400Regular,
+    Inter_500Medium,
+    Inter_600SemiBold,
+    Newsreader_500Medium,
+  });
 
   const handleSplashReady = useCallback(() => {
     SplashScreen.hideAsync().catch(() => {});

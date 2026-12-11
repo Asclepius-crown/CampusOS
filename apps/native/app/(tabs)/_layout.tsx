@@ -1,9 +1,13 @@
 import { Ionicons } from "@expo/vector-icons";
 import * as Haptics from "expo-haptics";
 import { Tabs, useSegments } from "expo-router";
-import { useCallback, useEffect, useMemo, useState } from "react";
-import { StyleSheet, useWindowDimensions, View } from "react-native";
-import { Gesture, GestureDetector } from "react-native-gesture-handler";
+import { memo, useCallback, useEffect, useMemo, useState } from "react";
+import { type ColorValue, StyleSheet, useWindowDimensions, View } from "react-native";
+import {
+  Gesture,
+  GestureDetector,
+  type GestureType,
+} from "react-native-gesture-handler";
 import Animated, {
   Easing,
   Extrapolation,
@@ -19,6 +23,8 @@ import { useSafeAreaInsets } from "react-native-safe-area-context";
 import { SelfAttendanceView } from "@/components/self-attendance-view";
 import { colors } from "@/constants/theme";
 
+const MemoSelfAttendanceView = memo(SelfAttendanceView);
+
 const icons = {
   index: { active: "home", inactive: "home-outline" },
   class: { active: "checkbox", inactive: "checkbox-outline" },
@@ -26,19 +32,69 @@ const icons = {
   profile: { active: "person", inactive: "person-outline" },
 } as const;
 
+type TabIconKey = keyof typeof icons;
+
+function renderTabIcon(name: TabIconKey) {
+  return ({ color, focused }: { color: ColorValue; focused: boolean }) => (
+    <View
+      style={[
+        styles.tabIconPill,
+        focused ? styles.tabIconPillActive : null,
+      ]}
+    >
+      <Ionicons
+        name={focused ? icons[name].active : icons[name].inactive}
+        size={20}
+        color={color}
+      />
+    </View>
+  );
+}
+
+/** Isolates `useSegments()` so route changes don't re-render the entire TabLayout or drawer. */
+function EdgeSwipeTrigger({
+  isDrawerOpen,
+  topInset,
+  gesture,
+}: {
+  isDrawerOpen: boolean;
+  topInset: number;
+  gesture: GestureType;
+}) {
+  const segments = useSegments();
+  const isHomeTab = segments[segments.length - 1] === "(tabs)";
+
+  if (!isHomeTab || isDrawerOpen) return null;
+
+  return (
+    <View
+      style={[
+        styles.edgeTrigger,
+        { height: Math.max(topInset + 140, 180) },
+      ]}
+    >
+      <GestureDetector gesture={gesture}>
+        <View style={styles.flexOne} />
+      </GestureDetector>
+    </View>
+  );
+}
+
 const DRAWER_EASING = Easing.bezier(0.2, 0, 0, 1);
 
 export default function TabLayout() {
   const insets = useSafeAreaInsets();
   const { width: windowWidth } = useWindowDimensions();
-  const segments = useSegments();
-
-  const lastSegment = segments[segments.length - 1];
-  const isHomeTab = lastSegment === "(tabs)";
 
   const [isDrawerOpen, setIsDrawerOpen] = useState(false);
   const [isDraggingDrawer, setIsDraggingDrawer] = useState(false);
+  const [isDrawerReady, setIsDrawerReady] = useState(false);
   const drawerX = useSharedValue(-windowWidth);
+
+  useEffect(() => {
+    const timer = setTimeout(() => setIsDrawerReady(true), 250);
+    return () => clearTimeout(timer);
+  }, []);
 
   useEffect(() => {
     if (!isDrawerOpen && !isDraggingDrawer) {
@@ -159,127 +215,80 @@ export default function TabLayout() {
     ),
   }));
 
+  const drawerVisible = isDrawerOpen || isDraggingDrawer;
+
+  const tabScreenOptions = useMemo(
+    () => ({
+      headerShown: false,
+      lazy: false,
+      freezeOnBlur: true,
+      animation: "shift" as const,
+      tabBarActiveTintColor: colors.primary,
+      tabBarInactiveTintColor: colors.inkMuted,
+      tabBarStyle: {
+        backgroundColor: colors.canvasSoft,
+        borderTopWidth: 1,
+        borderTopColor: colors.hairline,
+        minHeight: 64 + insets.bottom,
+        height: 66 + insets.bottom,
+        paddingTop: 8,
+        paddingBottom: Math.max(insets.bottom, 8),
+      },
+      tabBarLabelStyle: {
+        fontSize: 11,
+        lineHeight: 14,
+        fontWeight: "600" as const,
+      },
+    }),
+    [insets.bottom],
+  );
+
   return (
-    <View style={{ flex: 1 }}>
-      <Tabs
-      screenOptions={{
-        headerShown: false,
-        tabBarActiveTintColor: colors.primary,
-        tabBarInactiveTintColor: colors.inkMuted,
-        tabBarStyle: {
-          backgroundColor: colors.canvasSoft,
-          borderTopWidth: 1,
-          borderTopColor: colors.hairline,
-          minHeight: 64 + insets.bottom,
-          height: 66 + insets.bottom,
-          paddingTop: 8,
-          paddingBottom: Math.max(insets.bottom, 8),
-        },
-        tabBarLabelStyle: {
-          fontSize: 11,
-          lineHeight: 14,
-          fontWeight: "600",
-        },
-      }}
-    >
-      <Tabs.Screen
-        name="index"
-        options={{
-          title: "Home",
-          tabBarIcon: ({ color, focused }) => (
-            <View
-              className="h-7 w-11 items-center justify-center rounded-full"
-              style={{ backgroundColor: focused ? colors.chipFill : "transparent" }}
-            >
-              <Ionicons
-                name={focused ? icons.index.active : icons.index.inactive}
-                size={20}
-                color={color}
-              />
-            </View>
-          ),
-        }}
-      />
-      <Tabs.Screen
-        name="class"
-        options={{
-          title: "Class",
-          tabBarIcon: ({ color, focused }) => (
-            <View
-              className="h-7 w-11 items-center justify-center rounded-full"
-              style={{ backgroundColor: focused ? colors.chipFill : "transparent" }}
-            >
-              <Ionicons
-                name={focused ? icons.class.active : icons.class.inactive}
-                size={20}
-                color={color}
-              />
-            </View>
-          ),
-        }}
-      />
-      <Tabs.Screen
-        name="classroom"
-        options={{
-          title: "Subject",
-          tabBarIcon: ({ color, focused }) => (
-            <View
-              className="h-7 w-11 items-center justify-center rounded-full"
-              style={{ backgroundColor: focused ? colors.chipFill : "transparent" }}
-            >
-              <Ionicons
-                name={focused ? icons.classroom.active : icons.classroom.inactive}
-                size={20}
-                color={color}
-              />
-            </View>
-          ),
-        }}
-      />
-      <Tabs.Screen
-        name="profile"
-        options={{
-          title: "Profile",
-          tabBarIcon: ({ color, focused }) => (
-            <View
-              className="h-7 w-11 items-center justify-center rounded-full"
-              style={{ backgroundColor: focused ? colors.chipFill : "transparent" }}
-            >
-              <Ionicons
-                name={focused ? icons.profile.active : icons.profile.inactive}
-                size={20}
-                color={color}
-              />
-            </View>
-          ),
-        }}
-      />
-    </Tabs>
+    <View style={styles.flexOne}>
+      <Tabs screenOptions={tabScreenOptions}>
+        <Tabs.Screen
+          name="index"
+          options={{
+            title: "Home",
+            tabBarIcon: renderTabIcon("index"),
+          }}
+        />
+        <Tabs.Screen
+          name="class"
+          options={{
+            title: "Class",
+            tabBarIcon: renderTabIcon("class"),
+          }}
+        />
+        <Tabs.Screen
+          name="classroom"
+          options={{
+            title: "Subject",
+            tabBarIcon: renderTabIcon("classroom"),
+          }}
+        />
+        <Tabs.Screen
+          name="profile"
+          options={{
+            title: "Profile",
+            tabBarIcon: renderTabIcon("profile"),
+          }}
+        />
+      </Tabs>
 
       {/* Top-left edge swipe trigger on Home tab */}
-      {isHomeTab && !isDrawerOpen ? (
-        <View
-          style={{
-            position: "absolute",
-            top: 0,
-            left: 0,
-            width: 52,
-            height: Math.max(insets.top + 140, 180),
-            zIndex: 40,
-          }}
-        >
-          <GestureDetector gesture={openEdgeGesture}>
-            <View style={{ flex: 1 }} />
-          </GestureDetector>
-        </View>
-      ) : null}
+      <EdgeSwipeTrigger
+        isDrawerOpen={isDrawerOpen}
+        topInset={insets.top}
+        gesture={openEdgeGesture}
+      />
 
       {/* Backdrop */}
       <Animated.View
         pointerEvents="none"
         style={[
           StyleSheet.absoluteFill,
-          { backgroundColor: "#000000", zIndex: 50 },
+          styles.backdrop,
           backdropAnimatedStyle,
         ]}
       />
@@ -287,27 +296,70 @@ export default function TabLayout() {
       {/* Left-to-right Drawer Overlay */}
       <GestureDetector gesture={closeDrawerGesture}>
         <Animated.View
-          pointerEvents={isDrawerOpen || isDraggingDrawer ? "auto" : "none"}
+          pointerEvents={drawerVisible ? "auto" : "none"}
           style={[
+            styles.drawerContainer,
             {
-              position: "absolute",
-              top: 0,
-              bottom: 0,
-              left: 0,
               width: windowWidth,
-              zIndex: 60,
-              shadowColor: "#000000",
-              shadowOffset: { width: 4, height: 0 },
-              shadowOpacity: 0.16,
-              shadowRadius: 16,
-              elevation: 16,
+              shadowOpacity: drawerVisible ? 0.16 : 0,
+              elevation: drawerVisible ? 16 : 0,
             },
             drawerAnimatedStyle,
           ]}
         >
-          <SelfAttendanceView onClose={closeDrawer} />
+          {isDrawerReady || drawerVisible ? (
+            <View
+              style={[
+                styles.flexOne,
+                !drawerVisible ? styles.hidden : null,
+              ]}
+            >
+              <MemoSelfAttendanceView onClose={closeDrawer} />
+            </View>
+          ) : null}
         </Animated.View>
       </GestureDetector>
     </View>
   );
 }
+
+const styles = StyleSheet.create({
+  flexOne: {
+    flex: 1,
+  },
+  hidden: {
+    display: "none",
+  },
+  tabIconPill: {
+    height: 28,
+    width: 44,
+    alignItems: "center",
+    justifyContent: "center",
+    borderRadius: 9999,
+    backgroundColor: "transparent",
+  },
+  tabIconPillActive: {
+    backgroundColor: colors.chipFill,
+  },
+  edgeTrigger: {
+    position: "absolute",
+    top: 0,
+    left: 0,
+    width: 52,
+    zIndex: 40,
+  },
+  backdrop: {
+    backgroundColor: "#000000",
+    zIndex: 50,
+  },
+  drawerContainer: {
+    position: "absolute",
+    top: 0,
+    bottom: 0,
+    left: 0,
+    zIndex: 60,
+    shadowColor: "#000000",
+    shadowOffset: { width: 4, height: 0 },
+    shadowRadius: 16,
+  },
+});
