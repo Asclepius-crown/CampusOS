@@ -47,24 +47,25 @@ export function buildResultHtml(
 <html lang="en">
 <head>
   <meta charset="utf-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=3.0, user-scalable=yes" />
   <title>BEU Result - ${escapeHtml(result.redg_no)}</title>
   <style>
     * { box-sizing: border-box; }
     body {
       margin: 0;
-      padding: 16px;
+      padding: 12px;
       background: #E9ECEF;
       font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif;
       color: #111827;
     }
     .sheet {
       position: relative;
+      width: 100%;
       max-width: 794px;
       margin: 0 auto;
       background: #FFFFFF;
       border: 1.5px solid #111827;
-      padding: 22px 20px;
+      padding: 16px 12px;
       box-shadow: 0 8px 24px rgba(0, 0, 0, 0.12);
       overflow: hidden;
     }
@@ -105,19 +106,33 @@ export function buildResultHtml(
     }
     table {
       width: 100%;
+      table-layout: fixed;
       border-collapse: collapse;
       margin-bottom: 12px;
-      font-size: 11.5px;
+      font-size: 11px;
     }
     th, td {
       border: 1px solid #1F2937;
-      padding: 6px 8px;
+      padding: 6px 5px;
       vertical-align: middle;
+      overflow-wrap: break-word;
+      word-wrap: break-word;
     }
     th {
       background: #F3F4F6;
       font-weight: 700;
       text-align: center;
+    }
+    @media (max-width: 600px) {
+      body { padding: 8px; }
+      .sheet { padding: 12px 8px; }
+      .univ { font-size: 15px; }
+      .exam-title { font-size: 11px; }
+      table { font-size: 9.5px; }
+      th, td { padding: 4px 3px; }
+      .mono { font-size: 9px; }
+      .sgpa-table { font-size: 8.5px; }
+      .sgpa-table th, .sgpa-table td { padding: 4px 2px; }
     }
     .section-bar {
       background: #374151;
@@ -204,9 +219,18 @@ export function buildResultHtml(
 
       <div class="section-bar">Theory</div>
       <table>
+        <colgroup>
+          <col style="width: 14%;" />
+          <col style="width: 36%;" />
+          <col style="width: 9%;" />
+          <col style="width: 8%;" />
+          <col style="width: 11%;" />
+          <col style="width: 11%;" />
+          <col style="width: 11%;" />
+        </colgroup>
         <thead>
           <tr>
-            <th>Subject Code</th>
+            <th>Code</th>
             <th>Subject Name</th>
             <th>ESE</th>
             <th>IA</th>
@@ -224,9 +248,18 @@ export function buildResultHtml(
         practicalSubjects.length > 0
           ? `<div class="section-bar">Practical</div>
       <table>
+        <colgroup>
+          <col style="width: 14%;" />
+          <col style="width: 36%;" />
+          <col style="width: 9%;" />
+          <col style="width: 8%;" />
+          <col style="width: 11%;" />
+          <col style="width: 11%;" />
+          <col style="width: 11%;" />
+        </colgroup>
         <thead>
           <tr>
-            <th>Subject Code</th>
+            <th>Code</th>
             <th>Subject Name</th>
             <th>ESE</th>
             <th>IA</th>
@@ -243,12 +276,17 @@ export function buildResultHtml(
       }
 
       <div class="section-bar">SGPA / CGPA</div>
-      <table>
+      <table class="sgpa-table">
+        <colgroup>
+          <col style="width: 15%;" />
+          ${sgpaLabels.map(() => `<col style="width: ${(72 / sgpaLabels.length).toFixed(2)}%;" />`).join("")}
+          <col style="width: 13%;" />
+        </colgroup>
         <thead>
           <tr>
-            <th>Semester</th>
+            <th>Sem</th>
             ${sgpaLabels.map((lbl) => `<th>${escapeHtml(lbl)}</th>`).join("")}
-            <th>Cur. CGPA</th>
+            <th>CGPA</th>
           </tr>
         </thead>
         <tbody>
@@ -630,9 +668,9 @@ export function buildResultPdfBytes(
   return bytes;
 }
 
-export function buildResultPdfFilename(regNo: string, semesterRoman: string): string {
-  const safeReg = regNo.replace(/[^a-zA-Z0-9_-]/g, "") || "Student";
-  const safeSem = semesterRoman.replace(/[^a-zA-Z0-9_-]/g, "") || "Result";
+export function buildResultPdfFilename(regNo: string | number, semesterRoman: string | number): string {
+  const safeReg = String(regNo ?? "").replace(/[^a-zA-Z0-9_-]/g, "") || "Student";
+  const safeSem = String(semesterRoman ?? "").replace(/[^a-zA-Z0-9_-]/g, "") || "Result";
   return `BEU_Result_${safeReg}_Sem${safeSem}.pdf`;
 }
 
@@ -659,7 +697,7 @@ export async function saveResultPdfToDevice(
 
   const cachedFile = new File(Paths.cache, filename);
   cachedFile.create({ intermediates: true, overwrite: true });
-  cachedFile.write(pdfBytes);
+  await cachedFile.write(pdfBytes);
 
   if (Platform.OS === "ios") {
     const res = await Share.share({
@@ -671,7 +709,12 @@ export async function saveResultPdfToDevice(
 
   try {
     const dir = await Directory.pickDirectoryAsync();
-    await cachedFile.copy(dir);
+    try {
+      await cachedFile.copy(dir, { overwrite: true });
+    } catch {
+      const destFile = dir.createFile(filename, "application/pdf");
+      await destFile.write(pdfBytes);
+    }
     return "saved";
   } catch (error) {
     const message = error instanceof Error ? error.message.toLowerCase() : "";

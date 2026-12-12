@@ -412,7 +412,8 @@ export default function ResultScreen() {
       } else if (outcome === "shared") {
         showToast("Result PDF ready to save");
       }
-    } catch {
+    } catch (error) {
+      console.error("Download PDF error:", error);
       showToast("Unable to save PDF");
     } finally {
       setIsDownloadingPdf(false);
@@ -589,9 +590,9 @@ export default function ResultScreen() {
                     }}
                     placeholder="11-digit registration no."
                     placeholderTextColor={colors.inkMuted}
-                    autoCapitalize="characters"
+                    autoCapitalize="none"
                     autoCorrect={false}
-                    keyboardType="default"
+                    keyboardType="number-pad"
                     maxLength={15}
                     returnKeyType="done"
                     onSubmitEditing={() => void handleFetchResult()}
@@ -1123,6 +1124,12 @@ export default function ResultScreen() {
             style={{ flex: 1, backgroundColor: "#E9ECEF" }}
             scalesPageToFit
           />
+
+          {toastMessage ? (
+            <View style={[styles.toast, { bottom: Math.max(insets.bottom, 20) + 12 }]}>
+              <Text style={styles.toastText}>{toastMessage}</Text>
+            </View>
+          ) : null}
         </View>
       </Modal>
     </View>
