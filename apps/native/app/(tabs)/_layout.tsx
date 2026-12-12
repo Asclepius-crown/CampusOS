@@ -29,6 +29,7 @@ const icons = {
   index: { active: "home", inactive: "home-outline" },
   class: { active: "checkbox", inactive: "checkbox-outline" },
   classroom: { active: "school", inactive: "school-outline" },
+  notices: { active: "notifications", inactive: "notifications-outline" },
   profile: { active: "person", inactive: "person-outline" },
 } as const;
 
@@ -265,6 +266,13 @@ export default function TabLayout() {
           options={{
             title: "Subject",
             tabBarIcon: renderTabIcon("classroom"),
+          }}
+        />
+        <Tabs.Screen
+          name="notices"
+          options={{
+            title: "Notices",
+            tabBarIcon: renderTabIcon("notices"),
           }}
         />
         <Tabs.Screen

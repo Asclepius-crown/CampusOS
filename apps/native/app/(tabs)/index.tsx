@@ -12,7 +12,7 @@ import { colors } from "@/constants/theme";
 import { readTimetable } from "@/utils/timetable-storage";
 import { trpc } from "@/utils/trpc";
 
-const TAB_ROUTES = new Set<string>(["/classroom", "/class", "/profile"]);
+const TAB_ROUTES = new Set<string>(["/classroom", "/class", "/notices", "/profile"]);
 
 const quickAccessItems: readonly QuickAccessItem[] = [
   {
