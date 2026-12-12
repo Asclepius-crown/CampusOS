@@ -59,7 +59,7 @@ function StackLayout() {
       <Stack.Protected guard={!!session} redirectTo="/login">
         <Stack.Screen name="(tabs)" />
         <Stack.Screen name="subject-details" />
-        <Stack.Screen name="result" options={{ headerShown: true, title: "Result" }} />
+        <Stack.Screen name="result" options={{ headerShown: false }} />
         <Stack.Screen name="attendance" options={{ headerShown: false }} />
         <Stack.Screen
           name="self-attendance"

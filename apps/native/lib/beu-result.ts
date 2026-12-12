@@ -281,3 +281,57 @@ export async function writeSavedRegNo(regNo: string): Promise<void> {
     // Ignore persistence errors
   }
 }
+
+export interface SavedRegistration {
+  regNo: string;
+  name: string;
+  course: string;
+}
+
+const SAVED_REGS_KEY = "campusos.beu.savedRegistrations";
+const SAVED_REGS_FILE = new File(Paths.document, "beu-saved-registrations.json");
+
+export async function readSavedRegistrations(): Promise<SavedRegistration[]> {
+  try {
+    let raw = "";
+    if (Platform.OS === "web") {
+      if (typeof localStorage !== "undefined") {
+        raw = localStorage.getItem(SAVED_REGS_KEY) ?? "";
+      }
+    } else if (SAVED_REGS_FILE.exists) {
+      raw = await SAVED_REGS_FILE.text();
+    }
+    if (!raw) return [];
+    const parsed: unknown = JSON.parse(raw);
+    if (!Array.isArray(parsed)) return [];
+    return parsed.filter(
+      (item): item is SavedRegistration =>
+        typeof item === "object" &&
+        item !== null &&
+        typeof (item as SavedRegistration).regNo === "string",
+    );
+  } catch {
+    return [];
+  }
+}
+
+export async function upsertSavedRegistration(
+  entry: SavedRegistration,
+): Promise<SavedRegistration[]> {
+  const existing = await readSavedRegistrations();
+  const next = [entry, ...existing.filter((item) => item.regNo !== entry.regNo)].slice(0, 5);
+  try {
+    const serialized = JSON.stringify(next);
+    if (Platform.OS === "web") {
+      if (typeof localStorage !== "undefined") {
+        localStorage.setItem(SAVED_REGS_KEY, serialized);
+      }
+    } else {
+      SAVED_REGS_FILE.create({ intermediates: true, overwrite: true });
+      SAVED_REGS_FILE.write(serialized);
+    }
+  } catch {
+    // Ignore persistence errors
+  }
+  return next;
+}
