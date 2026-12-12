@@ -16,16 +16,6 @@ const TAB_ROUTES = new Set<string>(["/classroom", "/class", "/notices", "/profil
 
 const quickAccessItems: readonly QuickAccessItem[] = [
   {
-    id: "subjects",
-    label: "SUBJECTS",
-    title: "My Subjects",
-    icon: "school-outline",
-    color: colors.surface,
-    textColor: colors.ink,
-    chipColor: colors.labelPeach,
-    route: "/classroom",
-  },
-  {
     id: "syllabus",
     label: "CURRICULUM",
     title: "BEU Syllabus",
@@ -34,26 +24,6 @@ const quickAccessItems: readonly QuickAccessItem[] = [
     textColor: colors.onPrimary,
     chipColor: "rgba(255, 255, 255, 0.14)",
     route: "/syllabus",
-  },
-  {
-    id: "timetable",
-    label: "TIMETABLE",
-    title: "Class Schedule",
-    icon: "calendar-outline",
-    color: colors.surfaceBlack,
-    textColor: colors.onPrimary,
-    chipColor: "rgba(255, 255, 255, 0.14)",
-    route: "/class",
-  },
-  {
-    id: "pyqs",
-    label: "EXAMS",
-    title: "Question Papers",
-    icon: "document-text-outline",
-    color: colors.labelMint,
-    textColor: colors.ink,
-    chipColor: "rgba(33, 33, 35, 0.08)",
-    route: "/previous-year-questions",
   },
   {
     id: "results",
@@ -70,6 +40,16 @@ const quickAccessItems: readonly QuickAccessItem[] = [
     icon: "checkmark-done-outline",
     color: colors.purple,
     route: "/attendance",
+  },
+  {
+    id: "pyqs",
+    label: "EXAMS",
+    title: "Question Papers",
+    icon: "document-text-outline",
+    color: colors.labelMint,
+    textColor: colors.ink,
+    chipColor: "rgba(33, 33, 35, 0.08)",
+    route: "/previous-year-questions",
   },
 ];
 

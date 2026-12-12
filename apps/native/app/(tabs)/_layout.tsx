@@ -2,7 +2,14 @@ import { Ionicons } from "@expo/vector-icons";
 import * as Haptics from "expo-haptics";
 import { Tabs, useSegments } from "expo-router";
 import { memo, useCallback, useEffect, useMemo, useState } from "react";
-import { type ColorValue, StyleSheet, useWindowDimensions, View } from "react-native";
+import {
+  Pressable,
+  type ColorValue,
+  type PressableProps,
+  StyleSheet,
+  useWindowDimensions,
+  View,
+} from "react-native";
 import {
   Gesture,
   GestureDetector,
@@ -224,6 +231,15 @@ export default function TabLayout() {
       lazy: false,
       freezeOnBlur: true,
       animation: "shift" as const,
+      tabBarButton: (props: PressableProps) => (
+        <Pressable
+          {...props}
+          android_ripple={{
+            color: "rgba(21, 21, 21, 0.12)",
+            radius: 22,
+          }}
+        />
+      ),
       tabBarActiveTintColor: colors.primary,
       tabBarInactiveTintColor: colors.inkMuted,
       tabBarStyle: {
