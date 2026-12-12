@@ -5,6 +5,7 @@ import { StatusBar } from "expo-status-bar";
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import {
   ActivityIndicator,
+  type LayoutChangeEvent,
   Linking,
   Modal,
   Platform,
@@ -15,6 +16,12 @@ import {
   Text,
   View,
 } from "react-native";
+import Animated, {
+  Easing,
+  useAnimatedStyle,
+  useSharedValue,
+  withTiming,
+} from "react-native-reanimated";
 import { useSafeAreaInsets } from "react-native-safe-area-context";
 import { WebView, type WebViewMessageEvent } from "react-native-webview";
 
@@ -40,6 +47,7 @@ const BOARD_URLS = {
 const SAVED_IDS_QUERY_KEY = ["notices", "saved-ids"] as const;
 const CACHE_QUERY_KEY = ["notices", "cache"] as const;
 const COLLEGE_QUERY_KEY = ["notices", "college"] as const;
+const TAB_EASING = Easing.bezier(0.22, 1, 0.36, 1);
 
 // shortcut: extract visible notice links from the current page HTML; upgrade to a source API if either site changes its markup.
 function parseCollegeNotices(html: string): NoticeItem[] {
@@ -153,6 +161,49 @@ export default function NoticesScreen() {
   const [pdfEngineReady, setPdfEngineReady] = useState(false);
   const [viewerReloadKey, setViewerReloadKey] = useState(0);
   const [downloadingId, setDownloadingId] = useState<string | null>(null);
+
+  // Sliding pill tab indicator & panel enter animations
+  const [tabLayouts, setTabLayouts] = useState<
+    Partial<Record<NoticeBoard, { x: number; width: number }>>
+  >({});
+  const indicatorX = useSharedValue(0);
+  const indicatorW = useSharedValue(0);
+  const panelOpacity = useSharedValue(1);
+  const panelTranslateY = useSharedValue(0);
+
+  const handleTabLayout = useCallback(
+    (board: NoticeBoard) => (event: LayoutChangeEvent) => {
+      const { x, width } = event.nativeEvent.layout;
+      setTabLayouts((prev) => {
+        if (prev[board]?.x === x && prev[board]?.width === width) return prev;
+        return { ...prev, [board]: { x, width } };
+      });
+    },
+    [],
+  );
+
+  useEffect(() => {
+    const target = tabLayouts[activeBoard];
+    if (!target) return;
+    if (indicatorW.value === 0) {
+      indicatorX.value = target.x;
+      indicatorW.value = target.width;
+      return;
+    }
+    indicatorX.value = withTiming(target.x, { duration: 240, easing: TAB_EASING });
+    indicatorW.value = withTiming(target.width, { duration: 240, easing: TAB_EASING });
+  }, [activeBoard, indicatorW, indicatorX, tabLayouts]);
+
+  const indicatorAnimatedStyle = useAnimatedStyle(() => ({
+    transform: [{ translateX: indicatorX.value }],
+    width: indicatorW.value,
+    opacity: indicatorW.value > 0 ? 1 : 0,
+  }));
+
+  const panelAnimatedStyle = useAnimatedStyle(() => ({
+    opacity: panelOpacity.value,
+    transform: [{ translateY: panelTranslateY.value }],
+  }));
 
   const cacheQuery = useQuery({
     queryKey: CACHE_QUERY_KEY,
@@ -289,11 +340,19 @@ export default function NoticesScreen() {
     }, 2200);
   }, []);
 
-  const handleSelectBoard = useCallback((board: NoticeBoard) => {
-    void Haptics.selectionAsync().catch(() => {});
-    setActiveBoard(board);
-    setPage(0);
-  }, []);
+  const handleSelectBoard = useCallback(
+    (board: NoticeBoard) => {
+      if (board === activeBoard) return;
+      void Haptics.selectionAsync().catch(() => {});
+      setActiveBoard(board);
+      setPage(0);
+      panelOpacity.value = 0;
+      panelTranslateY.value = 8;
+      panelOpacity.value = withTiming(1, { duration: 240, easing: TAB_EASING });
+      panelTranslateY.value = withTiming(0, { duration: 240, easing: TAB_EASING });
+    },
+    [activeBoard, panelOpacity, panelTranslateY],
+  );
 
   const handleToggleSavedFilter = useCallback(() => {
     void Haptics.selectionAsync().catch(() => {});
@@ -485,43 +544,45 @@ export default function NoticesScreen() {
       {/* Centered Pill Switcher (University / College) */}
       <View style={styles.switcherWrap}>
         <View style={styles.switcherTrack} accessibilityRole="tablist">
-          <Pressable
-            accessibilityRole="tab"
-            accessibilityState={{ selected: isUniversity }}
-            onPress={() => handleSelectBoard("university")}
-            style={[
-              styles.switcherTab,
-              isUniversity ? styles.switcherTabActive : null,
-            ]}
-          >
-            <Text
-              style={[
-                styles.switcherTabText,
-                isUniversity ? styles.switcherTabTextActive : null,
-              ]}
+          <View style={styles.switcherTrackInner}>
+            <Animated.View
+              pointerEvents="none"
+              style={[styles.tabIndicator, indicatorAnimatedStyle]}
+            />
+            <Pressable
+              accessibilityRole="tab"
+              accessibilityState={{ selected: isUniversity }}
+              onLayout={handleTabLayout("university")}
+              onPress={() => handleSelectBoard("university")}
+              style={styles.switcherTab}
             >
-              UNIVERSITY
-            </Text>
-          </Pressable>
+              <Text
+                style={[
+                  styles.switcherTabText,
+                  isUniversity ? styles.switcherTabTextActive : null,
+                ]}
+              >
+                UNIVERSITY
+              </Text>
+            </Pressable>
 
-          <Pressable
-            accessibilityRole="tab"
-            accessibilityState={{ selected: !isUniversity }}
-            onPress={() => handleSelectBoard("college")}
-            style={[
-              styles.switcherTab,
-              !isUniversity ? styles.switcherTabActive : null,
-            ]}
-          >
-            <Text
-              style={[
-                styles.switcherTabText,
-                !isUniversity ? styles.switcherTabTextActive : null,
-              ]}
+            <Pressable
+              accessibilityRole="tab"
+              accessibilityState={{ selected: !isUniversity }}
+              onLayout={handleTabLayout("college")}
+              onPress={() => handleSelectBoard("college")}
+              style={styles.switcherTab}
             >
-              COLLEGE
-            </Text>
-          </Pressable>
+              <Text
+                style={[
+                  styles.switcherTabText,
+                  !isUniversity ? styles.switcherTabTextActive : null,
+                ]}
+              >
+                COLLEGE
+              </Text>
+            </Pressable>
+          </View>
         </View>
       </View>
 
@@ -542,133 +603,145 @@ export default function NoticesScreen() {
           />
         }
       >
-        <View style={styles.sectionHeader}>
-          <Text style={styles.sectionTitle}>
-            {savedOnly ? `SAVED · ${boardHeading}` : boardHeading}
-          </Text>
-          <View style={[styles.countPill, { backgroundColor: countBadgeBg }]}>
-            <Text style={styles.countPillText}>{countText}</Text>
+        <Animated.View style={[styles.panelSection, panelAnimatedStyle]}>
+          <View style={styles.sectionHeader}>
+            <Text style={styles.sectionTitle}>
+              {savedOnly ? `SAVED · ${boardHeading}` : boardHeading}
+            </Text>
+            <View style={[styles.countPill, { backgroundColor: countBadgeBg }]}>
+              <Text style={styles.countPillText}>{countText}</Text>
+            </View>
           </View>
-        </View>
 
-        {isBoardLoading ? (
-          <View style={styles.emptyCard}>
-            <ActivityIndicator size="small" color={colors.primary} />
-            <Text style={styles.emptyTitle}>Loading official notices…</Text>
-          </View>
-        ) : isBoardError ? (
-          <View style={styles.emptyCard}>
-            <Ionicons name="cloud-offline-outline" size={24} color={colors.inkMuted} />
-            <Text style={styles.emptyTitle}>Could not load notices</Text>
-            <Text style={styles.emptySubtitle}>
-              Pull down to retry when your connection is back.
-            </Text>
-          </View>
-        ) : visibleNotices.length === 0 ? (
-          <View style={styles.emptyCard}>
-            <Ionicons name="bookmark-outline" size={24} color={colors.inkMuted} />
-            <Text style={styles.emptyTitle}>
-              {savedOnly ? "No saved notices in this board" : "No notices found"}
-            </Text>
-            <Text style={styles.emptySubtitle}>
-              {savedOnly
-                ? "Bookmark a circular to keep it pinned here for quick access."
-                : "Pull down to check for new circulars."}
-            </Text>
-          </View>
-        ) : (
-          <View style={styles.cardsList}>
-            {pageNotices.map((notice) => {
-              const isSaved = savedIds.includes(notice.id);
-              return (
-                <View key={notice.id} style={styles.noticeCard}>
-                  <View style={styles.cardTopRow}>
-                    <View
-                      style={[
-                        styles.categoryPill,
-                        { backgroundColor: notice.categoryStyle.bg },
-                      ]}
-                    >
-                      <Text
+          {isBoardLoading ? (
+            <View style={styles.emptyCard}>
+              <ActivityIndicator size="small" color={colors.primary} />
+              <Text style={styles.emptyTitle}>Loading official notices…</Text>
+            </View>
+          ) : isBoardError ? (
+            <View style={styles.emptyCard}>
+              <Ionicons name="cloud-offline-outline" size={24} color={colors.inkMuted} />
+              <Text style={styles.emptyTitle}>Could not load notices</Text>
+              <Text style={styles.emptySubtitle}>
+                Pull down to retry when your connection is back.
+              </Text>
+            </View>
+          ) : visibleNotices.length === 0 ? (
+            <View style={styles.emptyCard}>
+              <Ionicons name="bookmark-outline" size={24} color={colors.inkMuted} />
+              <Text style={styles.emptyTitle}>
+                {savedOnly ? "No saved notices in this board" : "No notices found"}
+              </Text>
+              <Text style={styles.emptySubtitle}>
+                {savedOnly
+                  ? "Bookmark a circular to keep it pinned here for quick access."
+                  : "Pull down to check for new circulars."}
+              </Text>
+            </View>
+          ) : (
+            <View style={styles.cardsStack}>
+              {pageNotices.map((notice, index) => {
+                const isSaved = savedIds.includes(notice.id);
+                const isFirst = index === 0;
+                const isLast = index === pageNotices.length - 1;
+                return (
+                  <View
+                    key={notice.id}
+                    style={[
+                      styles.noticeCard,
+                      !isFirst ? styles.noticeCardOverlap : null,
+                      isFirst ? styles.noticeCardFirst : null,
+                      isLast ? styles.noticeCardLast : null,
+                    ]}
+                  >
+                    <View style={styles.cardTopRow}>
+                      <View
                         style={[
-                          styles.categoryPillText,
-                          { color: notice.categoryStyle.text },
+                          styles.categoryPill,
+                          { backgroundColor: notice.categoryStyle.bg },
                         ]}
                       >
-                        {notice.category}
-                      </Text>
+                        <Text
+                          style={[
+                            styles.categoryPillText,
+                            { color: notice.categoryStyle.text },
+                          ]}
+                        >
+                          {notice.category}
+                        </Text>
+                      </View>
+                      {notice.date ? (
+                        <Text style={styles.dateText}>{notice.date}</Text>
+                      ) : null}
                     </View>
-                    {notice.date ? (
-                      <Text style={styles.dateText}>{notice.date}</Text>
-                    ) : null}
-                  </View>
 
-                  <Text style={styles.cardTitle}>{notice.title}</Text>
-                  <Text style={styles.cardSummary}>{notice.summary}</Text>
+                    <Text style={styles.cardTitle}>{notice.title}</Text>
+                    <Text style={styles.cardSummary}>{notice.summary}</Text>
 
-                  <View style={styles.cardFooter}>
-                    <Text style={styles.issuerText}>{notice.issuer}</Text>
-                    <View style={styles.cardActions}>
-                      <Pressable
-                        accessibilityRole="button"
-                        accessibilityLabel="Download PDF"
-                        disabled={downloadingId === notice.id}
-                        onPress={() => void handleDownloadPdf(notice)}
-                        hitSlop={8}
-                        style={styles.bookmarkMiniBtn}
-                      >
-                        {downloadingId === notice.id ? (
-                          <ActivityIndicator size={15} color={colors.primary} />
-                        ) : (
+                    <View style={styles.cardFooter}>
+                      <Text style={styles.issuerText}>{notice.issuer}</Text>
+                      <View style={styles.cardActions}>
+                        <Pressable
+                          accessibilityRole="button"
+                          accessibilityLabel="Download PDF"
+                          disabled={downloadingId === notice.id}
+                          onPress={() => void handleDownloadPdf(notice)}
+                          hitSlop={8}
+                          style={styles.bookmarkMiniBtn}
+                        >
+                          {downloadingId === notice.id ? (
+                            <ActivityIndicator size={15} color={colors.primary} />
+                          ) : (
+                            <Ionicons
+                              name="download-outline"
+                              size={17}
+                              color={colors.inkMuted}
+                            />
+                          )}
+                        </Pressable>
+
+                        <Pressable
+                          accessibilityRole="button"
+                          accessibilityLabel={
+                            isSaved ? "Remove bookmark" : "Bookmark notice"
+                          }
+                          onPress={() => handleToggleBookmark(notice.id)}
+                          hitSlop={8}
+                          style={styles.bookmarkMiniBtn}
+                        >
                           <Ionicons
-                            name="download-outline"
-                            size={17}
-                            color={colors.inkMuted}
+                            name={isSaved ? "bookmark" : "bookmark-outline"}
+                            size={16}
+                            color={isSaved ? colors.primary : colors.inkMuted}
                           />
-                        )}
-                      </Pressable>
+                        </Pressable>
 
-                      <Pressable
-                        accessibilityRole="button"
-                        accessibilityLabel={
-                          isSaved ? "Remove bookmark" : "Bookmark notice"
-                        }
-                        onPress={() => handleToggleBookmark(notice.id)}
-                        hitSlop={8}
-                        style={styles.bookmarkMiniBtn}
-                      >
-                        <Ionicons
-                          name={isSaved ? "bookmark" : "bookmark-outline"}
-                          size={16}
-                          color={isSaved ? colors.primary : colors.inkMuted}
-                        />
-                      </Pressable>
-
-                      <Pressable
-                        accessibilityRole="button"
-                        onPress={() => {
-                          setViewerLoading(true);
-                          setViewingNotice(notice);
-                        }}
-                        style={({ pressed }) => [
-                          styles.viewCircularBtn,
-                          pressed ? styles.viewCircularBtnPressed : null,
-                        ]}
-                      >
-                        <Text style={styles.viewCircularText}>View Circular</Text>
-                        <Ionicons
-                          name="arrow-forward"
-                          size={16}
-                          color={colors.ink}
-                        />
-                      </Pressable>
+                        <Pressable
+                          accessibilityRole="button"
+                          onPress={() => {
+                            setViewerLoading(true);
+                            setViewingNotice(notice);
+                          }}
+                          style={({ pressed }) => [
+                            styles.viewCircularBtn,
+                            pressed ? styles.viewCircularBtnPressed : null,
+                          ]}
+                        >
+                          <Text style={styles.viewCircularText}>View Circular</Text>
+                          <Ionicons
+                            name="arrow-forward"
+                            size={16}
+                            color={colors.ink}
+                          />
+                        </Pressable>
+                      </View>
                     </View>
                   </View>
-                </View>
-              );
-            })}
-          </View>
-        )}
+                );
+              })}
+            </View>
+          )}
+        </Animated.View>
 
         {visibleNotices.length > 10 ? (
           <View style={styles.pagination}>
@@ -943,33 +1016,42 @@ const styles = StyleSheet.create({
     alignItems: "center",
   },
   switcherTrack: {
-    flexDirection: "row",
-    alignItems: "center",
     backgroundColor: colors.surface,
     borderWidth: 1,
     borderColor: colors.hairline,
     borderRadius: radii.full,
     padding: 4,
-    gap: 4,
     shadowColor: "#000000",
     shadowOffset: { width: 0, height: 1 },
     shadowOpacity: 0.05,
     shadowRadius: 3,
     elevation: 1,
   },
-  switcherTab: {
-    paddingHorizontal: 24,
-    paddingVertical: 8,
-    borderRadius: radii.full,
-    backgroundColor: "transparent",
+  switcherTrackInner: {
+    position: "relative",
+    flexDirection: "row",
+    alignItems: "center",
+    gap: 4,
   },
-  switcherTabActive: {
+  tabIndicator: {
+    position: "absolute",
+    top: 0,
+    bottom: 0,
+    left: 0,
+    borderRadius: radii.full,
     backgroundColor: colors.primary,
     shadowColor: "#000000",
     shadowOffset: { width: 0, height: 1 },
     shadowOpacity: 0.16,
     shadowRadius: 4,
     elevation: 2,
+  },
+  switcherTab: {
+    zIndex: 1,
+    paddingHorizontal: 24,
+    paddingVertical: 8,
+    borderRadius: radii.full,
+    backgroundColor: "transparent",
   },
   switcherTabText: {
     fontFamily: "Inter_600SemiBold",
@@ -1010,8 +1092,16 @@ const styles = StyleSheet.create({
     lineHeight: 14,
     color: colors.ink,
   },
-  cardsList: {
-    gap: 12,
+  panelSection: {
+    gap: 16,
+  },
+  cardsStack: {
+    borderRadius: radii.lg,
+    shadowColor: "#000000",
+    shadowOffset: { width: 0, height: 1 },
+    shadowOpacity: 0.04,
+    shadowRadius: 3,
+    elevation: 1,
   },
   pagination: {
     flexDirection: "row",
@@ -1047,16 +1137,21 @@ const styles = StyleSheet.create({
     width: "100%",
     overflow: "hidden",
     backgroundColor: colors.surface,
-    borderRadius: radii.lg,
     borderWidth: 1,
     borderColor: colors.hairline,
     padding: 16,
     gap: 8,
-    shadowColor: "#000000",
-    shadowOffset: { width: 0, height: 1 },
-    shadowOpacity: 0.04,
-    shadowRadius: 3,
-    elevation: 1,
+  },
+  noticeCardOverlap: {
+    marginTop: -1,
+  },
+  noticeCardFirst: {
+    borderTopLeftRadius: radii.lg,
+    borderTopRightRadius: radii.lg,
+  },
+  noticeCardLast: {
+    borderBottomLeftRadius: radii.lg,
+    borderBottomRightRadius: radii.lg,
   },
   cardTopRow: {
     flexDirection: "row",
@@ -1100,10 +1195,7 @@ const styles = StyleSheet.create({
     color: colors.inkSoft,
   },
   cardFooter: {
-    marginTop: 4,
-    paddingTop: 10,
-    borderTopWidth: 1,
-    borderTopColor: colors.hairline,
+    paddingTop: 8,
     flexDirection: "row",
     alignItems: "center",
     justifyContent: "space-between",
