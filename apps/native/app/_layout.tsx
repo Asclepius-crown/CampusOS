@@ -75,6 +75,10 @@ function StackLayout() {
           name="previous-year-questions"
           options={{ headerShown: true, title: "Previous Year Questions" }}
         />
+        <Stack.Screen
+          name="pyq-viewer"
+          options={{ headerShown: true, title: "Question Paper" }}
+        />
       </Stack.Protected>
       <Stack.Screen name="modal" options={{ headerShown: true, title: "Modal", presentation: "modal" }} />
     </Stack>

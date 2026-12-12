@@ -1,48 +1,77 @@
 import { Ionicons } from "@expo/vector-icons";
-import { useLocalSearchParams } from "expo-router";
-import { useState } from "react";
-import { Alert, Pressable, ScrollView, Text, View } from "react-native";
+import { useLocalSearchParams, useRouter } from "expo-router";
+import { useMemo, useState } from "react";
+import { Pressable, ScrollView, Text, TextInput, View } from "react-native";
 import { useSafeAreaInsets } from "react-native-safe-area-context";
 
 import { colors } from "@/constants/theme";
+import {
+  findPyqSubjectsForCourse,
+  getPyqSemesterGroups,
+  getPyqStats,
+  getPyqSubjectById,
+  searchPyqSubjects,
+  type NativePyqPaper,
+  type NativePyqSubject,
+} from "@/lib/beu-pyq";
 import { getStackedCardGroupStyle, getStackedCardStyle } from "@/utils/stacked-card";
 
-const questionGreen = colors.primary;
-const questionGreenDark = colors.ink;
-const questionGreenSoft = colors.surface;
-const questionBorder = colors.hairline;
-const questionMuted = colors.inkMuted;
-const questionRed = "#C93B3B";
-const questionRedSoft = "#FDE8E8";
-
-const filters = ["All", "Regular", "Backlog", "Other"] as const;
-type PaperType = "Regular" | "Backlog";
-
-const papers: { type: PaperType; date: string; size: string }[] = [
-  { type: "Regular", date: "Dec 2025", size: "3.2 MB" },
-  { type: "Regular", date: "Dec 2024", size: "2.9 MB" },
-  { type: "Regular", date: "Dec 2023", size: "3.1 MB" },
-  { type: "Backlog", date: "Jun 2023", size: "2.8 MB" },
-  { type: "Regular", date: "Dec 2022", size: "3.0 MB" },
-];
+const EXAM_FILTERS = ["All", "Regular", "Special", "Old Course", "Backlog"] as const;
 
 export default function PreviousYearQuestionsScreen() {
-  const { name, code } = useLocalSearchParams<{ name?: string; code?: string }>();
+  const router = useRouter();
   const insets = useSafeAreaInsets();
-  const [activeFilter, setActiveFilter] = useState<(typeof filters)[number]>("All");
+  const { courseId, name, code } = useLocalSearchParams<{
+    courseId?: string;
+    name?: string;
+    code?: string;
+  }>();
 
-  const visiblePapers = papers.filter(
-    (paper) =>
-      activeFilter === "All" ||
-      paper.type === activeFilter ||
-      (activeFilter === "Other" && !["Regular", "Backlog"].includes(paper.type)),
+  const hasCourseContext = Boolean(courseId || name || code);
+  const matchedSubjects = useMemo(
+    () =>
+      hasCourseContext
+        ? findPyqSubjectsForCourse({ courseId, code, name })
+        : [],
+    [hasCourseContext, courseId, code, name],
   );
 
-  const showUnavailableMessage = () => {
-    Alert.alert(
-      "Paper unavailable",
-      "The PDF for this examination paper has not been uploaded yet.",
+  const [browseAll, setBrowseAll] = useState(!hasCourseContext);
+  const [selectedSubjectId, setSelectedSubjectId] = useState<string | null>(null);
+  const [searchQuery, setSearchQuery] = useState("");
+  const [selectedSemGroup, setSelectedSemGroup] = useState<string>("All");
+  const [activeFilter, setActiveFilter] = useState<(typeof EXAM_FILTERS)[number]>("All");
+
+  const stats = useMemo(() => getPyqStats(), []);
+  const semesterGroups = useMemo(() => ["All", ...getPyqSemesterGroups()], []);
+
+  const selectedSubject: NativePyqSubject | null = useMemo(() => {
+    if (selectedSubjectId) {
+      return getPyqSubjectById(selectedSubjectId);
+    }
+    if (!browseAll && matchedSubjects.length > 0) {
+      return matchedSubjects[0];
+    }
+    return null;
+  }, [selectedSubjectId, browseAll, matchedSubjects]);
+
+  const browseResults = useMemo(
+    () => searchPyqSubjects(searchQuery, selectedSemGroup),
+    [searchQuery, selectedSemGroup],
+  );
+
+  const visiblePapers: NativePyqPaper[] = useMemo(() => {
+    if (!selectedSubject) return [];
+    return selectedSubject.papers.filter(
+      (paper) => activeFilter === "All" || paper.examType === activeFilter,
     );
+  }, [selectedSubject, activeFilter]);
+
+  const openPaper = (paper: NativePyqPaper) => {
+    router.push({
+      pathname: "/pyq-viewer",
+      params: { paperId: paper.id },
+    });
   };
 
   return (
@@ -60,6 +89,7 @@ export default function PreviousYearQuestionsScreen() {
         alignSelf: "center",
       }}
     >
+      {/* Top context / archive header */}
       <View
         style={{
           flexDirection: "row",
@@ -68,7 +98,7 @@ export default function PreviousYearQuestionsScreen() {
           padding: 14,
           borderRadius: 16,
           borderCurve: "continuous",
-          backgroundColor: questionGreenSoft,
+          backgroundColor: colors.surface,
         }}
       >
         <View
@@ -86,131 +116,347 @@ export default function PreviousYearQuestionsScreen() {
         </View>
         <View style={{ flex: 1 }}>
           <Text selectable style={{ fontSize: 15, fontWeight: "800", color: colors.ink }}>
-            {name || "Compiler Design"}
+            {selectedSubject
+              ? selectedSubject.name
+              : name || "BEU Question Papers"}
           </Text>
-          <Text selectable style={{ marginTop: 2, fontSize: 12.5, color: questionMuted }}>
-            {code || "CS-701"}
+          <Text selectable style={{ marginTop: 2, fontSize: 12.5, color: colors.inkMuted }}>
+            {selectedSubject
+              ? `${selectedSubject.code.toUpperCase()} · ${selectedSubject.semesterGroup} Sem · ${selectedSubject.papers.length} papers`
+              : hasCourseContext && !browseAll
+                ? `${code || "Course"} · No exact PYQ match`
+                : `${stats.subjectCount} subjects · ${stats.paperCount} papers (2012–2026)`}
           </Text>
         </View>
+        {(selectedSubjectId || (!browseAll && hasCourseContext)) && (
+          <Pressable
+            accessibilityRole="button"
+            onPress={() => {
+              setSelectedSubjectId(null);
+              setBrowseAll(true);
+              setActiveFilter("All");
+            }}
+            style={{
+              paddingHorizontal: 10,
+              paddingVertical: 6,
+              borderRadius: 999,
+              backgroundColor: colors.white,
+              borderWidth: 1,
+              borderColor: colors.hairline,
+            }}
+          >
+            <Text style={{ fontSize: 11.5, fontWeight: "700", color: colors.ink }}>
+              All Subjects
+            </Text>
+          </Pressable>
+        )}
       </View>
 
-      <ScrollView
-        horizontal
-        showsHorizontalScrollIndicator={false}
-        contentContainerStyle={{ gap: 8, paddingVertical: 2, paddingHorizontal: 2 }}
-        accessibilityRole="tablist"
-        accessibilityLabel="Filter by exam type"
-      >
-        {filters.map((filter) => {
-          const isActive = filter === activeFilter;
-
-          return (
-            <Pressable
-              key={filter}
-              accessibilityRole="button"
-              accessibilityState={{ selected: isActive }}
-              onPress={() => setActiveFilter(filter)}
-              style={{
-                paddingHorizontal: 18,
-                paddingVertical: 8,
-                borderWidth: 1,
-                borderColor: isActive ? questionGreen : questionBorder,
-                borderRadius: 999,
-                backgroundColor: isActive ? questionGreen : colors.white,
-                boxShadow: "0 2px 10px rgba(30, 80, 50, 0.08)",
-              }}
-            >
-              <Text
-                style={{
-                  fontSize: 13,
-                  fontWeight: "600",
-                  color: isActive ? colors.white : colors.ink,
-                }}
-              >
-                {filter}
-              </Text>
-            </Pressable>
-          );
-        })}
-      </ScrollView>
-
-      {visiblePapers.length > 0 ? (
-        <View
-          style={{
-            ...getStackedCardGroupStyle(),
-            borderWidth: 1,
-            borderColor: questionBorder,
-          }}
+      {/* If course had multiple matched PYQ subjects, let user switch */}
+      {!browseAll && matchedSubjects.length > 1 && (
+        <ScrollView
+          horizontal
+          showsHorizontalScrollIndicator={false}
+          contentContainerStyle={{ gap: 8, paddingVertical: 2 }}
         >
-          {visiblePapers.map((paper, index) => (
-            <View
-              key={`${paper.type}-${paper.date}`}
-              style={{
-                flexDirection: "row",
-                alignItems: "center",
-                gap: 12,
-                padding: 12,
-                backgroundColor: colors.white,
-                ...getStackedCardStyle(
-                  index === 0,
-                  index === visiblePapers.length - 1,
-                  undefined,
-                  questionBorder,
-                ),
-              }}
-            >
-              <View
+          {matchedSubjects.map((sub) => {
+            const isSelected = selectedSubject?.id === sub.id;
+            return (
+              <Pressable
+                key={sub.id}
+                onPress={() => {
+                  setSelectedSubjectId(sub.id);
+                  setActiveFilter("All");
+                }}
                 style={{
-                  width: 36,
-                  height: 40,
-                  alignItems: "center",
-                  justifyContent: "center",
-                  borderRadius: 8,
-                  backgroundColor: questionRedSoft,
+                  paddingHorizontal: 12,
+                  paddingVertical: 7,
+                  borderRadius: 999,
+                  borderWidth: 1,
+                  borderColor: isSelected ? colors.primary : colors.hairline,
+                  backgroundColor: isSelected ? colors.primary : colors.white,
                 }}
               >
-                <Ionicons name="document-outline" size={19} color={questionRed} />
-                <Text style={{ marginTop: -2, fontSize: 8, fontWeight: "800", color: questionRed }}>
-                  PDF
-                </Text>
-              </View>
-              <View style={{ flex: 1 }}>
-                <Text style={{ fontSize: 13.5, fontWeight: "800", color: colors.ink }}>
-                  End Sem Examination
-                </Text>
-                <Text style={{ marginTop: 3, fontSize: 11.5, color: questionMuted }}>
-                  {paper.type} · {paper.date} · {paper.size}
-                </Text>
-              </View>
-              <View style={{ flexDirection: "row", gap: 8 }}>
-                <Pressable
-                  accessibilityRole="button"
-                  accessibilityLabel={`View ${paper.date} examination paper`}
-                  onPress={showUnavailableMessage}
-                  hitSlop={6}
-                  style={{ padding: 3 }}
+                <Text
+                  style={{
+                    fontSize: 12,
+                    fontWeight: "600",
+                    color: isSelected ? colors.white : colors.ink,
+                  }}
                 >
-                  <Ionicons name="eye-outline" size={22} color={questionGreenDark} />
-                </Pressable>
+                  {sub.name} ({sub.papers.length})
+                </Text>
+              </Pressable>
+            );
+          })}
+        </ScrollView>
+      )}
+
+      {/* Selected Subject Papers View */}
+      {selectedSubject ? (
+        <>
+          <ScrollView
+            horizontal
+            showsHorizontalScrollIndicator={false}
+            contentContainerStyle={{ gap: 8, paddingVertical: 2, paddingHorizontal: 2 }}
+            accessibilityRole="tablist"
+            accessibilityLabel="Filter by exam type"
+          >
+            {EXAM_FILTERS.map((filter) => {
+              const isActive = filter === activeFilter;
+              return (
                 <Pressable
+                  key={filter}
                   accessibilityRole="button"
-                  accessibilityLabel={`Download ${paper.date} examination paper`}
-                  onPress={showUnavailableMessage}
-                  hitSlop={6}
-                  style={{ padding: 3 }}
+                  accessibilityState={{ selected: isActive }}
+                  onPress={() => setActiveFilter(filter)}
+                  style={{
+                    paddingHorizontal: 16,
+                    paddingVertical: 8,
+                    borderWidth: 1,
+                    borderColor: isActive ? colors.primary : colors.hairline,
+                    borderRadius: 999,
+                    backgroundColor: isActive ? colors.primary : colors.white,
+                  }}
                 >
-                  <Ionicons name="download-outline" size={22} color={questionGreenDark} />
+                  <Text
+                    style={{
+                      fontSize: 13,
+                      fontWeight: "600",
+                      color: isActive ? colors.white : colors.ink,
+                    }}
+                  >
+                    {filter}
+                  </Text>
                 </Pressable>
-              </View>
+              );
+            })}
+          </ScrollView>
+
+          {visiblePapers.length > 0 ? (
+            <View
+              style={{
+                ...getStackedCardGroupStyle(),
+                borderWidth: 1,
+                borderColor: colors.hairline,
+              }}
+            >
+              {visiblePapers.map((paper, index) => (
+                <Pressable
+                  key={paper.id}
+                  accessibilityRole="button"
+                  accessibilityLabel={`View ${paper.examTitle}`}
+                  onPress={() => openPaper(paper)}
+                  style={{
+                    flexDirection: "row",
+                    alignItems: "center",
+                    gap: 12,
+                    padding: 13,
+                    backgroundColor: colors.white,
+                    ...getStackedCardStyle(
+                      index === 0,
+                      index === visiblePapers.length - 1,
+                      undefined,
+                      colors.hairline,
+                    ),
+                  }}
+                >
+                  <View
+                    style={{
+                      width: 40,
+                      height: 44,
+                      alignItems: "center",
+                      justifyContent: "center",
+                      borderRadius: 10,
+                      backgroundColor: colors.labelMint,
+                    }}
+                  >
+                    <Text style={{ fontSize: 12, fontWeight: "800", color: colors.ink }}>
+                      {paper.year ?? "PYQ"}
+                    </Text>
+                  </View>
+                  <View style={{ flex: 1 }}>
+                    <Text
+                      numberOfLines={2}
+                      style={{ fontSize: 13.5, fontWeight: "700", color: colors.ink }}
+                    >
+                      {paper.examTitle}
+                    </Text>
+                    <Text style={{ marginTop: 3, fontSize: 11.5, color: colors.inkMuted }}>
+                      {paper.examType}
+                      {paper.paperCode ? ` · Code ${paper.paperCode}` : ""}
+                      {paper.fullMarks ? ` · ${paper.fullMarks} Marks` : ""}
+                      {` · ${paper.structured.questions.length} Qs`}
+                    </Text>
+                  </View>
+                  <Ionicons name="chevron-forward" size={18} color={colors.inkMuted} />
+                </Pressable>
+              ))}
             </View>
-          ))}
-        </View>
+          ) : (
+            <View style={{ alignItems: "center", paddingVertical: 40 }}>
+              <Text style={{ fontSize: 13, color: colors.inkMuted }}>
+                No papers in this category.
+              </Text>
+            </View>
+          )}
+        </>
       ) : (
-        <View style={{ alignItems: "center", paddingVertical: 40 }}>
-          <Text style={{ fontSize: 13, color: questionMuted }}>
-            No papers in this category yet.
-          </Text>
-        </View>
+        /* Archive Search & Browse View */
+        <>
+          {hasCourseContext && !browseAll && matchedSubjects.length === 0 && (
+            <View
+              style={{
+                padding: 14,
+                borderRadius: 14,
+                backgroundColor: colors.white,
+                borderWidth: 1,
+                borderColor: colors.hairline,
+                gap: 8,
+              }}
+            >
+              <Text style={{ fontSize: 13.5, fontWeight: "700", color: colors.ink }}>
+                No direct PYQ match found for {name || code}
+              </Text>
+              <Text style={{ fontSize: 12.5, color: colors.inkMuted }}>
+                Search the full BEU archive below by subject name or 6-digit paper code.
+              </Text>
+            </View>
+          )}
+
+          <View
+            style={{
+              flexDirection: "row",
+              alignItems: "center",
+              gap: 10,
+              paddingHorizontal: 14,
+              paddingVertical: 10,
+              borderRadius: 14,
+              backgroundColor: colors.white,
+              borderWidth: 1,
+              borderColor: colors.hairline,
+            }}
+          >
+            <Ionicons name="search" size={18} color={colors.inkMuted} />
+            <TextInput
+              value={searchQuery}
+              onChangeText={setSearchQuery}
+              placeholder="Search subject or code (e.g. 105601, Physics)"
+              placeholderTextColor={colors.inkMuted}
+              style={{
+                flex: 1,
+                fontSize: 14,
+                color: colors.ink,
+                paddingVertical: 2,
+              }}
+              autoCapitalize="none"
+              autoCorrect={false}
+              clearButtonMode="while-editing"
+            />
+          </View>
+
+          <ScrollView
+            horizontal
+            showsHorizontalScrollIndicator={false}
+            contentContainerStyle={{ gap: 8, paddingVertical: 2 }}
+          >
+            {semesterGroups.map((group) => {
+              const isActive = group === selectedSemGroup;
+              return (
+                <Pressable
+                  key={group}
+                  onPress={() => setSelectedSemGroup(group)}
+                  style={{
+                    paddingHorizontal: 14,
+                    paddingVertical: 7,
+                    borderRadius: 999,
+                    borderWidth: 1,
+                    borderColor: isActive ? colors.primary : colors.hairline,
+                    backgroundColor: isActive ? colors.primary : colors.white,
+                  }}
+                >
+                  <Text
+                    style={{
+                      fontSize: 12.5,
+                      fontWeight: "600",
+                      color: isActive ? colors.white : colors.ink,
+                    }}
+                  >
+                    {group === "All" ? "All Semesters" : `${group} Sem`}
+                  </Text>
+                </Pressable>
+              );
+            })}
+          </ScrollView>
+
+          {browseResults.length > 0 ? (
+            <View
+              style={{
+                ...getStackedCardGroupStyle(),
+                borderWidth: 1,
+                borderColor: colors.hairline,
+              }}
+            >
+              {browseResults.map((sub, index) => (
+                <Pressable
+                  key={sub.id}
+                  accessibilityRole="button"
+                  onPress={() => {
+                    setSelectedSubjectId(sub.id);
+                    setActiveFilter("All");
+                  }}
+                  style={{
+                    flexDirection: "row",
+                    alignItems: "center",
+                    gap: 12,
+                    padding: 13,
+                    backgroundColor: colors.white,
+                    ...getStackedCardStyle(
+                      index === 0,
+                      index === browseResults.length - 1,
+                      undefined,
+                      colors.hairline,
+                    ),
+                  }}
+                >
+                  <View
+                    style={{
+                      paddingHorizontal: 8,
+                      paddingVertical: 6,
+                      borderRadius: 8,
+                      backgroundColor: colors.surface,
+                      minWidth: 58,
+                      alignItems: "center",
+                    }}
+                  >
+                    <Text style={{ fontSize: 11, fontWeight: "700", color: colors.ink }}>
+                      {sub.code.toUpperCase()}
+                    </Text>
+                  </View>
+                  <View style={{ flex: 1 }}>
+                    <Text
+                      numberOfLines={2}
+                      style={{ fontSize: 13.5, fontWeight: "700", color: colors.ink }}
+                    >
+                      {sub.name}
+                    </Text>
+                    <Text style={{ marginTop: 2, fontSize: 11.5, color: colors.inkMuted }}>
+                      {sub.semesterGroup} Sem · {sub.papers.length} paper
+                      {sub.papers.length === 1 ? "" : "s"}
+                    </Text>
+                  </View>
+                  <Ionicons name="chevron-forward" size={18} color={colors.inkMuted} />
+                </Pressable>
+              ))}
+            </View>
+          ) : (
+            <View style={{ alignItems: "center", paddingVertical: 40 }}>
+              <Text style={{ fontSize: 13, color: colors.inkMuted }}>
+                No subjects match "{searchQuery}".
+              </Text>
+            </View>
+          )}
+        </>
       )}
     </ScrollView>
   );

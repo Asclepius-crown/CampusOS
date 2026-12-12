@@ -207,6 +207,7 @@ export default function SubjectDetailsScreen() {
                 router.push({
                   pathname: "/previous-year-questions",
                   params: {
+                    ...(courseId ? { courseId } : {}),
                     name: name || "Compiler Design",
                     code: code || "CS-701",
                   },

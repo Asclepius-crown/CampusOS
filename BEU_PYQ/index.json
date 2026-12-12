@@ -1,0 +1,1137 @@
+{
+  "generatedAt": "2026-12-12T18:52:08.201Z",
+  "sourceUrl": "https://raw.githubusercontent.com/Beuconnect/beu-connect-content/main/BEUConnect_PYQ_structured.json",
+  "testVersion": "GITHUB_TEST_123",
+  "subjectCount": 141,
+  "paperCount": 558,
+  "subjects": [
+    {
+      "id": "phy--engineering-physics",
+      "code": "phy",
+      "name": "Engineering Physics",
+      "semesterGroup": "1st-2nd",
+      "bucket": "qp1",
+      "paperCount": 9
+    },
+    {
+      "id": "phy--engineering-physics-2",
+      "code": "phy",
+      "name": "Engineering Physics",
+      "semesterGroup": "1st-2nd",
+      "bucket": "qp1",
+      "paperCount": 9
+    },
+    {
+      "id": "math2--engineering-mathematics-ii",
+      "code": "math2",
+      "name": "Engineering Mathematics - II",
+      "semesterGroup": "1st-2nd",
+      "bucket": "qp1",
+      "paperCount": 5
+    },
+    {
+      "id": "pps--programming-for-problem-solving",
+      "code": "pps",
+      "name": "Programming for Problem Solving",
+      "semesterGroup": "1st-2nd",
+      "bucket": "qp1",
+      "paperCount": 9
+    },
+    {
+      "id": "eme--elements-of-mechanical-engineering",
+      "code": "eme",
+      "name": "Elements of Mechanical Engineering",
+      "semesterGroup": "1st-2nd",
+      "bucket": "qp1",
+      "paperCount": 6
+    },
+    {
+      "id": "100211--workshop",
+      "code": "100211",
+      "name": "Workshop",
+      "semesterGroup": "1st-2nd",
+      "bucket": "qp1",
+      "paperCount": 1
+    },
+    {
+      "id": "100206--workshop-practices",
+      "code": "100206",
+      "name": "Workshop Practices",
+      "semesterGroup": "1st-2nd",
+      "bucket": "qp1",
+      "paperCount": 11
+    },
+    {
+      "id": "electronics--basic-electronics",
+      "code": "electronics",
+      "name": "Basic Electronics",
+      "semesterGroup": "1st-2nd",
+      "bucket": "qp1",
+      "paperCount": 7
+    },
+    {
+      "id": "bee--basic-electrical-engineering",
+      "code": "bee",
+      "name": "Basic Electrical Engineering",
+      "semesterGroup": "1st-2nd",
+      "bucket": "qp1",
+      "paperCount": 10
+    },
+    {
+      "id": "bee--basic-electrical-engineering-2",
+      "code": "bee",
+      "name": "Basic Electrical Engineering",
+      "semesterGroup": "1st-2nd",
+      "bucket": "qp1",
+      "paperCount": 10
+    },
+    {
+      "id": "che--engineering-chemistry",
+      "code": "che",
+      "name": "Engineering Chemistry",
+      "semesterGroup": "1st-2nd",
+      "bucket": "qp1",
+      "paperCount": 10
+    },
+    {
+      "id": "che--engineering-chemistry-2",
+      "code": "che",
+      "name": "Engineering Chemistry",
+      "semesterGroup": "1st-2nd",
+      "bucket": "qp1",
+      "paperCount": 10
+    },
+    {
+      "id": "eng--communicative-english",
+      "code": "eng",
+      "name": "Communicative English",
+      "semesterGroup": "1st-2nd",
+      "bucket": "qp1",
+      "paperCount": 10
+    },
+    {
+      "id": "egd--engineering-graphics-design",
+      "code": "egd",
+      "name": "Engineering Graphics & Design",
+      "semesterGroup": "1st-2nd",
+      "bucket": "qp1",
+      "paperCount": 10
+    },
+    {
+      "id": "egd--engineering-graphics-design-2",
+      "code": "egd",
+      "name": "Engineering Graphics & Design",
+      "semesterGroup": "1st-2nd",
+      "bucket": "qp1",
+      "paperCount": 10
+    },
+    {
+      "id": "pp--python-programming",
+      "code": "pp",
+      "name": "Python Programming",
+      "semesterGroup": "1st-2nd",
+      "bucket": "qp1",
+      "paperCount": 2
+    },
+    {
+      "id": "iwd--introduction-to-web-design",
+      "code": "iwd",
+      "name": "Introduction to Web Design",
+      "semesterGroup": "1st-2nd",
+      "bucket": "qp1",
+      "paperCount": 2
+    },
+    {
+      "id": "mechanics--engineering-mechanics",
+      "code": "mechanics",
+      "name": "Engineering Mechanics",
+      "semesterGroup": "1st-2nd",
+      "bucket": "qp1",
+      "paperCount": 6
+    },
+    {
+      "id": "math1--engineering-mathematics-i",
+      "code": "math1",
+      "name": "Engineering Mathematics -I",
+      "semesterGroup": "1st-2nd",
+      "bucket": "qp1",
+      "paperCount": 7
+    },
+    {
+      "id": "itw--it-workshop",
+      "code": "itw",
+      "name": "IT Workshop",
+      "semesterGroup": "1st-2nd",
+      "bucket": "qp1",
+      "paperCount": 1
+    },
+    {
+      "id": "anacom--analog-communication",
+      "code": "anacom",
+      "name": "Analog Communication",
+      "semesterGroup": "3rd-4th",
+      "bucket": "qp2",
+      "paperCount": 2
+    },
+    {
+      "id": "adcom--analog-and-digital-communication-system",
+      "code": "adcom",
+      "name": "Analog and Digital Communication System",
+      "semesterGroup": "3rd-4th",
+      "bucket": "qp2",
+      "paperCount": 4
+    },
+    {
+      "id": "ath--applied-thermodynamics",
+      "code": "ath",
+      "name": "Applied Thermodynamics",
+      "semesterGroup": "3rd-4th",
+      "bucket": "qp2",
+      "paperCount": 2
+    },
+    {
+      "id": "automan--automation-in-manufacturing",
+      "code": "automan",
+      "name": "Automation in Manufacturing",
+      "semesterGroup": "3rd-4th",
+      "bucket": "qp2",
+      "paperCount": 2
+    },
+    {
+      "id": "105501--artificial-intelligence",
+      "code": "105501",
+      "name": "Artificial Intelligence",
+      "semesterGroup": "3rd-4th",
+      "bucket": "qp2",
+      "paperCount": 5
+    },
+    {
+      "id": "103302--analog-electronics",
+      "code": "103302",
+      "name": "Analog Electronics",
+      "semesterGroup": "3rd-4th",
+      "bucket": "qp2",
+      "paperCount": 1
+    },
+    {
+      "id": "analog--analog-circuits",
+      "code": "analog",
+      "name": "Analog Circuits",
+      "semesterGroup": "3rd-4th",
+      "bucket": "qp2",
+      "paperCount": 5
+    },
+    {
+      "id": "be--basic-electronics-engineering",
+      "code": "be",
+      "name": "BASIC ELECTRONICS ENGINEERING",
+      "semesterGroup": "3rd-4th",
+      "bucket": "qp2",
+      "paperCount": 5
+    },
+    {
+      "id": "100401--biology-for-engineers",
+      "code": "100401",
+      "name": "Biology for Engineers",
+      "semesterGroup": "3rd-4th",
+      "bucket": "qp2",
+      "paperCount": 4
+    },
+    {
+      "id": "105601--compiler-design",
+      "code": "105601",
+      "name": "Compiler Design",
+      "semesterGroup": "3rd-4th",
+      "bucket": "qp2",
+      "paperCount": 7
+    },
+    {
+      "id": "100708--biology-for-engineers",
+      "code": "100708",
+      "name": "Biology for Engineers",
+      "semesterGroup": "7th-8th",
+      "bucket": "qp2",
+      "paperCount": 3
+    },
+    {
+      "id": "100813--big-data-analytics",
+      "code": "100813",
+      "name": "BIG DATA ANALYTICS",
+      "semesterGroup": "7th-8th",
+      "bucket": "qp2",
+      "paperCount": 1
+    },
+    {
+      "id": "100601--biology-for-engineers",
+      "code": "100601",
+      "name": "BIOLOGY FOR ENGINEERS",
+      "semesterGroup": "6th-7th",
+      "bucket": "qp2",
+      "paperCount": 1
+    },
+    {
+      "id": "105614--web-and-internet-technology",
+      "code": "105614",
+      "name": "Web and internet technology",
+      "semesterGroup": "5th-6th",
+      "bucket": "qp2",
+      "paperCount": 3
+    },
+    {
+      "id": "cem--construction-engineering-and-management",
+      "code": "cem",
+      "name": "Construction Engineering and Management",
+      "semesterGroup": "3rd-4th",
+      "bucket": "qp2",
+      "paperCount": 2
+    },
+    {
+      "id": "101401--civil-engineering-societal-global-impact",
+      "code": "101401",
+      "name": "Civil Engineering- Societal & Global Impact",
+      "semesterGroup": "3rd-4th",
+      "bucket": "qp2",
+      "paperCount": 4
+    },
+    {
+      "id": "101407--mechanical-engineering",
+      "code": "101407",
+      "name": "Mechanical Engineering",
+      "semesterGroup": "3rd-4th",
+      "bucket": "qp2",
+      "paperCount": 2
+    },
+    {
+      "id": "cns--computer-networks-security",
+      "code": "cns",
+      "name": "COMPUTER NETWORKS & SECURITY",
+      "semesterGroup": "3rd-4th",
+      "bucket": "qp2",
+      "paperCount": 2
+    },
+    {
+      "id": "100802--control-systems-design",
+      "code": "100802",
+      "name": "CONTROL SYSTEMS DESIGN",
+      "semesterGroup": "7th-8th",
+      "bucket": "qp2",
+      "paperCount": 1
+    },
+    {
+      "id": "241807--sustainable-development",
+      "code": "241807",
+      "name": "SUSTAINABLE DEVELOPMENT",
+      "semesterGroup": "7th-8th",
+      "bucket": "qp2",
+      "paperCount": 1
+    },
+    {
+      "id": "241802--personal-management-and-industrial-relations",
+      "code": "241802",
+      "name": "PERSONAL MANAGEMENT AND INDUSTRIAL RELATIONS",
+      "semesterGroup": "7th-8th",
+      "bucket": "qp2",
+      "paperCount": 1
+    },
+    {
+      "id": "061810--multimedia-technology-and-application",
+      "code": "061810",
+      "name": "MULTIMEDIA TECHNOLOGY AND APPLICATION",
+      "semesterGroup": "7th-8th",
+      "bucket": "qp2",
+      "paperCount": 1
+    },
+    {
+      "id": "105816--embedded-systems",
+      "code": "105816",
+      "name": "EMBEDDED SYSTEMS",
+      "semesterGroup": "7th-8th",
+      "bucket": "qp2",
+      "paperCount": 1
+    },
+    {
+      "id": "105801--data-mining",
+      "code": "105801",
+      "name": "DATA MINING",
+      "semesterGroup": "7th-8th",
+      "bucket": "qp2",
+      "paperCount": 1
+    },
+    {
+      "id": "100817--cloud-computing",
+      "code": "100817",
+      "name": "CLOUD COMPUTING",
+      "semesterGroup": "7th-8th",
+      "bucket": "qp2",
+      "paperCount": 2
+    },
+    {
+      "id": "100816--bitcoin-and-crypto-currencies",
+      "code": "100816",
+      "name": "BITCOIN AND CRYPTO CURRENCIES",
+      "semesterGroup": "7th-8th",
+      "bucket": "qp2",
+      "paperCount": 1
+    },
+    {
+      "id": "105710--history-of-science-and-technology-in-india",
+      "code": "105710",
+      "name": "HISTORY OF SCIENCE AND TECHNOLOGY IN INDIA",
+      "semesterGroup": "7th-8th",
+      "bucket": "qp2",
+      "paperCount": 1
+    },
+    {
+      "id": "102705--automobile-engineering",
+      "code": "102705",
+      "name": "AUTOMOBILE ENGINEERING",
+      "semesterGroup": "7th-8th",
+      "bucket": "qp2",
+      "paperCount": 1
+    },
+    {
+      "id": "110729--artificial-neural-network",
+      "code": "110729",
+      "name": "ARTIFICIAL NEURAL NETWORK",
+      "semesterGroup": "7th-8th",
+      "bucket": "qp2",
+      "paperCount": 1
+    },
+    {
+      "id": "100704--electromagnetic-waves",
+      "code": "100704",
+      "name": "ELECTROMAGNETIC WAVES",
+      "semesterGroup": "7th-8th",
+      "bucket": "qp2",
+      "paperCount": 1
+    },
+    {
+      "id": "110715--computer-networks",
+      "code": "110715",
+      "name": "COMPUTER NETWORKS",
+      "semesterGroup": "7th-8th",
+      "bucket": "qp2",
+      "paperCount": 1
+    },
+    {
+      "id": "105705--internet-of-things",
+      "code": "105705",
+      "name": "INTERNET OF THINGS",
+      "semesterGroup": "7th-8th",
+      "bucket": "qp2",
+      "paperCount": 1
+    },
+    {
+      "id": "155701--deep-learning",
+      "code": "155701",
+      "name": "DEEP LEARNING",
+      "semesterGroup": "7th-8th",
+      "bucket": "qp2",
+      "paperCount": 1
+    },
+    {
+      "id": "100715--cyber-law-and-ethics",
+      "code": "100715",
+      "name": "CYBER LAW AND ETHICS",
+      "semesterGroup": "7th-8th",
+      "bucket": "qp2",
+      "paperCount": 1
+    },
+    {
+      "id": "105713--cyber-security",
+      "code": "105713",
+      "name": "CYBER SECURITY",
+      "semesterGroup": "7th-8th",
+      "bucket": "qp2",
+      "paperCount": 2
+    },
+    {
+      "id": "100713--soft-skills-and-interpersonal-communication",
+      "code": "100713",
+      "name": "Soft Skills and Interpersonal Communication",
+      "semesterGroup": "7th-8th",
+      "bucket": "qp2",
+      "paperCount": 2
+    },
+    {
+      "id": "105701--data-science",
+      "code": "105701",
+      "name": "Data Science",
+      "semesterGroup": "7th-8th",
+      "bucket": "qp2",
+      "paperCount": 1
+    },
+    {
+      "id": "155703--application-of-iot-in-robotics",
+      "code": "155703",
+      "name": "Application of IoT in Robotics",
+      "semesterGroup": "7th-8th",
+      "bucket": "qp2",
+      "paperCount": 1
+    },
+    {
+      "id": "104605--digital-cmos-vlsi-design",
+      "code": "104605",
+      "name": "DIGITAL CMOS VLSI DESIGN",
+      "semesterGroup": "5th-6th",
+      "bucket": "qp2",
+      "paperCount": 2
+    },
+    {
+      "id": "153603--image-and-video-processing",
+      "code": "153603",
+      "name": "IMAGE AND VIDEO PROCESSING",
+      "semesterGroup": "5th-6th",
+      "bucket": "qp2",
+      "paperCount": 1
+    },
+    {
+      "id": "105616--cryptography-and-network-security",
+      "code": "105616",
+      "name": "CRYPTOGRAPHY AND NETWORK SECURITY",
+      "semesterGroup": "5th-6th",
+      "bucket": "qp2",
+      "paperCount": 1
+    },
+    {
+      "id": "cs--control-systems",
+      "code": "cs",
+      "name": "CONTROL SYSTEMS",
+      "semesterGroup": "5th-6th",
+      "bucket": "qp2",
+      "paperCount": 5
+    },
+    {
+      "id": "105406--computer-networks",
+      "code": "105406",
+      "name": "Computer Networks",
+      "semesterGroup": "3rd-4th",
+      "bucket": "qp2",
+      "paperCount": 10
+    },
+    {
+      "id": "105401--computer-organization-architecture",
+      "code": "105401",
+      "name": "Computer Organization & Architecture",
+      "semesterGroup": "3rd-4th",
+      "bucket": "qp2",
+      "paperCount": 7
+    },
+    {
+      "id": "100602--computer-networks",
+      "code": "100602",
+      "name": "Computer Networks",
+      "semesterGroup": "3rd-4th",
+      "bucket": "qp2",
+      "paperCount": 9
+    },
+    {
+      "id": "cons--analysis-and-design-of-concrete-structure",
+      "code": "cons",
+      "name": "Analysis and Design of Concrete Structure",
+      "semesterGroup": "3rd-4th",
+      "bucket": "qp2",
+      "paperCount": 4
+    },
+    {
+      "id": "105403--design-and-analysis-of-algorithms",
+      "code": "105403",
+      "name": "Design and Analysis of Algorithms",
+      "semesterGroup": "3rd-4th",
+      "bucket": "qp2",
+      "paperCount": 7
+    },
+    {
+      "id": "105404--database-management-system",
+      "code": "105404",
+      "name": "Database Management System",
+      "semesterGroup": "3rd-4th",
+      "bucket": "qp2",
+      "paperCount": 6
+    },
+    {
+      "id": "104602--digital-communication",
+      "code": "104602",
+      "name": "Digital Communication",
+      "semesterGroup": "3rd-4th",
+      "bucket": "qp2",
+      "paperCount": 3
+    },
+    {
+      "id": "disaster--disaster-preparedness-amp-planning",
+      "code": "disaster",
+      "name": "Disaster Preparedness &amp; Planning",
+      "semesterGroup": "3rd-4th",
+      "bucket": "qp2",
+      "paperCount": 2
+    },
+    {
+      "id": "105403--digital-electronics",
+      "code": "105403",
+      "name": "Digital Electronics",
+      "semesterGroup": "3rd-4th",
+      "bucket": "qp2",
+      "paperCount": 6
+    },
+    {
+      "id": "digc--digital-circuits",
+      "code": "digc",
+      "name": "Digital Circuits",
+      "semesterGroup": "3rd-4th",
+      "bucket": "qp2",
+      "paperCount": 1
+    },
+    {
+      "id": "104601--computer-organization-and-architecture",
+      "code": "104601",
+      "name": "COMPUTER ORGANIZATION AND ARCHITECTURE",
+      "semesterGroup": "5th-6th",
+      "bucket": "qp2",
+      "paperCount": 1
+    },
+    {
+      "id": "105304--discrete-mathematics",
+      "code": "105304",
+      "name": "Discrete Mathematics",
+      "semesterGroup": "3rd-4th",
+      "bucket": "qp2",
+      "paperCount": 8
+    },
+    {
+      "id": "100303--object-oriented-programming-using-c",
+      "code": "100303",
+      "name": "Object Oriented Programming using C++",
+      "semesterGroup": "3rd-4th",
+      "bucket": "qp2",
+      "paperCount": 5
+    },
+    {
+      "id": "105301--digital-electronics",
+      "code": "105301",
+      "name": "Digital Electronics",
+      "semesterGroup": "3rd-4th",
+      "bucket": "qp2",
+      "paperCount": 6
+    },
+    {
+      "id": "105303--object-oriented-programming-using-java",
+      "code": "105303",
+      "name": "Object Oriented Programming Using Java",
+      "semesterGroup": "3rd-4th",
+      "bucket": "qp2",
+      "paperCount": 1
+    },
+    {
+      "id": "dom--dynamics-of-machinery",
+      "code": "dom",
+      "name": "Dynamics of Machinery",
+      "semesterGroup": "3rd-4th",
+      "bucket": "qp2",
+      "paperCount": 4
+    },
+    {
+      "id": "102601--design-of-machine-elements",
+      "code": "102601",
+      "name": "Design of Machine Elements",
+      "semesterGroup": "3rd-4th",
+      "bucket": "qp2",
+      "paperCount": 6
+    },
+    {
+      "id": "101603--design-of-steel-structures",
+      "code": "101603",
+      "name": "Design of Steel Structures",
+      "semesterGroup": "5th-6th",
+      "bucket": "qp3",
+      "paperCount": 5
+    },
+    {
+      "id": "105302--data-structure-and-algorithms",
+      "code": "105302",
+      "name": "Data Structure and Algorithms",
+      "semesterGroup": "5th-6th",
+      "bucket": "qp3",
+      "paperCount": 7
+    },
+    {
+      "id": "100606--digital-signal-processing",
+      "code": "100606",
+      "name": "Digital Signal Processing",
+      "semesterGroup": "5th-6th",
+      "bucket": "qp3",
+      "paperCount": 3
+    },
+    {
+      "id": "104604--electronics-instruments-and-measurement",
+      "code": "104604",
+      "name": "Electronics Instruments and Measurement",
+      "semesterGroup": "5th-6th",
+      "bucket": "qp3",
+      "paperCount": 1
+    },
+    {
+      "id": "100306--electrical-circuit-analysis",
+      "code": "100306",
+      "name": "Electrical Circuit Analysis",
+      "semesterGroup": "5th-6th",
+      "bucket": "qp3",
+      "paperCount": 5
+    },
+    {
+      "id": "103402--electrical-machine-ii",
+      "code": "103402",
+      "name": "Electrical Machine - II",
+      "semesterGroup": "5th-6th",
+      "bucket": "qp3",
+      "paperCount": 6
+    },
+    {
+      "id": "100310--engineering-mechanics",
+      "code": "100310",
+      "name": "Engineering Mechanics",
+      "semesterGroup": "5th-6th",
+      "bucket": "qp3",
+      "paperCount": 6
+    },
+    {
+      "id": "100307--electrical-machines-i",
+      "code": "100307",
+      "name": "Electrical Machines-I",
+      "semesterGroup": "5th-6th",
+      "bucket": "qp3",
+      "paperCount": 2
+    },
+    {
+      "id": "100308--electromagnetic-field-theory",
+      "code": "100308",
+      "name": "Electromagnetic Field Theory",
+      "semesterGroup": "5th-6th",
+      "bucket": "qp3",
+      "paperCount": 6
+    },
+    {
+      "id": "104404--electromagnetic-theory",
+      "code": "104404",
+      "name": "Electromagnetic Theory",
+      "semesterGroup": "5th-6th",
+      "bucket": "qp3",
+      "paperCount": 2
+    },
+    {
+      "id": "101502--environmental-engineering-1",
+      "code": "101502",
+      "name": "Environmental Engineering-1",
+      "semesterGroup": "5th-6th",
+      "bucket": "qp3",
+      "paperCount": 6
+    },
+    {
+      "id": "101605--environmental-engineering-ii",
+      "code": "101605",
+      "name": "Environmental Engineering-II",
+      "semesterGroup": "5th-6th",
+      "bucket": "qp3",
+      "paperCount": 5
+    },
+    {
+      "id": "102501--fluid-machinery",
+      "code": "102501",
+      "name": "Fluid Machinery",
+      "semesterGroup": "5th-6th",
+      "bucket": "qp3",
+      "paperCount": 5
+    },
+    {
+      "id": "101305--introduction-to-fluid-mechanics",
+      "code": "101305",
+      "name": "Introduction to Fluid Mechanics",
+      "semesterGroup": "5th-6th",
+      "bucket": "qp3",
+      "paperCount": 8
+    },
+    {
+      "id": "101303--universal-human-value",
+      "code": "101303",
+      "name": "Universal Human value",
+      "semesterGroup": "5th-6th",
+      "bucket": "qp3",
+      "paperCount": 1
+    },
+    {
+      "id": "105402--formal-language-automata-theory",
+      "code": "105402",
+      "name": "Formal language & automata theory",
+      "semesterGroup": "5th-6th",
+      "bucket": "qp3",
+      "paperCount": 7
+    },
+    {
+      "id": "101403--engineering-geology",
+      "code": "101403",
+      "name": "ENGINEERING GEOLOGY",
+      "semesterGroup": "5th-6th",
+      "bucket": "qp3",
+      "paperCount": 9
+    },
+    {
+      "id": "101606--geotechnical-engineering-ii",
+      "code": "101606",
+      "name": "Geotechnical Engineering - II",
+      "semesterGroup": "5th-6th",
+      "bucket": "qp3",
+      "paperCount": 2
+    },
+    {
+      "id": "101403--geotechnical-engineering-i",
+      "code": "101403",
+      "name": "Geotechnical Engineering - I",
+      "semesterGroup": "5th-6th",
+      "bucket": "qp3",
+      "paperCount": 6
+    },
+    {
+      "id": "100407--human-resource-development-and-organizational-behavior",
+      "code": "100407",
+      "name": "Human Resource Development and Organizational Behavior",
+      "semesterGroup": "5th-6th",
+      "bucket": "qp3",
+      "paperCount": 4
+    },
+    {
+      "id": "102502--heat-transfer",
+      "code": "102502",
+      "name": "HEAT TRANSFER",
+      "semesterGroup": "5th-6th",
+      "bucket": "qp3",
+      "paperCount": 2
+    },
+    {
+      "id": "101305--humanities-i-effective-technical-communication",
+      "code": "101305",
+      "name": "HUMANITIES-I (EFFECTIVE TECHNICAL COMMUNICATION)",
+      "semesterGroup": "3rd-4th",
+      "bucket": "qp3",
+      "paperCount": 1
+    },
+    {
+      "id": "105405--effective-technical-communication",
+      "code": "105405",
+      "name": "EFFECTIVE TECHNICAL COMMUNICATION",
+      "semesterGroup": "3rd-4th",
+      "bucket": "qp3",
+      "paperCount": 1
+    },
+    {
+      "id": "101504--hydraulic-engineering",
+      "code": "101504",
+      "name": "Hydraulic Engineering",
+      "semesterGroup": "5th-6th",
+      "bucket": "qp3",
+      "paperCount": 7
+    },
+    {
+      "id": "101505--hydrology-water-resources-engineering",
+      "code": "101505",
+      "name": "Hydrology & Water Resources Engineering",
+      "semesterGroup": "5th-6th",
+      "bucket": "qp3",
+      "paperCount": 5
+    },
+    {
+      "id": "102404--instrumentation-and-control",
+      "code": "102404",
+      "name": "INSTRUMENTATION AND CONTROL",
+      "semesterGroup": "5th-6th",
+      "bucket": "qp3",
+      "paperCount": 1
+    },
+    {
+      "id": "051529--introduction-to-java-programming-language",
+      "code": "051529",
+      "name": "INTRODUCTION TO JAVA PROGRAMMING LANGUAGE",
+      "semesterGroup": "5th-6th",
+      "bucket": "qp3",
+      "paperCount": 3
+    },
+    {
+      "id": "kom--kinematics-of-machinery",
+      "code": "kom",
+      "name": "Kinematics of Machinery",
+      "semesterGroup": "5th-6th",
+      "bucket": "qp3",
+      "paperCount": 2
+    },
+    {
+      "id": "104503--linear-control-system",
+      "code": "104503",
+      "name": "Linear Control System",
+      "semesterGroup": "5th-6th",
+      "bucket": "qp3",
+      "paperCount": 2
+    },
+    {
+      "id": "lint--linear-integrated-circuits-and-applications",
+      "code": "lint",
+      "name": "Linear Integrated Circuits and Applications",
+      "semesterGroup": "5th-6th",
+      "bucket": "qp3",
+      "paperCount": 3
+    },
+    {
+      "id": "math3--mathematics-iii-pde-probability-statistics",
+      "code": "math3",
+      "name": "Mathematics III (PDE, Probability & Statistics)",
+      "semesterGroup": "7th-8th",
+      "bucket": "qp4",
+      "paperCount": 7
+    },
+    {
+      "id": "mantech--manufacturing-technology",
+      "code": "mantech",
+      "name": "Manufacturing Technology",
+      "semesterGroup": "7th-8th",
+      "bucket": "qp4",
+      "paperCount": 3
+    },
+    {
+      "id": "110601--measurements-and-instrumentation",
+      "code": "110601",
+      "name": "Measurements and Instrumentation",
+      "semesterGroup": "7th-8th",
+      "bucket": "qp4",
+      "paperCount": 3
+    },
+    {
+      "id": "mam--microprocessor-and-microcontroller",
+      "code": "mam",
+      "name": "Microprocessor and Microcontroller",
+      "semesterGroup": "7th-8th",
+      "bucket": "qp4",
+      "paperCount": 2
+    },
+    {
+      "id": "mats--material-science",
+      "code": "mats",
+      "name": "Material Science",
+      "semesterGroup": "7th-8th",
+      "bucket": "qp4",
+      "paperCount": 3
+    },
+    {
+      "id": "micro--microprocessors",
+      "code": "micro",
+      "name": "Microprocessors",
+      "semesterGroup": "7th-8th",
+      "bucket": "qp4",
+      "paperCount": 4
+    },
+    {
+      "id": "mom--mechanics-of-materials",
+      "code": "mom",
+      "name": "Mechanics of Materials",
+      "semesterGroup": "7th-8th",
+      "bucket": "qp4",
+      "paperCount": 4
+    },
+    {
+      "id": "105606--introduction-to-java-programming-language",
+      "code": "105606",
+      "name": "INTRODUCTION TO JAVA PROGRAMMING LANGUAGE",
+      "semesterGroup": "7th-8th",
+      "bucket": "qp4",
+      "paperCount": 2
+    },
+    {
+      "id": "105602--machine-learning",
+      "code": "105602",
+      "name": "Machine Learning",
+      "semesterGroup": "7th-8th",
+      "bucket": "qp4",
+      "paperCount": 4
+    },
+    {
+      "id": "105305--operating-system",
+      "code": "105305",
+      "name": "Operating System",
+      "semesterGroup": "7th-8th",
+      "bucket": "qp4",
+      "paperCount": 6
+    },
+    {
+      "id": "network--network-theory",
+      "code": "network",
+      "name": "Network Theory",
+      "semesterGroup": "7th-8th",
+      "bucket": "qp4",
+      "paperCount": 2
+    },
+    {
+      "id": "pe--power-electronics",
+      "code": "pe",
+      "name": "POWER ELECTRONICS",
+      "semesterGroup": "7th-8th",
+      "bucket": "qp4",
+      "paperCount": 5
+    },
+    {
+      "id": "power1--power-system-i",
+      "code": "power1",
+      "name": "POWER SYSTEM-I",
+      "semesterGroup": "7th-8th",
+      "bucket": "qp4",
+      "paperCount": 5
+    },
+    {
+      "id": "power2--power-system-ii",
+      "code": "power2",
+      "name": "POWER SYSTEM-II",
+      "semesterGroup": "5th-6th",
+      "bucket": "qp4",
+      "paperCount": 6
+    },
+    {
+      "id": "100508--professional-skill-development",
+      "code": "100508",
+      "name": "Professional Skill Development",
+      "semesterGroup": "5th-6th",
+      "bucket": "qp4",
+      "paperCount": 4
+    },
+    {
+      "id": "155604--ai-ethics",
+      "code": "155604",
+      "name": "AI & ETHICS",
+      "semesterGroup": "7th-8th",
+      "bucket": "qp4",
+      "paperCount": 1
+    },
+    {
+      "id": "155603--ad-hoc-sensor-networks",
+      "code": "155603",
+      "name": "Ad Hoc & Sensor Networks",
+      "semesterGroup": "7th-8th",
+      "bucket": "qp4",
+      "paperCount": 1
+    },
+    {
+      "id": "155609--introduction-to-industry-4-0",
+      "code": "155609",
+      "name": "INTRODUCTION TO INDUSTRY 4.0",
+      "semesterGroup": "7th-8th",
+      "bucket": "qp4",
+      "paperCount": 1
+    },
+    {
+      "id": "100311--engineering-mathematics-iii-differential-calculus",
+      "code": "100311",
+      "name": "Engineering Mathematics - III(DIFFERENTIAL CALCULUS)",
+      "semesterGroup": "7th-8th",
+      "bucket": "qp4",
+      "paperCount": 1
+    },
+    {
+      "id": "100302--analog-electronic-circuits",
+      "code": "100302",
+      "name": "Analog Electronic Circuits",
+      "semesterGroup": "7th-8th",
+      "bucket": "qp4",
+      "paperCount": 1
+    },
+    {
+      "id": "155612--python-programming",
+      "code": "155612",
+      "name": "Python Programming",
+      "semesterGroup": "7th-8th",
+      "bucket": "qp4",
+      "paperCount": 1
+    },
+    {
+      "id": "semi--semiconductor-physics-and-devices",
+      "code": "semi",
+      "name": "Semiconductor Physics and Devices",
+      "semesterGroup": "7th-8th",
+      "bucket": "qp4",
+      "paperCount": 2
+    },
+    {
+      "id": "101402--building-planning-and-computer-aided-civil-engineering-drawing",
+      "code": "101402",
+      "name": "BUILDING PLANNING AND COMPUTER-AIDED CIVIL ENGINEERING DRAWING",
+      "semesterGroup": "4th-5th",
+      "bucket": "qp4",
+      "paperCount": 1
+    },
+    {
+      "id": "signals--signals-and-systems",
+      "code": "signals",
+      "name": "Signals and Systems",
+      "semesterGroup": "7th-8th",
+      "bucket": "qp4",
+      "paperCount": 6
+    },
+    {
+      "id": "105504--software-engineering",
+      "code": "105504",
+      "name": "Software Engineering",
+      "semesterGroup": "7th-8th",
+      "bucket": "qp4",
+      "paperCount": 6
+    },
+    {
+      "id": "solid--introduction-to-solid-mechanics",
+      "code": "solid",
+      "name": "Introduction to Solid Mechanics",
+      "semesterGroup": "3rd-4th",
+      "bucket": "qp4",
+      "paperCount": 6
+    },
+    {
+      "id": "som--strength-of-materials",
+      "code": "som",
+      "name": "Strength of Materials",
+      "semesterGroup": "7th-8th",
+      "bucket": "qp4",
+      "paperCount": 5
+    },
+    {
+      "id": "structure--structural-analysis-code-101408",
+      "code": "structure",
+      "name": "Structural Analysis (Code: 101408)",
+      "semesterGroup": "7th-8th",
+      "bucket": "qp4",
+      "paperCount": 6
+    },
+    {
+      "id": "survey--surveying-and-geomatics",
+      "code": "survey",
+      "name": "Surveying and Geomatics",
+      "semesterGroup": "7th-8th",
+      "bucket": "qp4",
+      "paperCount": 3
+    },
+    {
+      "id": "mte--materials-testing-amp-evaluation",
+      "code": "mte",
+      "name": "Materials, Testing &amp; Evaluation",
+      "semesterGroup": "7th-8th",
+      "bucket": "qp4",
+      "paperCount": 4
+    },
+    {
+      "id": "thermo--thermodynamics",
+      "code": "thermo",
+      "name": "Thermodynamics",
+      "semesterGroup": "7th-8th",
+      "bucket": "qp4",
+      "paperCount": 5
+    },
+    {
+      "id": "trans--transportation-engineering",
+      "code": "trans",
+      "name": "Transportation Engineering",
+      "semesterGroup": "7th-8th",
+      "bucket": "qp4",
+      "paperCount": 7
+    }
+  ]
+}
