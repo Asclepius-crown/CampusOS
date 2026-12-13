@@ -3,6 +3,7 @@ import { inferAdditionalFields } from "better-auth/client/plugins";
 import { createAuthClient } from "better-auth/react";
 import Constants from "expo-constants";
 import * as SecureStore from "expo-secure-store";
+import { Platform } from "react-native";
 
 import { ENV } from "../src/env";
 
@@ -10,17 +11,21 @@ import { ENV } from "../src/env";
 export const API_URL = ENV.EXPO_PUBLIC_SERVER_URL.replace(/\/$/, "");
 const configuredScheme = Constants.expoConfig?.scheme;
 const scheme = Array.isArray(configuredScheme)
-  ? configuredScheme[0] ?? "CampusOS"
-  : configuredScheme ?? "CampusOS";
+  ? (configuredScheme[0] ?? "CampusOS")
+  : (configuredScheme ?? "CampusOS");
 
 export const authClient = createAuthClient({
   baseURL: API_URL,
   plugins: [
-    expoClient({
-      scheme,
-      storagePrefix: scheme,
-      storage: SecureStore,
-    }),
+    ...(Platform.OS !== "web"
+      ? [
+          expoClient({
+            scheme,
+            storagePrefix: scheme,
+            storage: SecureStore,
+          }),
+        ]
+      : []),
     inferAdditionalFields({
       user: {
         rollNo: { type: "string", required: true },

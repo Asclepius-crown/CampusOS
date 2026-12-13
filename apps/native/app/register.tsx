@@ -207,6 +207,6 @@ const styles = StyleSheet.create({
   footerLink: {
     fontSize: 13,
     fontWeight: "700",
-    color: colors.green,
+    color: colors.primary,
   },
 });

@@ -150,14 +150,14 @@ const styles = StyleSheet.create({
     height: 20,
     borderRadius: 6,
     borderWidth: 1,
-    borderColor: colors.border,
-    backgroundColor: colors.input,
+    borderColor: colors.hairline,
+    backgroundColor: colors.field,
     alignItems: "center",
     justifyContent: "center",
   },
   checkboxChecked: {
-    borderColor: colors.green,
-    backgroundColor: colors.green,
+    borderColor: colors.primary,
+    backgroundColor: colors.primary,
   },
   rememberText: {
     fontSize: 13,
@@ -187,6 +187,6 @@ const styles = StyleSheet.create({
   footerLink: {
     fontSize: 13,
     fontWeight: "700",
-    color: colors.green,
+    color: colors.primary,
   },
 });

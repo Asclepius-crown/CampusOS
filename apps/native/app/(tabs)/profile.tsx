@@ -14,12 +14,13 @@ import {
 } from "react-native";
 import { useSafeAreaInsets } from "react-native-safe-area-context";
 
+import { colors, fonts } from "@/constants/theme";
 import { authClient } from "@/lib/auth-client";
 import { formatSemesterLabel, resolveStudentAcademics } from "@/lib/beu-syllabus";
 import { isValidRollNo, normalizeRollNo } from "@/utils/auth-validation";
-import { queryClient } from "@/utils/trpc";
-import { router } from "expo-router";
-import { colors, fonts } from "@/constants/theme";
+import { getInitials } from "@/utils/display-helpers";
+import { queryClient, trpc } from "@/utils/trpc";
+import { clearUserLocalData } from "@/utils/user-storage-cleanup";
 
 const settings = [
   { title: "Change Password", icon: "lock-closed-outline" },
@@ -66,14 +67,7 @@ export default function ProfileScreen() {
     },
     { label: "College", value: "Not provided", icon: "business-outline" },
   ] as const;
-  const initials =
-    name
-      .split(/\s+/)
-      .filter(Boolean)
-      .map((part) => part[0])
-      .join("")
-      .slice(0, 2)
-      .toUpperCase() || "U";
+  const initials = getInitials(name, "U");
 
   const signOut = async () => {
     setIsSigningOut(true);
@@ -82,8 +76,8 @@ export default function ProfileScreen() {
       await authClient.signOut({
         fetchOptions: {
           onSuccess: () => {
+            void clearUserLocalData(user?.id);
             queryClient.clear();
-            router.replace("/login");
           },
           onError: ({ error }) => {
             setSignOutError(error.message);
@@ -125,7 +119,7 @@ export default function ProfileScreen() {
         return;
       }
       await refetchSession();
-      queryClient.invalidateQueries();
+      await queryClient.invalidateQueries({ queryKey: trpc.classroom.list.queryKey() });
       setActiveModal(null);
       Alert.alert("Profile updated", "Your profile changes have been saved.");
     } catch {
