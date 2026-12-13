@@ -152,24 +152,8 @@ export function AnimatedSplashScreen({
   const tickDash = useSharedValue(8);
 
   useEffect(() => {
-    if (reducedMotion) {
-      nodeOpacity.set(1);
-      nodeTranslateY.set(0);
-      nodeScaleX.set(1);
-      nodeScaleY.set(1);
-      nodeDarkOpacity.set(1);
-      archOpacity.set(1);
-      archDash.set(0);
-      archTranslateY.set(0);
-      archScale.set(1);
-      archRotate.set(0);
-      cradleOpacity.set(1);
-      cradleDash.set(0);
-      cradleTranslateY.set(0);
-      cradleScaleX.set(1);
-      cradleScaleY.set(1);
-    } else {
-      // 1. Node drop bounce (0ms -> 420ms), settle (#159B5B at 540ms), heartbeat (950ms+)
+    if (!reducedMotion) {
+      // 1. Node drop bounce (0ms -> 420ms), settle (at 540ms), heartbeat (950ms+)
       nodeOpacity.set(withTiming(1, { duration: 189, easing: EASE_OUT_CUBIC_DROP }));
       nodeTranslateY.set(
         withSequence(

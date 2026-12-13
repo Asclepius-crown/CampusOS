@@ -7,7 +7,7 @@ import { Platform } from "react-native";
 
 import { ENV } from "../src/env";
 
-// ponytail: Android development uses adb reverse; set a device-reachable URL without that tunnel.
+// Android development uses adb reverse; set a device-reachable URL without that tunnel.
 export const API_URL = ENV.EXPO_PUBLIC_SERVER_URL.replace(/\/$/, "");
 const configuredScheme = Constants.expoConfig?.scheme;
 const scheme = Array.isArray(configuredScheme)
