@@ -1,7 +1,5 @@
-import { File, Paths } from "expo-file-system";
-import { Platform } from "react-native";
-
 import type { ClassroomSubject, SubjectTheme } from "@/components/classroom/subject-card";
+import { readStoredJson, writeStoredJson } from "@/utils/storage";
 
 export type ClassroomCache = {
   activeSemester?: number;
@@ -10,12 +8,10 @@ export type ClassroomCache = {
 };
 
 const VALID_THEMES = new Set<SubjectTheme>(["indigo", "green", "amber", "rose"]);
-const WEB_STORAGE_PREFIX = "campusos.classroom.cache.";
-
-function getCacheFile(ownerKey: string) {
-  const safeKey = ownerKey.replace(/[^a-zA-Z0-9_-]/g, "_") || "default";
-  return new File(Paths.document, `classroom-cache-${safeKey}.json`);
-}
+const CLASSROOM_STORAGE = {
+  fileName: "classroom-cache.json",
+  webKey: "campusos.classroom.cache",
+} as const;
 
 function isClassroomSubject(value: unknown): value is ClassroomSubject {
   if (!value || typeof value !== "object") return false;
@@ -34,73 +30,48 @@ function isClassroomSubject(value: unknown): value is ClassroomSubject {
   );
 }
 
-export function parseClassroomCache(raw: string | null): ClassroomCache | null {
-  if (!raw) return null;
-  try {
-    const parsed: unknown = JSON.parse(raw);
-    if (!parsed || typeof parsed !== "object") return null;
-    const obj = parsed as Record<string, unknown>;
+export function parseClassroomCacheObject(parsed: unknown): ClassroomCache | null {
+  if (!parsed || typeof parsed !== "object") return null;
+  const obj = parsed as Record<string, unknown>;
 
-    const subjectsBySemester: Record<string, ClassroomSubject[]> = {};
-    if (obj.subjectsBySemester && typeof obj.subjectsBySemester === "object") {
-      for (const [sem, list] of Object.entries(obj.subjectsBySemester as Record<string, unknown>)) {
-        if (Array.isArray(list)) {
-          subjectsBySemester[sem] = list.filter(isClassroomSubject);
-        }
+  const subjectsBySemester: Record<string, ClassroomSubject[]> = {};
+  if (obj.subjectsBySemester && typeof obj.subjectsBySemester === "object") {
+    for (const [sem, list] of Object.entries(obj.subjectsBySemester as Record<string, unknown>)) {
+      if (Array.isArray(list)) {
+        subjectsBySemester[sem] = list.filter(isClassroomSubject);
       }
     }
-
-    const semesterCounts: Record<string, number> = {};
-    if (obj.semesterCounts && typeof obj.semesterCounts === "object") {
-      for (const [sem, count] of Object.entries(obj.semesterCounts as Record<string, unknown>)) {
-        if (typeof count === "number" && Number.isFinite(count)) {
-          semesterCounts[sem] = count;
-        }
-      }
-    }
-
-    const activeSemester =
-      typeof obj.activeSemester === "number" && obj.activeSemester >= 1 && obj.activeSemester <= 8
-        ? obj.activeSemester
-        : undefined;
-
-    return {
-      activeSemester,
-      subjectsBySemester,
-      semesterCounts,
-    };
-  } catch {
-    return null;
   }
+
+  const semesterCounts: Record<string, number> = {};
+  if (obj.semesterCounts && typeof obj.semesterCounts === "object") {
+    for (const [sem, count] of Object.entries(obj.semesterCounts as Record<string, unknown>)) {
+      if (typeof count === "number" && Number.isFinite(count)) {
+        semesterCounts[sem] = count;
+      }
+    }
+  }
+
+  const activeSemester =
+    typeof obj.activeSemester === "number" && obj.activeSemester >= 1 && obj.activeSemester <= 8
+      ? obj.activeSemester
+      : undefined;
+
+  return {
+    activeSemester,
+    subjectsBySemester,
+    semesterCounts,
+  };
 }
 
-export async function readClassroomCache(ownerKey: string): Promise<ClassroomCache | null> {
-  try {
-    if (Platform.OS === "web") {
-      if (typeof localStorage === "undefined") return null;
-      return parseClassroomCache(localStorage.getItem(`${WEB_STORAGE_PREFIX}${ownerKey}`));
-    }
-    const file = getCacheFile(ownerKey);
-    if (!file.exists) return null;
-    return parseClassroomCache(await file.text());
-  } catch {
-    return null;
-  }
+export function readClassroomCache(ownerKey: string): Promise<ClassroomCache | null> {
+  return readStoredJson({ ...CLASSROOM_STORAGE, ownerKey }, parseClassroomCacheObject);
 }
 
-export async function writeClassroomCache(ownerKey: string, cache: ClassroomCache): Promise<void> {
-  try {
-    const serialized = JSON.stringify(cache);
-    if (Platform.OS === "web") {
-      if (typeof localStorage !== "undefined") {
-        localStorage.setItem(`${WEB_STORAGE_PREFIX}${ownerKey}`, serialized);
-      }
-      return;
-    }
-    const file = getCacheFile(ownerKey);
-    if (!file.exists) file.create();
-    await file.write(serialized);
-  } catch {
-    // Ignore local cache write errors so offline subject viewing continues uninterrupted.
-  }
+export function writeClassroomCache(ownerKey: string, cache: ClassroomCache): Promise<void> {
+  return writeStoredJson({
+    ...CLASSROOM_STORAGE,
+    ownerKey,
+    value: cache,
+  });
 }

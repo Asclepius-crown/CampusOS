@@ -122,7 +122,11 @@ export default function ClassroomScreen() {
   const [cachedClassroom, setCachedClassroom] = useState<ClassroomCache | null>(null);
   const [manualRefreshError, setManualRefreshError] = useState(false);
   const selectedSemesterRef = useRef<number | undefined>(undefined);
-  selectedSemesterRef.current = selectedSemester;
+  const previousSemesterRef = useRef<number | undefined>(undefined);
+
+  useEffect(() => {
+    selectedSemesterRef.current = selectedSemester;
+  }, [selectedSemester]);
 
   // Add Subject draft state (preserved on error per offline/save guidelines)
   const [draftName, setDraftName] = useState("");
@@ -168,20 +172,19 @@ export default function ClassroomScreen() {
     if (!serverData) return;
 
     setManualRefreshError(false);
-    setCachedClassroom((prev) => {
-      const next: ClassroomCache = {
-        activeSemester: selectedSemesterRef.current ?? serverData.activeSemester,
-        subjectsBySemester: {
-          ...prev?.subjectsBySemester,
-          [String(serverData.activeSemester)]: serverData.subjects,
-        },
-        semesterCounts: Object.fromEntries(
-          serverData.semesters.map((entry) => [String(entry.semester), entry.count]),
-        ),
-      };
-      void writeClassroomCache(ownerKey, next);
-      return next;
-    });
+    const next: ClassroomCache = {
+      activeSemester: selectedSemesterRef.current ?? serverData.activeSemester,
+      subjectsBySemester: {
+        ...cachedClassroom?.subjectsBySemester,
+        [String(serverData.activeSemester)]: serverData.subjects,
+      },
+      semesterCounts: Object.fromEntries(
+        serverData.semesters.map((entry) => [String(entry.semester), entry.count]),
+      ),
+    };
+    setCachedClassroom(next);
+    void writeClassroomCache(ownerKey, next);
+    // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [classroomQuery.data, ownerKey]);
 
   const invalidateClassroom = () =>
@@ -191,6 +194,9 @@ export default function ClassroomScreen() {
     trpc.classroom.setActiveSemester.mutationOptions({
       onSuccess: () => {
         invalidateClassroom();
+      },
+      onError: () => {
+        setSelectedSemester(previousSemesterRef.current);
       },
     }),
   );
@@ -237,15 +243,14 @@ export default function ClassroomScreen() {
     7;
   const activeSemesterLabel = `Semester ${activeSemester}`;
 
-  const beuSubjectsBySemester = useMemo(() => {
-    const map = new Map<number, ClassroomListItem[]>();
-    for (let sem = 1; sem <= 8; sem += 1) {
-      map.set(sem, getBeuSubjectsForSemester(studentAcademics.branchSlug, sem));
-    }
-    return map;
-  }, [studentAcademics.branchSlug]);
+  const activeBeuSubjects = useMemo(
+    () => getBeuSubjectsForSemester(studentAcademics.branchSlug, activeSemester),
+    [studentAcademics.branchSlug, activeSemester],
+  );
 
   const semesters = useMemo(() => {
+    const branch = getBeuBranch(studentAcademics.branchSlug ?? undefined) ?? beuBranches[0];
+    const track = branch?.tracks[0];
     const backendCounts = new Map<number, number>(
       data?.semesters
         ? data.semesters.map((entry) => [entry.semester, entry.count])
@@ -256,7 +261,8 @@ export default function ClassroomScreen() {
     );
     return Array.from({ length: 8 }, (_, index) => {
       const semNumber = index + 1;
-      const beuCount = beuSubjectsBySemester.get(semNumber)?.length ?? 0;
+      const semObj = track ? getBeuSemester(track, semesterSlugFromNumber(semNumber)) : null;
+      const beuCount = semObj?.courses.length ?? 0;
       const backendCount = backendCounts.get(semNumber) ?? 0;
       return {
         semester: semNumber,
@@ -264,7 +270,7 @@ export default function ClassroomScreen() {
         count: Math.max(beuCount, backendCount),
       };
     });
-  }, [data?.semesters, cachedClassroom?.semesterCounts, beuSubjectsBySemester]);
+  }, [data?.semesters, cachedClassroom?.semesterCounts, studentAcademics.branchSlug]);
 
   const subjects = useMemo(() => {
     const rawCustomSubjects =
@@ -274,14 +280,13 @@ export default function ClassroomScreen() {
     const customSubjects: ClassroomListItem[] = rawCustomSubjects.filter(
       (subject) => subject.semester === activeSemester && !isLegacyMockSubject(subject),
     );
-    const beuSubjects = beuSubjectsBySemester.get(activeSemester) ?? [];
-    if (customSubjects.length === 0) return beuSubjects;
+    if (customSubjects.length === 0) return activeBeuSubjects;
 
     const seenCodes = new Set(customSubjects.map((item) => normalizeCourseCode(item.code)));
     const seenTitles = new Set(customSubjects.map((item) => normalizeCourseTitle(item.name)));
     const merged: ClassroomListItem[] = [...customSubjects];
 
-    for (const beuItem of beuSubjects) {
+    for (const beuItem of activeBeuSubjects) {
       const codeKey = normalizeCourseCode(beuItem.code);
       const titleKey = normalizeCourseTitle(beuItem.name);
       if ((codeKey && seenCodes.has(codeKey)) || (titleKey && seenTitles.has(titleKey))) {
@@ -290,7 +295,7 @@ export default function ClassroomScreen() {
       merged.push(beuItem);
     }
     return merged;
-  }, [data, cachedClassroom?.subjectsBySemester, activeSemester, beuSubjectsBySemester]);
+  }, [data, cachedClassroom?.subjectsBySemester, activeSemester, activeBeuSubjects]);
 
   const normalizedQuery = searchQuery.trim().toLowerCase();
   const filteredSubjects = normalizedQuery
@@ -302,18 +307,17 @@ export default function ClassroomScreen() {
     : subjects;
 
   const handleSelectSemester = (semesterNumber: number) => {
+    previousSemesterRef.current = selectedSemester;
     setSelectedSemester(semesterNumber);
     setSearchQuery("");
     setSemesterDropdownOpen(false);
-    setCachedClassroom((prev) => {
-      const next: ClassroomCache = {
-        activeSemester: semesterNumber,
-        subjectsBySemester: prev?.subjectsBySemester ?? {},
-        semesterCounts: prev?.semesterCounts ?? {},
-      };
-      void writeClassroomCache(ownerKey, next);
-      return next;
-    });
+    const next: ClassroomCache = {
+      activeSemester: semesterNumber,
+      subjectsBySemester: cachedClassroom?.subjectsBySemester ?? {},
+      semesterCounts: cachedClassroom?.semesterCounts ?? {},
+    };
+    setCachedClassroom(next);
+    void writeClassroomCache(ownerKey, next);
     setActiveSemesterMutation.mutate({ semester: semesterNumber });
   };
 
@@ -622,7 +626,7 @@ export default function ClassroomScreen() {
                   alignItems: "center",
                   gap: 4,
                   borderRadius: 999,
-                  backgroundColor: colors.soft,
+                  backgroundColor: colors.canvas,
                   paddingHorizontal: 10,
                   paddingVertical: 5,
                 },
@@ -801,7 +805,7 @@ export default function ClassroomScreen() {
               borderRadius: 16,
               borderCurve: "continuous",
               borderWidth: 1,
-              borderColor: colors.border,
+              borderColor: colors.hairline,
               backgroundColor: colors.white,
               padding: 8,
               elevation: 10,
@@ -929,7 +933,7 @@ export default function ClassroomScreen() {
                 style={{
                   borderRadius: 16,
                   borderCurve: "continuous",
-                  backgroundColor: colors.soft,
+                  backgroundColor: colors.canvas,
                   padding: 14,
                   gap: 10,
                 }}
@@ -988,7 +992,7 @@ export default function ClassroomScreen() {
                     flex: 1,
                     borderRadius: 14,
                     borderCurve: "continuous",
-                    backgroundColor: colors.green,
+                    backgroundColor: colors.primary,
                     paddingVertical: 12,
                     alignItems: "center",
                   }}
@@ -1066,7 +1070,7 @@ export default function ClassroomScreen() {
                     style={{
                       height: 44,
                       borderRadius: 12,
-                      backgroundColor: colors.soft,
+                      backgroundColor: colors.canvas,
                       paddingHorizontal: 12,
                       fontSize: 14,
                       color: colors.ink,
@@ -1091,7 +1095,7 @@ export default function ClassroomScreen() {
                       style={{
                         height: 44,
                         borderRadius: 12,
-                        backgroundColor: colors.soft,
+                        backgroundColor: colors.canvas,
                         paddingHorizontal: 12,
                         fontSize: 14,
                         color: colors.ink,
@@ -1112,7 +1116,7 @@ export default function ClassroomScreen() {
                       style={{
                         height: 44,
                         borderRadius: 12,
-                        backgroundColor: colors.soft,
+                        backgroundColor: colors.canvas,
                         paddingHorizontal: 12,
                         fontSize: 14,
                         color: colors.ink,
@@ -1133,7 +1137,7 @@ export default function ClassroomScreen() {
                     style={{
                       height: 44,
                       borderRadius: 12,
-                      backgroundColor: colors.soft,
+                      backgroundColor: colors.canvas,
                       paddingHorizontal: 12,
                       fontSize: 14,
                       color: colors.ink,
@@ -1154,7 +1158,7 @@ export default function ClassroomScreen() {
                       style={{
                         height: 44,
                         borderRadius: 12,
-                        backgroundColor: colors.soft,
+                        backgroundColor: colors.canvas,
                         paddingHorizontal: 12,
                         fontSize: 14,
                         color: colors.ink,
@@ -1174,7 +1178,7 @@ export default function ClassroomScreen() {
                       style={{
                         height: 44,
                         borderRadius: 12,
-                        backgroundColor: colors.soft,
+                        backgroundColor: colors.canvas,
                         paddingHorizontal: 12,
                         fontSize: 14,
                         color: colors.ink,
@@ -1235,7 +1239,7 @@ export default function ClassroomScreen() {
                     flex: 1,
                     borderRadius: 24,
                     borderCurve: "continuous",
-                    backgroundColor: colors.soft,
+                    backgroundColor: colors.canvas,
                     paddingVertical: 12,
                     alignItems: "center",
                   }}

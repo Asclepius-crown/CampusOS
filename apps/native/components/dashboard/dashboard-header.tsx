@@ -54,9 +54,7 @@ export function DashboardHeader({ student, courseSummary }: Props) {
             }}
           >
             You&apos;ve got{" "}
-            <Text style={{ color: hasCourses ? colors.ink : colors.inkMuted }}>
-              {courseLabel}
-            </Text>
+            <Text style={{ color: hasCourses ? colors.ink : colors.inkMuted }}>{courseLabel}</Text>
           </Text>
         </View>
       </View>

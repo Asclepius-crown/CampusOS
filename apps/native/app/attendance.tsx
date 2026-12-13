@@ -1,38 +1,17 @@
-import { Inter_400Regular, Inter_600SemiBold } from "@expo-google-fonts/inter";
-import { Newsreader_500Medium } from "@expo-google-fonts/newsreader";
 import { Ionicons } from "@expo/vector-icons";
-import { useFonts } from "expo-font";
 import { router } from "expo-router";
 import { Pressable, ScrollView, Text, View } from "react-native";
 import { useSafeAreaInsets } from "react-native-safe-area-context";
 
-import { colors, fonts as fallbackFonts, radii } from "@/constants/theme";
+import { colors, loadedFonts, radii } from "@/constants/theme";
 
 export default function AttendanceScreen() {
   const insets = useSafeAreaInsets();
-  const [designFontsLoaded] = useFonts({
-    Inter_400Regular,
-    Inter_600SemiBold,
-    Newsreader_500Medium,
-  });
-  const typeface = designFontsLoaded
-    ? {
-        heading: "Newsreader_500Medium",
-        body: "Inter_400Regular",
-        label: "Inter_600SemiBold",
-      }
-    : {
-        heading: fallbackFonts.serif,
-        body: fallbackFonts.sans,
-        label: fallbackFonts.sans,
-      };
+  const typeface = loadedFonts;
 
   return (
     <View className="flex-1" style={{ backgroundColor: colors.canvas }}>
-      <View
-        className="flex-row items-center px-5 pb-3"
-        style={{ paddingTop: insets.top + 8 }}
-      >
+      <View className="flex-row items-center px-5 pb-3" style={{ paddingTop: insets.top + 8 }}>
         <Pressable
           accessibilityRole="button"
           accessibilityLabel="Back to home"
@@ -107,11 +86,7 @@ export default function AttendanceScreen() {
             className="mb-5 h-16 w-16 items-center justify-center rounded-full"
             style={{ backgroundColor: colors.labelSky }}
           >
-            <Ionicons
-              name="calendar-outline"
-              size={30}
-              color={colors.haloViolet}
-            />
+            <Ionicons name="calendar-outline" size={30} color={colors.haloViolet} />
           </View>
           <Text
             className="text-center"

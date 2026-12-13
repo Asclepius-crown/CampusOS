@@ -1,17 +1,10 @@
-import {
-  Inter_400Regular,
-  Inter_500Medium,
-  Inter_600SemiBold,
-} from "@expo-google-fonts/inter";
-import { Newsreader_500Medium } from "@expo-google-fonts/newsreader";
 import { Ionicons } from "@expo/vector-icons";
 import { useQuery, useQueryClient } from "@tanstack/react-query";
-import { File, Paths } from "expo-file-system";
-import { useFonts } from "expo-font";
 import * as Haptics from "expo-haptics";
 import { router } from "expo-router";
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import {
+  AppState,
   Pressable,
   Share,
   StyleSheet,
@@ -19,18 +12,12 @@ import {
   useWindowDimensions,
   View,
 } from "react-native";
-import {
-  Gesture,
-  GestureDetector,
-  ScrollView,
-} from "react-native-gesture-handler";
+import { Gesture, GestureDetector, ScrollView } from "react-native-gesture-handler";
 import Animated, {
   Easing,
   Extrapolation,
   FadeIn,
-  FadeInDown,
   FadeOut,
-  FadeOutDown,
   interpolate,
   runOnJS,
   type SharedValue,
@@ -41,34 +28,21 @@ import Animated, {
 } from "react-native-reanimated";
 import { useSafeAreaInsets } from "react-native-safe-area-context";
 
-import { colors, fonts as fallbackFonts, radii } from "@/constants/theme";
-import type { Weekday } from "@/data/dashboard-data";
+import { ToastBanner } from "@/components/ui/toast-banner";
+import { colors, loadedFonts, radii } from "@/constants/theme";
+import { authClient } from "@/lib/auth-client";
+import { getWeekdayFromDate } from "@/utils/display-helpers";
+import {
+  type AttendanceRecords,
+  type AttendanceStatus,
+  readSelfAttendance,
+  saveSelfAttendance,
+} from "@/utils/self-attendance-storage";
 import { formatClassTime, sortClassesByTime } from "@/utils/timetable";
 import { readTimetable } from "@/utils/timetable-storage";
+import { useToastMessage } from "@/utils/use-toast-message";
 
 type TabKey = "you" | "buddy";
-type AttendanceStatus = "pending" | "present" | "absent";
-type AttendanceRecords = Record<string, Record<string, "present" | "absent">>;
-
-const attendanceFile = new File(Paths.document, "self-attendance.json");
-
-async function readSelfAttendance(): Promise<AttendanceRecords> {
-  if (!attendanceFile.exists) return {};
-  try {
-    const raw: unknown = JSON.parse(await attendanceFile.text());
-    if (raw && typeof raw === "object" && !Array.isArray(raw)) {
-      return raw as AttendanceRecords;
-    }
-  } catch {
-    // Ignore corrupted cache and start fresh
-  }
-  return {};
-}
-
-async function saveSelfAttendance(records: AttendanceRecords) {
-  if (!attendanceFile.exists) attendanceFile.create();
-  await attendanceFile.write(JSON.stringify(records));
-}
 
 function toDateKey(year: number, monthIndex: number, day: number) {
   return `${year}-${String(monthIndex + 1).padStart(2, "0")}-${String(day).padStart(2, "0")}`;
@@ -84,58 +58,6 @@ interface SubjectItem {
   total: number;
   status: AttendanceStatus;
 }
-
-interface BuddyItem {
-  initials: string;
-  name: string;
-  checkedIn: string;
-  streak: string;
-  avatarBg: string;
-  streakActive: boolean;
-}
-
-const BUDDIES: BuddyItem[] = [
-  {
-    initials: "MC",
-    name: "Maya Chen",
-    checkedIn: "Checked in 8:42 AM",
-    streak: "11d",
-    avatarBg: colors.labelPeach,
-    streakActive: true,
-  },
-  {
-    initials: "SA",
-    name: "Sofia Alvarez",
-    checkedIn: "Checked in 8:55 AM",
-    streak: "11d",
-    avatarBg: colors.labelSky,
-    streakActive: true,
-  },
-  {
-    initials: "AB",
-    name: "Ava Brooks",
-    checkedIn: "Checked in 9:04 AM",
-    streak: "10d",
-    avatarBg: colors.labelMint,
-    streakActive: true,
-  },
-  {
-    initials: "LP",
-    name: "Liam Patel",
-    checkedIn: "Checked in 9:10 AM",
-    streak: "9d",
-    avatarBg: colors.chipFill,
-    streakActive: false,
-  },
-  {
-    initials: "NK",
-    name: "Noah Kim",
-    checkedIn: "Checked in 9:18 AM",
-    streak: "7d",
-    avatarBg: colors.chipFill,
-    streakActive: false,
-  },
-];
 
 const WEEKDAYS = ["SU", "MO", "TU", "WE", "TH", "FR", "SA"] as const;
 const CARD_STEP_DISTANCE = 108;
@@ -184,12 +106,7 @@ function SubjectStackCard({
       if (posOffset === 0) {
         translateY = interpolate(p, [0, 1], [0, -96], Extrapolation.CLAMP);
         scale = interpolate(p, [0, 1], [1, 0.94], Extrapolation.CLAMP);
-        opacity = interpolate(
-          p,
-          [0, 0.72, 1],
-          [1, 0.2, 0],
-          Extrapolation.CLAMP,
-        );
+        opacity = interpolate(p, [0, 0.72, 1], [1, 0.2, 0], Extrapolation.CLAMP);
         zIndex = 40;
       } else if (posOffset === 1) {
         translateY = interpolate(p, [0, 1], [108, 0], Extrapolation.CLAMP);
@@ -211,12 +128,7 @@ function SubjectStackCard({
       if (posOffset === totalCount - 1) {
         translateY = interpolate(p, [-1, 0], [0, -96], Extrapolation.CLAMP);
         scale = interpolate(p, [-1, 0], [1, 0.94], Extrapolation.CLAMP);
-        opacity = interpolate(
-          p,
-          [-1, -0.28, 0],
-          [1, 0.2, 0],
-          Extrapolation.CLAMP,
-        );
+        opacity = interpolate(p, [-1, -0.28, 0], [1, 0.2, 0], Extrapolation.CLAMP);
         zIndex = 40;
       } else if (posOffset === 0) {
         translateY = interpolate(p, [-1, 0], [108, 0], Extrapolation.CLAMP);
@@ -243,10 +155,7 @@ function SubjectStackCard({
     };
   });
 
-  const pct =
-    subject.total > 0
-      ? Math.round((subject.attended / subject.total) * 100)
-      : 0;
+  const pct = subject.total > 0 ? Math.round((subject.attended / subject.total) * 100) : 0;
   const statusConfig =
     subject.status === "present"
       ? { label: "Present", bg: colors.labelMint, text: colors.ink }
@@ -283,10 +192,7 @@ function SubjectStackCard({
           >
             {subject.code} · {subject.time}
           </Text>
-          <View
-            className="rounded-full px-3 py-1"
-            style={{ backgroundColor: statusConfig.bg }}
-          >
+          <View className="rounded-full px-3 py-1" style={{ backgroundColor: statusConfig.bg }}>
             <Text
               style={{
                 color: statusConfig.text,
@@ -345,45 +251,46 @@ function SubjectStackCard({
 export function SelfAttendanceView({ onClose }: { onClose?: () => void }) {
   const insets = useSafeAreaInsets();
   const { width: windowWidth } = useWindowDimensions();
-
-  const [designFontsLoaded] = useFonts({
-    Inter_400Regular,
-    Inter_500Medium,
-    Inter_600SemiBold,
-    Newsreader_500Medium,
-  });
-
-  const typeface: TypefaceMap = designFontsLoaded
-    ? {
-        heading: "Newsreader_500Medium",
-        body: "Inter_400Regular",
-        medium: "Inter_500Medium",
-        label: "Inter_600SemiBold",
-      }
-    : {
-        heading: fallbackFonts.serif ?? "serif",
-        body: fallbackFonts.sans ?? "sans-serif",
-        medium: fallbackFonts.sans ?? "sans-serif",
-        label: fallbackFonts.sans ?? "sans-serif",
-      };
+  const { data: session } = authClient.useSession();
+  const ownerKey = session?.user?.id;
+  const typeface: TypefaceMap = loadedFonts;
 
   const queryClient = useQueryClient();
-  const [today] = useState(() => new Date());
+  const [today, setToday] = useState(() => new Date());
+
+  useEffect(() => {
+    const syncDate = () => {
+      const now = new Date();
+      setToday((prev) =>
+        toDateKey(prev.getFullYear(), prev.getMonth(), prev.getDate()) ===
+        toDateKey(now.getFullYear(), now.getMonth(), now.getDate())
+          ? prev
+          : now,
+      );
+    };
+    const interval = setInterval(syncDate, 60_000);
+    const sub = AppState.addEventListener("change", (state) => {
+      if (state === "active") syncDate();
+    });
+    return () => {
+      clearInterval(interval);
+      sub.remove();
+    };
+  }, []);
+
   const todayYear = today.getFullYear();
   const todayMonth = today.getMonth();
   const todayDay = today.getDate();
   const todayKey = toDateKey(todayYear, todayMonth, todayDay);
-  const todayWeekday = today
-    .toLocaleDateString("en-US", { weekday: "long" })
-    .toLowerCase() as Weekday;
+  const todayWeekday = getWeekdayFromDate(today);
 
   const timetableQuery = useQuery({
-    queryKey: ["timetable"],
-    queryFn: readTimetable,
+    queryKey: ["timetable", ownerKey ?? "default"],
+    queryFn: () => readTimetable(ownerKey),
   });
   const attendanceQuery = useQuery({
-    queryKey: ["self-attendance"],
-    queryFn: readSelfAttendance,
+    queryKey: ["self-attendance", ownerKey ?? "default"],
+    queryFn: () => readSelfAttendance(ownerKey),
   });
 
   const allClasses = timetableQuery.data ?? [];
@@ -394,11 +301,12 @@ export function SelfAttendanceView({ onClose }: { onClose?: () => void }) {
       allClasses.filter((session) => session.weekday === todayWeekday),
     );
     return todaysSessions.map((session) => {
-      const subjectKey = session.code.trim() || session.id;
+      const displayCode = session.code.trim() || session.id;
+      const recordKey = session.id;
       let attended = 0;
       let total = 0;
       for (const dayRecords of Object.values(records)) {
-        const dayStatus = dayRecords[subjectKey];
+        const dayStatus = dayRecords[recordKey] ?? dayRecords[displayCode];
         if (dayStatus === "present") {
           attended += 1;
           total += 1;
@@ -407,28 +315,26 @@ export function SelfAttendanceView({ onClose }: { onClose?: () => void }) {
         }
       }
       const formatted = formatClassTime(session.start);
-      const metaParts = [session.location, session.faculty].filter((part) =>
-        part.trim().length > 0,
+      const metaParts = [session.location, session.faculty].filter(
+        (part) => part.trim().length > 0,
       );
       return {
-        key: session.id,
-        code: subjectKey,
+        key: recordKey,
+        code: displayCode,
         name: session.name,
-        time: `${formatted.time} ${formatted.period}`,
+        time: formatted.period ? `${formatted.time} ${formatted.period}` : formatted.time,
         room: metaParts.length > 0 ? metaParts.join(" · ") : "Scheduled class",
         attended,
         total,
-        status: records[todayKey]?.[subjectKey] ?? "pending",
+        status: records[todayKey]?.[recordKey] ?? records[todayKey]?.[displayCode] ?? "pending",
       };
     });
   }, [allClasses, records, todayKey, todayWeekday]);
 
   const [activeTab, setActiveTab] = useState<TabKey>("you");
-  const [viewDate, setViewDate] = useState(
-    () => new Date(todayYear, todayMonth, 1),
-  );
+  const [viewDate, setViewDate] = useState(() => new Date(todayYear, todayMonth, 1));
   const [activeSubjectIdx, setActiveSubjectIdx] = useState(0);
-  const [toastMessage, setToastMessage] = useState<string | null>(null);
+  const { toastMessage, showToast } = useToastMessage();
 
   const activeIdxSV = useSharedValue(0);
   const dragY = useSharedValue(0);
@@ -445,10 +351,7 @@ export function SelfAttendanceView({ onClose }: { onClose?: () => void }) {
     }
   }, [subjects.length, activeSubjectIdx, activeIdxSV, dragY]);
 
-  const toastTimerRef = useRef<ReturnType<typeof setTimeout> | null>(null);
-  const autoAdvanceTimerRef = useRef<ReturnType<typeof setTimeout> | null>(
-    null,
-  );
+  const autoAdvanceTimerRef = useRef<ReturnType<typeof setTimeout> | null>(null);
 
   // Tab indicator animation
   const tabWidth = windowWidth / 2;
@@ -469,20 +372,8 @@ export function SelfAttendanceView({ onClose }: { onClose?: () => void }) {
 
   useEffect(() => {
     return () => {
-      if (toastTimerRef.current) clearTimeout(toastTimerRef.current);
-      if (autoAdvanceTimerRef.current)
-        clearTimeout(autoAdvanceTimerRef.current);
+      if (autoAdvanceTimerRef.current) clearTimeout(autoAdvanceTimerRef.current);
     };
-  }, []);
-
-  const showToast = useCallback((msg: string) => {
-    setToastMessage(msg);
-    if (toastTimerRef.current) {
-      clearTimeout(toastTimerRef.current);
-    }
-    toastTimerRef.current = setTimeout(() => {
-      setToastMessage(null);
-    }, 2200);
   }, []);
 
   const triggerHaptic = useCallback(
@@ -524,8 +415,7 @@ export function SelfAttendanceView({ onClose }: { onClose?: () => void }) {
   const selectStackCard = useCallback(
     (idx: number) => {
       if (idx === activeSubjectIdx) return;
-      const forward =
-        (idx - activeSubjectIdx + subjects.length) % subjects.length;
+      const forward = (idx - activeSubjectIdx + subjects.length) % subjects.length;
       stepStack(forward <= subjects.length / 2 ? 1 : -1);
     },
     [activeSubjectIdx, stepStack, subjects.length],
@@ -585,16 +475,19 @@ export function SelfAttendanceView({ onClose }: { onClose?: () => void }) {
 
       triggerHaptic(Haptics.ImpactFeedbackStyle.Medium);
 
+      const currentRecords =
+        queryClient.getQueryData<AttendanceRecords>(["self-attendance", ownerKey ?? "default"]) ??
+        records;
       const nextRecords: AttendanceRecords = {
-        ...records,
+        ...currentRecords,
         [todayKey]: {
-          ...(records[todayKey] ?? {}),
-          [targetSubject.code]: status,
+          ...currentRecords[todayKey],
+          [targetSubject.key]: status,
         },
       };
 
-      queryClient.setQueryData(["self-attendance"], nextRecords);
-      void saveSelfAttendance(nextRecords).catch(() => {});
+      queryClient.setQueryData(["self-attendance", ownerKey ?? "default"], nextRecords);
+      void saveSelfAttendance(nextRecords, ownerKey);
 
       if (status === "present") {
         setViewDate(new Date(todayYear, todayMonth, 1));
@@ -613,6 +506,7 @@ export function SelfAttendanceView({ onClose }: { onClose?: () => void }) {
     },
     [
       activeSubjectIdx,
+      ownerKey,
       queryClient,
       records,
       showToast,
@@ -628,41 +522,34 @@ export function SelfAttendanceView({ onClose }: { onClose?: () => void }) {
   const handleShare = useCallback(async () => {
     triggerHaptic(Haptics.ImpactFeedbackStyle.Light);
     try {
-      await Share.share({
-        message: "Check out my CampusOS attendance streak!",
+      const result = await Share.share({
+        message: "Check out my CampusOS attendance summary!",
       });
+      if (result.action === Share.sharedAction) {
+        showToast("Attendance summary shared");
+      }
     } catch {
-      // Fallback to toast notification
+      showToast("Unable to open share sheet");
     }
-    showToast("Calendar link copied to clipboard");
   }, [showToast, triggerHaptic]);
 
   const viewYear = viewDate.getFullYear();
   const viewMonth = viewDate.getMonth();
   const monthLabel = useMemo(
-    () =>
-      viewDate
-        .toLocaleDateString("en-US", { month: "long", year: "numeric" })
-        .toUpperCase(),
+    () => viewDate.toLocaleDateString("en-US", { month: "long", year: "numeric" }).toUpperCase(),
     [viewDate],
   );
   const daysInMonth = useMemo(
     () => new Date(viewYear, viewMonth + 1, 0).getDate(),
     [viewYear, viewMonth],
   );
-  const startDay = useMemo(
-    () => new Date(viewYear, viewMonth, 1).getDay(),
-    [viewYear, viewMonth],
-  );
+  const startDay = useMemo(() => new Date(viewYear, viewMonth, 1).getDay(), [viewYear, viewMonth]);
 
   const attendedSet = useMemo(() => {
     const set = new Set<number>();
     for (let day = 1; day <= daysInMonth; day++) {
       const dayRecords = records[toDateKey(viewYear, viewMonth, day)];
-      if (
-        dayRecords &&
-        Object.values(dayRecords).some((status) => status === "present")
-      ) {
+      if (dayRecords && Object.values(dayRecords).some((status) => status === "present")) {
         set.add(day);
       }
     }
@@ -683,10 +570,7 @@ export function SelfAttendanceView({ onClose }: { onClose?: () => void }) {
     return cells;
   }, [daysInMonth, startDay]);
 
-  const streakLabel =
-    attendedSet.size > 0
-      ? `${attendedSet.size} day streak`
-      : "No check-ins yet";
+  const streakLabel = attendedSet.size > 0 ? `${attendedSet.size} day streak` : "No check-ins yet";
 
   return (
     <View className="flex-1" style={{ backgroundColor: colors.canvas }}>
@@ -805,7 +689,7 @@ export function SelfAttendanceView({ onClose }: { onClose?: () => void }) {
                   fontVariant: ["tabular-nums"],
                 }}
               >
-                5/5
+                0
               </Text>
             </View>
           </Pressable>
@@ -887,18 +771,11 @@ export function SelfAttendanceView({ onClose }: { onClose?: () => void }) {
                     accessibilityLabel="Previous month"
                     onPress={() => {
                       triggerHaptic();
-                      setViewDate(
-                        (prev) =>
-                          new Date(prev.getFullYear(), prev.getMonth() - 1, 1),
-                      );
+                      setViewDate((prev) => new Date(prev.getFullYear(), prev.getMonth() - 1, 1));
                     }}
                     className="w-9 h-9 rounded-full items-center justify-center"
                   >
-                    <Ionicons
-                      name="chevron-back"
-                      size={20}
-                      color={colors.inkMuted}
-                    />
+                    <Ionicons name="chevron-back" size={20} color={colors.inkMuted} />
                   </Pressable>
 
                   <Text
@@ -920,18 +797,11 @@ export function SelfAttendanceView({ onClose }: { onClose?: () => void }) {
                     accessibilityLabel="Next month"
                     onPress={() => {
                       triggerHaptic();
-                      setViewDate(
-                        (prev) =>
-                          new Date(prev.getFullYear(), prev.getMonth() + 1, 1),
-                      );
+                      setViewDate((prev) => new Date(prev.getFullYear(), prev.getMonth() + 1, 1));
                     }}
                     className="w-9 h-9 rounded-full items-center justify-center"
                   >
-                    <Ionicons
-                      name="chevron-forward"
-                      size={20}
-                      color={colors.inkMuted}
-                    />
+                    <Ionicons name="chevron-forward" size={20} color={colors.inkMuted} />
                   </Pressable>
                 </View>
 
@@ -955,101 +825,79 @@ export function SelfAttendanceView({ onClose }: { onClose?: () => void }) {
 
                 {/* Calendar Grid */}
                 <View className="gap-y-1">
-                  {Array.from(
-                    { length: calendarCells.length / 7 },
-                    (_, rowIdx) => (
-                      <View key={`row-${rowIdx}`} className="flex-row">
-                        {calendarCells
-                          .slice(rowIdx * 7, rowIdx * 7 + 7)
-                          .map((cell) => {
-                            if (cell.day === null) {
-                              return (
-                                <View key={cell.key} className="flex-1 h-10" />
-                              );
+                  {Array.from({ length: calendarCells.length / 7 }, (_, rowIdx) => (
+                    <View key={`row-${rowIdx}`} className="flex-row">
+                      {calendarCells.slice(rowIdx * 7, rowIdx * 7 + 7).map((cell) => {
+                        if (cell.day === null) {
+                          return <View key={cell.key} className="flex-1 h-10" />;
+                        }
+
+                        const day = cell.day;
+                        const col = (startDay + day - 1) % 7;
+                        const isToday =
+                          viewYear === todayYear && viewMonth === todayMonth && day === todayDay;
+                        const isAttended = attendedSet.has(day);
+                        const prevAttended = day > 1 && col !== 0 && attendedSet.has(day - 1);
+                        const nextAttended =
+                          day < daysInMonth && col !== 6 && attendedSet.has(day + 1);
+
+                        const radiusStyle = isAttended
+                          ? {
+                              borderTopLeftRadius: prevAttended ? 0 : 9999,
+                              borderBottomLeftRadius: prevAttended ? 0 : 9999,
+                              borderTopRightRadius: nextAttended ? 0 : 9999,
+                              borderBottomRightRadius: nextAttended ? 0 : 9999,
                             }
+                          : { borderRadius: 9999 };
 
-                            const day = cell.day;
-                            const col = (startDay + day - 1) % 7;
-                            const isToday =
-                              viewYear === todayYear &&
-                              viewMonth === todayMonth &&
-                              day === todayDay;
-                            const isAttended = attendedSet.has(day);
-                            const prevAttended =
-                              day > 1 && col !== 0 && attendedSet.has(day - 1);
-                            const nextAttended =
-                              day < daysInMonth &&
-                              col !== 6 &&
-                              attendedSet.has(day + 1);
-
-                            const radiusStyle = isAttended
-                              ? {
-                                  borderTopLeftRadius: prevAttended ? 0 : 9999,
-                                  borderBottomLeftRadius: prevAttended
-                                    ? 0
-                                    : 9999,
-                                  borderTopRightRadius: nextAttended ? 0 : 9999,
-                                  borderBottomRightRadius: nextAttended
-                                    ? 0
-                                    : 9999,
-                                }
-                              : { borderRadius: 9999 };
-
-                            return (
-                              <Pressable
-                                key={cell.key}
-                                accessibilityRole="button"
-                                accessibilityLabel={`${monthLabel} ${day}${isAttended ? ", present" : ""}`}
-                                onPress={() => {
-                                  triggerHaptic();
-                                  const monthName = monthLabel.split(" ")[0];
-                                  if (isAttended) {
-                                    showToast(`Present on ${monthName} ${day}`);
-                                  } else {
-                                    showToast(
-                                      `No session logged for ${monthName} ${day}`,
-                                    );
-                                  }
-                                }}
-                                className="flex-1 h-10 items-center justify-center"
-                                style={[
-                                  isAttended && {
-                                    backgroundColor: colors.haloAmber,
-                                  },
-                                  !isAttended &&
-                                    isToday && {
-                                      borderWidth: 1,
-                                      borderColor: colors.keycapLine,
-                                    },
-                                  isAttended &&
-                                    nextAttended && {
-                                      borderRightWidth: StyleSheet.hairlineWidth,
-                                      borderRightColor: "rgba(33, 33, 35, 0.12)",
-                                    },
-                                  radiusStyle,
-                                ]}
-                              >
-                                <Text
-                                  style={{
-                                    color: isAttended || isToday
-                                      ? colors.ink
-                                      : colors.inkMuted,
-                                    fontFamily: isAttended || isToday
-                                      ? typeface.label
-                                      : typeface.body,
-                                    fontSize: 14,
-                                    lineHeight: 20,
-                                    fontVariant: ["tabular-nums"],
-                                  }}
-                                >
-                                  {day}
-                                </Text>
-                              </Pressable>
-                            );
-                          })}
-                      </View>
-                    ),
-                  )}
+                        return (
+                          <Pressable
+                            key={cell.key}
+                            accessibilityRole="button"
+                            accessibilityLabel={`${monthLabel} ${day}${isAttended ? ", present" : ""}`}
+                            onPress={() => {
+                              triggerHaptic();
+                              const monthName = monthLabel.split(" ")[0];
+                              if (isAttended) {
+                                showToast(`Present on ${monthName} ${day}`);
+                              } else {
+                                showToast(`No session logged for ${monthName} ${day}`);
+                              }
+                            }}
+                            className="flex-1 h-10 items-center justify-center"
+                            style={[
+                              isAttended && {
+                                backgroundColor: colors.haloAmber,
+                              },
+                              !isAttended &&
+                                isToday && {
+                                  borderWidth: 1,
+                                  borderColor: colors.keycapLine,
+                                },
+                              isAttended &&
+                                nextAttended && {
+                                  borderRightWidth: StyleSheet.hairlineWidth,
+                                  borderRightColor: "rgba(33, 33, 35, 0.12)",
+                                },
+                              radiusStyle,
+                            ]}
+                          >
+                            <Text
+                              style={{
+                                color: isAttended || isToday ? colors.ink : colors.inkMuted,
+                                fontFamily: isAttended || isToday ? typeface.label : typeface.body,
+                                fontSize: 14,
+                                lineHeight: 20,
+                                fontVariant: ["tabular-nums"],
+                              }}
+                            >
+                              {day}
+                            </Text>
+                          </Pressable>
+                        );
+                      })}
+                    </View>
+                  ))}
                 </View>
               </View>
 
@@ -1099,16 +947,9 @@ export function SelfAttendanceView({ onClose }: { onClose?: () => void }) {
                     accessibilityLabel="Previous subject"
                     disabled={subjects.length <= 1}
                     onPress={() => stepStack(-1)}
-                    style={[
-                      styles.stackArrowButton,
-                      subjects.length <= 1 && { opacity: 0.4 },
-                    ]}
+                    style={[styles.stackArrowButton, subjects.length <= 1 && { opacity: 0.4 }]}
                   >
-                    <Ionicons
-                      name="chevron-up"
-                      size={16}
-                      color={colors.inkMuted}
-                    />
+                    <Ionicons name="chevron-up" size={16} color={colors.inkMuted} />
                   </Pressable>
 
                   <Text
@@ -1120,9 +961,7 @@ export function SelfAttendanceView({ onClose }: { onClose?: () => void }) {
                       fontVariant: ["tabular-nums"],
                     }}
                   >
-                    {subjects.length > 0
-                      ? `${activeSubjectIdx + 1} / ${subjects.length}`
-                      : "0 / 0"}
+                    {subjects.length > 0 ? `${activeSubjectIdx + 1} / ${subjects.length}` : "0 / 0"}
                   </Text>
 
                   <Pressable
@@ -1130,16 +969,9 @@ export function SelfAttendanceView({ onClose }: { onClose?: () => void }) {
                     accessibilityLabel="Next subject"
                     disabled={subjects.length <= 1}
                     onPress={() => stepStack(1)}
-                    style={[
-                      styles.stackArrowButton,
-                      subjects.length <= 1 && { opacity: 0.4 },
-                    ]}
+                    style={[styles.stackArrowButton, subjects.length <= 1 && { opacity: 0.4 }]}
                   >
-                    <Ionicons
-                      name="chevron-down"
-                      size={16}
-                      color={colors.inkMuted}
-                    />
+                    <Ionicons name="chevron-down" size={16} color={colors.inkMuted} />
                   </Pressable>
                 </View>
               </View>
@@ -1207,11 +1039,7 @@ export function SelfAttendanceView({ onClose }: { onClose?: () => void }) {
                     pressed && { opacity: 0.9, transform: [{ scale: 0.985 }] },
                   ]}
                 >
-                  <Ionicons
-                    name="checkmark-circle"
-                    size={18}
-                    color={colors.onPrimary}
-                  />
+                  <Ionicons name="checkmark-circle" size={18} color={colors.onPrimary} />
                   <Text
                     style={{
                       color: colors.onPrimary,
@@ -1261,11 +1089,7 @@ export function SelfAttendanceView({ onClose }: { onClose?: () => void }) {
                   pressed && { backgroundColor: colors.canvasSoft },
                 ]}
               >
-                <Ionicons
-                  name="share-outline"
-                  size={18}
-                  color={colors.surfaceBlack}
-                />
+                <Ionicons name="share-outline" size={18} color={colors.surfaceBlack} />
                 <Text
                   style={{
                     color: colors.surfaceBlack,
@@ -1309,117 +1133,52 @@ export function SelfAttendanceView({ onClose }: { onClose?: () => void }) {
               >
                 STUDY BUDDIES
               </Text>
-              <View
-                className="rounded-full px-3 py-1"
-                style={{ backgroundColor: colors.labelMint }}
-              >
+              <View className="rounded-full px-3 py-1" style={{ backgroundColor: colors.chipFill }}>
                 <Text
                   style={{
-                    color: colors.ink,
+                    color: colors.inkSoft,
                     fontFamily: typeface.label,
                     fontSize: 12,
                     lineHeight: 14,
                     fontVariant: ["tabular-nums"],
                   }}
                 >
-                  5 active
+                  Coming soon
                 </Text>
               </View>
             </View>
 
-            <View className="gap-3">
-              {BUDDIES.map((buddy) => (
-                <View key={buddy.name} style={styles.buddyCard}>
-                  <View className="flex-row items-center gap-3">
-                    <View
-                      className="w-10 h-10 rounded-full items-center justify-center"
-                      style={{ backgroundColor: buddy.avatarBg }}
-                    >
-                      <Text
-                        style={{
-                          color: colors.ink,
-                          fontFamily: typeface.label,
-                          fontSize: 15,
-                          lineHeight: 20,
-                        }}
-                      >
-                        {buddy.initials}
-                      </Text>
-                    </View>
-                    <View>
-                      <Text
-                        style={{
-                          color: colors.ink,
-                          fontFamily: typeface.label,
-                          fontSize: 17,
-                          lineHeight: 22,
-                        }}
-                      >
-                        {buddy.name}
-                      </Text>
-                      <Text
-                        style={{
-                          color: colors.inkMuted,
-                          fontFamily: typeface.body,
-                          fontSize: 14,
-                          lineHeight: 20,
-                        }}
-                      >
-                        {buddy.checkedIn}
-                      </Text>
-                    </View>
-                  </View>
-
-                  <View
-                    className="rounded-full px-3 py-1"
-                    style={{
-                      backgroundColor: buddy.streakActive
-                        ? colors.haloAmber
-                        : colors.chipFill,
-                    }}
-                  >
-                    <Text
-                      style={{
-                        color: buddy.streakActive ? colors.ink : colors.inkSoft,
-                        fontFamily: typeface.label,
-                        fontSize: 12,
-                        lineHeight: 14,
-                        fontVariant: ["tabular-nums"],
-                      }}
-                    >
-                      {buddy.streak}
-                    </Text>
-                  </View>
-                </View>
-              ))}
+            <View style={styles.emptySubjectsCard}>
+              <Ionicons name="people-outline" size={26} color={colors.inkMuted} />
+              <Text
+                style={{
+                  color: colors.ink,
+                  fontFamily: typeface.label,
+                  fontSize: 15,
+                  lineHeight: 20,
+                  marginTop: 10,
+                }}
+              >
+                No study buddies connected
+              </Text>
+              <Text
+                style={{
+                  color: colors.inkMuted,
+                  fontFamily: typeface.body,
+                  fontSize: 13,
+                  lineHeight: 18,
+                  textAlign: "center",
+                  marginTop: 4,
+                }}
+              >
+                Peer attendance sharing will appear here once enabled on the server.
+              </Text>
             </View>
           </ScrollView>
         </Animated.View>
       )}
 
-      {/* Toast Feedback */}
-      {toastMessage ? (
-        <Animated.View
-          entering={FadeInDown.duration(180)}
-          exiting={FadeOutDown.duration(160)}
-          pointerEvents="none"
-          style={[
-            styles.toast,
-            { bottom: Math.max(insets.bottom, 16) + 12 },
-          ]}
-        >
-          <Text
-            style={{
-              color: colors.onPrimary,
-              fontFamily: typeface.label,
-              fontSize: 14,
-              lineHeight: 20,
-            }}
-          >
-            {toastMessage}
-          </Text>
-        </Animated.View>
-      ) : null}
+      <ToastBanner message={toastMessage} bottomOffset={Math.max(insets.bottom, 16) + 12} />
     </View>
   );
 }
@@ -1534,29 +1293,12 @@ const styles = StyleSheet.create({
     shadowRadius: 2,
     elevation: 1,
   },
-  buddyCard: {
-    backgroundColor: colors.surface,
+  emptySubjectsCard: {
     borderRadius: radii.lg,
     borderWidth: 1,
     borderColor: colors.hairline,
-    padding: 16,
-    flexDirection: "row",
+    backgroundColor: colors.surface,
+    padding: 20,
     alignItems: "center",
-    justifyContent: "space-between",
-    gap: 16,
-  },
-  toast: {
-    position: "absolute",
-    alignSelf: "center",
-    backgroundColor: colors.primary,
-    borderRadius: radii.full,
-    paddingHorizontal: 16,
-    paddingVertical: 8,
-    shadowColor: "#000000",
-    shadowOffset: { width: 0, height: 4 },
-    shadowOpacity: 0.18,
-    shadowRadius: 8,
-    elevation: 6,
-    zIndex: 50,
   },
 });

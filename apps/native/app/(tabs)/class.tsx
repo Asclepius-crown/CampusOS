@@ -1,15 +1,16 @@
 import { Ionicons } from "@expo/vector-icons";
 import * as DocumentPicker from "expo-document-picker";
-import { StatusBar } from "expo-status-bar";
 import { useQuery, useQueryClient } from "@tanstack/react-query";
 import { useEffect, useState } from "react";
-import { Alert, Linking, Pressable, ScrollView, Text, View } from "react-native";
+import { Alert, Linking, Platform, Pressable, ScrollView, Text, View } from "react-native";
 import { useSafeAreaInsets } from "react-native-safe-area-context";
 
 import { ClassCard } from "@/components/dashboard/class-card";
 import { colors, fonts, radii } from "@/constants/theme";
 import { useOcria } from "@/contexts/ocria-context";
 import type { Weekday } from "@/data/dashboard-data";
+import { authClient } from "@/lib/auth-client";
+import { getWeekdayFromDate } from "@/utils/display-helpers";
 import { getStackedCardGroupStyle } from "@/utils/stacked-card";
 import { WEEKDAYS, WEEKDAY_LABELS, getClassStatus, sortClassesByTime } from "@/utils/timetable";
 import { parseTimetable } from "@/utils/timetable-parser";
@@ -18,21 +19,19 @@ import { readTimetable, saveTimetable } from "@/utils/timetable-storage";
 export default function ClassScreen() {
   const insets = useSafeAreaInsets();
   const queryClient = useQueryClient();
+  const { data: session } = authClient.useSession();
+  const ownerKey = session?.user?.id;
   const { status: ocrStatus, statusMessage: ocrStatusMessage, parseTimetableFile } = useOcria();
   const [isProcessing, setIsProcessing] = useState(false);
-  const [selectedDay, setSelectedDay] = useState<Weekday>(
-    () => new Date().toLocaleDateString("en-US", { weekday: "long" }).toLowerCase() as Weekday,
-  );
+  const [selectedDay, setSelectedDay] = useState<Weekday>(() => getWeekdayFromDate());
   const [now, setNow] = useState(() => new Date());
 
   const timetableQuery = useQuery({
-    queryKey: ["timetable"],
-    queryFn: readTimetable,
+    queryKey: ["timetable", ownerKey ?? "default"],
+    queryFn: () => readTimetable(ownerKey),
   });
   const allClasses = timetableQuery.data ?? [];
-  const todayWeekday = now
-    .toLocaleDateString("en-US", { weekday: "long" })
-    .toLowerCase() as Weekday;
+  const todayWeekday = getWeekdayFromDate(now);
   const selectedDayLabel = WEEKDAY_LABELS[selectedDay];
   const selectedDayClasses = sortClassesByTime(
     allClasses.filter((classItem) => classItem.weekday === selectedDay),
@@ -44,6 +43,13 @@ export default function ClassScreen() {
   }, []);
 
   const handleUpload = async () => {
+    if (Platform.OS === "web") {
+      Alert.alert(
+        "Mobile Only",
+        "On-device timetable OCR is only supported in the iOS and Android apps.",
+      );
+      return;
+    }
     try {
       const result = await DocumentPicker.getDocumentAsync({
         type: ["application/pdf", "image/*"],
@@ -81,8 +87,8 @@ export default function ClassScreen() {
           `OCR found ${textItems.length} text items, ${weekdayCount} weekday labels, and ${timeRangeCount} time ranges, but couldn't match any classes. Use a clear, straight-on photo of the full timetable.`,
         );
       }
-      await saveTimetable(classes);
-      await queryClient.invalidateQueries({ queryKey: ["timetable"] });
+      await saveTimetable(classes, ownerKey);
+      await queryClient.invalidateQueries({ queryKey: ["timetable", ownerKey ?? "default"] });
       Alert.alert("Timetable ready", `${classes.length} classes were added to your schedule.`);
     } catch (error) {
       Alert.alert(
@@ -96,8 +102,6 @@ export default function ClassScreen() {
 
   return (
     <View className="flex-1" style={{ backgroundColor: colors.canvas }}>
-      <StatusBar style="dark" />
-
       <ScrollView
         className="flex-1"
         contentInsetAdjustmentBehavior="never"

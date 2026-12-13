@@ -1,8 +1,10 @@
-import { File, Paths } from "expo-file-system";
-
 import type { ClassSession } from "@/data/dashboard-data";
+import { readStoredJson, writeStoredJson } from "@/utils/storage";
 
-const timetableFile = new File(Paths.document, "timetable.json");
+const TIMETABLE_STORAGE = {
+  fileName: "timetable.json",
+  webKey: "campusos.timetable",
+} as const;
 
 function isClassSession(value: unknown): value is ClassSession {
   if (!value || typeof value !== "object") return false;
@@ -19,17 +21,18 @@ function isClassSession(value: unknown): value is ClassSession {
   );
 }
 
-export async function readTimetable(): Promise<ClassSession[]> {
-  if (!timetableFile.exists) return [];
-
-  const value: unknown = JSON.parse(await timetableFile.text());
-  if (!Array.isArray(value) || !value.every(isClassSession)) {
-    throw new Error("Saved timetable data is invalid. Upload the timetable again.");
-  }
-  return value;
+export async function readTimetable(ownerKey?: string): Promise<ClassSession[]> {
+  return (
+    (await readStoredJson({ ...TIMETABLE_STORAGE, ownerKey }, (parsed) =>
+      Array.isArray(parsed) ? parsed.filter(isClassSession) : null,
+    )) ?? []
+  );
 }
 
-export async function saveTimetable(classes: ClassSession[]) {
-  if (!timetableFile.exists) timetableFile.create();
-  await timetableFile.write(JSON.stringify(classes));
+export function saveTimetable(classes: ClassSession[], ownerKey?: string): Promise<void> {
+  return writeStoredJson({
+    ...TIMETABLE_STORAGE,
+    ownerKey,
+    value: classes,
+  });
 }

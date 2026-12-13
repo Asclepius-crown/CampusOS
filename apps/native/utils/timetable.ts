@@ -24,13 +24,26 @@ export const WEEKDAY_LABELS: Record<Weekday, string> = {
   sunday: "Sunday",
 };
 
+function parseHourMinute(time: string): [number, number] | null {
+  const match = /^(\d{1,2}):(\d{2})$/.exec(time.trim());
+  if (!match) return null;
+  const hours = Number(match[1]);
+  const minutes = Number(match[2]);
+  if (hours < 0 || hours > 23 || minutes < 0 || minutes > 59) return null;
+  return [hours, minutes];
+}
+
 function toMinutes(time: string) {
-  const [hours, minutes] = time.split(":").map(Number);
-  return hours * 60 + minutes;
+  const parsed = parseHourMinute(time);
+  return parsed ? parsed[0] * 60 + parsed[1] : Number.MAX_SAFE_INTEGER;
 }
 
 export function formatClassTime(time: string) {
-  const [hours, minutes] = time.split(":").map(Number);
+  const parsed = parseHourMinute(time);
+  if (!parsed) {
+    return { time: time || "--:--", period: "" };
+  }
+  const [hours, minutes] = parsed;
   return {
     time: `${hours % 12 || 12}:${String(minutes).padStart(2, "0")}`,
     period: hours >= 12 ? "PM" : "AM",

@@ -30,7 +30,12 @@ const weekdayAliases: Record<string, Weekday> = {
 };
 
 function findWeekday(value: string) {
-  return weekdayAliases[value.trim().toLowerCase().replace(/[.:,]+$/, "")];
+  return weekdayAliases[
+    value
+      .trim()
+      .toLowerCase()
+      .replace(/[.:,]+$/, "")
+  ];
 }
 
 function parseTime(value: string) {
@@ -105,7 +110,7 @@ function makeClass(
         ? cleanedSubject.replace(extractedCode, "").replace(/\s*\([^)]*\)\s*$/, "")
         : cleanedSubject,
     ) || normalizedCode;
-  const id = `${weekday}-${time.start}-${normalizedCode}-${name}`
+  const id = `${weekday}-${time.start}-${time.end}-${normalizedCode}-${name}`
     .toLowerCase()
     .replace(/[^a-z0-9]+/g, "-")
     .replace(/^-|-$/g, "");
@@ -202,9 +207,7 @@ function subjectNamesFromItems(items: OcrTextItem[]) {
 
 function getTimeRanges(item: OcrTextItem) {
   const ranges: { time: { start: string; end: string }; x: number }[] = [];
-  const source = item.words?.length
-    ? item.words.map((word) => word.text).join(" ")
-    : item.text;
+  const source = item.words?.length ? item.words.map((word) => word.text).join(" ") : item.text;
   const words: { start: number; end: number; x: number; width: number }[] = [];
   let offset = 0;
   for (const word of item.words ?? []) {
@@ -247,7 +250,10 @@ function parseCoordinateTimetable(items: OcrTextItem[]): ClassSession[] {
     )
     .flatMap(getTimeRanges)
     .sort((a, b) => a.x - b.x)
-    .filter((slot, index, slots) => slots.findIndex((other) => other.time.start === slot.time.start) === index);
+    .filter(
+      (slot, index, slots) =>
+        slots.findIndex((other) => other.time.start === slot.time.start) === index,
+    );
   if (timeSlots.length < 2) return [];
 
   const classes: ClassSession[] = [];
@@ -268,9 +274,7 @@ function parseCoordinateTimetable(items: OcrTextItem[]): ClassSession[] {
       const centerX = item.x + item.width / 2;
       let slotIndex = timeSlots.reduce(
         (closest, slot, index) =>
-          Math.abs(slot.x - centerX) < Math.abs(timeSlots[closest]!.x - centerX)
-            ? index
-            : closest,
+          Math.abs(slot.x - centerX) < Math.abs(timeSlots[closest]!.x - centerX) ? index : closest,
         0,
       );
       let endIndex = slotIndex;
@@ -306,8 +310,7 @@ export function parseTimetable(text: string, textItems: OcrTextItem[] = []): Cla
     const subjectNames = subjectNamesFromItems(textItems);
     return coordinateClasses.map((classItem) => ({
       ...classItem,
-      name:
-        subjectNames.get(classItem.code.toUpperCase().replace(/-/g, " ")) ?? classItem.name,
+      name: subjectNames.get(classItem.code.toUpperCase().replace(/-/g, " ")) ?? classItem.name,
     }));
   }
 
