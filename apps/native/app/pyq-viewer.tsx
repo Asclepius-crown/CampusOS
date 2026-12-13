@@ -1,7 +1,7 @@
 import { Ionicons } from "@expo/vector-icons";
-import { useLocalSearchParams } from "expo-router";
+import { useLocalSearchParams, useRouter } from "expo-router";
 import { useMemo, useState } from "react";
-import { Pressable, ScrollView, Text, View } from "react-native";
+import { Platform, Pressable, ScrollView, Text, View } from "react-native";
 import { useSafeAreaInsets } from "react-native-safe-area-context";
 import { WebView } from "react-native-webview";
 
@@ -92,6 +92,7 @@ function buildStyledHtmlDocument(rawHtml: string): string {
 }
 
 export default function PyqViewerScreen() {
+  const router = useRouter();
   const insets = useSafeAreaInsets();
   const { paperId } = useLocalSearchParams<{ paperId?: string }>();
   const resolved = useMemo(() => (paperId ? getPyqPaperById(paperId) : null), [paperId]);
@@ -127,12 +128,29 @@ export default function PyqViewerScreen() {
           alignItems: "center",
           justifyContent: "space-between",
           paddingHorizontal: Math.max(insets.left, insets.right, 16),
-          paddingVertical: 10,
+          paddingTop: insets.top + 10,
+          paddingBottom: 10,
           borderBottomWidth: 1,
           borderBottomColor: colors.hairline,
           backgroundColor: colors.white,
         }}
       >
+        <Pressable
+          accessibilityRole="button"
+          accessibilityLabel="Go back"
+          onPress={() => router.back()}
+          style={{
+            width: 36,
+            height: 36,
+            borderRadius: 10,
+            alignItems: "center",
+            justifyContent: "center",
+            marginRight: 8,
+            backgroundColor: colors.surface,
+          }}
+        >
+          <Ionicons name="arrow-back" size={18} color={colors.ink} />
+        </Pressable>
         <View style={{ flex: 1, marginRight: 10 }}>
           <Text numberOfLines={1} style={{ fontSize: 14, fontWeight: "800", color: colors.ink }}>
             {subject.name}
@@ -179,16 +197,27 @@ export default function PyqViewerScreen() {
       </View>
 
       {viewMode === "html" ? (
-        <WebView
-          originWhitelist={["*"]}
-          source={{ html: buildStyledHtmlDocument(paper.html) }}
-          javaScriptEnabled={false}
-          allowFileAccess={false}
-          javaScriptCanOpenWindowsAutomatically={false}
-          setSupportMultipleWindows={false}
-          onShouldStartLoadWithRequest={(request) => request.url === "about:blank"}
-          style={{ flex: 1, backgroundColor: colors.canvas }}
-        />
+        Platform.OS === "web" ? (
+          <View style={{ flex: 1, backgroundColor: colors.canvas }}>
+            <iframe
+              title={paper.examTitle}
+              srcDoc={buildStyledHtmlDocument(paper.html)}
+              sandbox=""
+              style={{ flex: 1, width: "100%", height: "100%", border: "none" }}
+            />
+          </View>
+        ) : (
+          <WebView
+            originWhitelist={["*"]}
+            source={{ html: buildStyledHtmlDocument(paper.html) }}
+            javaScriptEnabled={false}
+            allowFileAccess={false}
+            javaScriptCanOpenWindowsAutomatically={false}
+            setSupportMultipleWindows={false}
+            onShouldStartLoadWithRequest={(request) => request.url === "about:blank"}
+            style={{ flex: 1, backgroundColor: colors.canvas }}
+          />
+        )
       ) : (
         <ScrollView
           showsVerticalScrollIndicator={false}

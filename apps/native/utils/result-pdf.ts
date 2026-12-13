@@ -1,7 +1,7 @@
-import { Directory, File, Paths } from "expo-file-system";
-import { Platform, Share } from "react-native";
+import { Platform } from "react-native";
 
 import { type BeuStudentResult, type BeuSubjectResult, getSgpaLabels } from "../lib/beu-result";
+import { exportPdfToDevice } from "./file-export";
 
 function escapeHtml(value: unknown): string {
   return String(value ?? "")
@@ -27,6 +27,35 @@ function renderSubjectRows(subjects: BeuSubjectResult[]): string {
       </tr>`,
     )
     .join("");
+}
+
+function renderSubjectSectionTable(title: string, subjects: BeuSubjectResult[]): string {
+  return `<div class="section-bar">${escapeHtml(title)}</div>
+      <table>
+        <colgroup>
+          <col style="width: 14%;" />
+          <col style="width: 36%;" />
+          <col style="width: 9%;" />
+          <col style="width: 8%;" />
+          <col style="width: 11%;" />
+          <col style="width: 11%;" />
+          <col style="width: 11%;" />
+        </colgroup>
+        <thead>
+          <tr>
+            <th>Code</th>
+            <th>Subject Name</th>
+            <th>ESE</th>
+            <th>IA</th>
+            <th>Total</th>
+            <th>Grade</th>
+            <th>Credit</th>
+          </tr>
+        </thead>
+        <tbody>
+          ${renderSubjectRows(subjects)}
+        </tbody>
+      </table>`;
 }
 
 export function buildResultHtml(
@@ -217,61 +246,11 @@ export function buildResultHtml(
         </tbody>
       </table>
 
-      <div class="section-bar">Theory</div>
-      <table>
-        <colgroup>
-          <col style="width: 14%;" />
-          <col style="width: 36%;" />
-          <col style="width: 9%;" />
-          <col style="width: 8%;" />
-          <col style="width: 11%;" />
-          <col style="width: 11%;" />
-          <col style="width: 11%;" />
-        </colgroup>
-        <thead>
-          <tr>
-            <th>Code</th>
-            <th>Subject Name</th>
-            <th>ESE</th>
-            <th>IA</th>
-            <th>Total</th>
-            <th>Grade</th>
-            <th>Credit</th>
-          </tr>
-        </thead>
-        <tbody>
-          ${renderSubjectRows(result.theorySubjects ?? [])}
-        </tbody>
-      </table>
+      ${renderSubjectSectionTable("Theory", result.theorySubjects ?? [])}
 
       ${
         practicalSubjects.length > 0
-          ? `<div class="section-bar">Practical</div>
-      <table>
-        <colgroup>
-          <col style="width: 14%;" />
-          <col style="width: 36%;" />
-          <col style="width: 9%;" />
-          <col style="width: 8%;" />
-          <col style="width: 11%;" />
-          <col style="width: 11%;" />
-          <col style="width: 11%;" />
-        </colgroup>
-        <thead>
-          <tr>
-            <th>Code</th>
-            <th>Subject Name</th>
-            <th>ESE</th>
-            <th>IA</th>
-            <th>Total</th>
-            <th>Grade</th>
-            <th>Credit</th>
-          </tr>
-        </thead>
-        <tbody>
-          ${renderSubjectRows(practicalSubjects)}
-        </tbody>
-      </table>`
+          ? renderSubjectSectionTable("Practical", practicalSubjects)
           : ""
       }
 
@@ -734,7 +713,7 @@ export async function saveResultPdfToDevice(
   const pdfBytes = buildResultPdfBytes(result, examName, semesterRoman);
 
   if (Platform.OS === "web") {
-    const blob = new Blob([pdfBytes.buffer as ArrayBuffer], { type: "application/pdf" });
+    const blob = new Blob([new Uint8Array(pdfBytes)], { type: "application/pdf" });
     const url = URL.createObjectURL(blob);
     const anchor = document.createElement("a");
     anchor.href = url;
@@ -746,32 +725,8 @@ export async function saveResultPdfToDevice(
     return "saved";
   }
 
-  const cachedFile = new File(Paths.cache, filename);
-  cachedFile.create({ intermediates: true, overwrite: true });
-  await cachedFile.write(pdfBytes);
-
-  if (Platform.OS === "ios") {
-    const res = await Share.share({
-      url: cachedFile.uri,
-      title: filename,
-    });
-    return res.action === Share.dismissedAction ? "cancelled" : "shared";
-  }
-
-  try {
-    const dir = await Directory.pickDirectoryAsync();
-    try {
-      await cachedFile.copy(dir, { overwrite: true });
-    } catch {
-      const destFile = dir.createFile(filename, "application/pdf");
-      await destFile.write(pdfBytes);
-    }
-    return "saved";
-  } catch (error) {
-    const message = error instanceof Error ? error.message.toLowerCase() : "";
-    if (message.includes("cancel") || message.includes("dismiss")) {
-      return "cancelled";
-    }
-    throw error;
-  }
+  return exportPdfToDevice({
+    filename,
+    bytes: pdfBytes,
+  });
 }

@@ -1,4 +1,5 @@
 import datasetJson from "@/data/beu-syllabus.json";
+import { normalizeBeuCode, normalizeBeuTitle } from "@/utils/beu-normalize";
 
 export type BeuUnit = {
   title: string;
@@ -201,8 +202,7 @@ export function resolveStudentAcademics(
     admissionYear,
     passoutYear,
     defaultSemester,
-    defaultSemesterSlug:
-      defaultSemester !== null ? semesterSlugFromNumber(defaultSemester) : null,
+    defaultSemesterSlug: defaultSemester !== null ? semesterSlugFromNumber(defaultSemester) : null,
   };
 }
 
@@ -272,14 +272,11 @@ export function normalizeCourseCode(value: string) {
 }
 
 function compactCourseCode(value: string) {
-  return normalizeCourseCode(value).replace(/[^A-Z0-9]/g, "");
+  return normalizeBeuCode(value).toUpperCase();
 }
 
 export function normalizeCourseTitle(value: string) {
-  return value
-    .toLowerCase()
-    .replace(/[^a-z0-9]+/g, " ")
-    .trim();
+  return normalizeBeuTitle(value);
 }
 
 export type BeuCourseSearch = {

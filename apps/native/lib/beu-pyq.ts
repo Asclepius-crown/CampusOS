@@ -1,4 +1,5 @@
 import datasetJson from "@/data/beu-pyq.json";
+import { normalizeBeuCode, normalizeBeuTitle } from "@/utils/beu-normalize";
 
 export type PyqExamType = "Regular" | "Backlog" | "Special" | "Old Course";
 
@@ -66,27 +67,26 @@ export type NativePyqDataset = {
 
 const dataset = datasetJson as NativePyqDataset;
 
-const subjectById = new Map<string, NativePyqSubject>();
-const paperById = new Map<string, { subject: NativePyqSubject; paper: NativePyqPaper }>();
+let subjectByIdCache: Map<string, NativePyqSubject> | null = null;
+let paperByIdCache: Map<string, { subject: NativePyqSubject; paper: NativePyqPaper }> | null = null;
 
-for (const subject of dataset.subjects) {
-  subjectById.set(subject.id, subject);
-  for (const paper of subject.papers) {
-    paperById.set(paper.id, { subject, paper });
+function ensurePyqIndexes() {
+  if (subjectByIdCache && paperByIdCache) {
+    return { subjectById: subjectByIdCache, paperById: paperByIdCache };
   }
-}
+  const subjectById = new Map<string, NativePyqSubject>();
+  const paperById = new Map<string, { subject: NativePyqSubject; paper: NativePyqPaper }>();
 
-function normalizeCode(code: string): string {
-  return code.toLowerCase().replace(/[^a-z0-9]/g, "");
-}
+  for (const subject of dataset.subjects) {
+    subjectById.set(subject.id, subject);
+    for (const paper of subject.papers) {
+      paperById.set(paper.id, { subject, paper });
+    }
+  }
 
-function normalizeTitle(title: string): string {
-  return title
-    .toLowerCase()
-    .replace(/&/g, " and ")
-    .replace(/[^a-z0-9]+/g, " ")
-    .replace(/\s+/g, " ")
-    .trim();
+  subjectByIdCache = subjectById;
+  paperByIdCache = paperById;
+  return { subjectById, paperById };
 }
 
 export function getPyqStats(): { subjectCount: number; paperCount: number } {
@@ -101,13 +101,13 @@ export function getPyqSubjects(): NativePyqSubject[] {
 }
 
 export function getPyqSubjectById(id: string): NativePyqSubject | null {
-  return subjectById.get(id) ?? null;
+  return ensurePyqIndexes().subjectById.get(id) ?? null;
 }
 
 export function getPyqPaperById(
   paperId: string,
 ): { subject: NativePyqSubject; paper: NativePyqPaper } | null {
-  return paperById.get(paperId) ?? null;
+  return ensurePyqIndexes().paperById.get(paperId) ?? null;
 }
 
 export function getPyqSemesterGroups(): string[] {
@@ -124,6 +124,7 @@ export function findPyqSubjectsForCourse(params: {
   const matched = new Map<string, NativePyqSubject>();
 
   if (params.courseId) {
+    const { subjectById } = ensurePyqIndexes();
     const ids = dataset.courseToPyqIds[params.courseId] ?? [];
     for (const id of ids) {
       const sub = subjectById.get(id);
@@ -132,12 +133,12 @@ export function findPyqSubjectsForCourse(params: {
   }
 
   if (matched.size === 0 && params.code) {
-    const nc = normalizeCode(params.code);
+    const nc = normalizeBeuCode(params.code);
     if (nc) {
       for (const sub of dataset.subjects) {
         if (
-          normalizeCode(sub.code) === nc ||
-          sub.paperCodes.some((pc) => normalizeCode(pc) === nc)
+          normalizeBeuCode(sub.code) === nc ||
+          sub.paperCodes.some((pc) => normalizeBeuCode(pc) === nc)
         ) {
           matched.set(sub.id, sub);
         }
@@ -146,10 +147,10 @@ export function findPyqSubjectsForCourse(params: {
   }
 
   if (matched.size === 0 && params.name) {
-    const nt = normalizeTitle(params.name);
+    const nt = normalizeBeuTitle(params.name);
     if (nt) {
       for (const sub of dataset.subjects) {
-        if (normalizeTitle(sub.name) === nt) {
+        if (normalizeBeuTitle(sub.name) === nt) {
           matched.set(sub.id, sub);
         }
       }

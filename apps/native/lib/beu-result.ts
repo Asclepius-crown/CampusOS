@@ -1,6 +1,3 @@
-import { File, Paths } from "expo-file-system";
-import { Platform } from "react-native";
-
 import {
   BEU_API_BASE,
   BEU_BASE_URL,
@@ -17,6 +14,7 @@ import {
   type TurnstileBridgeMessage,
 } from "../utils/beu-result-validation";
 import { fetchWithTimeout } from "../utils/safe-url";
+import { readStoredJson, readStoredText, writeStoredJson, writeStoredText } from "../utils/storage";
 
 export {
   BEU_API_BASE,
@@ -156,38 +154,21 @@ export async function fetchBeuStudentResult(params: {
   return payload.data;
 }
 
-const REG_NO_STORAGE_KEY = "campusos.beu.lastRegNo";
-const REG_NO_FILE = new File(Paths.document, "beu-last-reg-no.txt");
+const REG_NO_STORAGE = {
+  fileName: "beu-last-reg-no.txt",
+  webKey: "campusos.beu.lastRegNo",
+} as const;
 
-export async function readSavedRegNo(): Promise<string> {
-  try {
-    if (Platform.OS === "web") {
-      if (typeof localStorage !== "undefined") {
-        return localStorage.getItem(REG_NO_STORAGE_KEY) ?? "";
-      }
-      return "";
-    }
-    if (!REG_NO_FILE.exists) return "";
-    return (await REG_NO_FILE.text()).trim();
-  } catch {
-    return "";
-  }
+export async function readSavedRegNo(ownerKey?: string): Promise<string> {
+  return (await readStoredText({ ...REG_NO_STORAGE, ownerKey }))?.trim() ?? "";
 }
 
-export async function writeSavedRegNo(regNo: string): Promise<void> {
-  try {
-    const trimmed = regNo.trim();
-    if (Platform.OS === "web") {
-      if (typeof localStorage !== "undefined") {
-        localStorage.setItem(REG_NO_STORAGE_KEY, trimmed);
-      }
-      return;
-    }
-    REG_NO_FILE.create({ intermediates: true, overwrite: true });
-    REG_NO_FILE.write(trimmed);
-  } catch {
-    // Ignore persistence errors
-  }
+export function writeSavedRegNo(regNo: string, ownerKey?: string): Promise<void> {
+  return writeStoredText({
+    ...REG_NO_STORAGE,
+    ownerKey,
+    value: regNo.trim(),
+  });
 }
 
 export interface SavedRegistration {
@@ -196,50 +177,40 @@ export interface SavedRegistration {
   course: string;
 }
 
-const SAVED_REGS_KEY = "campusos.beu.savedRegistrations";
-const SAVED_REGS_FILE = new File(Paths.document, "beu-saved-registrations.json");
+const SAVED_REGS_STORAGE = {
+  fileName: "beu-saved-registrations.json",
+  webKey: "campusos.beu.savedRegistrations",
+} as const;
 
-export async function readSavedRegistrations(): Promise<SavedRegistration[]> {
-  try {
-    let raw = "";
-    if (Platform.OS === "web") {
-      if (typeof localStorage !== "undefined") {
-        raw = localStorage.getItem(SAVED_REGS_KEY) ?? "";
-      }
-    } else if (SAVED_REGS_FILE.exists) {
-      raw = await SAVED_REGS_FILE.text();
-    }
-    if (!raw) return [];
-    const parsed: unknown = JSON.parse(raw);
-    if (!Array.isArray(parsed)) return [];
-    return parsed.filter(
-      (item): item is SavedRegistration =>
-        typeof item === "object" &&
-        item !== null &&
-        typeof (item as SavedRegistration).regNo === "string",
-    );
-  } catch {
-    return [];
-  }
+function isSavedRegistration(item: unknown): item is SavedRegistration {
+  if (!item || typeof item !== "object") return false;
+  const candidate = item as Record<string, unknown>;
+  return (
+    typeof candidate.regNo === "string" &&
+    candidate.regNo.trim().length > 0 &&
+    typeof candidate.name === "string" &&
+    typeof candidate.course === "string"
+  );
+}
+
+export async function readSavedRegistrations(ownerKey?: string): Promise<SavedRegistration[]> {
+  return (
+    (await readStoredJson({ ...SAVED_REGS_STORAGE, ownerKey }, (parsed) =>
+      Array.isArray(parsed) ? parsed.filter(isSavedRegistration) : null,
+    )) ?? []
+  );
 }
 
 export async function upsertSavedRegistration(
   entry: SavedRegistration,
+  ownerKey?: string,
 ): Promise<SavedRegistration[]> {
-  const existing = await readSavedRegistrations();
+  const existing = await readSavedRegistrations(ownerKey);
   const next = [entry, ...existing.filter((item) => item.regNo !== entry.regNo)].slice(0, 5);
-  try {
-    const serialized = JSON.stringify(next);
-    if (Platform.OS === "web") {
-      if (typeof localStorage !== "undefined") {
-        localStorage.setItem(SAVED_REGS_KEY, serialized);
-      }
-    } else {
-      SAVED_REGS_FILE.create({ intermediates: true, overwrite: true });
-      SAVED_REGS_FILE.write(serialized);
-    }
-  } catch {
-    // Ignore persistence errors
-  }
+  await writeStoredJson({
+    ...SAVED_REGS_STORAGE,
+    ownerKey,
+    value: next,
+  });
   return next;
 }

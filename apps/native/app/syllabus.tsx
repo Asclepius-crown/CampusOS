@@ -23,9 +23,9 @@ import {
   type BeuUnit,
 } from "@/lib/beu-syllabus";
 
-const syllabusGreen = colors.primary;
-const syllabusGreenDark = colors.ink;
-const syllabusGreenSoft = colors.labelMint;
+const syllabusPrimary = colors.primary;
+const syllabusInk = colors.ink;
+const syllabusMint = colors.labelMint;
 const syllabusBorder = colors.hairline;
 const syllabusMuted = colors.inkMuted;
 
@@ -73,8 +73,8 @@ function Chip({ label, active, onPress }: { label: string; active: boolean; onPr
         paddingVertical: 8,
         borderRadius: 999,
         borderWidth: 1,
-        borderColor: active ? syllabusGreen : syllabusBorder,
-        backgroundColor: active ? syllabusGreen : colors.white,
+        borderColor: active ? syllabusPrimary : syllabusBorder,
+        backgroundColor: active ? syllabusPrimary : colors.white,
       }}
     >
       <Text
@@ -221,7 +221,7 @@ export default function SyllabusScreen() {
             padding: 14,
             borderRadius: 16,
             borderCurve: "continuous",
-            backgroundColor: syllabusGreenSoft,
+            backgroundColor: syllabusMint,
           }}
         >
           <View
@@ -235,7 +235,7 @@ export default function SyllabusScreen() {
               justifyContent: "center",
             }}
           >
-            <MaterialCommunityIcons name="bookshelf" size={24} color={syllabusGreen} />
+            <MaterialCommunityIcons name="bookshelf" size={24} color={syllabusPrimary} />
           </View>
           <View style={{ flex: 1 }}>
             <Text style={{ fontSize: 16, fontWeight: "800", color: colors.ink }}>Syllabus</Text>
@@ -255,9 +255,7 @@ export default function SyllabusScreen() {
                 backgroundColor: colors.white,
               }}
             >
-              <Text style={{ fontSize: 12, fontWeight: "700", color: syllabusGreenDark }}>
-                Done
-              </Text>
+              <Text style={{ fontSize: 12, fontWeight: "700", color: syllabusInk }}>Done</Text>
             </Pressable>
           ) : null}
         </View>
@@ -399,10 +397,10 @@ export default function SyllabusScreen() {
               paddingHorizontal: 10,
               paddingVertical: 4,
               borderRadius: 999,
-              backgroundColor: syllabusGreenSoft,
+              backgroundColor: syllabusMint,
             }}
           >
-            <Text style={{ fontSize: 12, fontWeight: "700", color: syllabusGreenDark }}>
+            <Text style={{ fontSize: 12, fontWeight: "700", color: syllabusInk }}>
               {catalogCourses.length} {catalogCourses.length === 1 ? "course" : "courses"}
             </Text>
           </View>
@@ -524,7 +522,7 @@ export default function SyllabusScreen() {
           padding: 14,
           borderRadius: 16,
           borderCurve: "continuous",
-          backgroundColor: syllabusGreenSoft,
+          backgroundColor: syllabusMint,
         }}
       >
         <View
@@ -538,7 +536,7 @@ export default function SyllabusScreen() {
             justifyContent: "center",
           }}
         >
-          <MaterialCommunityIcons name="book-open-page-variant" size={24} color={syllabusGreen} />
+          <MaterialCommunityIcons name="book-open-page-variant" size={24} color={syllabusPrimary} />
         </View>
         <View style={{ flex: 1, minWidth: 0 }}>
           <Text selectable style={{ fontSize: 15, fontWeight: "800", color: colors.ink }}>
@@ -557,7 +555,7 @@ export default function SyllabusScreen() {
               backgroundColor: "#FFFFFF",
             }}
           >
-            <Text style={{ fontSize: 12, fontWeight: "800", color: syllabusGreenDark }}>
+            <Text style={{ fontSize: 12, fontWeight: "800", color: syllabusInk }}>
               {match.credits} {match.credits === 1 ? "Credit" : "Credits"}
             </Text>
           </View>
@@ -609,8 +607,8 @@ export default function SyllabusScreen() {
               backgroundColor: colors.white,
             }}
           >
-            <Ionicons name="swap-horizontal" size={13} color={syllabusGreenDark} />
-            <Text style={{ fontSize: 11.5, fontWeight: "700", color: syllabusGreenDark }}>
+            <Ionicons name="swap-horizontal" size={13} color={syllabusInk} />
+            <Text style={{ fontSize: 11.5, fontWeight: "700", color: syllabusInk }}>
               Browse all
             </Text>
           </Pressable>
@@ -645,8 +643,8 @@ export default function SyllabusScreen() {
                     paddingVertical: 9,
                     borderRadius: 12,
                     borderWidth: 1,
-                    borderColor: isActive ? syllabusGreen : syllabusBorder,
-                    backgroundColor: isActive ? syllabusGreenSoft : colors.white,
+                    borderColor: isActive ? syllabusPrimary : syllabusBorder,
+                    backgroundColor: isActive ? syllabusMint : colors.white,
                   }}
                 >
                   <Text
@@ -654,7 +652,7 @@ export default function SyllabusScreen() {
                     style={{
                       fontSize: 12.5,
                       fontWeight: "700",
-                      color: isActive ? syllabusGreenDark : colors.ink,
+                      color: isActive ? syllabusInk : colors.ink,
                     }}
                   >
                     {option.title}
@@ -663,7 +661,7 @@ export default function SyllabusScreen() {
                     style={{
                       marginTop: 2,
                       fontSize: 11,
-                      color: isActive ? syllabusGreenDark : colors.muted,
+                      color: isActive ? syllabusInk : colors.muted,
                     }}
                   >
                     {option.code}
@@ -716,7 +714,7 @@ export default function SyllabusScreen() {
                       gap: 12,
                       paddingHorizontal: 14,
                       paddingVertical: 15,
-                      backgroundColor: isExpanded ? syllabusGreenSoft : colors.white,
+                      backgroundColor: isExpanded ? syllabusMint : colors.white,
                     }}
                   >
                     <Text
@@ -763,7 +761,7 @@ export default function SyllabusScreen() {
                                 height: 7,
                                 marginTop: 6,
                                 borderRadius: 4,
-                                backgroundColor: syllabusGreen,
+                                backgroundColor: syllabusPrimary,
                               }}
                             />
                             <Text
