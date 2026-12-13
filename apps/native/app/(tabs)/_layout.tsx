@@ -1,11 +1,7 @@
-import { Ionicons } from "@expo/vector-icons";
 import * as Haptics from "expo-haptics";
 import { Tabs, useSegments } from "expo-router";
 import { memo, useCallback, useEffect, useMemo, useState } from "react";
 import {
-  Pressable,
-  type ColorValue,
-  type PressableProps,
   StyleSheet,
   useWindowDimensions,
   View,
@@ -23,32 +19,10 @@ import Animated, {
 } from "react-native-reanimated";
 import { useSafeAreaInsets } from "react-native-safe-area-context";
 
+import { FloatingTabBar } from "@/components/floating-tab-bar";
 import { SelfAttendanceView } from "@/components/self-attendance-view";
-import { colors } from "@/constants/theme";
 
 const MemoSelfAttendanceView = memo(SelfAttendanceView);
-
-const icons = {
-  index: { active: "home", inactive: "home-outline" },
-  class: { active: "checkbox", inactive: "checkbox-outline" },
-  classroom: { active: "school", inactive: "school-outline" },
-  notices: { active: "notifications", inactive: "notifications-outline" },
-  profile: { active: "person", inactive: "person-outline" },
-} as const;
-
-type TabIconKey = keyof typeof icons;
-
-function renderTabIcon(name: TabIconKey) {
-  return ({ color, focused }: { color: ColorValue; focused: boolean }) => (
-    <View style={[styles.tabIconPill, focused ? styles.tabIconPillActive : null]}>
-      <Ionicons
-        name={focused ? icons[name].active : icons[name].inactive}
-        size={20}
-        color={color}
-      />
-    </View>
-  );
-}
 
 /** Isolates `useSegments()` so route changes don't re-render the entire TabLayout or drawer. */
 function EdgeSwipeTrigger({
@@ -199,73 +173,21 @@ export default function TabLayout() {
       lazy: true,
       freezeOnBlur: true,
       animation: "shift" as const,
-      tabBarButton: (props: PressableProps) => (
-        <Pressable
-          {...props}
-          android_ripple={{
-            color: "rgba(21, 21, 21, 0.12)",
-            radius: 22,
-          }}
-        />
-      ),
-      tabBarActiveTintColor: colors.primary,
-      tabBarInactiveTintColor: colors.inkMuted,
-      tabBarStyle: {
-        backgroundColor: colors.canvasSoft,
-        borderTopWidth: 1,
-        borderTopColor: colors.hairline,
-        minHeight: 64 + insets.bottom,
-        height: 66 + insets.bottom,
-        paddingTop: 8,
-        paddingBottom: Math.max(insets.bottom, 8),
-      },
-      tabBarLabelStyle: {
-        fontSize: 11,
-        lineHeight: 14,
-        fontWeight: "600" as const,
-      },
     }),
-    [insets.bottom],
+    [],
   );
 
   return (
     <View style={styles.flexOne}>
-      <Tabs screenOptions={tabScreenOptions}>
-        <Tabs.Screen
-          name="index"
-          options={{
-            title: "Home",
-            tabBarIcon: renderTabIcon("index"),
-          }}
-        />
-        <Tabs.Screen
-          name="class"
-          options={{
-            title: "Class",
-            tabBarIcon: renderTabIcon("class"),
-          }}
-        />
-        <Tabs.Screen
-          name="classroom"
-          options={{
-            title: "Subject",
-            tabBarIcon: renderTabIcon("classroom"),
-          }}
-        />
-        <Tabs.Screen
-          name="notices"
-          options={{
-            title: "Notices",
-            tabBarIcon: renderTabIcon("notices"),
-          }}
-        />
-        <Tabs.Screen
-          name="profile"
-          options={{
-            title: "Profile",
-            tabBarIcon: renderTabIcon("profile"),
-          }}
-        />
+      <Tabs
+        screenOptions={tabScreenOptions}
+        tabBar={(props) => <FloatingTabBar {...props} />}
+      >
+        <Tabs.Screen name="index" options={{ title: "Home" }} />
+        <Tabs.Screen name="class" options={{ title: "Class" }} />
+        <Tabs.Screen name="classroom" options={{ title: "Subject" }} />
+        <Tabs.Screen name="notices" options={{ title: "Notices" }} />
+        <Tabs.Screen name="profile" options={{ title: "Profile" }} />
       </Tabs>
 
       {/* Top-left edge swipe trigger on Home tab */}
@@ -312,17 +234,6 @@ const styles = StyleSheet.create({
   },
   hidden: {
     display: "none",
-  },
-  tabIconPill: {
-    height: 28,
-    width: 44,
-    alignItems: "center",
-    justifyContent: "center",
-    borderRadius: 9999,
-    backgroundColor: "transparent",
-  },
-  tabIconPillActive: {
-    backgroundColor: colors.chipFill,
   },
   edgeTrigger: {
     position: "absolute",

@@ -6,6 +6,7 @@ import { Alert, Linking, Platform, Pressable, ScrollView, Text, View } from "rea
 import { useSafeAreaInsets } from "react-native-safe-area-context";
 
 import { ClassCard } from "@/components/dashboard/class-card";
+import { FLOATING_TAB_BAR_HEIGHT } from "@/components/floating-tab-bar";
 import { colors, fonts, radii } from "@/constants/theme";
 import { useOcria } from "@/contexts/ocria-context";
 import type { Weekday } from "@/data/dashboard-data";
@@ -108,7 +109,7 @@ export default function ClassScreen() {
         showsVerticalScrollIndicator={false}
         contentContainerStyle={{
           paddingTop: insets.top + 8,
-          paddingBottom: Math.max(insets.bottom, 24) + 8,
+          paddingBottom: Math.max(insets.bottom, 24) + FLOATING_TAB_BAR_HEIGHT,
           paddingHorizontal: Math.max(insets.left, insets.right, 0),
         }}
       >

@@ -5,6 +5,7 @@ import { Alert, ScrollView, View } from "react-native";
 import { useSafeAreaInsets } from "react-native-safe-area-context";
 
 import { DashboardHeader } from "@/components/dashboard/dashboard-header";
+import { FLOATING_TAB_BAR_HEIGHT } from "@/components/floating-tab-bar";
 import type { QuickAccessItem } from "@/components/dashboard/quick-access-card";
 import { QuickAccessSection } from "@/components/dashboard/quick-access-section";
 import { TodaysClasses } from "@/components/dashboard/todays-classes";
@@ -130,7 +131,7 @@ export default function HomeScreen() {
         showsVerticalScrollIndicator={false}
         contentContainerStyle={{
           paddingTop: insets.top + 8,
-          paddingBottom: Math.max(insets.bottom, 24) + 8,
+          paddingBottom: Math.max(insets.bottom, 24) + FLOATING_TAB_BAR_HEIGHT,
           paddingHorizontal: Math.max(insets.left, insets.right, 0),
         }}
       >

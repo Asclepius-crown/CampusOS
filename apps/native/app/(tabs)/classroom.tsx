@@ -17,6 +17,8 @@ import {
 } from "react-native";
 import { useSafeAreaInsets } from "react-native-safe-area-context";
 
+import { FLOATING_TAB_BAR_HEIGHT } from "@/components/floating-tab-bar";
+
 import {
   SUBJECT_THEME_STYLES,
   SubjectCard,
@@ -370,7 +372,7 @@ export default function ClassroomScreen() {
         }
         contentContainerStyle={{
           paddingTop: insets.top + 12,
-          paddingBottom: Math.max(insets.bottom, 24) + 12,
+          paddingBottom: Math.max(insets.bottom, 24) + FLOATING_TAB_BAR_HEIGHT,
           paddingHorizontal: Math.max(insets.left, insets.right, 20),
         }}
       >

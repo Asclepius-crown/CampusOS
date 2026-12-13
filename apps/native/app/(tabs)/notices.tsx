@@ -24,6 +24,8 @@ import Animated, {
 import { useSafeAreaInsets } from "react-native-safe-area-context";
 import { WebView, type WebViewMessageEvent } from "react-native-webview";
 
+import { FLOATING_TAB_BAR_HEIGHT } from "@/components/floating-tab-bar";
+
 import { ToastBanner } from "@/components/ui/toast-banner";
 import { colors, radii } from "@/constants/theme";
 import { authClient } from "@/lib/auth-client";
@@ -536,7 +538,7 @@ export default function NoticesScreen() {
         style={styles.flexOne}
         contentContainerStyle={[
           styles.scrollContent,
-          { paddingBottom: Math.max(insets.bottom, 16) + 16 },
+          { paddingBottom: Math.max(insets.bottom, 16) + FLOATING_TAB_BAR_HEIGHT },
         ]}
         showsVerticalScrollIndicator={false}
         refreshControl={
@@ -887,7 +889,7 @@ export default function NoticesScreen() {
       </Modal>
 
       {/* Inline feedback toast */}
-      <ToastBanner message={toastMessage} bottomOffset={Math.max(insets.bottom, 12) + 12} />
+      <ToastBanner message={toastMessage} bottomOffset={Math.max(insets.bottom, 16) + FLOATING_TAB_BAR_HEIGHT} />
     </View>
   );
 }
