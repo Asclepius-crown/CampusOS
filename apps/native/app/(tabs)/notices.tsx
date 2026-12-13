@@ -28,6 +28,16 @@ import { WebView, type WebViewMessageEvent } from "react-native-webview";
 import { colors, radii } from "@/constants/theme";
 import { NOTICES_PDF_VIEWER_HTML } from "@/utils/notices-pdf-webview";
 import {
+  ALLOWED_NOTICE_HOSTS,
+  BEU_UNIVERSITY_SCRAPE_JS,
+  BOARD_URLS,
+  isPdfUrl,
+  parseCollegeNotices,
+  parseUniversityNoticeRows,
+  PdfViewerBridgeMessageSchema,
+  resolveNoticePdfUrl,
+} from "@/utils/notices-scraper";
+import {
   downloadNoticePdfBase64,
   type NoticeBoard,
   type NoticeItem,
@@ -38,96 +48,13 @@ import {
   writeNoticesCache,
   writeSavedNoticeIds,
 } from "@/utils/notices-storage";
-
-const BOARD_URLS = {
-  university: "https://beu-bih.ac.in/notification",
-  college: "https://www.gecbuxar.ac.in/category/notices/",
-} as const;
+import { fetchWithTimeout, normalizeSafeHttpUrl } from "@/utils/safe-url";
 
 const SAVED_IDS_QUERY_KEY = ["notices", "saved-ids"] as const;
 const CACHE_QUERY_KEY = ["notices", "cache"] as const;
 const COLLEGE_QUERY_KEY = ["notices", "college"] as const;
 const TAB_EASING = Easing.bezier(0.22, 1, 0.36, 1);
-
-// shortcut: extract visible notice links from the current page HTML; upgrade to a source API if either site changes its markup.
-function parseCollegeNotices(html: string): NoticeItem[] {
-  const base = new URL(BOARD_URLS.college);
-  const notices: NoticeItem[] = [];
-  const links = /<a\b[^>]*href=["']([^"']+)["'][^>]*>([\s\S]*?)<\/a>/gi;
-  for (const link of html.matchAll(links)) {
-    const title = link[2]
-      .replace(/<[^>]+>/g, " ")
-      .replace(/&amp;/g, "&")
-      .replace(/&#8217;|&rsquo;/g, "’")
-      .replace(/\s+/g, " ")
-      .trim();
-    const url = new URL(link[1], base);
-    if (
-      !title ||
-      title.length < 12 ||
-      /read more|previous|next/i.test(title) ||
-      url.hostname !== base.hostname
-    ) {
-      continue;
-    }
-    if (!url.pathname.match(/\/(20\d{2})\//) || url.pathname.includes("/category/")) {
-      continue;
-    }
-    const date =
-      html
-        .slice(Math.max(0, link.index! - 250), link.index! + link[0].length + 500)
-        .match(
-          /\b\d{1,2}[\s/-]+[A-Za-z]{3,9}[,\s/-]+\d{2,4}\b|\b\d{1,2}[/-]\d{1,2}[/-]\d{2,4}\b/,
-        )?.[0] ?? "";
-    const href = url.href;
-    if (notices.some((notice) => notice.url === href)) continue;
-    notices.push({
-      id: `college-${href}`,
-      board: "college",
-      category: "NOTICE",
-      categoryStyle: { bg: colors.labelSky, text: colors.ink },
-      date,
-      title,
-      summary: "Official notice. Open the source to view full details.",
-      issuer: "Government Engineering College, Buxar",
-      referenceNo: "",
-      url: href,
-    });
-    if (notices.length === 50) break;
-  }
-  return notices;
-}
-
-function isPdfUrl(url: string): boolean {
-  return /\.pdf($|\?|#)/i.test(url);
-}
-
-function extractPdfUrlFromHtml(html: string, baseUrl: string): string | null {
-  const base = new URL(baseUrl);
-  const matches = html.matchAll(
-    /(?:href|src|data)\s*=\s*["']([^"']+\.pdf(?:\?[^"']*)?)["']/gi,
-  );
-  for (const match of matches) {
-    try {
-      const resolved = new URL(match[1], base).href;
-      if (isPdfUrl(resolved)) return resolved;
-    } catch {
-      // ignore malformed URLs
-    }
-  }
-  return null;
-}
-
-async function resolveNoticePdfUrl(url: string): Promise<string | null> {
-  if (isPdfUrl(url)) return url;
-  try {
-    const response = await fetch(url);
-    if (!response.ok) return null;
-    return extractPdfUrlFromHtml(await response.text(), url);
-  } catch {
-    return null;
-  }
-}
+const UNIVERSITY_SCRAPE_TIMEOUT_MS = 15_000;
 
 type ViewerMode =
   | { kind: "resolving" }
@@ -245,9 +172,15 @@ export default function NoticesScreen() {
   const collegeQuery = useQuery({
     queryKey: COLLEGE_QUERY_KEY,
     queryFn: async () => {
-      const response = await fetch(BOARD_URLS.college);
+      const response = await fetchWithTimeout(BOARD_URLS.college);
       if (!response.ok) throw new Error("Could not load college notices");
-      const parsed = parseCollegeNotices(await response.text());
+      const parsed = parseCollegeNotices(await response.text(), {
+        bg: colors.labelSky,
+        text: colors.ink,
+      });
+      if (parsed.length === 0) {
+        throw new Error("Could not parse college notices from the page");
+      }
       persistNoticesCache({ college: parsed });
       return parsed;
     },
@@ -270,21 +203,22 @@ export default function NoticesScreen() {
     setPdfEngineReady(false);
 
     (async () => {
-      let targetUrl = viewingNotice.url;
-      if (!isPdfUrl(targetUrl)) {
-        try {
-          const response = await fetch(targetUrl);
-          if (response.ok) {
-            const extracted = extractPdfUrlFromHtml(
-              await response.text(),
-              targetUrl,
-            );
-            if (extracted) targetUrl = extracted;
-          }
-        } catch {
-          // Fall back to opening the original URL in WebView
-        }
+      const initialUrl = normalizeSafeHttpUrl(viewingNotice.url);
+      if (!initialUrl) {
+        if (!active) return;
+        setViewerMode({
+          kind: "error",
+          url: "",
+          message: "This notice link is invalid or uses an unsupported protocol.",
+        });
+        setViewerLoading(false);
+        return;
       }
+
+      const resolvedPdfUrl = isPdfUrl(initialUrl)
+        ? initialUrl
+        : await resolveNoticePdfUrl(initialUrl);
+      const targetUrl = resolvedPdfUrl ?? initialUrl;
 
       if (!active) return;
 
@@ -340,6 +274,36 @@ export default function NoticesScreen() {
     }, 2200);
   }, []);
 
+  const scheduleUniversityTimeout = useCallback(() => {
+    if (universityRefreshTimerRef.current) {
+      clearTimeout(universityRefreshTimerRef.current);
+    }
+    universityRefreshTimerRef.current = setTimeout(() => {
+      setUniversityError(true);
+      setUniversityLoading(false);
+      setUniversityRefreshing(false);
+    }, UNIVERSITY_SCRAPE_TIMEOUT_MS);
+  }, []);
+
+  useEffect(() => {
+    scheduleUniversityTimeout();
+  }, [scheduleUniversityTimeout]);
+
+  const openExternalNoticeUrl = useCallback(
+    (rawUrl?: string) => {
+      if (!rawUrl) return;
+      const safeUrl = normalizeSafeHttpUrl(rawUrl);
+      if (!safeUrl) {
+        showToast("Invalid notice URL");
+        return;
+      }
+      void Linking.openURL(safeUrl).catch(() => {
+        showToast("Unable to open notice link");
+      });
+    },
+    [showToast],
+  );
+
   const handleSelectBoard = useCallback(
     (board: NoticeBoard) => {
       if (board === activeBoard) return;
@@ -369,9 +333,7 @@ export default function NoticesScreen() {
       void Haptics.impactAsync(Haptics.ImpactFeedbackStyle.Light).catch(() => {});
       const current = queryClient.getQueryData<string[]>(SAVED_IDS_QUERY_KEY) ?? [];
       const exists = current.includes(id);
-      const next = exists
-        ? current.filter((item) => item !== id)
-        : [...current, id];
+      const next = exists ? current.filter((item) => item !== id) : [...current, id];
       queryClient.setQueryData(SAVED_IDS_QUERY_KEY, next);
       void writeSavedNoticeIds(next);
       showToast(exists ? "Removed from saved" : "Notice saved");
@@ -421,13 +383,8 @@ export default function NoticesScreen() {
     setUniversityRefreshing(true);
     setUniversityError(false);
     universityWebViewRef.current?.reload();
-    if (universityRefreshTimerRef.current) {
-      clearTimeout(universityRefreshTimerRef.current);
-    }
-    universityRefreshTimerRef.current = setTimeout(() => {
-      setUniversityRefreshing(false);
-    }, 12000);
-  }, [activeBoard, collegeQuery]);
+    scheduleUniversityTimeout();
+  }, [activeBoard, collegeQuery, scheduleUniversityTimeout]);
 
   const handleUniversityMessage = useCallback(
     (event: WebViewMessageEvent) => {
@@ -435,53 +392,57 @@ export default function NoticesScreen() {
         clearTimeout(universityRefreshTimerRef.current);
       }
       try {
-        const rows = JSON.parse(event.nativeEvent.data) as {
-          date: string;
-          title: string;
-          url: string;
-        }[];
-        const parsed: NoticeItem[] = rows.slice(0, 50).map((row) => ({
-          id: `university-${row.url}`,
-          board: "university",
-          category: "NOTICE",
-          categoryStyle: { bg: colors.labelSky, text: colors.ink },
-          date: row.date.replace(/\s+/g, " ").trim(),
-          title: row.title.replace(/\s+/g, " ").trim(),
-          summary: "Official notice. Open the source to view full details.",
-          issuer: "Bihar Engineering University",
-          referenceNo: "",
-          url: row.url,
-        }));
-        setUniversityNotices(parsed);
+        const result = parseUniversityNoticeRows(event.nativeEvent.data, {
+          bg: colors.labelSky,
+          text: colors.ink,
+        });
+        if (!result.ok || result.items.length === 0) {
+          setUniversityError(true);
+          if (universityNotices.length > 0) {
+            showToast("Could not refresh university notices");
+          }
+          return;
+        }
+        setUniversityNotices(result.items);
         setUniversityError(false);
-        persistNoticesCache({ university: parsed });
-      } catch {
-        setUniversityError(true);
+        persistNoticesCache({ university: result.items });
       } finally {
         setUniversityLoading(false);
         setUniversityRefreshing(false);
       }
     },
-    [persistNoticesCache],
+    [persistNoticesCache, showToast, universityNotices.length],
   );
 
-  const handlePdfMessage = useCallback((event: WebViewMessageEvent) => {
-    try {
-      const payload = JSON.parse(event.nativeEvent.data) as {
-        type: string;
-        message?: string;
-      };
-      if (payload.type === "ready") {
-        setPdfEngineReady(true);
-      } else if (payload.type === "loaded") {
-        setViewerLoading(false);
-      } else if (payload.type === "error") {
-        setViewerLoading(false);
+  const handlePdfMessage = useCallback(
+    (event: WebViewMessageEvent) => {
+      let raw: unknown;
+      try {
+        raw = JSON.parse(event.nativeEvent.data);
+      } catch {
+        return;
       }
-    } catch {
-      // Ignore malformed messages
-    }
-  }, []);
+      const parsed = PdfViewerBridgeMessageSchema.safeParse(raw);
+      if (!parsed.success) return;
+
+      if (parsed.data.type === "ready") {
+        setPdfEngineReady(true);
+      } else if (parsed.data.type === "loaded") {
+        setViewerLoading(false);
+      } else if (parsed.data.type === "error") {
+        setViewerLoading(false);
+        setViewerMode((prev) => ({
+          kind: "error",
+          url: "url" in prev ? prev.url : (viewingNotice?.url ?? ""),
+          message:
+            parsed.data.type === "error" && parsed.data.message
+              ? parsed.data.message
+              : "Unable to render PDF.",
+        }));
+      }
+    },
+    [viewingNotice?.url],
+  );
 
   const isUniversity = activeBoard === "university";
   const activeBoardNotices = isUniversity ? universityNotices : collegeNotices;
@@ -491,9 +452,7 @@ export default function NoticesScreen() {
   const isBoardError = isUniversity
     ? universityError && universityNotices.length === 0
     : collegeQuery.isError && collegeNotices.length === 0;
-  const isRefreshing = isUniversity
-    ? universityRefreshing
-    : collegeQuery.isRefetching;
+  const isRefreshing = isUniversity ? universityRefreshing : collegeQuery.isRefetching;
 
   const visibleNotices = useMemo(() => {
     if (!savedOnly) return activeBoardNotices;
@@ -507,9 +466,7 @@ export default function NoticesScreen() {
   const countText = `${visibleNotices.length} ${visibleNotices.length === 1 ? "notice" : "notices"}`;
 
   const externalViewerUrl =
-    viewerMode.kind === "pdf" ||
-    viewerMode.kind === "web" ||
-    viewerMode.kind === "error"
+    viewerMode.kind === "pdf" || viewerMode.kind === "web" || viewerMode.kind === "error"
       ? viewerMode.url
       : viewingNotice?.url;
 
@@ -557,10 +514,7 @@ export default function NoticesScreen() {
               style={styles.switcherTab}
             >
               <Text
-                style={[
-                  styles.switcherTabText,
-                  isUniversity ? styles.switcherTabTextActive : null,
-                ]}
+                style={[styles.switcherTabText, isUniversity ? styles.switcherTabTextActive : null]}
               >
                 UNIVERSITY
               </Text>
@@ -656,23 +610,15 @@ export default function NoticesScreen() {
                   >
                     <View style={styles.cardTopRow}>
                       <View
-                        style={[
-                          styles.categoryPill,
-                          { backgroundColor: notice.categoryStyle.bg },
-                        ]}
+                        style={[styles.categoryPill, { backgroundColor: notice.categoryStyle.bg }]}
                       >
                         <Text
-                          style={[
-                            styles.categoryPillText,
-                            { color: notice.categoryStyle.text },
-                          ]}
+                          style={[styles.categoryPillText, { color: notice.categoryStyle.text }]}
                         >
                           {notice.category}
                         </Text>
                       </View>
-                      {notice.date ? (
-                        <Text style={styles.dateText}>{notice.date}</Text>
-                      ) : null}
+                      {notice.date ? <Text style={styles.dateText}>{notice.date}</Text> : null}
                     </View>
 
                     <Text style={styles.cardTitle}>{notice.title}</Text>
@@ -692,19 +638,13 @@ export default function NoticesScreen() {
                           {downloadingId === notice.id ? (
                             <ActivityIndicator size={15} color={colors.primary} />
                           ) : (
-                            <Ionicons
-                              name="download-outline"
-                              size={17}
-                              color={colors.inkMuted}
-                            />
+                            <Ionicons name="download-outline" size={17} color={colors.inkMuted} />
                           )}
                         </Pressable>
 
                         <Pressable
                           accessibilityRole="button"
-                          accessibilityLabel={
-                            isSaved ? "Remove bookmark" : "Bookmark notice"
-                          }
+                          accessibilityLabel={isSaved ? "Remove bookmark" : "Bookmark notice"}
                           onPress={() => handleToggleBookmark(notice.id)}
                           hitSlop={8}
                           style={styles.bookmarkMiniBtn}
@@ -728,11 +668,7 @@ export default function NoticesScreen() {
                           ]}
                         >
                           <Text style={styles.viewCircularText}>View Circular</Text>
-                          <Ionicons
-                            name="arrow-forward"
-                            size={16}
-                            color={colors.ink}
-                          />
+                          <Ionicons name="arrow-forward" size={16} color={colors.ink} />
                         </Pressable>
                       </View>
                     </View>
@@ -750,12 +686,7 @@ export default function NoticesScreen() {
               disabled={page === 0}
               onPress={() => setPage((current) => current - 1)}
             >
-              <Text
-                style={[
-                  styles.paginationText,
-                  page === 0 ? styles.paginationDisabled : null,
-                ]}
-              >
+              <Text style={[styles.paginationText, page === 0 ? styles.paginationDisabled : null]}>
                 Previous
               </Text>
             </Pressable>
@@ -770,9 +701,7 @@ export default function NoticesScreen() {
               <Text
                 style={[
                   styles.paginationText,
-                  (page + 1) * 10 >= visibleNotices.length
-                    ? styles.paginationDisabled
-                    : null,
+                  (page + 1) * 10 >= visibleNotices.length ? styles.paginationDisabled : null,
                 ]}
               >
                 Next
@@ -787,10 +716,27 @@ export default function NoticesScreen() {
         <WebView<{}>
           ref={universityWebViewRef}
           source={{ uri: BOARD_URLS.university }}
+          originWhitelist={["*"]}
           containerStyle={styles.hiddenWebViewContainer}
-          injectedJavaScript={`(function(){var rows=Array.from(document.querySelectorAll('tr')).map(function(row){var cells=Array.from(row.querySelectorAll('td')).map(function(c){return (c.innerText||'').replace(/\\s+/g,' ').trim()});var link=row.querySelector('a[href]');if(!link||cells.length<2)return null;var dateCell=cells.find(function(c){return /\\b\\d{1,2}[./-]\\d{1,2}[./-]\\d{2,4}\\b|\\b\\d{1,2}\\s+[A-Za-z]{3,9}[,\\s]+\\d{2,4}\\b/.test(c)})||'';var titleCandidates=cells.filter(function(c){return c&&c!==dateCell&&!/^(view|download|open|click here|\\d+)$/i.test(c)});var title=titleCandidates[0]||cells[1]||cells[0]||'';return {date:dateCell,title:title,url:link.href||''}}).filter(function(item){return item&&item.title&&item.url});window.ReactNativeWebView.postMessage(JSON.stringify(rows));})();true;`}
+          injectedJavaScript={BEU_UNIVERSITY_SCRAPE_JS}
+          javaScriptCanOpenWindowsAutomatically={false}
+          setSupportMultipleWindows={false}
+          onShouldStartLoadWithRequest={(request) =>
+            normalizeSafeHttpUrl(request.url, undefined, ALLOWED_NOTICE_HOSTS.university) !== null
+          }
           onMessage={handleUniversityMessage}
+          onHttpError={() => {
+            if (universityRefreshTimerRef.current) {
+              clearTimeout(universityRefreshTimerRef.current);
+            }
+            setUniversityError(true);
+            setUniversityLoading(false);
+            setUniversityRefreshing(false);
+          }}
           onError={() => {
+            if (universityRefreshTimerRef.current) {
+              clearTimeout(universityRefreshTimerRef.current);
+            }
             setUniversityError(true);
             setUniversityLoading(false);
             setUniversityRefreshing(false);
@@ -833,51 +779,35 @@ export default function NoticesScreen() {
                 <Pressable
                   accessibilityRole="button"
                   accessibilityLabel={
-                    savedIds.includes(viewingNotice.id)
-                      ? "Remove bookmark"
-                      : "Bookmark notice"
+                    savedIds.includes(viewingNotice.id) ? "Remove bookmark" : "Bookmark notice"
                   }
                   onPress={() => handleToggleBookmark(viewingNotice.id)}
                   style={styles.iconButton}
                 >
                   <Ionicons
-                    name={
-                      savedIds.includes(viewingNotice.id)
-                        ? "bookmark"
-                        : "bookmark-outline"
-                    }
+                    name={savedIds.includes(viewingNotice.id) ? "bookmark" : "bookmark-outline"}
                     size={18}
-                    color={
-                      savedIds.includes(viewingNotice.id)
-                        ? colors.primary
-                        : colors.ink
-                    }
+                    color={savedIds.includes(viewingNotice.id) ? colors.primary : colors.ink}
                   />
                 </Pressable>
                 <Pressable
                   accessibilityRole="button"
                   accessibilityLabel="Download PDF"
                   disabled={downloadingId === viewingNotice.id}
-                  onPress={() =>
-                    void handleDownloadPdf(viewingNotice, externalViewerUrl)
-                  }
+                  onPress={() => void handleDownloadPdf(viewingNotice, externalViewerUrl)}
                   style={styles.iconButton}
                 >
                   {downloadingId === viewingNotice.id ? (
                     <ActivityIndicator size="small" color={colors.primary} />
                   ) : (
-                    <Ionicons
-                      name="download-outline"
-                      size={18}
-                      color={colors.ink}
-                    />
+                    <Ionicons name="download-outline" size={18} color={colors.ink} />
                   )}
                 </Pressable>
                 {externalViewerUrl ? (
                   <Pressable
                     accessibilityRole="button"
                     accessibilityLabel="Open in browser"
-                    onPress={() => void Linking.openURL(externalViewerUrl)}
+                    onPress={() => openExternalNoticeUrl(externalViewerUrl)}
                     style={styles.iconButton}
                   >
                     <Ionicons name="open-outline" size={18} color={colors.ink} />
@@ -895,28 +825,47 @@ export default function NoticesScreen() {
                 originWhitelist={["*"]}
                 source={{ html: NOTICES_PDF_VIEWER_HTML }}
                 style={styles.flexOne}
+                javaScriptCanOpenWindowsAutomatically={false}
+                setSupportMultipleWindows={false}
+                onShouldStartLoadWithRequest={(request) => request.url === "about:blank"}
                 onMessage={handlePdfMessage}
-                onError={() => setViewerLoading(false)}
+                onError={() => {
+                  setViewerLoading(false);
+                  setViewerMode((prev) => ({
+                    kind: "error",
+                    url: "url" in prev ? prev.url : (viewingNotice?.url ?? ""),
+                    message: "Unable to render PDF.",
+                  }));
+                }}
                 scalesPageToFit
               />
             ) : viewerMode.kind === "web" ? (
               <WebView
                 key={`web-${viewerReloadKey}-${viewerMode.url}`}
+                originWhitelist={["*"]}
                 source={{ uri: viewerMode.url }}
                 style={styles.flexOne}
+                javaScriptCanOpenWindowsAutomatically={false}
+                setSupportMultipleWindows={false}
+                onShouldStartLoadWithRequest={(request) =>
+                  normalizeSafeHttpUrl(request.url) !== null
+                }
                 onLoadStart={() => setViewerLoading(true)}
                 onLoadEnd={() => setViewerLoading(false)}
-                onError={() => setViewerLoading(false)}
+                onError={() => {
+                  setViewerLoading(false);
+                  setViewerMode((prev) => ({
+                    kind: "error",
+                    url: "url" in prev ? prev.url : (viewingNotice?.url ?? ""),
+                    message: "Unable to load circular page.",
+                  }));
+                }}
                 allowsInlineMediaPlayback
                 scalesPageToFit
               />
             ) : viewerMode.kind === "error" ? (
               <View style={styles.viewerErrorWrap}>
-                <Ionicons
-                  name="document-text-outline"
-                  size={28}
-                  color={colors.inkMuted}
-                />
+                <Ionicons name="document-text-outline" size={28} color={colors.inkMuted} />
                 <Text style={styles.emptyTitle}>{viewerMode.message}</Text>
                 <View style={styles.viewerErrorActions}>
                   <Pressable
@@ -926,13 +875,15 @@ export default function NoticesScreen() {
                   >
                     <Text style={styles.retryBtnText}>Retry</Text>
                   </Pressable>
-                  <Pressable
-                    accessibilityRole="button"
-                    onPress={() => void Linking.openURL(viewerMode.url)}
-                    style={styles.browserFallbackBtn}
-                  >
-                    <Text style={styles.browserFallbackText}>Open in Browser</Text>
-                  </Pressable>
+                  {normalizeSafeHttpUrl(viewerMode.url) ? (
+                    <Pressable
+                      accessibilityRole="button"
+                      onPress={() => openExternalNoticeUrl(viewerMode.url)}
+                      style={styles.browserFallbackBtn}
+                    >
+                      <Text style={styles.browserFallbackText}>Open in Browser</Text>
+                    </Pressable>
+                  ) : null}
                 </View>
               </View>
             ) : null}
@@ -941,9 +892,7 @@ export default function NoticesScreen() {
               <View style={styles.viewerLoader} pointerEvents="none">
                 <ActivityIndicator size="small" color={colors.primary} />
                 <Text style={styles.viewerLoaderText}>
-                  {viewerMode.kind === "resolving"
-                    ? "Fetching circular PDF…"
-                    : "Rendering PDF…"}
+                  {viewerMode.kind === "resolving" ? "Fetching circular PDF…" : "Rendering PDF…"}
                 </Text>
               </View>
             ) : null}
@@ -955,10 +904,7 @@ export default function NoticesScreen() {
       {toastMessage ? (
         <View
           pointerEvents="none"
-          style={[
-            styles.toast,
-            { bottom: Math.max(insets.bottom, 12) + 12 },
-          ]}
+          style={[styles.toast, { bottom: Math.max(insets.bottom, 12) + 12 }]}
         >
           <Text style={styles.toastText} numberOfLines={1}>
             {toastMessage}

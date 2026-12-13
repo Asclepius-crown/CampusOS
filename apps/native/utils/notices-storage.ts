@@ -1,6 +1,8 @@
 import { Directory, File, Paths } from "expo-file-system";
 import { Linking, Platform, Share } from "react-native";
 
+import { normalizeSafeHttpUrl } from "./safe-url";
+
 export type NoticeBoard = "university" | "college";
 
 export type NoticeCategoryStyle = {
@@ -67,14 +69,10 @@ export async function readNoticesCache(): Promise<NoticesCache | null> {
     if (!parsed || typeof parsed !== "object") return null;
     const obj = parsed as Record<string, unknown>;
     return {
-      university: Array.isArray(obj.university)
-        ? obj.university.filter(isNoticeItem)
-        : [],
+      university: Array.isArray(obj.university) ? obj.university.filter(isNoticeItem) : [],
       college: Array.isArray(obj.college) ? obj.college.filter(isNoticeItem) : [],
       updatedAt:
-        typeof obj.updatedAt === "number" && Number.isFinite(obj.updatedAt)
-          ? obj.updatedAt
-          : 0,
+        typeof obj.updatedAt === "number" && Number.isFinite(obj.updatedAt) ? obj.updatedAt : 0,
     };
   } catch {
     return null;
@@ -109,9 +107,7 @@ export async function readSavedNoticeIds(): Promise<string[]> {
     }
     if (!raw) return [];
     const parsed: unknown = JSON.parse(raw);
-    return Array.isArray(parsed)
-      ? parsed.filter((id): id is string => typeof id === "string")
-      : [];
+    return Array.isArray(parsed) ? parsed.filter((id): id is string => typeof id === "string") : [];
   } catch {
     return [];
   }
@@ -143,9 +139,13 @@ function hashUrl(url: string): string {
 }
 
 export async function downloadNoticePdfFile(url: string): Promise<File> {
-  const dest = new File(Paths.cache, `notice-${hashUrl(url)}.pdf`);
+  const safeUrl = normalizeSafeHttpUrl(url);
+  if (!safeUrl) {
+    throw new Error("Invalid PDF URL.");
+  }
+  const dest = new File(Paths.cache, `notice-${hashUrl(safeUrl)}.pdf`);
   if (!dest.exists || dest.size === 0) {
-    await File.downloadFileAsync(url, dest, { idempotent: true });
+    await File.downloadFileAsync(safeUrl, dest, { idempotent: true });
   }
   return dest;
 }
@@ -168,12 +168,16 @@ export async function saveNoticePdfToDevice(
   url: string,
   title: string,
 ): Promise<"saved" | "shared" | "cancelled"> {
+  const safeUrl = normalizeSafeHttpUrl(url);
+  if (!safeUrl) {
+    throw new Error("Invalid PDF URL.");
+  }
   if (Platform.OS === "web") {
-    await Linking.openURL(url);
+    await Linking.openURL(safeUrl);
     return "saved";
   }
 
-  const cachedFile = await downloadNoticePdfFile(url);
+  const cachedFile = await downloadNoticePdfFile(safeUrl);
 
   if (Platform.OS === "ios") {
     const namedFile = new File(Paths.cache, buildSafePdfFilename(title));

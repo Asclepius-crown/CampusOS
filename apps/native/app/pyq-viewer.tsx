@@ -7,16 +7,22 @@ import { WebView } from "react-native-webview";
 
 import { colors } from "@/constants/theme";
 import { getPyqPaperById } from "@/lib/beu-pyq";
+import { sanitizeStaticHtml } from "@/utils/safe-url";
 
 type ViewMode = "structured" | "html";
 
 const OPTION_LABELS = ["a", "b", "c", "d", "e", "f"];
 
 function buildStyledHtmlDocument(rawHtml: string): string {
+  const safeHtml = sanitizeStaticHtml(rawHtml);
   return `<!DOCTYPE html>
 <html>
 <head>
 <meta charset="utf-8" />
+<meta
+  http-equiv="Content-Security-Policy"
+  content="default-src 'none'; style-src 'unsafe-inline'; img-src data:;"
+/>
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 <style>
   :root { --accent: #14532d; }
@@ -81,17 +87,14 @@ function buildStyledHtmlDocument(rawHtml: string): string {
   img { max-width: 100%; height: auto; }
 </style>
 </head>
-<body>${rawHtml}</body>
+<body>${safeHtml}</body>
 </html>`;
 }
 
 export default function PyqViewerScreen() {
   const insets = useSafeAreaInsets();
   const { paperId } = useLocalSearchParams<{ paperId?: string }>();
-  const resolved = useMemo(
-    () => (paperId ? getPyqPaperById(paperId) : null),
-    [paperId],
-  );
+  const resolved = useMemo(() => (paperId ? getPyqPaperById(paperId) : null), [paperId]);
   const [viewMode, setViewMode] = useState<ViewMode>("structured");
 
   if (!resolved) {
@@ -179,6 +182,11 @@ export default function PyqViewerScreen() {
         <WebView
           originWhitelist={["*"]}
           source={{ html: buildStyledHtmlDocument(paper.html) }}
+          javaScriptEnabled={false}
+          allowFileAccess={false}
+          javaScriptCanOpenWindowsAutomatically={false}
+          setSupportMultipleWindows={false}
+          onShouldStartLoadWithRequest={(request) => request.url === "about:blank"}
           style={{ flex: 1, backgroundColor: colors.canvas }}
         />
       ) : (

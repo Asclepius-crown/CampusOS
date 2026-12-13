@@ -2,6 +2,10 @@ export const NOTICES_PDF_VIEWER_HTML = `<!doctype html>
 <html>
   <head>
     <meta charset="utf-8" />
+    <meta
+      http-equiv="Content-Security-Policy"
+      content="default-src 'none'; script-src 'unsafe-inline' https://cdn.jsdelivr.net; worker-src https://cdn.jsdelivr.net blob:; connect-src https://cdn.jsdelivr.net blob: data:; style-src 'unsafe-inline'; img-src blob: data:;"
+    />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=4.0, user-scalable=yes" />
     <style>
       * { box-sizing: border-box; }
