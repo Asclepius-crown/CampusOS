@@ -45,10 +45,14 @@ import {
   type SavedRegistration,
   type SelectedBeuExam,
   toRomanSemester,
+  TurnstileBridgeMessageSchema,
   upsertSavedRegistration,
   writeSavedRegNo,
 } from "@/lib/beu-result";
 import { buildResultHtml, saveResultPdfToDevice } from "@/utils/result-pdf";
+import { normalizeSafeHttpUrl } from "@/utils/safe-url";
+
+const TURNSTILE_ALLOWED_HOSTS = ["beu-bih.ac.in", "challenges.cloudflare.com"] as const;
 
 type ScorecardTab = "overview" | "theory" | "practical";
 
@@ -68,7 +72,9 @@ function StackedSubjectCard({
   isFirst: boolean;
   isLast: boolean;
 }) {
-  const grade = String(subject.grade ?? "").trim().toUpperCase();
+  const grade = String(subject.grade ?? "")
+    .trim()
+    .toUpperCase();
   const isFail = grade === "F" || grade === "AB" || grade === "NA";
 
   return (
@@ -156,9 +162,7 @@ function SgpaAreaChart({
 
   const coords = points.map((p, idx) => {
     const x =
-      points.length === 1
-        ? width / 2
-        : padX + (idx * (width - padX * 2)) / (points.length - 1);
+      points.length === 1 ? width / 2 : padX + (idx * (width - padX * 2)) / (points.length - 1);
     const y = baselineY - ((p.value - minVal) / span) * (baselineY - topY);
     return { ...p, x, y };
   });
@@ -323,26 +327,28 @@ export default function ResultScreen() {
   }, []);
 
   const handleTurnstileMessage = useCallback((event: WebViewMessageEvent) => {
+    let raw: unknown;
     try {
-      const msg = JSON.parse(event.nativeEvent.data) as {
-        type?: string;
-        token?: string;
-      };
-      if (msg.type === "ready") {
-        setCaptchaStatus("ready");
-      } else if (msg.type === "token" && msg.token) {
-        setCaptchaToken(msg.token);
-        setCaptchaStatus("verified");
-        setErrorMsg(null);
-      } else if (msg.type === "expired") {
-        setCaptchaToken(null);
-        setCaptchaStatus("ready");
-      } else if (msg.type === "error") {
-        setCaptchaToken(null);
-        setCaptchaStatus("error");
-      }
+      raw = JSON.parse(event.nativeEvent.data);
     } catch {
-      // Ignore malformed bridge messages
+      return;
+    }
+    const parsed = TurnstileBridgeMessageSchema.safeParse(raw);
+    if (!parsed.success) return;
+
+    const msg = parsed.data;
+    if (msg.type === "ready") {
+      setCaptchaStatus("ready");
+    } else if (msg.type === "token") {
+      setCaptchaToken(msg.token);
+      setCaptchaStatus("verified");
+      setErrorMsg(null);
+    } else if (msg.type === "expired") {
+      setCaptchaToken(null);
+      setCaptchaStatus("ready");
+    } else if (msg.type === "error") {
+      setCaptchaToken(null);
+      setCaptchaStatus("error");
     }
   }, []);
 
@@ -384,7 +390,9 @@ export default function ResultScreen() {
       setErrorMsg(message);
       setCaptchaToken(null);
       setCaptchaStatus("ready");
-      turnstileRef.current?.injectJavaScript("window.resetTurnstile && window.resetTurnstile();true;");
+      turnstileRef.current?.injectJavaScript(
+        "window.resetTurnstile && window.resetTurnstile();true;",
+      );
     } finally {
       setIsLoading(false);
     }
@@ -402,11 +410,7 @@ export default function ResultScreen() {
     setIsDownloadingPdf(true);
     void Haptics.impactAsync(Haptics.ImpactFeedbackStyle.Light).catch(() => {});
     try {
-      const outcome = await saveResultPdfToDevice(
-        resultData,
-        selectedExam.examName,
-        semesterRoman,
-      );
+      const outcome = await saveResultPdfToDevice(resultData, selectedExam.examName, semesterRoman);
       if (outcome === "saved") {
         showToast("Result PDF saved");
       } else if (outcome === "shared") {
@@ -442,10 +446,7 @@ export default function ResultScreen() {
     return groups.filter((g) => g.courseName === courseFilter);
   }, [courseFilter, examsQuery.data]);
 
-  const sgpaLabels = useMemo(
-    () => getSgpaLabels(selectedExam.examName),
-    [selectedExam.examName],
-  );
+  const sgpaLabels = useMemo(() => getSgpaLabels(selectedExam.examName), [selectedExam.examName]);
 
   const currentSemSgpa = useMemo(() => {
     if (!resultData?.sgpa) return "-";
@@ -652,7 +653,22 @@ export default function ResultScreen() {
                       source={{ html: turnstileHtml, baseUrl: `${BEU_BASE_URL}/` }}
                       originWhitelist={["*"]}
                       onMessage={handleTurnstileMessage}
+                      onError={() => {
+                        setCaptchaToken(null);
+                        setCaptchaStatus("error");
+                      }}
+                      onHttpError={() => {
+                        setCaptchaToken(null);
+                        setCaptchaStatus("error");
+                      }}
+                      onShouldStartLoadWithRequest={(request) =>
+                        request.url === "about:blank" ||
+                        normalizeSafeHttpUrl(request.url, undefined, TURNSTILE_ALLOWED_HOSTS) !==
+                          null
+                      }
                       javaScriptEnabled
+                      javaScriptCanOpenWindowsAutomatically={false}
+                      setSupportMultipleWindows={false}
                       domStorageEnabled
                       scrollEnabled={false}
                       style={styles.turnstileWebView}
@@ -761,7 +777,9 @@ export default function ResultScreen() {
                       Reg. No: {resultData.redg_no}
                     </Text>
                   </View>
-                  <View style={[styles.statusBadge, isPass ? styles.statusPass : styles.statusFail]}>
+                  <View
+                    style={[styles.statusBadge, isPass ? styles.statusPass : styles.statusFail]}
+                  >
                     <Text
                       style={[
                         styles.statusText,
@@ -970,7 +988,10 @@ export default function ResultScreen() {
                     style={[styles.pickerFilterTab, active && styles.pickerFilterTabActive]}
                   >
                     <Text
-                      style={[styles.pickerFilterTabText, active && styles.pickerFilterTabTextActive]}
+                      style={[
+                        styles.pickerFilterTabText,
+                        active && styles.pickerFilterTabTextActive,
+                      ]}
                     >
                       {tab}
                     </Text>
@@ -1008,7 +1029,9 @@ export default function ResultScreen() {
                     <View
                       style={[
                         styles.groupCountPill,
-                        { backgroundColor: groupIdx % 2 === 0 ? colors.labelSky : colors.labelPeach },
+                        {
+                          backgroundColor: groupIdx % 2 === 0 ? colors.labelSky : colors.labelPeach,
+                        },
                       ]}
                     >
                       <Text style={styles.groupCountText}>
@@ -1121,6 +1144,11 @@ export default function ResultScreen() {
           <WebView
             originWhitelist={["*"]}
             source={{ html: resultHtml }}
+            javaScriptEnabled={false}
+            allowFileAccess={false}
+            javaScriptCanOpenWindowsAutomatically={false}
+            setSupportMultipleWindows={false}
+            onShouldStartLoadWithRequest={(request) => request.url === "about:blank"}
             style={{ flex: 1, backgroundColor: "#E9ECEF" }}
             scalesPageToFit
           />

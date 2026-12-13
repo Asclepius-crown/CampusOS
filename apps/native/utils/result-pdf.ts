@@ -1,11 +1,7 @@
 import { Directory, File, Paths } from "expo-file-system";
 import { Platform, Share } from "react-native";
 
-import {
-  type BeuStudentResult,
-  type BeuSubjectResult,
-  getSgpaLabels,
-} from "../lib/beu-result";
+import { type BeuStudentResult, type BeuSubjectResult, getSgpaLabels } from "../lib/beu-result";
 
 function escapeHtml(value: unknown): string {
   return String(value ?? "")
@@ -47,6 +43,10 @@ export function buildResultHtml(
 <html lang="en">
 <head>
   <meta charset="utf-8" />
+  <meta
+    http-equiv="Content-Security-Policy"
+    content="default-src 'none'; style-src 'unsafe-inline';"
+  />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=3.0, user-scalable=yes" />
   <title>BEU Result - ${escapeHtml(result.redg_no)}</title>
   <style>
@@ -328,7 +328,9 @@ function pdfSafeText(value: unknown): string {
 }
 
 function wrapText(text: string, maxChars: number): string[] {
-  const clean = String(text ?? "").trim().replace(/\s+/g, " ");
+  const clean = String(text ?? "")
+    .trim()
+    .replace(/\s+/g, " ");
   if (!clean) return [""];
   const words = clean.split(" ");
   const lines: string[] = [];
@@ -366,7 +368,13 @@ class PdfPageBuilder {
     text: string,
     x: number,
     y: number,
-    options: { size?: number; bold?: boolean; align?: "left" | "center" | "right"; maxWidth?: number; gray?: number } = {},
+    options: {
+      size?: number;
+      bold?: boolean;
+      align?: "left" | "center" | "right";
+      maxWidth?: number;
+      gray?: number;
+    } = {},
   ): void {
     const size = options.size ?? 9;
     const font = options.bold ? "F2" : "F1";
@@ -379,18 +387,26 @@ class PdfPageBuilder {
       tx = x + Math.max(0, options.maxWidth - approxWidth);
     }
     const gray = options.gray ?? 0.08;
-    this.ops.push(`BT /${font} ${size} Tf ${gray} g 1 0 0 1 ${tx.toFixed(2)} ${y.toFixed(2)} Tm (${safe}) Tj ET`);
+    this.ops.push(
+      `BT /${font} ${size} Tf ${gray} g 1 0 0 1 ${tx.toFixed(2)} ${y.toFixed(2)} Tm (${safe}) Tj ET`,
+    );
   }
 
   drawRect(x: number, y: number, w: number, h: number, fillGray?: number, strokeGray = 0.2): void {
     if (fillGray !== undefined) {
-      this.ops.push(`${fillGray} g ${x.toFixed(2)} ${y.toFixed(2)} ${w.toFixed(2)} ${h.toFixed(2)} re f`);
+      this.ops.push(
+        `${fillGray} g ${x.toFixed(2)} ${y.toFixed(2)} ${w.toFixed(2)} ${h.toFixed(2)} re f`,
+      );
     }
-    this.ops.push(`${strokeGray} G 0.6 w ${x.toFixed(2)} ${y.toFixed(2)} ${w.toFixed(2)} ${h.toFixed(2)} re S`);
+    this.ops.push(
+      `${strokeGray} G 0.6 w ${x.toFixed(2)} ${y.toFixed(2)} ${w.toFixed(2)} ${h.toFixed(2)} re S`,
+    );
   }
 
   drawLine(x1: number, y1: number, x2: number, y2: number, gray = 0.2, width = 0.6): void {
-    this.ops.push(`${gray} G ${width} w ${x1.toFixed(2)} ${y1.toFixed(2)} m ${x2.toFixed(2)} ${y2.toFixed(2)} l S`);
+    this.ops.push(
+      `${gray} G ${width} w ${x1.toFixed(2)} ${y1.toFixed(2)} m ${x2.toFixed(2)} ${y2.toFixed(2)} l S`,
+    );
   }
 
   toStream(): string {
@@ -435,7 +451,14 @@ export function buildResultPdfBytes(
     gray: 0.2,
   });
   page.moveDown(8);
-  page.drawLine(page.margin, page.currentY, page.margin + page.contentWidth, page.currentY, 0.1, 1.1);
+  page.drawLine(
+    page.margin,
+    page.currentY,
+    page.margin + page.contentWidth,
+    page.currentY,
+    0.1,
+    1.1,
+  );
   page.moveDown(14);
 
   // Student info rows
@@ -572,21 +595,41 @@ export function buildResultPdfBytes(
   // SGPA header
   let cx = page.margin;
   page.drawRect(cx, page.currentY - rowH, firstColW, rowH, 0.93);
-  page.drawText("Semester", cx + 4, page.currentY - 12, { size: 8, bold: true, align: "center", maxWidth: firstColW - 8 });
+  page.drawText("Semester", cx + 4, page.currentY - 12, {
+    size: 8,
+    bold: true,
+    align: "center",
+    maxWidth: firstColW - 8,
+  });
   cx += firstColW;
   for (const lbl of sgpaLabels) {
     page.drawRect(cx, page.currentY - rowH, semColW, rowH, 0.93);
-    page.drawText(lbl, cx + 2, page.currentY - 12, { size: 8, bold: true, align: "center", maxWidth: semColW - 4 });
+    page.drawText(lbl, cx + 2, page.currentY - 12, {
+      size: 8,
+      bold: true,
+      align: "center",
+      maxWidth: semColW - 4,
+    });
     cx += semColW;
   }
   page.drawRect(cx, page.currentY - rowH, cgpaColW, rowH, 0.93);
-  page.drawText("Cur. CGPA", cx + 2, page.currentY - 12, { size: 8, bold: true, align: "center", maxWidth: cgpaColW - 4 });
+  page.drawText("Cur. CGPA", cx + 2, page.currentY - 12, {
+    size: 8,
+    bold: true,
+    align: "center",
+    maxWidth: cgpaColW - 4,
+  });
   page.moveDown(rowH);
 
   // SGPA values
   cx = page.margin;
   page.drawRect(cx, page.currentY - rowH, firstColW, rowH, 0.96);
-  page.drawText("SGPA", cx + 4, page.currentY - 12, { size: 8, bold: true, align: "center", maxWidth: firstColW - 8 });
+  page.drawText("SGPA", cx + 4, page.currentY - 12, {
+    size: 8,
+    bold: true,
+    align: "center",
+    maxWidth: firstColW - 8,
+  });
   cx += firstColW;
   sgpaLabels.forEach((_, idx) => {
     page.drawRect(cx, page.currentY - rowH, semColW, rowH);
@@ -610,7 +653,10 @@ export function buildResultPdfBytes(
   ensureSpace(64);
   const remarks = result.fail_any?.trim() || "PASS";
   page.drawRect(page.margin, page.currentY - 22, page.contentWidth, 22, 0.97);
-  page.drawText(`Remarks: ${remarks}`, page.margin + 8, page.currentY - 14, { size: 9, bold: true });
+  page.drawText(`Remarks: ${remarks}`, page.margin + 8, page.currentY - 14, {
+    size: 9,
+    bold: true,
+  });
   page.moveDown(34);
 
   const notes = [
@@ -641,7 +687,9 @@ export function buildResultPdfBytes(
     const contentId = nextId++;
     const pageId = nextId++;
     pageObjIds.push(pageId);
-    objects.push(`${contentId} 0 obj\n<< /Length ${stream.length} >>\nstream\n${stream}\nendstream\nendobj\n`);
+    objects.push(
+      `${contentId} 0 obj\n<< /Length ${stream.length} >>\nstream\n${stream}\nendstream\nendobj\n`,
+    );
     objects.push(
       `${pageId} 0 obj\n<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents ${contentId} 0 R >>\nendobj\n`,
     );
@@ -668,7 +716,10 @@ export function buildResultPdfBytes(
   return bytes;
 }
 
-export function buildResultPdfFilename(regNo: string | number, semesterRoman: string | number): string {
+export function buildResultPdfFilename(
+  regNo: string | number,
+  semesterRoman: string | number,
+): string {
   const safeReg = String(regNo ?? "").replace(/[^a-zA-Z0-9_-]/g, "") || "Student";
   const safeSem = String(semesterRoman ?? "").replace(/[^a-zA-Z0-9_-]/g, "") || "Result";
   return `BEU_Result_${safeReg}_Sem${safeSem}.pdf`;

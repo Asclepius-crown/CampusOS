@@ -1,54 +1,35 @@
 import { File, Paths } from "expo-file-system";
 import { Platform } from "react-native";
 
-export const BEU_BASE_URL = "https://beu-bih.ac.in";
-export const BEU_API_BASE = `${BEU_BASE_URL}/backend/v1`;
-export const BEU_TURNSTILE_SITEKEY = "0x4AAAAAADn09PiriH4xxgIz";
+import {
+  BEU_API_BASE,
+  BEU_BASE_URL,
+  BEU_TURNSTILE_SITEKEY,
+  BeuCourseExamsArraySchema,
+  BeuResultResponseSchema,
+  BeuTokenResponseSchema,
+  buildTurnstileHtml,
+  TurnstileBridgeMessageSchema,
+  type BeuCourseExams,
+  type BeuExamItem,
+  type BeuStudentResult,
+  type BeuSubjectResult,
+  type TurnstileBridgeMessage,
+} from "../utils/beu-result-validation";
+import { fetchWithTimeout } from "../utils/safe-url";
 
-export interface BeuExamItem {
-  id: number;
-  courseid: number;
-  examName: string;
-  publishDate: string;
-  session: string;
-  batchYear: string;
-  semId: number;
-  examHeld: string;
-  examId: string;
-}
-
-export interface BeuCourseExams {
-  courseid: number;
-  courseName: string;
-  exams: BeuExamItem[];
-}
-
-export interface BeuSubjectResult {
-  code: string;
-  name: string;
-  ese: string | number;
-  ia: string | number;
-  total: string | number;
-  grade: string;
-  credit: string | number;
-}
-
-export interface BeuStudentResult {
-  exam_held: string;
-  redg_no: string;
-  name: string;
-  father_name: string;
-  mother_name: string;
-  college_code: string;
-  college_name: string;
-  course_code: string;
-  course: string;
-  theorySubjects: BeuSubjectResult[];
-  practicalSubjects?: BeuSubjectResult[];
-  sgpa: (string | number | null)[];
-  cgpa: string | number | null;
-  fail_any?: string | null;
-}
+export {
+  BEU_API_BASE,
+  BEU_BASE_URL,
+  BEU_TURNSTILE_SITEKEY,
+  buildTurnstileHtml,
+  TurnstileBridgeMessageSchema,
+  type BeuCourseExams,
+  type BeuExamItem,
+  type BeuStudentResult,
+  type BeuSubjectResult,
+  type TurnstileBridgeMessage,
+};
 
 export interface SelectedBeuExam {
   examName: string;
@@ -104,28 +85,28 @@ const BEU_HEADERS: Record<string, string> = {
 };
 
 export async function fetchBeuResultExams(): Promise<BeuCourseExams[]> {
-  const response = await fetch(`${BEU_API_BASE}/result/sem-get`, {
+  const response = await fetchWithTimeout(`${BEU_API_BASE}/result/sem-get`, {
     headers: BEU_HEADERS,
   });
   if (!response.ok) {
     throw new Error(`Failed to load BEU exams (${response.status})`);
   }
   const data: unknown = await response.json();
-  if (!Array.isArray(data)) {
+  const parsed = BeuCourseExamsArraySchema.safeParse(data);
+  if (!parsed.success) {
     throw new Error("Unexpected response from BEU exam list.");
   }
-  return data as BeuCourseExams[];
+  return parsed.data;
 }
 
 export async function fetchBeuResultToken(captchaToken: string): Promise<string> {
   const url = `${BEU_API_BASE}/result/token?captcha=${encodeURIComponent(captchaToken)}`;
-  const response = await fetch(url, {
+  const response = await fetchWithTimeout(url, {
     headers: BEU_HEADERS,
   });
-  const payload = (await response.json().catch(() => ({}))) as {
-    token?: string;
-    message?: string;
-  };
+  const raw: unknown = await response.json().catch(() => ({}));
+  const parsed = BeuTokenResponseSchema.safeParse(raw);
+  const payload = parsed.success ? parsed.data : {};
   if (!response.ok || !payload.token) {
     throw new Error(payload.message || "CAPTCHA verification failed. Please try again.");
   }
@@ -155,15 +136,17 @@ export async function fetchBeuStudentResult(params: {
     token: resultToken,
   });
 
-  const response = await fetch(`${BEU_API_BASE}/result/get-result?${query.toString()}`, {
+  const response = await fetchWithTimeout(`${BEU_API_BASE}/result/get-result?${query.toString()}`, {
     headers: BEU_HEADERS,
   });
-  const payload = (await response.json().catch(() => ({}))) as {
-    status?: number;
-    message?: string;
-    data?: BeuStudentResult;
-  };
+  const raw: unknown = await response.json().catch(() => ({}));
+  const parsed = BeuResultResponseSchema.safeParse(raw);
 
+  if (!parsed.success) {
+    throw new Error("Unexpected response format from BEU result service.");
+  }
+
+  const payload = parsed.data;
   if (!response.ok || payload.status !== 200 || !payload.data) {
     throw new Error(
       payload.message || "Result not found for this Registration Number and Examination.",
@@ -171,81 +154,6 @@ export async function fetchBeuStudentResult(params: {
   }
 
   return payload.data;
-}
-
-export function buildTurnstileHtml(sitekey: string = BEU_TURNSTILE_SITEKEY): string {
-  return `<!DOCTYPE html>
-<html lang="en">
-<head>
-  <meta charset="utf-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
-  <script src="https://challenges.cloudflare.com/turnstile/v0/api.js?onload=onTurnstileLoad" async defer></script>
-  <style>
-    * { box-sizing: border-box; }
-    html, body {
-      margin: 0;
-      padding: 0;
-      width: 100%;
-      height: 100%;
-      background: transparent;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      overflow: hidden;
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
-    }
-    #turnstile-wrap {
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      min-height: 68px;
-    }
-    .status {
-      font-size: 12px;
-      color: #5C5C5C;
-      text-align: center;
-    }
-  </style>
-</head>
-<body>
-  <div id="turnstile-wrap">
-    <div id="turnstile-container"></div>
-  </div>
-  <script>
-    function post(payload) {
-      if (window.ReactNativeWebView && window.ReactNativeWebView.postMessage) {
-        window.ReactNativeWebView.postMessage(JSON.stringify(payload));
-      }
-    }
-    var widgetId = null;
-    window.onTurnstileLoad = function () {
-      try {
-        widgetId = turnstile.render("#turnstile-container", {
-          sitekey: "${sitekey}",
-          theme: "light",
-          callback: function (token) {
-            post({ type: "token", token: token });
-          },
-          "expired-callback": function () {
-            post({ type: "expired" });
-          },
-          "error-callback": function () {
-            post({ type: "error" });
-          }
-        });
-        post({ type: "ready" });
-      } catch (e) {
-        post({ type: "error", message: String(e) });
-      }
-    };
-    window.resetTurnstile = function () {
-      if (typeof turnstile !== "undefined" && widgetId !== null) {
-        turnstile.reset(widgetId);
-      }
-    };
-  </script>
-</body>
-</html>`;
 }
 
 const REG_NO_STORAGE_KEY = "campusos.beu.lastRegNo";
