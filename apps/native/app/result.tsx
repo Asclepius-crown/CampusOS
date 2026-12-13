@@ -25,6 +25,7 @@ import {
   SgpaAreaChart,
   StackedSubjectCard,
 } from "@/components/result/scorecard-widgets";
+import { ScreenHeader } from "@/components/ui/screen-header";
 import { ToastBanner } from "@/components/ui/toast-banner";
 import { colors, radii } from "@/constants/theme";
 import { authClient } from "@/lib/auth-client";
@@ -284,40 +285,32 @@ export default function ResultScreen() {
 
   return (
     <View style={[styles.screen, { paddingTop: insets.top }]}>
-      {/* Custom App Header */}
-      <View style={styles.topHeader}>
-        <View style={styles.headerLeft}>
-          <Pressable
-            accessibilityRole="button"
-            accessibilityLabel={resultData ? "Back to Result Lookup" : "Go back"}
-            onPress={handleHeaderBack}
-            style={styles.iconBtn}
-          >
-            <Ionicons name="arrow-back" size={20} color={colors.ink} />
-          </Pressable>
-          <Text style={styles.headerTitle}>{resultData ? "Scorecard" : "BEU Results"}</Text>
-        </View>
-
-        {resultData ? (
-          <Pressable
-            accessibilityRole="button"
-            accessibilityLabel="Share scorecard"
-            onPress={() => void handleShareScorecard()}
-            style={styles.iconBtn}
-          >
-            <Ionicons name="share-outline" size={20} color={colors.ink} />
-          </Pressable>
-        ) : (
-          <Pressable
-            accessibilityRole="button"
-            accessibilityLabel="Open official BEU portal"
-            onPress={openOfficialPortal}
-            style={styles.iconBtn}
-          >
-            <Ionicons name="open-outline" size={20} color={colors.ink} />
-          </Pressable>
-        )}
-      </View>
+      <ScreenHeader
+        title={resultData ? "Scorecard" : "BEU Results"}
+        onBack={handleHeaderBack}
+        backLabel={resultData ? "Back to Result Lookup" : "Go back"}
+        rightElement={
+          resultData ? (
+            <Pressable
+              accessibilityRole="button"
+              accessibilityLabel="Share scorecard"
+              onPress={() => void handleShareScorecard()}
+              style={styles.iconBtn}
+            >
+              <Ionicons name="share-outline" size={20} color={colors.ink} />
+            </Pressable>
+          ) : (
+            <Pressable
+              accessibilityRole="button"
+              accessibilityLabel="Open official BEU portal"
+              onPress={openOfficialPortal}
+              style={styles.iconBtn}
+            >
+              <Ionicons name="open-outline" size={20} color={colors.ink} />
+            </Pressable>
+          )
+        }
+      />
 
       <ScrollView
         contentInsetAdjustmentBehavior="never"

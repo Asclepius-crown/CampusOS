@@ -1,8 +1,9 @@
 import { Ionicons } from "@expo/vector-icons";
 import { router } from "expo-router";
-import { Pressable, ScrollView, Text, View } from "react-native";
+import { ScrollView, Text, View } from "react-native";
 import { useSafeAreaInsets } from "react-native-safe-area-context";
 
+import { ScreenHeader } from "@/components/ui/screen-header";
 import { colors, loadedFonts, radii } from "@/constants/theme";
 
 export default function AttendanceScreen() {
@@ -11,40 +12,25 @@ export default function AttendanceScreen() {
 
   return (
     <View className="flex-1" style={{ backgroundColor: colors.canvas }}>
-      <View className="flex-row items-center px-5 pb-3" style={{ paddingTop: insets.top + 8 }}>
-        <Pressable
-          accessibilityRole="button"
-          accessibilityLabel="Back to home"
-          onPress={() => router.back()}
-          className="h-12 w-12 items-center justify-center"
-          style={{
-            backgroundColor: colors.surface,
-            borderRadius: radii.lg,
-          }}
-        >
-          <Ionicons name="arrow-back" size={23} color={colors.primary} />
-        </Pressable>
-        <Text
-          className="ml-4 text-xl font-semibold"
-          style={{ color: colors.ink, fontFamily: typeface.label }}
-        >
-          Attendance
-        </Text>
-        <View
-          className="ml-auto rounded-full px-3 py-2"
-          style={{ backgroundColor: colors.labelMint }}
-        >
-          <Text
-            className="text-xs font-semibold"
-            style={{ color: colors.ink, fontFamily: typeface.label }}
-          >
-            Faculty records
-          </Text>
-        </View>
-      </View>
+      <ScreenHeader
+        title="Attendance"
+        onBack={() => router.back()}
+        backLabel="Back to home"
+        topInset={insets.top}
+        rightElement={
+          <View className="rounded-full px-3 py-2" style={{ backgroundColor: colors.labelMint }}>
+            <Text
+              className="text-xs font-semibold"
+              style={{ color: colors.ink, fontFamily: typeface.label }}
+            >
+              Faculty records
+            </Text>
+          </View>
+        }
+      />
 
       <ScrollView
-        contentInsetAdjustmentBehavior="automatic"
+        contentInsetAdjustmentBehavior="never"
         showsVerticalScrollIndicator={false}
         contentContainerStyle={{
           flexGrow: 1,
