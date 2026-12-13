@@ -2,6 +2,7 @@ import assert from "node:assert/strict";
 import { describe, it } from "node:test";
 
 import { isValidEmail, isValidRollNo, normalizeRollNo } from "./auth-validation.ts";
+import { normalizeBeuCode, normalizeBeuTitle } from "./beu-normalize.ts";
 import {
   BeuCourseExamsArraySchema,
   BeuStudentResultSchema,
@@ -155,5 +156,15 @@ describe("beu-result-validation", () => {
       true,
     );
     assert.equal(TurnstileBridgeMessageSchema.safeParse({ type: "token" }).success, false);
+  });
+});
+
+describe("beu-normalize", () => {
+  it("normalizes BEU course codes and titles consistently", () => {
+    assert.equal(normalizeBeuCode("CS-105 601"), "cs105601");
+    assert.equal(
+      normalizeBeuTitle("Data Structures & Algorithms (CS-301)!"),
+      "data structures and algorithms cs 301",
+    );
   });
 });

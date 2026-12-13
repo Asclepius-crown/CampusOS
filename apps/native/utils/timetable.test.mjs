@@ -1,7 +1,12 @@
 import assert from "node:assert/strict";
 import test from "node:test";
 
-import { getCurrentAndNextClasses, groupClassesByWeekday } from "./timetable.ts";
+import {
+  formatClassTime,
+  getCurrentAndNextClasses,
+  groupClassesByWeekday,
+  sortClassesByTime,
+} from "./timetable.ts";
 
 const sampleClasses = [
   {
@@ -78,5 +83,21 @@ test("groupClassesByWeekday orders weekdays Monday-Sunday and sorts classes by t
       { weekday: "monday", ids: ["mon-09", "mon-11"] },
       { weekday: "friday", ids: ["fri-14"] },
     ],
+  );
+});
+
+test("formatClassTime and sortClassesByTime guard against malformed time strings", () => {
+  assert.deepEqual(formatClassTime("bad"), { time: "bad", period: "" });
+  assert.deepEqual(formatClassTime("25:99"), { time: "25:99", period: "" });
+  assert.deepEqual(formatClassTime("09:05"), { time: "9:05", period: "AM" });
+  assert.deepEqual(formatClassTime("14:30"), { time: "2:30", period: "PM" });
+
+  const sorted = sortClassesByTime([
+    { ...sampleClasses[0], id: "invalid", start: "unknown", end: "12:00" },
+    sampleClasses[1],
+  ]);
+  assert.deepEqual(
+    sorted.map((item) => item.id),
+    ["mon-09", "invalid"],
   );
 });

@@ -43,8 +43,26 @@ test("parses OCR cell positions and course names from timetable details", () => 
       })),
     },
     ...[
-      ["Mon", [["CS", 66], ["BE", 124], ["IP", 175], ["PROJECT-I", 293], ["GC (RK)", 401]]],
-      ["Tue", [["SSIC", 67], ["CS", 124], ["DS", 175], ["PROJECT-I", 293], ["GC (CS)", 401]]],
+      [
+        "Mon",
+        [
+          ["CS", 66],
+          ["BE", 124],
+          ["IP", 175],
+          ["PROJECT-I", 293],
+          ["GC (RK)", 401],
+        ],
+      ],
+      [
+        "Tue",
+        [
+          ["SSIC", 67],
+          ["CS", 124],
+          ["DS", 175],
+          ["PROJECT-I", 293],
+          ["GC (CS)", 401],
+        ],
+      ],
       ["Wed", [["GC (SP)", 401]]],
       ["Sat", [["LIBRARY", 376.6]]],
     ].flatMap(([day, subjects], rowIndex) => {
@@ -73,10 +91,11 @@ test("parses OCR cell positions and course names from timetable details", () => 
     ],
   );
   const library = classes.find(({ code }) => code === "LIBRARY");
-  assert.deepEqual(
-    library && [library.weekday, library.start, library.end],
-    ["saturday", "15:00", "17:00"],
-  );
+  assert.deepEqual(library && [library.weekday, library.start, library.end], [
+    "saturday",
+    "15:00",
+    "17:00",
+  ]);
   const gateClass = classes.find(({ weekday, code }) => weekday === "wednesday" && code === "GC");
   assert.equal(gateClass?.name, "GATE Classes");
   const induction = classes.find(({ code }) => code === "IP");
