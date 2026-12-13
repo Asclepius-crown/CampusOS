@@ -1,9 +1,23 @@
-import React from "react";
+import type { ReactNode } from "react";
 import { ActivityIndicator, Pressable, StyleSheet, Text, View } from "react-native";
 
 import { colors, radii } from "@/constants/theme";
 
-export default function AuthButton({ title, onPress, loading = false, disabled = false, icon }) {
+type AuthButtonProps = {
+  title: string;
+  onPress: () => void;
+  loading?: boolean;
+  disabled?: boolean;
+  icon?: ReactNode;
+};
+
+export function AuthButton({
+  title,
+  onPress,
+  loading = false,
+  disabled = false,
+  icon,
+}: AuthButtonProps) {
   const isDisabled = disabled || loading;
 
   return (
@@ -14,8 +28,8 @@ export default function AuthButton({ title, onPress, loading = false, disabled =
       onPress={onPress}
       style={({ pressed }) => [
         styles.button,
-        isDisabled && styles.disabled,
-        pressed && !isDisabled && styles.pressed,
+        isDisabled ? styles.disabled : null,
+        pressed && !isDisabled ? styles.pressed : null,
       ]}
     >
       {loading ? (

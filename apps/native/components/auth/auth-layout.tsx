@@ -1,10 +1,14 @@
-import React from "react";
+import type { ReactNode } from "react";
 import { KeyboardAvoidingView, Platform, ScrollView, StyleSheet, View } from "react-native";
 import { useSafeAreaInsets } from "react-native-safe-area-context";
 
 import { colors } from "@/constants/theme";
 
-export default function AuthLayout({ children }) {
+type AuthLayoutProps = {
+  children: ReactNode;
+};
+
+export function AuthLayout({ children }: AuthLayoutProps) {
   const insets = useSafeAreaInsets();
 
   return (

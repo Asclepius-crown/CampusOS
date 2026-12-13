@@ -1,11 +1,17 @@
-import React from "react";
-import { Pressable, StyleSheet, Text, View } from "react-native";
 import { Ionicons } from "@expo/vector-icons";
 import { router } from "expo-router";
+import { Pressable, StyleSheet, Text, View } from "react-native";
 
 import { colors, fonts } from "@/constants/theme";
 
-export default function AuthHeader({ title, description, showBack = false, onBack }) {
+type AuthHeaderProps = {
+  title: string;
+  description: string;
+  showBack?: boolean;
+  onBack?: () => void;
+};
+
+export function AuthHeader({ title, description, showBack = false, onBack }: AuthHeaderProps) {
   return (
     <View style={styles.container}>
       {showBack ? (
@@ -13,8 +19,8 @@ export default function AuthHeader({ title, description, showBack = false, onBac
           accessibilityRole="button"
           accessibilityLabel="Go back"
           hitSlop={10}
-          onPress={onBack || (() => router.back())}
-          style={({ pressed }) => [styles.backButton, pressed && styles.pressed]}
+          onPress={onBack ?? (() => router.back())}
+          style={({ pressed }) => [styles.backButton, pressed ? styles.pressed : null]}
         >
           <Ionicons name="arrow-back" size={20} color={colors.ink} />
         </Pressable>

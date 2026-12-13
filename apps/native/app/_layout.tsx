@@ -1,9 +1,5 @@
 import "@/global.css";
-import {
-  Inter_400Regular,
-  Inter_500Medium,
-  Inter_600SemiBold,
-} from "@expo-google-fonts/inter";
+import { Inter_400Regular, Inter_500Medium, Inter_600SemiBold } from "@expo-google-fonts/inter";
 import { Newsreader_500Medium } from "@expo-google-fonts/newsreader";
 import { QueryClientProvider } from "@tanstack/react-query";
 import { useFonts } from "expo-font";
@@ -34,7 +30,14 @@ function StackLayout() {
 
   if (isPending) {
     return (
-      <View style={{ flex: 1, alignItems: "center", justifyContent: "center", backgroundColor: colors.canvas }}>
+      <View
+        style={{
+          flex: 1,
+          alignItems: "center",
+          justifyContent: "center",
+          backgroundColor: colors.canvas,
+        }}
+      >
         <ActivityIndicator color={colors.primary} />
       </View>
     );
@@ -52,11 +55,7 @@ function StackLayout() {
       <Stack.Protected guard={!session} redirectTo="/(tabs)">
         <Stack.Screen name="login" />
         <Stack.Screen name="register" />
-        <Stack.Screen name="forgot-password" />
-        <Stack.Screen name="verify-otp" />
-        <Stack.Screen name="reset-password" />
       </Stack.Protected>
-      <Stack.Screen name="registration-success" />
       <Stack.Protected guard={!!session} redirectTo="/login">
         <Stack.Screen name="(tabs)" />
         <Stack.Screen name="subject-details" />
@@ -76,12 +75,12 @@ function StackLayout() {
           name="previous-year-questions"
           options={{ headerShown: true, title: "Previous Year Questions" }}
         />
-        <Stack.Screen
-          name="pyq-viewer"
-          options={{ headerShown: true, title: "Question Paper" }}
-        />
+        <Stack.Screen name="pyq-viewer" options={{ headerShown: true, title: "Question Paper" }} />
       </Stack.Protected>
-      <Stack.Screen name="modal" options={{ headerShown: true, title: "Modal", presentation: "modal" }} />
+      <Stack.Screen
+        name="modal"
+        options={{ headerShown: true, title: "Modal", presentation: "modal" }}
+      />
     </Stack>
   );
 }
@@ -113,10 +112,7 @@ export default function Layout() {
               <View style={{ flex: 1 }}>
                 <StackLayout />
                 {showSplash ? (
-                  <AnimatedSplashScreen
-                    onReady={handleSplashReady}
-                    onFinish={handleSplashFinish}
-                  />
+                  <AnimatedSplashScreen onReady={handleSplashReady} onFinish={handleSplashFinish} />
                 ) : null}
               </View>
             </OcriaProvider>

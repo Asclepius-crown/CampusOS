@@ -1,29 +1,36 @@
-import React, { useRef, useState } from "react";
-import { Pressable, StyleSheet, Text, View } from "react-native";
-import { router } from "expo-router";
 import { Ionicons } from "@expo/vector-icons";
+import { router } from "expo-router";
+import { useRef, useState } from "react";
+import { Pressable, StyleSheet, Text, type TextInput, View } from "react-native";
 
-import AuthLayout from "@/components/auth/AuthLayout";
-import AuthHeader from "@/components/auth/AuthHeader";
-import AuthInput from "@/components/auth/AuthInput";
-import PasswordInput from "@/components/auth/PasswordInput";
-import AuthButton from "@/components/auth/AuthButton";
+import { AuthButton } from "@/components/auth/auth-button";
+import { AuthHeader } from "@/components/auth/auth-header";
+import { AuthInput } from "@/components/auth/auth-input";
+import { AuthLayout } from "@/components/auth/auth-layout";
+import { PasswordInput } from "@/components/auth/password-input";
 import { colors } from "@/constants/theme";
 import { authClient } from "@/lib/auth-client";
+import { isValidEmail } from "@/utils/auth-validation";
 import { queryClient } from "@/utils/trpc";
 
-export default function Login() {
-  const passwordRef = useRef(null);
+type LoginErrors = {
+  email?: string;
+  password?: string;
+  form?: string;
+};
+
+export default function LoginScreen() {
+  const passwordRef = useRef<TextInput | null>(null);
   const [email, setEmail] = useState("");
   const [password, setPassword] = useState("");
   const [remember, setRemember] = useState(false);
-  const [errors, setErrors] = useState({});
+  const [errors, setErrors] = useState<LoginErrors>({});
   const [loading, setLoading] = useState(false);
 
   const validate = () => {
-    const next = {};
+    const next: LoginErrors = {};
     if (!email.trim()) next.email = "Email address is required";
-    else if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email.trim())) next.email = "Enter a valid email address";
+    else if (!isValidEmail(email)) next.email = "Enter a valid email address";
     if (!password) next.password = "Password is required";
     else if (password.length < 8) next.password = "Use at least 8 characters";
     setErrors(next);
@@ -41,11 +48,12 @@ export default function Login() {
         { email: email.trim(), password, rememberMe: remember },
         {
           onError(error) {
-            setErrors({ form: error.error?.message || "Unable to sign in. Check your details and try again." });
+            setErrors({
+              form: error.error?.message || "Unable to sign in. Check your details and try again.",
+            });
           },
           onSuccess() {
             queryClient.clear();
-            router.replace("/(tabs)");
           },
         },
       );
@@ -91,7 +99,7 @@ export default function Login() {
           }}
           error={errors.password}
           autoComplete="password"
-          onSubmitEditing={handleLogin}
+          onSubmitEditing={() => void handleLogin()}
         />
 
         {errors.form ? (
@@ -100,28 +108,22 @@ export default function Login() {
           </View>
         ) : null}
 
-        <View style={styles.optionsRow}>
-          <Pressable
-            accessibilityRole="checkbox"
-            accessibilityState={{ checked: remember }}
-            onPress={() => setRemember((current) => !current)}
-            style={styles.rememberRow}
-          >
-            <View style={[styles.checkbox, remember && styles.checkboxChecked]}>
-              {remember ? <Ionicons name="checkmark" size={13} color={colors.white} /> : null}
-            </View>
-            <Text style={styles.rememberText}>Remember me</Text>
-          </Pressable>
+        <Pressable
+          accessibilityRole="checkbox"
+          accessibilityState={{ checked: remember }}
+          onPress={() => setRemember((current) => !current)}
+          style={styles.rememberRow}
+        >
+          <View style={[styles.checkbox, remember ? styles.checkboxChecked : null]}>
+            {remember ? <Ionicons name="checkmark" size={13} color={colors.white} /> : null}
+          </View>
+          <Text style={styles.rememberText}>Remember me</Text>
+        </Pressable>
 
-          <Pressable onPress={() => router.push("/forgot-password")} hitSlop={8}>
-            <Text style={styles.linkText}>Forgot Password?</Text>
-          </Pressable>
-        </View>
-
-        <AuthButton title="Login" onPress={handleLogin} loading={loading} />
+        <AuthButton title="Login" onPress={() => void handleLogin()} loading={loading} />
 
         <View style={styles.footerRow}>
-          <Text style={styles.footerText}>Don't have an account? </Text>
+          <Text style={styles.footerText}>Don&apos;t have an account? </Text>
           <Pressable onPress={() => router.push("/register")} hitSlop={8}>
             <Text style={styles.footerLink}>Sign Up here</Text>
           </Pressable>
@@ -136,15 +138,11 @@ const styles = StyleSheet.create({
     gap: 18,
     paddingTop: 38,
   },
-  optionsRow: {
+  rememberRow: {
     minHeight: 28,
     flexDirection: "row",
     alignItems: "center",
-    justifyContent: "space-between",
-  },
-  rememberRow: {
-    flexDirection: "row",
-    alignItems: "center",
+    alignSelf: "flex-start",
     gap: 9,
   },
   checkbox: {
@@ -164,11 +162,6 @@ const styles = StyleSheet.create({
   rememberText: {
     fontSize: 13,
     color: colors.muted,
-  },
-  linkText: {
-    fontSize: 13,
-    fontWeight: "700",
-    color: colors.green,
   },
   formError: {
     borderRadius: 12,

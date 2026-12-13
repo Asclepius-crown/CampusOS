@@ -16,6 +16,7 @@ import { useSafeAreaInsets } from "react-native-safe-area-context";
 
 import { authClient } from "@/lib/auth-client";
 import { formatSemesterLabel, resolveStudentAcademics } from "@/lib/beu-syllabus";
+import { isValidRollNo, normalizeRollNo } from "@/utils/auth-validation";
 import { queryClient } from "@/utils/trpc";
 import { router } from "expo-router";
 import { colors, fonts } from "@/constants/theme";
@@ -104,13 +105,13 @@ export default function ProfileScreen() {
   };
 
   const saveProfile = async () => {
-    const name = editName.trim();
-    const rollNo = editRollNo.trim().toUpperCase();
-    if (name.length < 2 || name.length > 100) {
+    const nextName = editName.trim();
+    const rollNo = normalizeRollNo(editRollNo);
+    if (nextName.length < 2 || nextName.length > 100) {
       setFormError("Name must be between 2 and 100 characters.");
       return;
     }
-    if (!/^\d{2}[A-Z]+\d+$/.test(rollNo)) {
+    if (!isValidRollNo(rollNo)) {
       setFormError("Enter a valid roll number, for example 23CS10.");
       return;
     }
@@ -118,7 +119,7 @@ export default function ProfileScreen() {
     setIsSaving(true);
     setFormError("");
     try {
-      const { error } = await authClient.updateUser({ name, rollNo });
+      const { error } = await authClient.updateUser({ name: nextName, rollNo });
       if (error) {
         setFormError(error.message || "Unable to update your profile.");
         return;
@@ -203,409 +204,418 @@ export default function ProfileScreen() {
       }}
     >
       <View style={{ width: "100%", maxWidth: 520, alignSelf: "center", gap: 16 }}>
-      <Modal
-        visible={activeModal !== null}
-        transparent
-        animationType="slide"
-        onRequestClose={() => {
-          if (!isSaving) setActiveModal(null);
-        }}
-      >
-        <KeyboardAvoidingView
-          behavior={Platform.OS === "ios" ? "padding" : undefined}
-          style={{
-            flex: 1,
-            justifyContent: "center",
-            padding: 20,
-            backgroundColor: "rgba(0,0,0,0.35)",
+        <Modal
+          visible={activeModal !== null}
+          transparent
+          animationType="slide"
+          onRequestClose={() => {
+            if (!isSaving) setActiveModal(null);
           }}
         >
-          <ScrollView
-            keyboardShouldPersistTaps="handled"
-            contentContainerStyle={{ flexGrow: 1, justifyContent: "center" }}
+          <KeyboardAvoidingView
+            behavior={Platform.OS === "ios" ? "padding" : undefined}
+            style={{
+              flex: 1,
+              justifyContent: "center",
+              padding: 20,
+              backgroundColor: "rgba(0,0,0,0.35)",
+            }}
           >
-            <View
-              style={{
-                gap: 16,
-                padding: 22,
-                borderRadius: 28,
-                borderCurve: "continuous",
-                backgroundColor: colors.white,
-                boxShadow: "0 12px 24px rgba(92, 52, 130, 0.12)",
-              }}
+            <ScrollView
+              keyboardShouldPersistTaps="handled"
+              contentContainerStyle={{ flexGrow: 1, justifyContent: "center" }}
             >
               <View
                 style={{
-                  flexDirection: "row",
-                  alignItems: "center",
-                  justifyContent: "space-between",
+                  gap: 16,
+                  padding: 22,
+                  borderRadius: 28,
+                  borderCurve: "continuous",
+                  backgroundColor: colors.white,
+                  boxShadow: "0 12px 24px rgba(92, 52, 130, 0.12)",
                 }}
               >
-                <Text
+                <View
                   style={{
-                    fontFamily: fonts.serif,
-                    fontSize: 24,
-                    fontWeight: "500",
-                    letterSpacing: -0.5,
-                    color: colors.ink,
+                    flexDirection: "row",
+                    alignItems: "center",
+                    justifyContent: "space-between",
                   }}
                 >
-                  {activeModal === "profile" ? "Edit Profile" : "Change Password"}
-                </Text>
+                  <Text
+                    style={{
+                      fontFamily: fonts.serif,
+                      fontSize: 24,
+                      fontWeight: "500",
+                      letterSpacing: -0.5,
+                      color: colors.ink,
+                    }}
+                  >
+                    {activeModal === "profile" ? "Edit Profile" : "Change Password"}
+                  </Text>
+                  <Pressable
+                    accessibilityRole="button"
+                    accessibilityLabel="Close"
+                    disabled={isSaving}
+                    onPress={() => setActiveModal(null)}
+                    hitSlop={8}
+                  >
+                    <Ionicons name="close" size={24} color={colors.muted} />
+                  </Pressable>
+                </View>
+
+                {activeModal === "profile" ? (
+                  <>
+                    <View style={{ gap: 7 }}>
+                      <Text style={{ fontSize: 13, fontWeight: "600", color: colors.ink }}>
+                        Full name
+                      </Text>
+                      <TextInput
+                        accessibilityLabel="Full name"
+                        value={editName}
+                        onChangeText={setEditName}
+                        autoCapitalize="words"
+                        maxLength={100}
+                        placeholder="Your full name"
+                        style={formInputStyle}
+                      />
+                    </View>
+                    <View style={{ gap: 7 }}>
+                      <Text style={{ fontSize: 13, fontWeight: "600", color: colors.ink }}>
+                        Roll number
+                      </Text>
+                      <TextInput
+                        accessibilityLabel="Roll number"
+                        value={editRollNo}
+                        onChangeText={setEditRollNo}
+                        autoCapitalize="characters"
+                        maxLength={20}
+                        placeholder="23CS10"
+                        style={formInputStyle}
+                      />
+                    </View>
+                  </>
+                ) : (
+                  <>
+                    <View style={{ gap: 7 }}>
+                      <Text style={{ fontSize: 13, fontWeight: "600", color: colors.ink }}>
+                        Current password
+                      </Text>
+                      <TextInput
+                        accessibilityLabel="Current password"
+                        value={currentPassword}
+                        onChangeText={setCurrentPassword}
+                        secureTextEntry
+                        autoComplete="current-password"
+                        autoCapitalize="none"
+                        style={formInputStyle}
+                      />
+                    </View>
+                    <View style={{ gap: 7 }}>
+                      <Text style={{ fontSize: 13, fontWeight: "600", color: colors.ink }}>
+                        New password
+                      </Text>
+                      <TextInput
+                        accessibilityLabel="New password"
+                        value={newPassword}
+                        onChangeText={setNewPassword}
+                        secureTextEntry
+                        autoComplete="new-password"
+                        autoCapitalize="none"
+                        style={formInputStyle}
+                      />
+                    </View>
+                    <View style={{ gap: 7 }}>
+                      <Text style={{ fontSize: 13, fontWeight: "600", color: colors.ink }}>
+                        Confirm new password
+                      </Text>
+                      <TextInput
+                        accessibilityLabel="Confirm new password"
+                        value={confirmPassword}
+                        onChangeText={setConfirmPassword}
+                        secureTextEntry
+                        autoComplete="new-password"
+                        autoCapitalize="none"
+                        style={formInputStyle}
+                      />
+                    </View>
+                  </>
+                )}
+
+                {formError ? (
+                  <Text selectable style={{ fontSize: 13, lineHeight: 18, color: "#C62828" }}>
+                    {formError}
+                  </Text>
+                ) : null}
+
                 <Pressable
                   accessibilityRole="button"
-                  accessibilityLabel="Close"
                   disabled={isSaving}
-                  onPress={() => setActiveModal(null)}
-                  hitSlop={8}
+                  onPress={() => void (activeModal === "profile" ? saveProfile() : savePassword())}
+                  style={{
+                    minHeight: 50,
+                    flexDirection: "row",
+                    alignItems: "center",
+                    justifyContent: "center",
+                    gap: 8,
+                    borderRadius: 24,
+                    backgroundColor: colors.primary,
+                    opacity: isSaving ? 0.7 : 1,
+                  }}
                 >
-                  <Ionicons name="close" size={24} color={colors.muted} />
+                  {isSaving ? <ActivityIndicator color={colors.onPrimary} /> : null}
+                  <Text style={{ color: colors.onPrimary, fontSize: 15, fontWeight: "600" }}>
+                    {isSaving
+                      ? "Saving..."
+                      : activeModal === "profile"
+                        ? "Save Profile"
+                        : "Change Password"}
+                  </Text>
                 </Pressable>
               </View>
+            </ScrollView>
+          </KeyboardAvoidingView>
+        </Modal>
 
-              {activeModal === "profile" ? (
-                <>
-                  <View style={{ gap: 7 }}>
-                    <Text style={{ fontSize: 13, fontWeight: "600", color: colors.ink }}>
-                      Full name
-                    </Text>
-                    <TextInput
-                      accessibilityLabel="Full name"
-                      value={editName}
-                      onChangeText={setEditName}
-                      autoCapitalize="words"
-                      maxLength={100}
-                      placeholder="Your full name"
-                      style={formInputStyle}
-                    />
-                  </View>
-                  <View style={{ gap: 7 }}>
-                    <Text style={{ fontSize: 13, fontWeight: "600", color: colors.ink }}>
-                      Roll number
-                    </Text>
-                    <TextInput
-                      accessibilityLabel="Roll number"
-                      value={editRollNo}
-                      onChangeText={setEditRollNo}
-                      autoCapitalize="characters"
-                      maxLength={20}
-                      placeholder="23CS10"
-                      style={formInputStyle}
-                    />
-                  </View>
-                </>
-              ) : (
-                <>
-                  <View style={{ gap: 7 }}>
-                    <Text style={{ fontSize: 13, fontWeight: "600", color: colors.ink }}>
-                      Current password
-                    </Text>
-                    <TextInput
-                      accessibilityLabel="Current password"
-                      value={currentPassword}
-                      onChangeText={setCurrentPassword}
-                      secureTextEntry
-                      autoComplete="current-password"
-                      autoCapitalize="none"
-                      style={formInputStyle}
-                    />
-                  </View>
-                  <View style={{ gap: 7 }}>
-                    <Text style={{ fontSize: 13, fontWeight: "600", color: colors.ink }}>
-                      New password
-                    </Text>
-                    <TextInput
-                      accessibilityLabel="New password"
-                      value={newPassword}
-                      onChangeText={setNewPassword}
-                      secureTextEntry
-                      autoComplete="new-password"
-                      autoCapitalize="none"
-                      style={formInputStyle}
-                    />
-                  </View>
-                  <View style={{ gap: 7 }}>
-                    <Text style={{ fontSize: 13, fontWeight: "600", color: colors.ink }}>
-                      Confirm new password
-                    </Text>
-                    <TextInput
-                      accessibilityLabel="Confirm new password"
-                      value={confirmPassword}
-                      onChangeText={setConfirmPassword}
-                      secureTextEntry
-                      autoComplete="new-password"
-                      autoCapitalize="none"
-                      style={formInputStyle}
-                    />
-                  </View>
-                </>
-              )}
-
-              {formError ? (
-                <Text selectable style={{ fontSize: 13, lineHeight: 18, color: "#C62828" }}>
-                  {formError}
-                </Text>
-              ) : null}
-
-              <Pressable
-                accessibilityRole="button"
-                disabled={isSaving}
-                onPress={() => void (activeModal === "profile" ? saveProfile() : savePassword())}
-                style={{
-                  minHeight: 50,
-                  flexDirection: "row",
-                  alignItems: "center",
-                  justifyContent: "center",
-                  gap: 8,
-                  borderRadius: 24,
-                  backgroundColor: colors.primary,
-                  opacity: isSaving ? 0.7 : 1,
-                }}
-              >
-                {isSaving ? <ActivityIndicator color={colors.onPrimary} /> : null}
-                <Text style={{ color: colors.onPrimary, fontSize: 15, fontWeight: "600" }}>
-                  {isSaving
-                    ? "Saving..."
-                    : activeModal === "profile"
-                      ? "Save Profile"
-                      : "Change Password"}
-                </Text>
-              </Pressable>
-            </View>
-          </ScrollView>
-        </KeyboardAvoidingView>
-      </Modal>
-
-      <View
-        style={{
-          flexDirection: "row",
-          alignItems: "center",
-          justifyContent: "space-between",
-          paddingHorizontal: 2,
-        }}
-      >
-        <View>
-          <Text
-            style={{
-              fontFamily: fonts.serif,
-              fontSize: 30,
-              lineHeight: 36,
-              fontWeight: "500",
-              letterSpacing: -0.7,
-              color: colors.ink,
-            }}
-          >
-            My Profile
-          </Text>
-          <Text style={{ marginTop: 3, fontSize: 13, color: colors.inkMuted }}>
-            View and manage your account
-          </Text>
-        </View>
-        <Pressable
-          accessibilityRole="button"
-          accessibilityLabel="Notifications"
-          onPress={() => Alert.alert("Notifications", "You're all caught up.")}
-          hitSlop={8}
-          style={{ padding: 6 }}
-        >
-          <Ionicons name="notifications-outline" size={24} color={colors.ink} />
-        </Pressable>
-      </View>
-
-      <View
-        style={{
-          overflow: "hidden",
-          padding: 18,
-          borderRadius: 20,
-          borderCurve: "continuous",
-          backgroundColor: colors.surface,
-          boxShadow: "0 0 4px rgba(0, 0, 0, 0.02), 0 4px 8px rgba(0, 0, 0, 0.06)",
-        }}
-      >
-        <Pressable
-          accessibilityRole="button"
-          accessibilityLabel="Edit profile"
-          onPress={openProfileEditor}
+        <View
           style={{
-            alignSelf: "flex-end",
             flexDirection: "row",
             alignItems: "center",
-            gap: 5,
-            paddingHorizontal: 12,
-            paddingVertical: 6,
-            borderRadius: 999,
-            backgroundColor: colors.canvas,
+            justifyContent: "space-between",
+            paddingHorizontal: 2,
           }}
         >
-          <Ionicons name="create-outline" size={14} color={colors.ink} />
-          <Text style={{ fontSize: 12, fontWeight: "600", color: colors.ink }}>Edit Profile</Text>
-        </Pressable>
-
-        <View style={{ flexDirection: "row", alignItems: "center", gap: 14, marginTop: 12 }}>
-          <View
-            style={{
-              position: "relative",
-              width: 80,
-              height: 80,
-              flexShrink: 0,
-              alignItems: "center",
-              justifyContent: "center",
-              borderWidth: 3,
-              borderColor: colors.surface,
-              borderRadius: 40,
-              backgroundColor: colors.labelPeach,
-            }}
-          >
-            <Text selectable style={{ fontSize: 24, fontWeight: "700", color: colors.ink }}>
-              {initials}
-            </Text>
-            <Pressable
-              accessibilityRole="button"
-              accessibilityLabel="Change profile photo"
-              onPress={() =>
-                Alert.alert("Change photo", "Photo uploads aren't available from this screen yet.")
-              }
-              style={{
-                position: "absolute",
-                right: -3,
-                bottom: -3,
-                width: 30,
-                height: 30,
-                alignItems: "center",
-                justifyContent: "center",
-                borderWidth: 2.5,
-                borderColor: colors.surface,
-                borderRadius: 15,
-                backgroundColor: colors.primary,
-              }}
-            >
-              <Ionicons name="camera-outline" size={14} color={colors.onPrimary} />
-            </Pressable>
-          </View>
-          <View style={{ flex: 1, minWidth: 0, gap: 6 }}>
+          <View>
             <Text
-              selectable
-              style={{ fontSize: 18, lineHeight: 23, fontWeight: "700", color: colors.ink }}
-            >
-              {name}
-            </Text>
-            <View
               style={{
-                alignSelf: "flex-start",
-                flexDirection: "row",
-                alignItems: "center",
-                gap: 5,
-                paddingHorizontal: 10,
-                paddingVertical: 4,
-                borderRadius: 999,
-                backgroundColor: colors.labelSky,
+                fontFamily: fonts.serif,
+                fontSize: 30,
+                lineHeight: 36,
+                fontWeight: "500",
+                letterSpacing: -0.7,
+                color: colors.ink,
               }}
             >
-              <Ionicons name="school-outline" size={13} color={colors.ink} />
-              <Text style={{ fontSize: 11, fontWeight: "600", color: colors.ink }}>Student</Text>
-            </View>
+              My Profile
+            </Text>
+            <Text style={{ marginTop: 3, fontSize: 13, color: colors.inkMuted }}>
+              View and manage your account
+            </Text>
           </View>
-        </View>
-
-        <View style={{ gap: 11, marginTop: 18 }}>
-          {user?.email ? (
-            <View style={{ flexDirection: "row", alignItems: "flex-start", gap: 9 }}>
-              <Ionicons
-                name="mail-outline"
-                size={16}
-                color={colors.inkMuted}
-                style={{ marginTop: 1 }}
-              />
-              <Text selectable style={{ flex: 1, fontSize: 13, lineHeight: 18, color: colors.inkSoft }}>
-                {user.email}
-              </Text>
-            </View>
-          ) : null}
-          {profileDetails.map((detail) => (
-            <View
-              key={detail.label}
-              style={{ flexDirection: "row", alignItems: "flex-start", gap: 9 }}
-            >
-              <Ionicons
-                name={detail.icon}
-                size={16}
-                color={colors.inkMuted}
-                style={{ marginTop: 1 }}
-              />
-              <Text selectable style={{ flex: 1, fontSize: 13, lineHeight: 18, color: colors.inkSoft }}>
-                {detail.label}: {detail.value}
-              </Text>
-            </View>
-          ))}
-        </View>
-      </View>
-
-      <View
-        style={{
-          overflow: "hidden",
-          paddingHorizontal: 16,
-          borderRadius: 20,
-          borderCurve: "continuous",
-          backgroundColor: colors.surface,
-          boxShadow: "0 0 4px rgba(0, 0, 0, 0.02), 0 4px 8px rgba(0, 0, 0, 0.06)",
-        }}
-      >
-        {settings.map((setting, index) => (
           <Pressable
-            key={setting.title}
             accessibilityRole="button"
-            onPress={() => showSetting(setting.title)}
+            accessibilityLabel="Notifications"
+            onPress={() => Alert.alert("Notifications", "You're all caught up.")}
+            hitSlop={8}
+            style={{ padding: 6 }}
+          >
+            <Ionicons name="notifications-outline" size={24} color={colors.ink} />
+          </Pressable>
+        </View>
+
+        <View
+          style={{
+            overflow: "hidden",
+            padding: 18,
+            borderRadius: 20,
+            borderCurve: "continuous",
+            backgroundColor: colors.surface,
+            boxShadow: "0 0 4px rgba(0, 0, 0, 0.02), 0 4px 8px rgba(0, 0, 0, 0.06)",
+          }}
+        >
+          <Pressable
+            accessibilityRole="button"
+            accessibilityLabel="Edit profile"
+            onPress={openProfileEditor}
             style={{
-              minHeight: 54,
+              alignSelf: "flex-end",
               flexDirection: "row",
               alignItems: "center",
-              gap: 13,
-              borderBottomWidth: index === settings.length - 1 ? 0 : 1,
-              borderBottomColor: colors.hairline,
+              gap: 5,
+              paddingHorizontal: 12,
+              paddingVertical: 6,
+              borderRadius: 999,
+              backgroundColor: colors.canvas,
             }}
           >
-            <Ionicons name={setting.icon} size={20} color={colors.ink} />
-            <Text style={{ flex: 1, fontSize: 14, fontWeight: "500", color: colors.ink }}>
-              {setting.title}
-            </Text>
-            <Ionicons name="chevron-forward" size={17} color={colors.inkMuted} />
+            <Ionicons name="create-outline" size={14} color={colors.ink} />
+            <Text style={{ fontSize: 12, fontWeight: "600", color: colors.ink }}>Edit Profile</Text>
           </Pressable>
-        ))}
-      </View>
 
-      {signOutError ? (
-        <Text selectable style={{ textAlign: "center", fontSize: 13, color: "#C62828" }}>
-          {signOutError}
-        </Text>
-      ) : null}
+          <View style={{ flexDirection: "row", alignItems: "center", gap: 14, marginTop: 12 }}>
+            <View
+              style={{
+                position: "relative",
+                width: 80,
+                height: 80,
+                flexShrink: 0,
+                alignItems: "center",
+                justifyContent: "center",
+                borderWidth: 3,
+                borderColor: colors.surface,
+                borderRadius: 40,
+                backgroundColor: colors.labelPeach,
+              }}
+            >
+              <Text selectable style={{ fontSize: 24, fontWeight: "700", color: colors.ink }}>
+                {initials}
+              </Text>
+              <Pressable
+                accessibilityRole="button"
+                accessibilityLabel="Change profile photo"
+                onPress={() =>
+                  Alert.alert(
+                    "Change photo",
+                    "Photo uploads aren't available from this screen yet.",
+                  )
+                }
+                style={{
+                  position: "absolute",
+                  right: -3,
+                  bottom: -3,
+                  width: 30,
+                  height: 30,
+                  alignItems: "center",
+                  justifyContent: "center",
+                  borderWidth: 2.5,
+                  borderColor: colors.surface,
+                  borderRadius: 15,
+                  backgroundColor: colors.primary,
+                }}
+              >
+                <Ionicons name="camera-outline" size={14} color={colors.onPrimary} />
+              </Pressable>
+            </View>
+            <View style={{ flex: 1, minWidth: 0, gap: 6 }}>
+              <Text
+                selectable
+                style={{ fontSize: 18, lineHeight: 23, fontWeight: "700", color: colors.ink }}
+              >
+                {name}
+              </Text>
+              <View
+                style={{
+                  alignSelf: "flex-start",
+                  flexDirection: "row",
+                  alignItems: "center",
+                  gap: 5,
+                  paddingHorizontal: 10,
+                  paddingVertical: 4,
+                  borderRadius: 999,
+                  backgroundColor: colors.labelSky,
+                }}
+              >
+                <Ionicons name="school-outline" size={13} color={colors.ink} />
+                <Text style={{ fontSize: 11, fontWeight: "600", color: colors.ink }}>Student</Text>
+              </View>
+            </View>
+          </View>
 
-      <Pressable
-        accessibilityRole="button"
-        accessibilityLabel={isSigningOut ? "Logging out" : "Log out"}
-        disabled={isSigningOut}
-        onPress={() => void signOut()}
-        style={{
-          minHeight: 50,
-          flexDirection: "row",
-          alignItems: "center",
-          justifyContent: "center",
-          gap: 9,
-          padding: 13,
-          borderRadius: 24,
-          borderCurve: "continuous",
-          backgroundColor: "#FDE8E9",
-          opacity: isSigningOut ? 0.7 : 1,
-        }}
-      >
-        {isSigningOut ? (
-          <ActivityIndicator size="small" color="#E11D2E" />
-        ) : (
-          <Ionicons name="log-out-outline" size={20} color="#E11D2E" />
-        )}
-        <Text style={{ fontSize: 14, fontWeight: "700", color: "#E11D2E" }}>
-          {isSigningOut ? "Logging out..." : "Log Out"}
-        </Text>
-      </Pressable>
+          <View style={{ gap: 11, marginTop: 18 }}>
+            {user?.email ? (
+              <View style={{ flexDirection: "row", alignItems: "flex-start", gap: 9 }}>
+                <Ionicons
+                  name="mail-outline"
+                  size={16}
+                  color={colors.inkMuted}
+                  style={{ marginTop: 1 }}
+                />
+                <Text
+                  selectable
+                  style={{ flex: 1, fontSize: 13, lineHeight: 18, color: colors.inkSoft }}
+                >
+                  {user.email}
+                </Text>
+              </View>
+            ) : null}
+            {profileDetails.map((detail) => (
+              <View
+                key={detail.label}
+                style={{ flexDirection: "row", alignItems: "flex-start", gap: 9 }}
+              >
+                <Ionicons
+                  name={detail.icon}
+                  size={16}
+                  color={colors.inkMuted}
+                  style={{ marginTop: 1 }}
+                />
+                <Text
+                  selectable
+                  style={{ flex: 1, fontSize: 13, lineHeight: 18, color: colors.inkSoft }}
+                >
+                  {detail.label}: {detail.value}
+                </Text>
+              </View>
+            ))}
+          </View>
+        </View>
+
+        <View
+          style={{
+            overflow: "hidden",
+            paddingHorizontal: 16,
+            borderRadius: 20,
+            borderCurve: "continuous",
+            backgroundColor: colors.surface,
+            boxShadow: "0 0 4px rgba(0, 0, 0, 0.02), 0 4px 8px rgba(0, 0, 0, 0.06)",
+          }}
+        >
+          {settings.map((setting, index) => (
+            <Pressable
+              key={setting.title}
+              accessibilityRole="button"
+              onPress={() => showSetting(setting.title)}
+              style={{
+                minHeight: 54,
+                flexDirection: "row",
+                alignItems: "center",
+                gap: 13,
+                borderBottomWidth: index === settings.length - 1 ? 0 : 1,
+                borderBottomColor: colors.hairline,
+              }}
+            >
+              <Ionicons name={setting.icon} size={20} color={colors.ink} />
+              <Text style={{ flex: 1, fontSize: 14, fontWeight: "500", color: colors.ink }}>
+                {setting.title}
+              </Text>
+              <Ionicons name="chevron-forward" size={17} color={colors.inkMuted} />
+            </Pressable>
+          ))}
+        </View>
+
+        {signOutError ? (
+          <Text selectable style={{ textAlign: "center", fontSize: 13, color: "#C62828" }}>
+            {signOutError}
+          </Text>
+        ) : null}
+
+        <Pressable
+          accessibilityRole="button"
+          accessibilityLabel={isSigningOut ? "Logging out" : "Log out"}
+          disabled={isSigningOut}
+          onPress={() => void signOut()}
+          style={{
+            minHeight: 50,
+            flexDirection: "row",
+            alignItems: "center",
+            justifyContent: "center",
+            gap: 9,
+            padding: 13,
+            borderRadius: 24,
+            borderCurve: "continuous",
+            backgroundColor: "#FDE8E9",
+            opacity: isSigningOut ? 0.7 : 1,
+          }}
+        >
+          {isSigningOut ? (
+            <ActivityIndicator size="small" color="#E11D2E" />
+          ) : (
+            <Ionicons name="log-out-outline" size={20} color="#E11D2E" />
+          )}
+          <Text style={{ fontSize: 14, fontWeight: "700", color: "#E11D2E" }}>
+            {isSigningOut ? "Logging out..." : "Log Out"}
+          </Text>
+        </Pressable>
       </View>
     </ScrollView>
   );

@@ -1,43 +1,55 @@
-import React, { useRef, useState } from "react";
-import { Pressable, StyleSheet, Text, View } from "react-native";
 import { router } from "expo-router";
+import { useRef, useState } from "react";
+import { Pressable, StyleSheet, Text, type TextInput, View } from "react-native";
 
-import AuthLayout from "@/components/auth/AuthLayout";
-import AuthHeader from "@/components/auth/AuthHeader";
-import AuthInput from "@/components/auth/AuthInput";
-import PasswordInput from "@/components/auth/PasswordInput";
-import AuthButton from "@/components/auth/AuthButton";
+import { AuthButton } from "@/components/auth/auth-button";
+import { AuthHeader } from "@/components/auth/auth-header";
+import { AuthInput } from "@/components/auth/auth-input";
+import { AuthLayout } from "@/components/auth/auth-layout";
+import { PasswordInput } from "@/components/auth/password-input";
 import { colors } from "@/constants/theme";
 import { authClient } from "@/lib/auth-client";
+import { isValidEmail, isValidRollNo, normalizeRollNo } from "@/utils/auth-validation";
+import { queryClient } from "@/utils/trpc";
 
-export default function Register() {
-  const rollNoRef = useRef(null);
-  const emailRef = useRef(null);
-  const passwordRef = useRef(null);
-  const confirmRef = useRef(null);
-  const [values, setValues] = useState({
+type RegisterValues = {
+  fullName: string;
+  rollNo: string;
+  email: string;
+  password: string;
+  confirm: string;
+};
+
+type RegisterErrors = Partial<Record<keyof RegisterValues | "form", string>>;
+
+export default function RegisterScreen() {
+  const rollNoRef = useRef<TextInput | null>(null);
+  const emailRef = useRef<TextInput | null>(null);
+  const passwordRef = useRef<TextInput | null>(null);
+  const confirmRef = useRef<TextInput | null>(null);
+  const [values, setValues] = useState<RegisterValues>({
     fullName: "",
     rollNo: "",
     email: "",
     password: "",
     confirm: "",
   });
-  const [errors, setErrors] = useState({});
+  const [errors, setErrors] = useState<RegisterErrors>({});
   const [loading, setLoading] = useState(false);
 
-  const setValue = (key, value) => {
+  const setValue = (key: keyof RegisterValues, value: string) => {
     setValues((current) => ({ ...current, [key]: value }));
     setErrors((current) => ({ ...current, [key]: undefined, form: undefined }));
   };
 
   const validate = () => {
-    const next = {};
+    const next: RegisterErrors = {};
     if (values.fullName.trim().length < 2) next.fullName = "Enter your full name";
-    if (!/^\d{2}[A-Z]+\d+$/.test(values.rollNo.trim().toUpperCase())) {
+    if (!isValidRollNo(values.rollNo)) {
       next.rollNo = "Enter a roll number like 23CS10";
     }
     if (!values.email.trim()) next.email = "College email is required";
-    else if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(values.email.trim())) next.email = "Enter a valid email address";
+    else if (!isValidEmail(values.email)) next.email = "Enter a valid email address";
     if (values.password.length < 8) next.password = "Use at least 8 characters";
     if (!values.confirm) next.confirm = "Confirm your password";
     else if (values.confirm !== values.password) next.confirm = "Passwords do not match";
@@ -57,14 +69,16 @@ export default function Register() {
           name: values.fullName.trim(),
           email: values.email.trim(),
           password: values.password,
-          rollNo: values.rollNo.trim().toUpperCase(),
+          rollNo: normalizeRollNo(values.rollNo),
         },
         {
           onError(error) {
-            setErrors({ form: error.error?.message || "Unable to create account. Please try again." });
+            setErrors({
+              form: error.error?.message || "Unable to create account. Please try again.",
+            });
           },
           onSuccess() {
-            router.replace("/registration-success");
+            queryClient.clear();
           },
         },
       );
@@ -80,7 +94,7 @@ export default function Register() {
       <AuthHeader
         showBack
         title="Create Account"
-        description="Create a new account to get started and enjoy seamless access to campus services."
+        description="Create a new account to get started and access your campus services."
       />
 
       <View style={styles.form}>
@@ -116,6 +130,7 @@ export default function Register() {
           error={errors.email}
           keyboardType="email-address"
           autoComplete="email"
+          autoCapitalize="none"
           onSubmitEditing={() => passwordRef.current?.focus()}
         />
         <PasswordInput
@@ -126,6 +141,7 @@ export default function Register() {
           onChangeText={(value) => setValue("password", value)}
           error={errors.password}
           autoComplete="new-password"
+          returnKeyType="next"
           onSubmitEditing={() => confirmRef.current?.focus()}
         />
         <PasswordInput
@@ -136,7 +152,7 @@ export default function Register() {
           onChangeText={(value) => setValue("confirm", value)}
           error={errors.confirm}
           autoComplete="new-password"
-          onSubmitEditing={handleRegister}
+          onSubmitEditing={() => void handleRegister()}
         />
 
         {errors.form ? (
@@ -145,7 +161,11 @@ export default function Register() {
           </View>
         ) : null}
 
-        <AuthButton title="Create Account" onPress={handleRegister} loading={loading} />
+        <AuthButton
+          title="Create Account"
+          onPress={() => void handleRegister()}
+          loading={loading}
+        />
 
         <View style={styles.footerRow}>
           <Text style={styles.footerText}>Already have an account? </Text>
