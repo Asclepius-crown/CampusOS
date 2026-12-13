@@ -1,10 +1,3 @@
-export type Course = {
-  id: string;
-  code: string;
-  name: string;
-  color: string;
-};
-
 export type Weekday =
   | "monday"
   | "tuesday"

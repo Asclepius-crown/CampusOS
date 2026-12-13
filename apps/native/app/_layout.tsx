@@ -13,7 +13,6 @@ import { KeyboardProvider } from "react-native-keyboard-controller";
 
 import { AnimatedSplashScreen } from "@/components/splash-screen";
 import { colors } from "@/constants/theme";
-import { AppThemeProvider } from "@/contexts/app-theme-context";
 import { OcriaProvider } from "@/contexts/ocria-context";
 import { authClient } from "@/lib/auth-client";
 import { queryClient } from "@/utils/trpc";
@@ -75,19 +74,15 @@ function StackLayout() {
           name="previous-year-questions"
           options={{ headerShown: true, title: "Previous Year Questions" }}
         />
-        <Stack.Screen name="pyq-viewer" options={{ headerShown: true, title: "Question Paper" }} />
+        <Stack.Screen name="pyq-viewer" options={{ headerShown: false, title: "Question Paper" }} />
       </Stack.Protected>
-      <Stack.Screen
-        name="modal"
-        options={{ headerShown: true, title: "Modal", presentation: "modal" }}
-      />
     </Stack>
   );
 }
 
 export default function Layout() {
   const [showSplash, setShowSplash] = useState(true);
-  useFonts({
+  const [fontsLoaded, fontError] = useFonts({
     Inter_400Regular,
     Inter_500Medium,
     Inter_600SemiBold,
@@ -95,28 +90,32 @@ export default function Layout() {
   });
 
   const handleSplashReady = useCallback(() => {
-    SplashScreen.hideAsync().catch(() => {});
-  }, []);
+    if (fontsLoaded || fontError) {
+      SplashScreen.hideAsync().catch(() => {});
+    }
+  }, [fontError, fontsLoaded]);
 
   const handleSplashFinish = useCallback(() => {
     setShowSplash(false);
   }, []);
 
+  if (!fontsLoaded && !fontError) {
+    return null;
+  }
+
   return (
     <QueryClientProvider client={queryClient}>
       <GestureHandlerRootView style={{ flex: 1 }}>
         <KeyboardProvider>
-          <AppThemeProvider>
-            <OcriaProvider>
-              <StatusBar style="dark" />
-              <View style={{ flex: 1 }}>
-                <StackLayout />
-                {showSplash ? (
-                  <AnimatedSplashScreen onReady={handleSplashReady} onFinish={handleSplashFinish} />
-                ) : null}
-              </View>
-            </OcriaProvider>
-          </AppThemeProvider>
+          <OcriaProvider>
+            <StatusBar style="dark" />
+            <View style={{ flex: 1 }}>
+              <StackLayout />
+              {showSplash ? (
+                <AnimatedSplashScreen onReady={handleSplashReady} onFinish={handleSplashFinish} />
+              ) : null}
+            </View>
+          </OcriaProvider>
         </KeyboardProvider>
       </GestureHandlerRootView>
     </QueryClientProvider>

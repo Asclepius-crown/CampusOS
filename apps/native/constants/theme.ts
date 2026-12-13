@@ -35,19 +35,17 @@ export const colors = {
   ink: "#212123",
   inkSoft: "#4A4A4A",
   inkMuted: "#5C5C5C",
-
-  // Backward-compatible semantic aliases
   muted: "#5C5C5C",
-  green: "#151515",
-  pink: "#FC7A9B",
-  orange: "#F7BD2F",
-  purple: "#B47EEE",
-  cyan: "#141D33",
-  soft: "#F5F5F5",
-  input: "#F9F9F9",
-  border: "#E6E6E6",
-  nav: "#FAFAFA",
   white: "#FFFFFF",
+  dangerText: "#B42318",
+  dangerBg: "#FEF2F2",
+} as const;
+
+export const loadedFonts = {
+  heading: "Newsreader_500Medium",
+  body: "Inter_400Regular",
+  medium: "Inter_500Medium",
+  label: "Inter_600SemiBold",
 } as const;
 
 export const fonts = {

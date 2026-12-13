@@ -30,12 +30,11 @@ const ARCH_PIVOT_DY = (21 - 32) * SCALE;
 const CRADLE_PIVOT_DY = (43 - 32) * SCALE;
 const NODE_PIVOT_DY = (31.5 - 32) * SCALE;
 
-const BRAND_COLORS = {
-  greenPrimary: "#151515",
-  greenDark: "#212123",
-  textPrimary: "#212123",
-  textSecondary: "#5C5C5C",
-  white: "#F5F5F5",
+const SPLASH_COLORS = {
+  primary: "#151515",
+  ink: "#212123",
+  inkMuted: "#5C5C5C",
+  canvas: "#F5F5F5",
 } as const;
 
 const EASE_OUT_EXPO = Easing.bezier(0.16, 1, 0.3, 1);
@@ -88,7 +87,7 @@ function RadialTick({
       y1={y1}
       x2={x2}
       y2={y2}
-      stroke={BRAND_COLORS.greenPrimary}
+      stroke={SPLASH_COLORS.primary}
       strokeWidth={2.2}
       strokeLinecap="round"
       strokeDasharray={[8, 16]}
@@ -539,7 +538,7 @@ export function AnimatedSplashScreen({
                     width={40}
                     height={40}
                     rx={12}
-                    stroke={BRAND_COLORS.greenPrimary}
+                    stroke={SPLASH_COLORS.primary}
                     fill="none"
                     animatedProps={pulseRectProps}
                   />
@@ -552,7 +551,7 @@ export function AnimatedSplashScreen({
                     cx={32}
                     cy={32}
                     r={26}
-                    stroke={BRAND_COLORS.greenDark}
+                    stroke={SPLASH_COLORS.ink}
                     strokeWidth={2}
                     strokeDasharray={[10, 8]}
                     strokeLinecap="round"
@@ -582,7 +581,7 @@ export function AnimatedSplashScreen({
             <Svg width={SVG_SIZE} height={SVG_SIZE} viewBox="0 0 64 64" fill="none">
               <AnimatedPath
                 d="M13 28.5L32 14.5L51 28.5"
-                stroke={BRAND_COLORS.greenPrimary}
+                stroke={SPLASH_COLORS.primary}
                 strokeWidth={6}
                 strokeLinecap="round"
                 strokeLinejoin="round"
@@ -596,7 +595,7 @@ export function AnimatedSplashScreen({
             <Svg width={SVG_SIZE} height={SVG_SIZE} viewBox="0 0 64 64" fill="none">
               <AnimatedPath
                 d="M18 35.5V43C18 46.866 21.134 50 25 50H39C42.866 50 46 46.866 46 43V35.5"
-                stroke={BRAND_COLORS.greenPrimary}
+                stroke={SPLASH_COLORS.primary}
                 strokeWidth={6}
                 strokeLinecap="round"
                 strokeLinejoin="round"
@@ -608,11 +607,11 @@ export function AnimatedSplashScreen({
 
           <Animated.View style={[styles.layer, nodeStyle]}>
             <Svg width={SVG_SIZE} height={SVG_SIZE} viewBox="0 0 64 64" fill="none">
-              <Circle cx={32} cy={31.5} r={5.5} fill={BRAND_COLORS.greenPrimary} />
+              <Circle cx={32} cy={31.5} r={5.5} fill={SPLASH_COLORS.primary} />
             </Svg>
             <Animated.View style={[styles.layer, nodeDarkStyle]}>
               <Svg width={SVG_SIZE} height={SVG_SIZE} viewBox="0 0 64 64" fill="none">
-                <Circle cx={32} cy={31.5} r={5.5} fill={BRAND_COLORS.greenDark} />
+                <Circle cx={32} cy={31.5} r={5.5} fill={SPLASH_COLORS.ink} />
               </Svg>
             </Animated.View>
           </Animated.View>
@@ -635,7 +634,7 @@ const styles = StyleSheet.create({
     bottom: 0,
     left: 0,
     zIndex: 999,
-    backgroundColor: BRAND_COLORS.white,
+    backgroundColor: SPLASH_COLORS.canvas,
     alignItems: "center",
     justifyContent: "center",
     padding: 24,
@@ -670,14 +669,14 @@ const styles = StyleSheet.create({
     fontSize: 26,
     fontWeight: "700",
     letterSpacing: -0.78,
-    color: BRAND_COLORS.textPrimary,
+    color: SPLASH_COLORS.ink,
     lineHeight: 29,
   },
   tagline: {
     marginTop: 6,
     fontSize: 13,
     fontWeight: "500",
-    color: BRAND_COLORS.textSecondary,
+    color: SPLASH_COLORS.inkMuted,
     letterSpacing: -0.13,
   },
 });
