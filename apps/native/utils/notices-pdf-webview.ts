@@ -75,25 +75,91 @@ export const NOTICES_PDF_VIEWER_HTML = `<!doctype html>
           }
 
           const pdf = await lib.getDocument({ data: bytes }).promise;
-          const dpr = Math.min(window.devicePixelRatio || 1, 2.5);
+          const dpr = Math.min(window.devicePixelRatio || 1, 2);
           const targetWidth = Math.max(window.innerWidth - 24, 300);
 
-          for (let pageNum = 1; pageNum <= pdf.numPages; pageNum++) {
-            const page = await pdf.getPage(pageNum);
-            const baseViewport = page.getViewport({ scale: 1 });
-            const scale = (targetWidth / baseViewport.width) * dpr;
-            const viewport = page.getViewport({ scale });
+          const page1 = await pdf.getPage(1);
+          const p1Base = page1.getViewport({ scale: 1 });
+          const defaultAspect = p1Base.height / Math.max(p1Base.width, 1);
 
+          const renderedPages = new Set();
+          const queuedPages = new Set();
+          const renderQueue = [];
+          let rendering = false;
+
+          const processQueue = async () => {
+            if (rendering) return;
+            rendering = true;
+            try {
+              while (renderQueue.length > 0) {
+                const { pageNum, wrap } = renderQueue.shift();
+                queuedPages.delete(pageNum);
+                if (renderedPages.has(pageNum)) continue;
+                renderedPages.add(pageNum);
+
+                const page = pageNum === 1 ? page1 : await pdf.getPage(pageNum);
+                const baseViewport = page.getViewport({ scale: 1 });
+                const scale = (targetWidth / baseViewport.width) * dpr;
+                const viewport = page.getViewport({ scale });
+
+                const canvas = document.createElement("canvas");
+                canvas.width = viewport.width;
+                canvas.height = viewport.height;
+                wrap.style.minHeight = "0px";
+                wrap.innerHTML = "";
+                wrap.appendChild(canvas);
+
+                const ctx = canvas.getContext("2d");
+                await page.render({ canvasContext: ctx, viewport }).promise;
+              }
+            } finally {
+              rendering = false;
+            }
+          };
+
+          const enqueuePage = (pageNum, wrap) => {
+            if (renderedPages.has(pageNum) || queuedPages.has(pageNum)) return;
+            queuedPages.add(pageNum);
+            renderQueue.push({ pageNum, wrap });
+            void processQueue();
+          };
+
+          const wraps = [];
+          for (let pageNum = 1; pageNum <= pdf.numPages; pageNum++) {
             const wrap = document.createElement("div");
             wrap.className = "page-wrap";
-            const canvas = document.createElement("canvas");
-            canvas.width = viewport.width;
-            canvas.height = viewport.height;
-            wrap.appendChild(canvas);
+            wrap.dataset.page = String(pageNum);
+            wrap.style.minHeight = Math.round(targetWidth * defaultAspect) + "px";
             pagesEl.appendChild(wrap);
+            wraps.push({ pageNum, wrap });
+          }
 
-            const ctx = canvas.getContext("2d");
-            await page.render({ canvasContext: ctx, viewport }).promise;
+          if (typeof IntersectionObserver !== "undefined") {
+            const observer = new IntersectionObserver(
+              (entries) => {
+                for (const entry of entries) {
+                  if (!entry.isIntersecting) continue;
+                  const pageNum = Number(entry.target.dataset.page);
+                  enqueuePage(pageNum, entry.target);
+                  if (pageNum + 1 <= pdf.numPages) {
+                    enqueuePage(pageNum + 1, wraps[pageNum].wrap);
+                  }
+                  observer.unobserve(entry.target);
+                }
+              },
+              { rootMargin: "300px 0px" }
+            );
+            for (const item of wraps) {
+              observer.observe(item.wrap);
+            }
+          } else {
+            for (const item of wraps) {
+              enqueuePage(item.pageNum, item.wrap);
+            }
+          }
+
+          if (wraps.length > 0) {
+            enqueuePage(1, wraps[0].wrap);
           }
 
           statusEl.style.display = "none";

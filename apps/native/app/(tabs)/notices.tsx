@@ -1,7 +1,6 @@
 import { Ionicons } from "@expo/vector-icons";
 import { useQuery, useQueryClient } from "@tanstack/react-query";
 import * as Haptics from "expo-haptics";
-import { StatusBar } from "expo-status-bar";
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import {
   ActivityIndicator,
@@ -25,7 +24,9 @@ import Animated, {
 import { useSafeAreaInsets } from "react-native-safe-area-context";
 import { WebView, type WebViewMessageEvent } from "react-native-webview";
 
+import { ToastBanner } from "@/components/ui/toast-banner";
 import { colors, radii } from "@/constants/theme";
+import { authClient } from "@/lib/auth-client";
 import { NOTICES_PDF_VIEWER_HTML } from "@/utils/notices-pdf-webview";
 import {
   ALLOWED_NOTICE_HOSTS,
@@ -49,8 +50,9 @@ import {
   writeSavedNoticeIds,
 } from "@/utils/notices-storage";
 import { fetchWithTimeout, normalizeSafeHttpUrl } from "@/utils/safe-url";
+import { getStackedCardStyle } from "@/utils/stacked-card";
+import { useToastMessage } from "@/utils/use-toast-message";
 
-const SAVED_IDS_QUERY_KEY = ["notices", "saved-ids"] as const;
 const CACHE_QUERY_KEY = ["notices", "cache"] as const;
 const COLLEGE_QUERY_KEY = ["notices", "college"] as const;
 const TAB_EASING = Easing.bezier(0.22, 1, 0.36, 1);
@@ -65,15 +67,17 @@ type ViewerMode =
 export default function NoticesScreen() {
   const insets = useSafeAreaInsets();
   const queryClient = useQueryClient();
+  const { data: session } = authClient.useSession();
+  const ownerKey = session?.user?.id ?? "guest";
+  const savedIdsQueryKey = useMemo(() => ["notices", "saved-ids", ownerKey] as const, [ownerKey]);
   const universityWebViewRef = useRef<WebView<{}>>(null);
   const pdfWebViewRef = useRef<WebView<{}>>(null);
-  const toastTimerRef = useRef<ReturnType<typeof setTimeout> | null>(null);
   const universityRefreshTimerRef = useRef<ReturnType<typeof setTimeout> | null>(null);
 
   const [activeBoard, setActiveBoard] = useState<NoticeBoard>("university");
   const [savedOnly, setSavedOnly] = useState(false);
   const [page, setPage] = useState(0);
-  const [toastMessage, setToastMessage] = useState<string | null>(null);
+  const { toastMessage, showToast } = useToastMessage(2200);
 
   // Independent University board state (loaded via hidden WebView)
   const [universityNotices, setUniversityNotices] = useState<NoticeItem[]>([]);
@@ -139,8 +143,8 @@ export default function NoticesScreen() {
   });
 
   const savedIdsQuery = useQuery({
-    queryKey: SAVED_IDS_QUERY_KEY,
-    queryFn: readSavedNoticeIds,
+    queryKey: savedIdsQueryKey,
+    queryFn: () => readSavedNoticeIds(ownerKey),
     staleTime: Infinity,
   });
   const savedIds = savedIdsQuery.data ?? [];
@@ -257,21 +261,10 @@ export default function NoticesScreen() {
 
   useEffect(() => {
     return () => {
-      if (toastTimerRef.current) clearTimeout(toastTimerRef.current);
       if (universityRefreshTimerRef.current) {
         clearTimeout(universityRefreshTimerRef.current);
       }
     };
-  }, []);
-
-  const showToast = useCallback((message: string) => {
-    setToastMessage(message);
-    if (toastTimerRef.current) {
-      clearTimeout(toastTimerRef.current);
-    }
-    toastTimerRef.current = setTimeout(() => {
-      setToastMessage(null);
-    }, 2200);
   }, []);
 
   const scheduleUniversityTimeout = useCallback(() => {
@@ -331,17 +324,17 @@ export default function NoticesScreen() {
   const handleToggleBookmark = useCallback(
     (id: string) => {
       void Haptics.impactAsync(Haptics.ImpactFeedbackStyle.Light).catch(() => {});
-      const current = queryClient.getQueryData<string[]>(SAVED_IDS_QUERY_KEY) ?? [];
+      const current = queryClient.getQueryData<string[]>(savedIdsQueryKey) ?? [];
       const exists = current.includes(id);
       const next = exists ? current.filter((item) => item !== id) : [...current, id];
-      queryClient.setQueryData(SAVED_IDS_QUERY_KEY, next);
-      void writeSavedNoticeIds(next);
+      queryClient.setQueryData(savedIdsQueryKey, next);
+      void writeSavedNoticeIds(next, ownerKey);
       showToast(exists ? "Removed from saved" : "Notice saved");
       if (exists && next.length === 0) {
         setSavedOnly(false);
       }
     },
-    [queryClient, showToast],
+    [ownerKey, queryClient, savedIdsQueryKey, showToast],
   );
 
   const handleDownloadPdf = useCallback(
@@ -472,8 +465,6 @@ export default function NoticesScreen() {
 
   return (
     <View style={[styles.screen, { paddingTop: insets.top }]}>
-      <StatusBar style="dark" />
-
       {/* Top App Header */}
       <View style={styles.header}>
         <Text accessibilityRole="header" style={styles.headerTitle}>
@@ -601,12 +592,7 @@ export default function NoticesScreen() {
                 return (
                   <View
                     key={notice.id}
-                    style={[
-                      styles.noticeCard,
-                      !isFirst ? styles.noticeCardOverlap : null,
-                      isFirst ? styles.noticeCardFirst : null,
-                      isLast ? styles.noticeCardLast : null,
-                    ]}
+                    style={[styles.noticeCard, getStackedCardStyle(isFirst, isLast, radii.lg)]}
                   >
                     <View style={styles.cardTopRow}>
                       <View
@@ -901,16 +887,7 @@ export default function NoticesScreen() {
       </Modal>
 
       {/* Inline feedback toast */}
-      {toastMessage ? (
-        <View
-          pointerEvents="none"
-          style={[styles.toast, { bottom: Math.max(insets.bottom, 12) + 12 }]}
-        >
-          <Text style={styles.toastText} numberOfLines={1}>
-            {toastMessage}
-          </Text>
-        </View>
-      ) : null}
+      <ToastBanner message={toastMessage} bottomOffset={Math.max(insets.bottom, 12) + 12} />
     </View>
   );
 }
@@ -1087,17 +1064,6 @@ const styles = StyleSheet.create({
     borderColor: colors.hairline,
     padding: 16,
     gap: 8,
-  },
-  noticeCardOverlap: {
-    marginTop: -1,
-  },
-  noticeCardFirst: {
-    borderTopLeftRadius: radii.lg,
-    borderTopRightRadius: radii.lg,
-  },
-  noticeCardLast: {
-    borderBottomLeftRadius: radii.lg,
-    borderBottomRightRadius: radii.lg,
   },
   cardTopRow: {
     flexDirection: "row",
@@ -1287,25 +1253,5 @@ const styles = StyleSheet.create({
     fontFamily: "Inter_600SemiBold",
     fontSize: 14,
     color: colors.ink,
-  },
-  toast: {
-    position: "absolute",
-    alignSelf: "center",
-    maxWidth: "86%",
-    backgroundColor: colors.primary,
-    paddingHorizontal: 16,
-    paddingVertical: 8,
-    borderRadius: radii.full,
-    shadowColor: "#000000",
-    shadowOffset: { width: 0, height: 4 },
-    shadowOpacity: 0.18,
-    shadowRadius: 8,
-    elevation: 4,
-  },
-  toastText: {
-    fontFamily: "Inter_600SemiBold",
-    fontSize: 13,
-    lineHeight: 18,
-    color: colors.onPrimary,
   },
 });

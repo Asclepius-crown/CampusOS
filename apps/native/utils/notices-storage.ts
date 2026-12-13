@@ -1,7 +1,9 @@
-import { Directory, File, Paths } from "expo-file-system";
-import { Linking, Platform, Share } from "react-native";
+import { File, Paths } from "expo-file-system";
+import { Linking, Platform } from "react-native";
 
+import { exportPdfToDevice } from "./file-export";
 import { normalizeSafeHttpUrl } from "./safe-url";
+import { readStoredJson, writeStoredJson } from "./storage";
 
 export type NoticeBoard = "university" | "college";
 
@@ -29,10 +31,15 @@ export type NoticesCache = {
   updatedAt: number;
 };
 
-const CACHE_FILE = new File(Paths.document, "notices-cache.json");
-const SAVED_FILE = new File(Paths.document, "notices-saved.json");
-const WEB_CACHE_KEY = "campusos.notices.cache";
-const WEB_SAVED_KEY = "campusos.notices.saved";
+const CACHE_STORAGE = {
+  fileName: "notices-cache.json",
+  webKey: "campusos.notices.cache",
+} as const;
+
+const SAVED_STORAGE = {
+  fileName: "notices-saved.json",
+  webKey: "campusos.notices.saved",
+} as const;
 
 function isNoticeItem(value: unknown): value is NoticeItem {
   if (!value || typeof value !== "object") return false;
@@ -54,18 +61,8 @@ function isNoticeItem(value: unknown): value is NoticeItem {
   );
 }
 
-export async function readNoticesCache(): Promise<NoticesCache | null> {
-  try {
-    let raw: string | null = null;
-    if (Platform.OS === "web") {
-      if (typeof localStorage === "undefined") return null;
-      raw = localStorage.getItem(WEB_CACHE_KEY);
-    } else {
-      if (!CACHE_FILE.exists) return null;
-      raw = await CACHE_FILE.text();
-    }
-    if (!raw) return null;
-    const parsed: unknown = JSON.parse(raw);
+export function readNoticesCache(): Promise<NoticesCache | null> {
+  return readStoredJson(CACHE_STORAGE, (parsed) => {
     if (!parsed || typeof parsed !== "object") return null;
     const obj = parsed as Record<string, unknown>;
     return {
@@ -74,59 +71,30 @@ export async function readNoticesCache(): Promise<NoticesCache | null> {
       updatedAt:
         typeof obj.updatedAt === "number" && Number.isFinite(obj.updatedAt) ? obj.updatedAt : 0,
     };
-  } catch {
-    return null;
-  }
+  });
 }
 
-export async function writeNoticesCache(cache: NoticesCache): Promise<void> {
-  try {
-    const serialized = JSON.stringify(cache);
-    if (Platform.OS === "web") {
-      if (typeof localStorage !== "undefined") {
-        localStorage.setItem(WEB_CACHE_KEY, serialized);
-      }
-      return;
-    }
-    CACHE_FILE.create({ intermediates: true, overwrite: true });
-    CACHE_FILE.write(serialized);
-  } catch {
-    // Ignore cache write failures
-  }
+export function writeNoticesCache(cache: NoticesCache): Promise<void> {
+  return writeStoredJson({
+    ...CACHE_STORAGE,
+    value: cache,
+  });
 }
 
-export async function readSavedNoticeIds(): Promise<string[]> {
-  try {
-    let raw: string | null = null;
-    if (Platform.OS === "web") {
-      if (typeof localStorage === "undefined") return [];
-      raw = localStorage.getItem(WEB_SAVED_KEY);
-    } else {
-      if (!SAVED_FILE.exists) return [];
-      raw = await SAVED_FILE.text();
-    }
-    if (!raw) return [];
-    const parsed: unknown = JSON.parse(raw);
-    return Array.isArray(parsed) ? parsed.filter((id): id is string => typeof id === "string") : [];
-  } catch {
-    return [];
-  }
+export async function readSavedNoticeIds(ownerKey?: string): Promise<string[]> {
+  return (
+    (await readStoredJson({ ...SAVED_STORAGE, ownerKey }, (parsed) =>
+      Array.isArray(parsed) ? parsed.filter((id): id is string => typeof id === "string") : null,
+    )) ?? []
+  );
 }
 
-export async function writeSavedNoticeIds(ids: string[]): Promise<void> {
-  try {
-    const serialized = JSON.stringify(ids);
-    if (Platform.OS === "web") {
-      if (typeof localStorage !== "undefined") {
-        localStorage.setItem(WEB_SAVED_KEY, serialized);
-      }
-      return;
-    }
-    SAVED_FILE.create({ intermediates: true, overwrite: true });
-    SAVED_FILE.write(serialized);
-  } catch {
-    // Ignore saved-list write failures
-  }
+export function writeSavedNoticeIds(ids: string[], ownerKey?: string): Promise<void> {
+  return writeStoredJson({
+    ...SAVED_STORAGE,
+    ownerKey,
+    value: ids,
+  });
 }
 
 function hashUrl(url: string): string {
@@ -138,14 +106,38 @@ function hashUrl(url: string): string {
   return (hash >>> 0).toString(36);
 }
 
+async function hasPdfMagicHeader(file: File): Promise<boolean> {
+  try {
+    const bytes = await file.bytes();
+    if (bytes.length < 5) return false;
+    return (
+      bytes[0] === 0x25 &&
+      bytes[1] === 0x50 &&
+      bytes[2] === 0x44 &&
+      bytes[3] === 0x46 &&
+      bytes[4] === 0x2d
+    );
+  } catch {
+    return false;
+  }
+}
+
 export async function downloadNoticePdfFile(url: string): Promise<File> {
   const safeUrl = normalizeSafeHttpUrl(url);
   if (!safeUrl) {
     throw new Error("Invalid PDF URL.");
   }
   const dest = new File(Paths.cache, `notice-${hashUrl(safeUrl)}.pdf`);
-  if (!dest.exists || dest.size === 0) {
-    await File.downloadFileAsync(safeUrl, dest, { idempotent: true });
+  if (dest.exists && dest.size > 0 && (await hasPdfMagicHeader(dest))) {
+    return dest;
+  }
+  if (dest.exists) {
+    dest.delete();
+  }
+  await File.downloadFileAsync(safeUrl, dest, { idempotent: true });
+  if (!(await hasPdfMagicHeader(dest))) {
+    if (dest.exists) dest.delete();
+    throw new Error("Downloaded file is not a valid PDF.");
   }
   return dest;
 }
@@ -178,28 +170,8 @@ export async function saveNoticePdfToDevice(
   }
 
   const cachedFile = await downloadNoticePdfFile(safeUrl);
-
-  if (Platform.OS === "ios") {
-    const namedFile = new File(Paths.cache, buildSafePdfFilename(title));
-    await cachedFile.copy(namedFile, { overwrite: true });
-    const result = await Share.share({
-      url: namedFile.uri,
-      title: buildSafePdfFilename(title),
-    });
-    return result.action === Share.dismissedAction ? "cancelled" : "shared";
-  }
-
-  try {
-    const dir = await Directory.pickDirectoryAsync();
-    const namedFile = new File(Paths.cache, buildSafePdfFilename(title));
-    await cachedFile.copy(namedFile, { overwrite: true });
-    await namedFile.copy(dir);
-    return "saved";
-  } catch (error) {
-    const message = error instanceof Error ? error.message.toLowerCase() : "";
-    if (message.includes("cancel") || message.includes("dismiss")) {
-      return "cancelled";
-    }
-    throw error;
-  }
+  return exportPdfToDevice({
+    filename: buildSafePdfFilename(title),
+    sourceFile: cachedFile,
+  });
 }
