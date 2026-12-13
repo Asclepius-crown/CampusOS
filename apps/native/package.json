@@ -13,6 +13,7 @@
     "web": "pnpm run ensure:ocria && expo start --web",
     "eas-build-post-install": "pnpm run ensure:ocria",
     "check-types": "tsc --noEmit",
+    "test": "node --test \"utils/*.test.mjs\"",
     "env:generate": "varlock codegen"
   },
   "dependencies": {
