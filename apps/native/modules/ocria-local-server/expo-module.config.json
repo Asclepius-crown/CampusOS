@@ -1,0 +1,9 @@
+{
+  "platforms": ["apple", "android"],
+  "apple": {
+    "modules": ["OcriaLocalServerModule"]
+  },
+  "android": {
+    "modules": ["expo.modules.ocrialocalserver.OcriaLocalServerModule"]
+  }
+}

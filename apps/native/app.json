@@ -42,7 +42,8 @@
       ],
       "expo-secure-store",
       "expo-status-bar",
-      "expo-asset"
+      "expo-asset",
+      "./plugins/with-ocria-offline"
     ],
     "experiments": {
       "typedRoutes": true,

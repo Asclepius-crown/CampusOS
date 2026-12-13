@@ -18,6 +18,7 @@ import { KeyboardProvider } from "react-native-keyboard-controller";
 import { AnimatedSplashScreen } from "@/components/splash-screen";
 import { colors } from "@/constants/theme";
 import { AppThemeProvider } from "@/contexts/app-theme-context";
+import { OcriaProvider } from "@/contexts/ocria-context";
 import { authClient } from "@/lib/auth-client";
 import { queryClient } from "@/utils/trpc";
 
@@ -107,16 +108,18 @@ export default function Layout() {
       <GestureHandlerRootView style={{ flex: 1 }}>
         <KeyboardProvider>
           <AppThemeProvider>
-            <StatusBar style="dark" />
-            <View style={{ flex: 1 }}>
-              <StackLayout />
-              {showSplash ? (
-                <AnimatedSplashScreen
-                  onReady={handleSplashReady}
-                  onFinish={handleSplashFinish}
-                />
-              ) : null}
-            </View>
+            <OcriaProvider>
+              <StatusBar style="dark" />
+              <View style={{ flex: 1 }}>
+                <StackLayout />
+                {showSplash ? (
+                  <AnimatedSplashScreen
+                    onReady={handleSplashReady}
+                    onFinish={handleSplashFinish}
+                  />
+                ) : null}
+              </View>
+            </OcriaProvider>
           </AppThemeProvider>
         </KeyboardProvider>
       </GestureHandlerRootView>

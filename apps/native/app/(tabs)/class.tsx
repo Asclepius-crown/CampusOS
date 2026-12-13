@@ -1,44 +1,29 @@
 import { Ionicons } from "@expo/vector-icons";
 import * as DocumentPicker from "expo-document-picker";
-import { File, FileMode, type FileHandle } from "expo-file-system";
 import { StatusBar } from "expo-status-bar";
 import { useQuery, useQueryClient } from "@tanstack/react-query";
-import { useEffect, useRef, useState } from "react";
+import { useEffect, useState } from "react";
 import { Alert, Linking, Pressable, ScrollView, Text, View } from "react-native";
 import { useSafeAreaInsets } from "react-native-safe-area-context";
-import WebView, { type WebViewMessageEvent } from "react-native-webview";
 
 import { ClassCard } from "@/components/dashboard/class-card";
 import { colors, fonts, radii } from "@/constants/theme";
+import { useOcria } from "@/contexts/ocria-context";
 import type { Weekday } from "@/data/dashboard-data";
-import { OCRIA_WEBVIEW_HTML } from "@/utils/ocria-webview";
-import { readOcriaAsset } from "@/utils/ocria-model-assets";
 import { getStackedCardGroupStyle } from "@/utils/stacked-card";
 import { WEEKDAYS, WEEKDAY_LABELS, getClassStatus, sortClassesByTime } from "@/utils/timetable";
 import { parseTimetable } from "@/utils/timetable-parser";
 import { readTimetable, saveTimetable } from "@/utils/timetable-storage";
 
-const OCRIA_CHUNK_SIZE = 512 * 1024;
-
 export default function ClassScreen() {
   const insets = useSafeAreaInsets();
   const queryClient = useQueryClient();
-  const webViewRef = useRef<WebView<{}>>(null);
-  const pendingBase64 = useRef<string | null>(null);
-  const ocriaStream = useRef<{
-    name: string;
-    handle: FileHandle;
-    chunkIndex: number;
-    chunkCount: number;
-  } | null>(null);
+  const { status: ocrStatus, statusMessage: ocrStatusMessage, parseTimetableFile } = useOcria();
   const [isProcessing, setIsProcessing] = useState(false);
-  const [ocrMessage, setOcrMessage] = useState("");
-  const [ocrWebViewMounted, setOcrWebViewMounted] = useState(false);
   const [selectedDay, setSelectedDay] = useState<Weekday>(
     () => new Date().toLocaleDateString("en-US", { weekday: "long" }).toLowerCase() as Weekday,
   );
   const [now, setNow] = useState(() => new Date());
-  const ocrRuntimeReady = useRef(false);
 
   const timetableQuery = useQuery({
     queryKey: ["timetable"],
@@ -58,14 +43,6 @@ export default function ClassScreen() {
     return () => clearInterval(interval);
   }, []);
 
-  useEffect(
-    () => () => {
-      ocriaStream.current?.handle.close();
-      pendingBase64.current = null;
-    },
-    [],
-  );
-
   const handleUpload = async () => {
     try {
       const result = await DocumentPicker.getDocumentAsync({
@@ -83,131 +60,39 @@ export default function ClassScreen() {
       }
 
       setIsProcessing(true);
-      setOcrMessage("Starting on-device OCR.");
-      pendingBase64.current = await new File(file.uri).base64();
-      if (ocrRuntimeReady.current) {
-        startPendingParse();
-      } else {
-        setOcrWebViewMounted(true);
-      }
-    } catch (error) {
-      setIsProcessing(false);
-      Alert.alert(
-        "Upload Error",
-        error instanceof Error ? error.message : "Unable to read your timetable.",
+      const parsed = await parseTimetableFile(file.uri);
+      const textItems = parsed.textItems ?? [];
+      const weekdayCount = new Set(
+        textItems
+          .map((item) =>
+            item.text.match(/\b(mon|tue|wed|thu|fri|sat|sun)(?:day)?\b/i)?.[1]?.toLowerCase(),
+          )
+          .filter(Boolean),
+      ).size;
+      const timeRangeCount = textItems.reduce(
+        (count, item) =>
+          count +
+          (item.text.match(/\b\d{1,2}\s*(?:am|pm)\s*[-–—]\s*\d{1,2}\s*(?:am|pm)\b/gi)?.length ?? 0),
+        0,
       );
-    }
-  };
-
-  const handleOcrMessage = async (event: WebViewMessageEvent) => {
-    try {
-      const message: {
-        type: string;
-        text?: string;
-        textItems?: {
-          text: string;
-          x: number;
-          y: number;
-          width: number;
-          height: number;
-          words?: { text: string; x: number; width: number }[];
-        }[];
-        message?: string;
-        name?: string;
-      } = JSON.parse(event.nativeEvent.data);
-      if (message.type === "status") {
-        setOcrMessage(message.message ?? "Preparing OCR model…");
-      } else if (message.type === "model-file-request") {
-        if (!message.name) throw new Error("OCRia requested an unnamed model asset.");
-        ocriaStream.current?.handle.close();
-        const uri = await readOcriaAsset(message.name);
-        const handle = new File(uri).open(FileMode.ReadOnly);
-        const size = handle.size;
-        if (size === null || size === 0) {
-          handle.close();
-          throw new Error(`OCRia model asset ${message.name} is empty.`);
-        }
-        ocriaStream.current = {
-          name: message.name,
-          handle,
-          chunkIndex: 0,
-          chunkCount: Math.ceil(size / OCRIA_CHUNK_SIZE),
-        };
-        await sendNextOcriaChunk();
-      } else if (message.type === "model-file-next-chunk") {
-        await sendNextOcriaChunk();
-      } else if (message.type === "model-file-loaded") {
-        ocriaStream.current?.handle.close();
-        ocriaStream.current = null;
-      } else if (message.type === "ready") {
-        ocrRuntimeReady.current = true;
-        startPendingParse();
-      } else if (message.type === "result") {
-        const textItems = message.textItems ?? [];
-        const weekdayCount = new Set(
-          textItems
-            .map((item) =>
-              item.text.match(/\b(mon|tue|wed|thu|fri|sat|sun)(?:day)?\b/i)?.[1]?.toLowerCase(),
-            )
-            .filter(Boolean),
-        ).size;
-        const timeRangeCount = textItems.reduce(
-          (count, item) =>
-            count +
-            (item.text.match(/\b\d{1,2}\s*(?:am|pm)\s*[-–—]\s*\d{1,2}\s*(?:am|pm)\b/gi)?.length ??
-              0),
-          0,
+      const classes = parseTimetable(parsed.text ?? "", textItems);
+      if (classes.length === 0) {
+        throw new Error(
+          `OCR found ${textItems.length} text items, ${weekdayCount} weekday labels, and ${timeRangeCount} time ranges, but couldn't match any classes. Use a clear, straight-on photo of the full timetable.`,
         );
-        const classes = parseTimetable(message.text ?? "", textItems);
-        if (classes.length === 0) {
-          throw new Error(
-            `OCR found ${textItems.length} text items, ${weekdayCount} weekday labels, and ${timeRangeCount} time ranges, but couldn't match any classes. Use a clear, straight-on photo of the full timetable.`,
-          );
-        }
-        await saveTimetable(classes);
-        await queryClient.invalidateQueries({ queryKey: ["timetable"] });
-        setOcrMessage("");
-        Alert.alert("Timetable ready", `${classes.length} classes were added to your schedule.`);
-        setIsProcessing(false);
-        pendingBase64.current = null;
-      } else if (message.type === "error") {
-        throw new Error(message.message || "OCR processing failed.");
       }
+      await saveTimetable(classes);
+      await queryClient.invalidateQueries({ queryKey: ["timetable"] });
+      Alert.alert("Timetable ready", `${classes.length} classes were added to your schedule.`);
     } catch (error) {
-      setIsProcessing(false);
-      pendingBase64.current = null;
-      if (!ocrRuntimeReady.current) setOcrWebViewMounted(false);
-      ocriaStream.current?.handle.close();
-      ocriaStream.current = null;
       Alert.alert(
         "Timetable Error",
         error instanceof Error ? error.message : "Unable to parse your timetable.",
       );
+    } finally {
+      setIsProcessing(false);
     }
   };
-
-  function startPendingParse() {
-    const base64 = pendingBase64.current;
-    if (!base64) throw new Error("No timetable file is ready to parse.");
-    webViewRef.current?.injectJavaScript(`window.parseTimetable(${JSON.stringify(base64)}); true;`);
-  }
-
-  async function sendNextOcriaChunk() {
-    const stream = ocriaStream.current;
-    if (!stream) throw new Error("OCRia model asset stream is not open.");
-
-    const bytes = await stream.handle.readBytes(OCRIA_CHUNK_SIZE);
-    if (bytes.length === 0) throw new Error(`OCRia model asset ${stream.name} ended early.`);
-    let binary = "";
-    for (let offset = 0; offset < bytes.length; offset += 8192) {
-      binary += String.fromCharCode(...bytes.subarray(offset, offset + 8192));
-    }
-
-    webViewRef.current?.injectJavaScript(
-      `window.receiveOcriaChunk(${JSON.stringify(stream.name)},${stream.chunkIndex},${stream.chunkCount},${JSON.stringify(btoa(binary))}); true;`,
-    );
-    stream.chunkIndex += 1;
-  }
 
   return (
     <View className="flex-1" style={{ backgroundColor: colors.canvas }}>
@@ -261,7 +146,9 @@ export default function ClassScreen() {
                 </Text>
                 <Text className="mt-1 text-[12px]" style={{ color: colors.inkMuted }} selectable>
                   {isProcessing
-                    ? ocrMessage
+                    ? ocrStatus === "loading"
+                      ? ocrStatusMessage
+                      : "Parsing timetable on this device…"
                     : "Upload your timetable to restore your class schedule."}
                 </Text>
                 <Pressable
@@ -309,7 +196,9 @@ export default function ClassScreen() {
                     selectable
                   >
                     {isProcessing
-                      ? ocrMessage
+                      ? ocrStatus === "loading"
+                        ? ocrStatusMessage
+                        : "Parsing timetable on this device…"
                       : "Upload your semester timetable to view your classes day by day."}
                   </Text>
                   <Pressable
@@ -511,24 +400,6 @@ export default function ClassScreen() {
           ) : null}
         </View>
       </ScrollView>
-
-      {ocrWebViewMounted && (
-        <WebView<{}>
-          ref={webViewRef}
-          source={{ html: OCRIA_WEBVIEW_HTML, baseUrl: "https://esm.sh" }}
-          onMessage={(event) => void handleOcrMessage(event)}
-          onError={() => {
-            setIsProcessing(false);
-            setOcrWebViewMounted(false);
-            ocrRuntimeReady.current = false;
-            pendingBase64.current = null;
-            ocriaStream.current?.handle.close();
-            ocriaStream.current = null;
-            Alert.alert("OCR Error", "Could not load the on-device OCR runtime.");
-          }}
-          style={{ position: "absolute", width: 1, height: 1, opacity: 0 }}
-        />
-      )}
     </View>
   );
 }
