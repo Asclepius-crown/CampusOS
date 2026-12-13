@@ -23,7 +23,6 @@ export type ScrapedNoticeItem = {
   title: string;
   summary: string;
   issuer: string;
-  referenceNo: string;
   url: string;
 };
 
@@ -163,7 +162,6 @@ export function parseCollegeNotices(
       title,
       summary: "Official notice. Open the source to view full details.",
       issuer: "Government Engineering College, Buxar",
-      referenceNo: "",
       url: safeHref,
     });
 
@@ -215,7 +213,6 @@ export function parseUniversityNoticeRows(
       title: cleanTitle,
       summary: "Official notice. Open the source to view full details.",
       issuer: "Bihar Engineering University",
-      referenceNo: "",
       url: safeUrl,
     });
 

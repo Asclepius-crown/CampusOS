@@ -131,7 +131,6 @@ export default function SubjectDetailsScreen() {
                   Faculty In-charge
                 </Text>
               </View>
-              <Ionicons name="chevron-forward" size={18} color={colors.muted} />
             </View>
 
             <Pressable
@@ -141,12 +140,12 @@ export default function SubjectDetailsScreen() {
                 router.push({
                   pathname: "/syllabus",
                   params: {
-                    courseId,
-                    name: name || "Compiler Design",
-                    code: code || "CS-701",
-                    semester,
-                    branch,
-                    track,
+                    ...(courseId ? { courseId } : {}),
+                    ...(name ? { name } : {}),
+                    ...(code ? { code } : {}),
+                    ...(semester ? { semester } : {}),
+                    ...(branch ? { branch } : {}),
+                    ...(track ? { track } : {}),
                   },
                 })
               }
@@ -208,8 +207,8 @@ export default function SubjectDetailsScreen() {
                   pathname: "/previous-year-questions",
                   params: {
                     ...(courseId ? { courseId } : {}),
-                    name: name || "Compiler Design",
-                    code: code || "CS-701",
+                    ...(name ? { name } : {}),
+                    ...(code ? { code } : {}),
                   },
                 })
               }

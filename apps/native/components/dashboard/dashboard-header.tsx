@@ -4,7 +4,6 @@ import { colors, fonts } from "@/constants/theme";
 
 type Student = {
   firstName: string;
-  initials: string;
 };
 
 type CourseSummary =
@@ -15,7 +14,6 @@ type CourseSummary =
 type Props = {
   student: Student;
   courseSummary: CourseSummary;
-  onOpenProfile: () => void;
 };
 
 export function DashboardHeader({ student, courseSummary }: Props) {

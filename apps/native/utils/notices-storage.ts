@@ -21,7 +21,6 @@ export type NoticeItem = {
   title: string;
   summary: string;
   issuer: string;
-  referenceNo: string;
   url: string;
 };
 
@@ -56,7 +55,6 @@ function isNoticeItem(value: unknown): value is NoticeItem {
     typeof item.title === "string" &&
     typeof item.summary === "string" &&
     typeof item.issuer === "string" &&
-    typeof item.referenceNo === "string" &&
     typeof item.url === "string"
   );
 }

@@ -19,7 +19,7 @@ import {
   semesterSlugFromNumber,
 } from "@/lib/beu-syllabus";
 import { normalizeBeuCode, normalizeBeuTitle } from "@/utils/beu-normalize";
-import { getInitials, getWeekdayFromDate } from "@/utils/display-helpers";
+import { getWeekdayFromDate } from "@/utils/display-helpers";
 import { readTimetable } from "@/utils/timetable-storage";
 import { trpc } from "@/utils/trpc";
 
@@ -121,7 +121,6 @@ export default function HomeScreen() {
 
   const nameParts = (session?.user?.name ?? "").trim().split(/\s+/).filter(Boolean);
   const studentName = nameParts[0] || "Student";
-  const studentInitials = getInitials(session?.user?.name, "ST");
 
   return (
     <View className="flex-1" style={{ backgroundColor: colors.canvas }}>
@@ -136,11 +135,7 @@ export default function HomeScreen() {
         }}
       >
         <View className="w-full self-center" style={{ maxWidth: 520 }}>
-          <DashboardHeader
-            student={{ firstName: studentName, initials: studentInitials }}
-            courseSummary={courseSummary}
-            onOpenProfile={() => router.navigate("/profile")}
-          />
+          <DashboardHeader student={{ firstName: studentName }} courseSummary={courseSummary} />
 
           <View className="mt-8">
             <QuickAccessSection
