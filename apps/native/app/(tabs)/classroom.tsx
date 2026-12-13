@@ -30,7 +30,7 @@ import {
   writeClassroomCache,
   type ClassroomCache,
 } from "@/utils/classroom-storage";
-import { getStackedCardGroupStyle, getStackedCardStyle } from "@/utils/stacked-card";
+import { getStackedCardGroupStyle } from "@/utils/stacked-card";
 import {
   beuBranches,
   getBeuBranch,

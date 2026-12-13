@@ -1,4 +1,4 @@
-import React, { useEffect, useRef } from "react";
+import { useEffect, useRef } from "react";
 import { StyleSheet, Text, View, type LayoutChangeEvent } from "react-native";
 import Animated, {
   Easing,
@@ -451,10 +451,7 @@ export function AnimatedSplashScreen({
 
   const pulseStyle = useAnimatedStyle(() => ({
     opacity: pulseOpacity.get(),
-    transform: [
-      { scale: pulseScale.get() },
-      { rotate: `${pulseRotate.get()}deg` },
-    ],
+    transform: [{ scale: pulseScale.get() }, { rotate: `${pulseRotate.get()}deg` }],
   }));
 
   const pulseRectProps = useAnimatedProps(() => ({
@@ -463,10 +460,7 @@ export function AnimatedSplashScreen({
 
   const orbitStyle = useAnimatedStyle(() => ({
     opacity: orbitOpacity.get(),
-    transform: [
-      { scale: orbitScale.get() },
-      { rotate: `${orbitRotate.get()}deg` },
-    ],
+    transform: [{ scale: orbitScale.get() }, { rotate: `${orbitRotate.get()}deg` }],
   }));
 
   const burstStyle = useAnimatedStyle(() => ({
@@ -625,12 +619,7 @@ export function AnimatedSplashScreen({
         </Animated.View>
       </View>
 
-      <View
-        style={[
-          styles.bottomBrand,
-          { bottom: Math.max(insets.bottom + 24, 52) },
-        ]}
-      >
+      <View style={[styles.bottomBrand, { bottom: Math.max(insets.bottom + 24, 52) }]}>
         <Text style={styles.wordmark}>CampusOS</Text>
         <Text style={styles.tagline}>Your Campus, Connected.</Text>
       </View>
