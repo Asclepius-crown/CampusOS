@@ -1,5 +1,6 @@
 import { protectedProcedure, publicProcedure, router } from "../index";
 import { classroomRouter } from "./classroom";
+import { facultyRouter } from "./faculty";
 
 export const appRouter = router({
   healthCheck: publicProcedure.query(() => {
@@ -12,5 +13,6 @@ export const appRouter = router({
     };
   }),
   classroom: classroomRouter,
+  faculty: facultyRouter,
 });
 export type AppRouter = typeof appRouter;

@@ -32,23 +32,64 @@ export function createAuth(
       additionalFields: {
         rollNo: {
           type: "string",
-          required: true,
+          required: false,
           input: true,
         },
-        branch: { type: "string", required: true, input: false },
+        branch: { type: "string", required: false, input: false },
+        role: {
+          type: "string",
+          required: true,
+          defaultValue: "student",
+          input: true,
+        },
+        facultyId: {
+          type: "string",
+          required: false,
+          input: true,
+        },
       },
     },
     databaseHooks: {
       user: {
         create: {
           before: async (user) => {
-            const rollNo = typeof user.rollNo === "string" ? parseRollNumber(user.rollNo) : null;
+            const data = { ...user };
+            const role = typeof data.role === "string" ? data.role : "student";
+
+            if (role === "faculty") {
+              const facultyId =
+                typeof data.facultyId === "string"
+                  ? data.facultyId.trim().toUpperCase()
+                  : "";
+              if (!/^[A-Z][A-Z0-9]*-[A-Z][A-Z0-9]*-\d{3}$/.test(facultyId)) {
+                throw new APIError("BAD_REQUEST", {
+                  message: "Enter a faculty ID like GECB-CSE-042",
+                });
+              }
+              return {
+                data: {
+                  ...data,
+                  role: "faculty",
+                  facultyId,
+                  rollNo: undefined,
+                  branch: undefined,
+                },
+              };
+            }
+
+            const rollNo = typeof data.rollNo === "string" ? parseRollNumber(data.rollNo) : null;
             if (!rollNo) {
               throw new APIError("BAD_REQUEST", {
                 message: "Enter a roll number like 23CS10",
               });
             }
-            return { data: { ...user, ...rollNo } };
+            return {
+              data: {
+                ...user,
+                ...rollNo,
+                role: "student",
+              },
+            };
           },
         },
         update: {

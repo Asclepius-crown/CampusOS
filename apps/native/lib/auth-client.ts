@@ -28,8 +28,10 @@ export const authClient = createAuthClient({
       : []),
     inferAdditionalFields({
       user: {
-        rollNo: { type: "string", required: true },
+        rollNo: { type: "string", required: false },
         branch: { type: "string", required: false },
+        role: { type: "string", required: false },
+        facultyId: { type: "string", required: false },
       },
     }),
   ],
