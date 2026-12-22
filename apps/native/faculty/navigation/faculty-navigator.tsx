@@ -1,0 +1,16 @@
+import { Stack } from "expo-router";
+
+export function FacultyNavigator() {
+  return (
+    <Stack
+      screenOptions={{
+        headerShown: false,
+        animation: "slide_from_right",
+        freezeOnBlur: true,
+      }}
+    >
+      <Stack.Screen name="dashboard" />
+      <Stack.Screen name="subjects" />
+    </Stack>
+  );
+}

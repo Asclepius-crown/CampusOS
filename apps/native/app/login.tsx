@@ -128,6 +128,16 @@ export default function LoginScreen() {
             <Text style={styles.footerLink}>Sign Up here</Text>
           </Pressable>
         </View>
+
+        <Pressable
+          accessibilityRole="button"
+          onPress={() => router.push("/faculty-login" as never)}
+          hitSlop={8}
+          style={styles.facultyPortalLink}
+        >
+          <Ionicons name="school-outline" size={17} color={colors.primary} />
+          <Text style={styles.facultyPortalText}>Faculty Portal</Text>
+        </Pressable>
       </View>
     </AuthLayout>
   );
@@ -185,6 +195,18 @@ const styles = StyleSheet.create({
     color: colors.muted,
   },
   footerLink: {
+    fontSize: 13,
+    fontWeight: "700",
+    color: colors.primary,
+  },
+  facultyPortalLink: {
+    minHeight: 44,
+    flexDirection: "row",
+    alignItems: "center",
+    justifyContent: "center",
+    gap: 8,
+  },
+  facultyPortalText: {
     fontSize: 13,
     fontWeight: "700",
     color: colors.primary,

@@ -51,6 +51,10 @@ function StackLayout() {
         animation: Platform.OS === "android" ? "slide_from_right" : "default",
       }}
     >
+      <Stack.Screen name="faculty-login" />
+      <Stack.Screen name="faculty-register" />
+      <Stack.Screen name="faculty-forgot-password" />
+      <Stack.Screen name="(faculty)" />
       <Stack.Protected guard={!session} redirectTo="/(tabs)">
         <Stack.Screen name="login" />
         <Stack.Screen name="register" />
