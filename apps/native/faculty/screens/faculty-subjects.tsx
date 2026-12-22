@@ -140,8 +140,8 @@ export default function FacultySubjectsScreen() {
           { label: "Home", icon: "home-outline", route: "/(faculty)/dashboard" },
           { label: "Subjects", icon: "library-outline", route: "/(faculty)/subjects" },
           { label: "Attendance", icon: "clipboard-outline", route: null },
-          { label: "Timetable", icon: "time-outline", route: null },
-          { label: "Profile", icon: "person-outline", route: null },
+          { label: "Timetable", icon: "time-outline", route: "/(faculty)/timetable" },
+          { label: "Profile", icon: "person-outline", route: "/(faculty)/profile" },
         ].map((item) => {
           const active = item.label === "Subjects";
           return (

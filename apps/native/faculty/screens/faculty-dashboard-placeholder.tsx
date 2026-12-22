@@ -253,6 +253,10 @@ export default function FacultyDashboardPlaceholderScreen() {
               if (index === 0) return;
               if (label === "Subjects") {
                 router.push("/(faculty)/subjects" as never);
+              } else if (label === "Timetable") {
+                router.push("/(faculty)/timetable" as never);
+              } else if (label === "Profile") {
+                router.push("/(faculty)/profile" as never);
               } else {
                 showComingSoon(label);
               }
