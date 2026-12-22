@@ -43,7 +43,8 @@
       "expo-secure-store",
       "expo-status-bar",
       "expo-asset",
-      "./plugins/with-ocria-offline"
+      "./plugins/with-ocria-offline",
+      "./plugins/with-android-release-signing"
     ],
     "experiments": {
       "typedRoutes": true,
