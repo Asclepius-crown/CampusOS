@@ -123,6 +123,20 @@ export default function FacultyTimetableScreen() {
           },
         ]}
       >
+        <View style={styles.backRow}>
+          <Pressable
+            accessibilityRole="button"
+            accessibilityLabel="Go back"
+            onPress={() => {
+              if (router.canGoBack()) router.back();
+              else router.replace("/(faculty)/dashboard" as never);
+            }}
+            style={styles.backButton}
+          >
+            <Ionicons name="arrow-back" size={19} color={colors.ink} />
+          </Pressable>
+        </View>
+
         <View style={styles.header}>
           <View>
             <Text style={styles.pageTitle}>Faculty Timetable</Text>
@@ -226,7 +240,20 @@ const styles = StyleSheet.create({
     alignSelf: "center",
     paddingHorizontal: 16,
   },
+  backRow: {
+    height: 44,
+    justifyContent: "center",
+  },
+  backButton: {
+    width: 38,
+    height: 38,
+    borderRadius: 19,
+    alignItems: "center",
+    justifyContent: "center",
+    backgroundColor: colors.surface,
+  },
   header: {
+    marginTop: 10,
     minHeight: 76,
     borderRadius: 16,
     backgroundColor: colors.surface,
