@@ -27,7 +27,7 @@ const PILL_TABS = [
   { name: "index", label: "Home", activeIcon: "home", inactiveIcon: "home-outline" },
   { name: "class", label: "Class", activeIcon: "checkbox", inactiveIcon: "checkbox-outline" },
   { name: "classroom", label: "Subject", activeIcon: "school", inactiveIcon: "school-outline" },
-  { name: "notices", label: "Notices", activeIcon: "notifications", inactiveIcon: "notifications-outline" },
+  { name: "notices", label: "Notices", activeIcon: "document-text", inactiveIcon: "document-text-outline" },
 ] as const;
 
 const PROFILE_TAB = {

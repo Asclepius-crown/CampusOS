@@ -25,7 +25,7 @@ import { clearUserLocalData } from "@/utils/user-storage-cleanup";
 
 const settings = [
   { title: "Change Password", icon: "lock-closed-outline" },
-  { title: "Notification Preferences", icon: "notifications-outline" },
+  { title: "Notification Preferences", icon: "options-outline" },
   { title: "Privacy Settings", icon: "shield-checkmark-outline" },
   { title: "Help & Support", icon: "help-circle-outline" },
   { title: "About CampusOS", icon: "information-circle-outline" },
@@ -397,15 +397,6 @@ export default function ProfileScreen() {
               View and manage your account
             </Text>
           </View>
-          <Pressable
-            accessibilityRole="button"
-            accessibilityLabel="Notifications"
-            onPress={() => Alert.alert("Notifications", "You're all caught up.")}
-            hitSlop={8}
-            style={{ padding: 6 }}
-          >
-            <Ionicons name="notifications-outline" size={24} color={colors.ink} />
-          </Pressable>
         </View>
 
         <View
