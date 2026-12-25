@@ -98,7 +98,7 @@ export default function FacultyDashboardPlaceholderScreen() {
 
         <View style={styles.quickAccessHeader}>
           <Text style={styles.sectionTitle}>Quick Access</Text>
-          <Text style={styles.quickAccessCount}>3 shortcuts</Text>
+          <Text style={styles.quickAccessCount}>5 shortcuts</Text>
         </View>
         <ScrollView
           horizontal
@@ -157,6 +157,42 @@ export default function FacultyDashboardPlaceholderScreen() {
             <View style={styles.actionCopy}>
               <Text style={styles.actionText}>TIMETABLE</Text>
               <Text style={styles.actionSubtitle}>View Schedule</Text>
+            </View>
+          </Pressable>
+          <Pressable
+            accessibilityRole="button"
+            accessibilityLabel="Notes"
+            style={({ pressed }) => [
+              styles.actionCard,
+              styles.notesActionCard,
+              pressed && styles.pressed,
+            ]}
+            onPress={() => router.push("/(faculty)/notes" as never)}
+          >
+            <View style={styles.actionIcon}>
+              <Ionicons name="document-text-outline" size={17} color={colors.ink} />
+            </View>
+            <View style={styles.actionCopy}>
+              <Text style={styles.actionText}>NOTES</Text>
+              <Text style={styles.actionSubtitle}>Class Notes</Text>
+            </View>
+          </Pressable>
+          <Pressable
+            accessibilityRole="button"
+            accessibilityLabel="Assignment"
+            style={({ pressed }) => [
+              styles.actionCard,
+              styles.assignmentActionCard,
+              pressed && styles.pressed,
+            ]}
+            onPress={() => showComingSoon("Assignment")}
+          >
+            <View style={styles.actionIcon}>
+              <Ionicons name="clipboard-outline" size={17} color={colors.ink} />
+            </View>
+            <View style={styles.actionCopy}>
+              <Text style={styles.actionText}>ASSIGNMENT</Text>
+              <Text style={styles.actionSubtitle}>Manage</Text>
             </View>
           </Pressable>
         </ScrollView>
@@ -435,6 +471,12 @@ const styles = StyleSheet.create({
   },
   timetableActionCard: {
     backgroundColor: colors.labelMint,
+  },
+  notesActionCard: {
+    backgroundColor: colors.labelSky,
+  },
+  assignmentActionCard: {
+    backgroundColor: colors.haloViolet,
   },
   actionSubtitle: {
     fontSize: 10,
