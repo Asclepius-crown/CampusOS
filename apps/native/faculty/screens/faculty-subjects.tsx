@@ -4,6 +4,7 @@ import { Alert, Pressable, ScrollView, StyleSheet, Text, View } from "react-nati
 import { useSafeAreaInsets } from "react-native-safe-area-context";
 
 import { colors, fonts } from "@/constants/theme";
+import { FacultyNavigationBar } from "@/faculty/components/faculty-navigation-bar";
 import { useFaculty } from "@/faculty/context/faculty-context";
 
 type Subject = {
@@ -43,7 +44,7 @@ export default function FacultySubjectsScreen() {
           },
         ]}
       >
-        <View style={styles.pageHeader}>
+        <View style={styles.backRow}>
           <Pressable
             accessibilityRole="button"
             accessibilityLabel="Go back"
@@ -52,8 +53,9 @@ export default function FacultySubjectsScreen() {
           >
             <Ionicons name="arrow-back" size={19} color={colors.ink} />
           </Pressable>
+        </View>
+        <View style={styles.pageHeader}>
           <Text style={styles.pageTitle}>My Subjects</Text>
-          <View style={styles.headerSpacer} />
         </View>
 
         <View style={styles.summaryCard}>
@@ -135,40 +137,7 @@ export default function FacultySubjectsScreen() {
         </View>
       </ScrollView>
 
-      <View style={[styles.bottomNav, { bottom: insets.bottom + 8 }]}>
-        {[
-          { label: "Home", icon: "home-outline", route: "/(faculty)/dashboard" },
-          { label: "Subjects", icon: "library-outline", route: "/(faculty)/subjects" },
-          { label: "Attendance", icon: "clipboard-outline", route: null },
-          { label: "Timetable", icon: "time-outline", route: "/(faculty)/timetable" },
-          { label: "Profile", icon: "person-outline", route: "/(faculty)/profile" },
-        ].map((item) => {
-          const active = item.label === "Subjects";
-          return (
-            <Pressable
-              key={item.label}
-              accessibilityRole="button"
-              accessibilityLabel={item.label}
-              onPress={() => {
-                if (item.route) router.replace(item.route as never);
-                else openAction(item.label, "Faculty");
-              }}
-              style={styles.navItem}
-            >
-              <View style={[styles.navIcon, active ? styles.navIconActive : null]}>
-                <Ionicons
-                  name={item.icon as keyof typeof Ionicons.glyphMap}
-                  size={19}
-                  color={active ? colors.ink : colors.inkMuted}
-                />
-              </View>
-              <Text style={[styles.navText, active ? styles.navTextActive : null]}>
-                {item.label}
-              </Text>
-            </Pressable>
-          );
-        })}
-      </View>
+      <FacultyNavigationBar active="Subjects" />
     </View>
   );
 }
@@ -184,11 +153,13 @@ const styles = StyleSheet.create({
     alignSelf: "center",
     paddingHorizontal: 16,
   },
+  backRow: {
+    height: 44,
+    justifyContent: "center",
+  },
   pageHeader: {
     height: 44,
-    flexDirection: "row",
-    alignItems: "center",
-    justifyContent: "space-between",
+    justifyContent: "center",
   },
   backButton: {
     width: 38,
@@ -203,9 +174,6 @@ const styles = StyleSheet.create({
     fontSize: 20,
     lineHeight: 24,
     color: colors.ink,
-  },
-  headerSpacer: {
-    width: 38,
   },
   summaryCard: {
     marginTop: 8,
@@ -401,41 +369,5 @@ const styles = StyleSheet.create({
     lineHeight: 11,
     fontWeight: "800",
     color: colors.onPrimary,
-  },
-  bottomNav: {
-    position: "absolute",
-    left: 12,
-    right: 12,
-    height: 72,
-    borderRadius: 22,
-    backgroundColor: colors.primary,
-    flexDirection: "row",
-    alignItems: "center",
-    justifyContent: "space-around",
-    boxShadow: "0 8px 20px rgba(0, 0, 0, 0.18)",
-  },
-  navItem: {
-    minWidth: 58,
-    alignItems: "center",
-  },
-  navIcon: {
-    width: 34,
-    height: 34,
-    borderRadius: 17,
-    alignItems: "center",
-    justifyContent: "center",
-  },
-  navIconActive: {
-    backgroundColor: colors.surface,
-  },
-  navText: {
-    marginTop: 2,
-    fontSize: 9,
-    lineHeight: 12,
-    color: "rgba(255,255,255,0.72)",
-  },
-  navTextActive: {
-    color: colors.onPrimary,
-    fontWeight: "700",
   },
 });

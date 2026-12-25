@@ -5,6 +5,7 @@ import { Alert, Pressable, ScrollView, StyleSheet, Text, View } from "react-nati
 import { useSafeAreaInsets } from "react-native-safe-area-context";
 
 import { colors, fonts } from "@/constants/theme";
+import { FacultyNavigationBar } from "@/faculty/components/faculty-navigation-bar";
 
 const days = ["Mon", "Tue", "Wed", "Thu", "Fri", "Sat"] as const;
 type Day = (typeof days)[number];
@@ -189,42 +190,7 @@ export default function FacultyTimetableScreen() {
         </View>
       </ScrollView>
 
-      <View style={[styles.bottomNav, { bottom: insets.bottom + 8 }]}>
-        {[
-          { label: "Home", icon: "home-outline", route: "/(faculty)/dashboard" },
-          { label: "Subjects", icon: "book-outline", route: "/(faculty)/subjects" },
-          { label: "Attendance", icon: "clipboard-outline", route: null },
-          { label: "Timetable", icon: "calendar-outline", route: "/(faculty)/timetable" },
-          { label: "Profile", icon: "person-outline", route: "/(faculty)/profile" },
-        ].map((item) => {
-          const active = item.label === "Timetable";
-          return (
-            <Pressable
-              key={item.label}
-              accessibilityRole="button"
-              accessibilityLabel={item.label}
-              onPress={() => {
-                if (item.route) router.replace(item.route as never);
-                else {
-                  Alert.alert(item.label, "This faculty feature is being prepared.");
-                }
-              }}
-              style={styles.navItem}
-            >
-              <View style={[styles.navIcon, active ? styles.navIconActive : null]}>
-                <Ionicons
-                  name={item.icon as keyof typeof Ionicons.glyphMap}
-                  size={19}
-                  color={active ? colors.ink : colors.inkMuted}
-                />
-              </View>
-              <Text style={[styles.navText, active ? styles.navTextActive : null]}>
-                {item.label}
-              </Text>
-            </Pressable>
-          );
-        })}
-      </View>
+      <FacultyNavigationBar active="Timetable" />
     </View>
   );
 }
@@ -430,41 +396,5 @@ const styles = StyleSheet.create({
     lineHeight: 17,
     textAlign: "center",
     color: colors.inkMuted,
-  },
-  bottomNav: {
-    position: "absolute",
-    left: 12,
-    right: 12,
-    height: 72,
-    borderRadius: 22,
-    backgroundColor: colors.primary,
-    flexDirection: "row",
-    alignItems: "center",
-    justifyContent: "space-around",
-    boxShadow: "0 8px 20px rgba(0, 0, 0, 0.18)",
-  },
-  navItem: {
-    minWidth: 58,
-    alignItems: "center",
-  },
-  navIcon: {
-    width: 34,
-    height: 34,
-    borderRadius: 17,
-    alignItems: "center",
-    justifyContent: "center",
-  },
-  navIconActive: {
-    backgroundColor: colors.surface,
-  },
-  navText: {
-    marginTop: 2,
-    fontSize: 9,
-    lineHeight: 12,
-    color: "rgba(255,255,255,0.72)",
-  },
-  navTextActive: {
-    color: colors.onPrimary,
-    fontWeight: "700",
   },
 });
