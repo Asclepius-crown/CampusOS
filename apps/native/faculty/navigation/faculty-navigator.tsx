@@ -14,6 +14,8 @@ export function FacultyNavigator() {
       <Stack.Screen name="faculty-attendance" />
       <Stack.Screen name="timetable" />
       <Stack.Screen name="profile" />
+      <Stack.Screen name="notices" />
+      <Stack.Screen name="publish-notice" />
     </Stack>
   );
 }
