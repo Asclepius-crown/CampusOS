@@ -5,13 +5,16 @@ import { useSafeAreaInsets } from "react-native-safe-area-context";
 
 import { colors, fonts } from "@/constants/theme";
 import { useFaculty } from "@/faculty/context/faculty-context";
-import { authClient } from "@/lib/auth-client";
+import { FacultyNavigationBar } from "@/faculty/components/faculty-navigation-bar";
 
 export default function FacultyDashboardPlaceholderScreen() {
   const insets = useSafeAreaInsets();
   const { facultyName, facultyId } = useFaculty();
   const displayName = facultyName || "Dr. Rajesh Kumar Sinha";
-  const department = facultyId?.split("-")[1] || "CSE";
+  const facultyIdParts = facultyId?.split("-") ?? [];
+  const collegeCode = facultyIdParts[0] || "GECB";
+  const department = facultyIdParts[1] || "CSE";
+  const facultyNumber = facultyIdParts[2] || "042";
 
   const showComingSoon = (title: string) => {
     Alert.alert(title, "This faculty feature is being prepared.");
@@ -40,39 +43,18 @@ export default function FacultyDashboardPlaceholderScreen() {
               <Text numberOfLines={1} style={styles.facultyName}>{displayName}</Text>
             </View>
           </View>
-          <View style={styles.headerActions}>
-            <Pressable
-              accessibilityRole="button"
-              accessibilityLabel="Notifications"
-              onPress={() => showComingSoon("Notifications")}
-              style={styles.notificationButton}
-            >
-              <Ionicons name="notifications-outline" size={19} color={colors.ink} />
-              <View style={styles.notificationDot} />
-            </Pressable>
-            <Pressable
-              accessibilityRole="button"
-              accessibilityLabel="Sign out"
-              onPress={() => void authClient.signOut()}
-              style={styles.profileButton}
-            >
-              <Ionicons name="person-outline" size={18} color={colors.ink} />
-            </Pressable>
-          </View>
         </View>
 
         <View style={styles.departmentCard}>
           <View style={styles.departmentText}>
-            <Text style={styles.departmentEyebrow}>Department: Engineering College</Text>
-            <View style={styles.departmentTitleRow}>
-              <Text style={styles.departmentName}>Dept. of {department === "CSE" ? "Computer Science" : department} &amp; Engineering</Text>
-              <Ionicons name="chevron-down" size={14} color={colors.onPrimary} />
-            </View>
-            <Text style={styles.departmentCode}>{department}0010</Text>
+            <Text style={styles.departmentEyebrow}>Government Engineering College, Buxar</Text>
+            <Text style={styles.departmentName}>Associate Professor</Text>
+            <Text style={styles.departmentCode}>
+              Dept. of {department === "CSE" ? "Computer Science & Engineering" : department}
+            </Text>
           </View>
           <View style={styles.facultyIdBox}>
-            <Text style={styles.facultyIdLabel}>GECB · FAC</Text>
-            <Text style={styles.facultyIdValue}>{facultyId?.split("-").at(-1) || "042"}</Text>
+            <Text style={styles.facultyIdValue}>{collegeCode}-FAC-{facultyNumber}</Text>
           </View>
         </View>
 
@@ -114,166 +96,130 @@ export default function FacultyDashboardPlaceholderScreen() {
           </View>
         </View>
 
-        <View style={styles.sectionHeader}>
-          <Text style={styles.sectionTitle}>Quick Actions</Text>
+        <View style={styles.quickAccessHeader}>
+          <Text style={styles.sectionTitle}>Quick Access</Text>
+          <Text style={styles.quickAccessCount}>3 shortcuts</Text>
         </View>
-        <View style={styles.actionsGrid}>
-          {[
-            { title: "Mark\nAttendance", icon: "clipboard-outline" as const, action: "Attendance" },
-            { title: "View\nTimetable", icon: "time-outline" as const, action: "Timetable" },
-            { title: "Manage\nNotices", icon: "calendar-outline" as const, action: "Notices" },
-            { title: "Manage\nSubjects", icon: "layers-outline" as const, action: "Subjects" },
-            { title: "Student\nDirectory", icon: "people-outline" as const, action: "Student Directory" },
-            { title: "Notices", icon: "megaphone-outline" as const, action: "Faculty Notices" },
-          ].map((item) => (
-            <Pressable
-              key={item.action}
-              accessibilityRole="button"
-              accessibilityLabel={item.action}
-              onPress={() => {
-                if (item.action === "Subjects") {
-                  router.push("/(faculty)/subjects" as never);
-                } else {
-                  showComingSoon(item.action);
-                }
-              }}
-              style={({ pressed }) => [styles.actionCard, pressed && styles.pressed]}
-            >
-              <View style={styles.actionIcon}>
-                <Ionicons name={item.icon} size={19} color={colors.ink} />
-              </View>
-              <Text style={styles.actionText}>{item.title}</Text>
-            </Pressable>
-          ))}
-        </View>
+        <ScrollView
+          horizontal
+          showsHorizontalScrollIndicator={false}
+          contentContainerStyle={styles.actionsGrid}
+        >
+          <Pressable
+            accessibilityRole="button"
+            accessibilityLabel="Student Directory"
+            style={({ pressed }) => [
+              styles.actionCard,
+              styles.studentActionCard,
+              pressed && styles.pressed,
+            ]}
+            onPress={() => showComingSoon("Student Directory")}
+          >
+            <View style={styles.actionIcon}>
+              <Ionicons name="people-outline" size={17} color={colors.ink} />
+            </View>
+            <View style={styles.actionCopy}>
+              <Text style={styles.actionText}>STUDENTS</Text>
+              <Text style={styles.actionSubtitle}>Directory</Text>
+            </View>
+          </Pressable>
+          <Pressable
+            accessibilityRole="button"
+            accessibilityLabel="Publish Notice"
+            style={({ pressed }) => [
+              styles.actionCard,
+              styles.publishNoticeActionCard,
+              pressed && styles.pressed,
+            ]}
+            onPress={() => router.push("/(faculty)/publish-notice" as never)}
+          >
+            <View style={styles.actionIcon}>
+              <Ionicons name="megaphone-outline" size={17} color={colors.ink} />
+            </View>
+            <View style={styles.actionCopy}>
+              <Text style={styles.actionText}>PUBLISH</Text>
+              <Text style={styles.actionSubtitle}>Notice</Text>
+            </View>
+          </Pressable>
+          <Pressable
+            accessibilityRole="button"
+            accessibilityLabel="Timetable"
+            style={({ pressed }) => [
+              styles.actionCard,
+              styles.timetableActionCard,
+              pressed && styles.pressed,
+            ]}
+            onPress={() => router.push("/(faculty)/timetable" as never)}
+          >
+            <View style={styles.actionIcon}>
+              <Ionicons name="calendar-outline" size={17} color={colors.ink} />
+            </View>
+            <View style={styles.actionCopy}>
+              <Text style={styles.actionText}>TIMETABLE</Text>
+              <Text style={styles.actionSubtitle}>View Schedule</Text>
+            </View>
+          </Pressable>
+        </ScrollView>
 
         <View style={styles.scheduleHeader}>
           <View>
             <Text style={styles.sectionTitle}>Today&apos;s Schedule</Text>
-            <Text style={styles.scheduleSubtitle}>3 classes scheduled</Text>
           </View>
-          <Pressable onPress={() => showComingSoon("Full Schedule")} style={styles.linkButton}>
+          <Pressable
+            accessibilityRole="button"
+            onPress={() => router.push("/(faculty)/timetable" as never)}
+            style={styles.linkButton}
+          >
             <Text style={styles.linkButtonText}>Full Timetable</Text>
           </Pressable>
         </View>
 
-        <View style={styles.scheduleCard}>
-          <View style={styles.scheduleCardHeader}>
-            <Text style={styles.scheduleCardTitle}>Data Structures &amp; Algorithms</Text>
-            <View style={styles.statusBadge}><Text style={styles.statusText}>Attended</Text></View>
-          </View>
-          <View style={styles.scheduleMeta}>
-            <Ionicons name="calendar-outline" size={13} color={colors.inkMuted} />
-            <Text style={styles.scheduleMetaText}>Today</Text>
-            <Text style={styles.scheduleMetaDot}>·</Text>
-            <Text style={styles.scheduleMetaText}>09:00 AM – 10:30 AM</Text>
-          </View>
-          <View style={styles.scheduleFooter}>
-            <Text style={styles.scheduleRoom}>Room A - 302</Text>
-            <View style={styles.pendingMark}>
-              <Ionicons name="checkmark-circle" size={14} color={colors.success} />
-              <Text style={styles.pendingMarkText}>Marked: 58 / 60</Text>
-            </View>
-          </View>
-        </View>
-
-        <View style={styles.subjectTitleRow}>
-          <Text style={styles.sectionTitle}>My Subjects</Text>
-          <Pressable onPress={() => showComingSoon("Subjects")}><Text style={styles.viewAllText}>View All</Text></Pressable>
-        </View>
-        <View style={styles.subjectGrid}>
+        <View style={styles.scheduleList}>
           {[
-            ["Operating Systems", "CS401", "Atmark University", "pending"],
-            ["Database Management Systems", "CS402", "Room C - 302", "completed"],
-          ].map(([title, code, room, status]) => (
-            <Pressable
-              key={code}
-              accessibilityRole="button"
-              onPress={() => showComingSoon(title)}
-              style={styles.subjectCard}
-            >
-              <View style={styles.subjectHeader}>
-                <Text numberOfLines={2} style={styles.subjectName}>{title}</Text>
-                <View style={[styles.subjectStatus, status === "pending" ? styles.pendingStatus : styles.completedStatus]}>
-                  <Text style={[styles.subjectStatusText, status === "pending" ? styles.pendingStatusText : styles.completedStatusText]}>
-                    {status === "pending" ? "Pending" : "Completed"}
+            { title: "Data Structures & Algorithms", semester: "Sem 3 · Sec A", room: "Room LH-204", time: "09:30 AM – 10:30 AM", status: "Marked", attendance: "58/64 Present" },
+            { title: "Operating Systems", semester: "Sem 5 · Sec A", room: "Room LH-301", time: "11:00 AM – 12:00 PM", status: "Pending" },
+            { title: "Database Management Systems", semester: "Sem 5 · Sec B", room: "Room LH-302", time: "02:00 PM – 03:00 PM", status: "Upcoming" },
+          ].map((item) => (
+            <View key={item.title} style={styles.scheduleCard}>
+              <View style={styles.scheduleCardHeader}>
+                <Text numberOfLines={1} style={styles.scheduleCardTitle}>{item.title}</Text>
+                <View
+                  style={[
+                    styles.statusBadge,
+                    item.status === "Pending" ? styles.pendingBadge : null,
+                    item.status === "Upcoming" ? styles.upcomingBadge : null,
+                  ]}
+                >
+                  <Text style={[styles.statusText, item.status === "Marked" ? null : styles.neutralStatusText]}>
+                    {item.status}
                   </Text>
                 </View>
               </View>
-              <Text style={styles.subjectCode}>{code} · 3 Credits</Text>
-              <View style={styles.subjectMeta}>
-                <Ionicons name="location-outline" size={13} color={colors.inkMuted} />
-                <Text style={styles.subjectMetaText}>{room}</Text>
+              <Text style={styles.scheduleClassMeta}>{item.semester} · {item.room}</Text>
+              <View style={styles.scheduleFooter}>
+                <View style={styles.scheduleMeta}>
+                  <Ionicons name="time-outline" size={13} color={colors.inkMuted} />
+                  <Text style={styles.scheduleMetaText}>{item.time}</Text>
+                </View>
+                {item.status === "Pending" ? (
+                  <Pressable
+                    accessibilityRole="button"
+                    onPress={() => showComingSoon("Mark Attendance")}
+                    style={styles.markNowButton}
+                  >
+                    <Text style={styles.markNowText}>Mark Now</Text>
+                  </Pressable>
+                ) : item.attendance ? (
+                  <Text style={styles.scheduleRoom}>{item.attendance}</Text>
+                ) : null}
               </View>
-            </Pressable>
+            </View>
           ))}
         </View>
 
-        <View style={styles.sectionHeader}>
-          <Text style={styles.sectionTitle}>Recent Activities</Text>
-        </View>
-        <View style={styles.activityList}>
-          {[
-            ["clipboard-outline", "Attendance Submitted", "Data Structures and Algorithms · 58/60"],
-            ["alert-circle-outline", "Upcoming Attendance", "DBMS · Due Today"],
-            ["document-text-outline", "Notice Published", "BEU Mid-Semester Exam Schedule Released"],
-          ].map(([icon, title, subtitle], index) => (
-            <Pressable
-              key={title}
-              accessibilityRole="button"
-              onPress={() => showComingSoon(title)}
-              style={[styles.activityRow, index === 2 ? styles.activityRowLast : null]}
-            >
-              <View style={styles.activityIcon}>
-                <Ionicons name={icon as keyof typeof Ionicons.glyphMap} size={18} color={colors.ink} />
-              </View>
-              <View style={styles.activityText}>
-                <Text style={styles.activityTitle}>{title}</Text>
-                <Text numberOfLines={1} style={styles.activitySubtitle}>{subtitle}</Text>
-              </View>
-              <Ionicons name="chevron-forward" size={16} color={colors.inkMuted} />
-            </Pressable>
-          ))}
-        </View>
       </ScrollView>
 
-      <View style={[styles.bottomNav, { bottom: insets.bottom + 8 }]}>
-        {[
-          ["home", "home", "Home"],
-          ["library-outline", "layers-outline", "Subjects"],
-          ["clipboard-outline", "clipboard-outline", "Attendance"],
-          ["time-outline", "time-outline", "Timetable"],
-          ["person-outline", "person-outline", "Profile"],
-        ].map(([activeIcon, icon, label], index) => (
-          <Pressable
-            key={label}
-            accessibilityRole="button"
-            accessibilityLabel={label}
-            onPress={() => {
-              if (index === 0) return;
-              if (label === "Subjects") {
-                router.push("/(faculty)/subjects" as never);
-              } else if (label === "Timetable") {
-                router.push("/(faculty)/timetable" as never);
-              } else if (label === "Profile") {
-                router.push("/(faculty)/profile" as never);
-              } else {
-                showComingSoon(label);
-              }
-            }}
-            style={styles.navItem}
-          >
-            <View style={[styles.navIcon, index === 0 ? styles.navIconActive : null]}>
-              <Ionicons
-                name={(index === 0 ? activeIcon : icon) as keyof typeof Ionicons.glyphMap}
-                size={19}
-                color={index === 0 ? colors.ink : colors.inkMuted}
-              />
-            </View>
-            <Text style={[styles.navText, index === 0 ? styles.navTextActive : null]}>{label}</Text>
-          </Pressable>
-        ))}
-      </View>
+      <FacultyNavigationBar active="Home" />
     </View>
   );
 }
@@ -287,10 +233,10 @@ const styles = StyleSheet.create({
     width: "100%",
     maxWidth: 520,
     alignSelf: "center",
-    paddingHorizontal: 16,
+    paddingHorizontal: 12,
   },
   headerRow: {
-    minHeight: 48,
+    minHeight: 42,
     flexDirection: "row",
     alignItems: "center",
     justifyContent: "space-between",
@@ -301,50 +247,27 @@ const styles = StyleSheet.create({
     alignItems: "center",
   },
   avatar: {
-    width: 44,
-    height: 44,
-    borderRadius: 22,
+    width: 32,
+    height: 32,
+    borderRadius: 16,
     alignItems: "center",
     justifyContent: "center",
     backgroundColor: colors.labelPeach,
   },
   identityText: {
     flex: 1,
-    marginLeft: 10,
+    marginLeft: 8,
   },
   welcomeLabel: {
-    fontSize: 10,
-    lineHeight: 14,
+    fontSize: 8,
+    lineHeight: 11,
     color: colors.inkMuted,
   },
   facultyName: {
     fontFamily: fonts.serif,
-    fontSize: 16,
-    lineHeight: 20,
+    fontSize: 13,
+    lineHeight: 16,
     color: colors.ink,
-  },
-  headerActions: {
-    flexDirection: "row",
-    gap: 6,
-  },
-  notificationButton: {
-    width: 38,
-    height: 38,
-    borderRadius: 19,
-    alignItems: "center",
-    justifyContent: "center",
-    backgroundColor: colors.surface,
-  },
-  notificationDot: {
-    position: "absolute",
-    top: 8,
-    right: 8,
-    width: 7,
-    height: 7,
-    borderRadius: 4,
-    borderWidth: 1,
-    borderColor: colors.surface,
-    backgroundColor: colors.danger,
   },
   profileButton: {
     width: 38,
@@ -355,49 +278,54 @@ const styles = StyleSheet.create({
     backgroundColor: colors.labelPeach,
   },
   departmentCard: {
-    marginTop: 12,
-    minHeight: 104,
-    borderRadius: 16,
+    marginTop: 10,
+    minHeight: 88,
+    borderRadius: 15,
     backgroundColor: colors.surfaceMidnight,
     flexDirection: "row",
     alignItems: "center",
     justifyContent: "space-between",
-    padding: 16,
+    padding: 11,
   },
   departmentText: {
     flex: 1,
   },
   departmentEyebrow: {
-    fontSize: 10,
-    lineHeight: 14,
+    fontSize: 8,
+    lineHeight: 11,
+    fontWeight: "700",
     color: "#D6DCF0",
   },
   departmentTitleRow: {
-    marginTop: 4,
+    marginTop: 2,
     flexDirection: "row",
     alignItems: "center",
     gap: 5,
   },
   departmentName: {
-    maxWidth: 210,
-    fontSize: 13,
-    lineHeight: 18,
+    maxWidth: 190,
+    marginTop: 2,
+    fontSize: 12,
+    lineHeight: 15,
     fontWeight: "700",
     color: colors.onPrimary,
   },
   departmentCode: {
-    marginTop: 5,
-    fontSize: 11,
+    marginTop: 3,
+    fontSize: 9,
+    lineHeight: 12,
     color: "#D6DCF0",
   },
   facultyIdBox: {
-    width: 58,
-    height: 52,
-    marginLeft: 8,
-    borderRadius: 8,
+    maxWidth: 64,
+    minHeight: 36,
+    marginLeft: 6,
+    borderRadius: 9,
+    paddingHorizontal: 6,
+    paddingVertical: 4,
     alignItems: "center",
     justifyContent: "center",
-    backgroundColor: "#26334F",
+    backgroundColor: colors.surface,
   },
   facultyIdLabel: {
     fontSize: 7,
@@ -405,102 +333,130 @@ const styles = StyleSheet.create({
     color: "#D6DCF0",
   },
   facultyIdValue: {
-    marginTop: 2,
-    fontSize: 12,
-    lineHeight: 16,
-    fontWeight: "800",
-    color: colors.onPrimary,
+    fontSize: 8,
+    lineHeight: 11,
+    fontWeight: "700",
+    color: colors.ink,
+    textAlign: "center",
   },
   sectionHeader: {
-    marginTop: 17,
-    marginBottom: 8,
+    marginTop: 12,
+    marginBottom: 6,
   },
   sectionTitle: {
     fontFamily: fonts.serif,
-    fontSize: 19,
-    lineHeight: 24,
+    fontSize: 14,
+    lineHeight: 18,
     color: colors.ink,
   },
   overviewGrid: {
     flexDirection: "row",
     flexWrap: "wrap",
-    columnGap: 8,
-    rowGap: 8,
+    columnGap: 7,
+    rowGap: 7,
   },
   statCard: {
     position: "relative",
     flexBasis: "48%",
-    minHeight: 94,
-    borderRadius: 14,
+    minHeight: 69,
+    borderRadius: 13,
     backgroundColor: colors.surface,
-    padding: 12,
+    padding: 9,
   },
   statCardLeft: {},
+  statCardHeader: {
+    flexDirection: "row",
+    alignItems: "center",
+    justifyContent: "space-between",
+  },
   statLabel: {
-    position: "absolute",
-    left: 0,
-    top: 4,
-    width: 100,
-    fontSize: 11,
-    lineHeight: 15,
+    flex: 1,
+    maxWidth: 72,
+    fontSize: 8,
+    lineHeight: 11,
     color: colors.inkMuted,
   },
   statIconBox: {
-    position: "absolute",
-    right: 0,
-    top: 0,
-    width: 34,
-    height: 34,
-    borderRadius: 17,
+    width: 22,
+    height: 22,
+    borderRadius: 11,
     alignItems: "center",
     justifyContent: "center",
     backgroundColor: colors.chipFill,
   },
   statValue: {
     position: "absolute",
-    left: 12,
-    bottom: 12,
+    left: 9,
+    bottom: 7,
     fontFamily: fonts.serif,
-    fontSize: 30,
-    lineHeight: 34,
+    fontSize: 19,
+    lineHeight: 22,
     color: colors.ink,
   },
   actionsGrid: {
     flexDirection: "row",
-    flexWrap: "wrap",
-    justifyContent: "space-between",
+    gap: 8,
+    paddingRight: 8,
+    paddingBottom: 2,
   },
   actionCard: {
-    width: "32%",
-    height: 88,
-    marginBottom: 8,
+    width: 96,
+    height: 92,
     borderRadius: 14,
-    backgroundColor: colors.surface,
-    alignItems: "center",
-    justifyContent: "center",
+    alignItems: "flex-start",
+    justifyContent: "space-between",
+    padding: 8,
   },
   pressed: {
     opacity: 0.75,
   },
   actionIcon: {
-    width: 34,
-    height: 34,
-    borderRadius: 17,
+    width: 26,
+    height: 26,
+    borderRadius: 13,
     alignItems: "center",
     justifyContent: "center",
-    backgroundColor: colors.labelPeach,
+    backgroundColor: "rgba(255,255,255,0.18)",
+  },
+  actionCopy: {
+    gap: 2,
   },
   actionText: {
-    marginTop: 6,
-    textAlign: "center",
+    fontSize: 8,
+    lineHeight: 10,
+    fontWeight: "700",
+    color: colors.ink,
+  },
+  studentActionCard: {
+    backgroundColor: colors.labelSky,
+  },
+  publishNoticeActionCard: {
+    backgroundColor: colors.labelPeach,
+  },
+  timetableActionCard: {
+    backgroundColor: colors.labelMint,
+  },
+  actionSubtitle: {
     fontSize: 10,
     lineHeight: 12,
     fontWeight: "700",
     color: colors.ink,
   },
+  quickAccessHeader: {
+    marginTop: 13,
+    marginBottom: 7,
+    flexDirection: "row",
+    alignItems: "center",
+    justifyContent: "space-between",
+  },
+  quickAccessCount: {
+    fontSize: 8,
+    lineHeight: 11,
+    color: colors.inkMuted,
+  },
   scheduleHeader: {
     marginTop: 12,
-    marginBottom: 8,
+    marginBottom: 7,
     flexDirection: "row",
     alignItems: "flex-end",
     justifyContent: "space-between",
@@ -509,6 +465,9 @@ const styles = StyleSheet.create({
     marginTop: 2,
     fontSize: 11,
     color: colors.inkMuted,
+  },
+  scheduleList: {
+    gap: 8,
   },
   linkButton: {
     borderRadius: 999,
@@ -522,9 +481,9 @@ const styles = StyleSheet.create({
     color: colors.ink,
   },
   scheduleCard: {
-    borderRadius: 14,
+    borderRadius: 13,
     backgroundColor: colors.surface,
-    padding: 12,
+    padding: 10,
   },
   scheduleCardHeader: {
     flexDirection: "row",
@@ -532,30 +491,45 @@ const styles = StyleSheet.create({
   },
   scheduleCardTitle: {
     flex: 1,
-    fontSize: 12,
-    lineHeight: 16,
+    fontSize: 10,
+    lineHeight: 13,
     fontWeight: "800",
     color: colors.ink,
   },
   statusBadge: {
     borderRadius: 999,
     backgroundColor: colors.successSoft,
-    paddingHorizontal: 8,
-    paddingVertical: 4,
+    paddingHorizontal: 7,
+    paddingVertical: 3,
   },
   statusText: {
-    fontSize: 9,
+    fontSize: 8,
     fontWeight: "700",
     color: "#18794E",
   },
+  pendingBadge: {
+    backgroundColor: "#FCE5EA",
+  },
+  upcomingBadge: {
+    backgroundColor: colors.labelSky,
+  },
+  neutralStatusText: {
+    color: colors.inkSoft,
+  },
+  scheduleClassMeta: {
+    marginTop: 3,
+    fontSize: 9,
+    lineHeight: 12,
+    color: colors.inkMuted,
+  },
   scheduleMeta: {
-    marginTop: 8,
     flexDirection: "row",
     alignItems: "center",
   },
   scheduleMetaText: {
     marginLeft: 4,
-    fontSize: 10,
+    fontSize: 8,
+    lineHeight: 11,
     color: colors.inkMuted,
   },
   scheduleMetaDot: {
@@ -563,17 +537,27 @@ const styles = StyleSheet.create({
     color: colors.inkMuted,
   },
   scheduleFooter: {
-    marginTop: 8,
-    paddingTop: 8,
-    borderTopWidth: 1,
-    borderTopColor: colors.hairline,
+    marginTop: 7,
     flexDirection: "row",
     alignItems: "center",
     justifyContent: "space-between",
+    gap: 4,
   },
   scheduleRoom: {
-    fontSize: 10,
+    fontSize: 8,
     color: colors.inkMuted,
+  },
+  markNowButton: {
+    borderRadius: 999,
+    backgroundColor: colors.primary,
+    paddingHorizontal: 10,
+    paddingVertical: 5,
+  },
+  markNowText: {
+    fontSize: 8,
+    lineHeight: 11,
+    fontWeight: "700",
+    color: colors.onPrimary,
   },
   pendingMark: {
     flexDirection: "row",
@@ -690,41 +674,5 @@ const styles = StyleSheet.create({
     fontSize: 9,
     lineHeight: 13,
     color: colors.inkMuted,
-  },
-  bottomNav: {
-    position: "absolute",
-    left: 12,
-    right: 12,
-    height: 72,
-    borderRadius: 22,
-    backgroundColor: colors.primary,
-    flexDirection: "row",
-    alignItems: "center",
-    justifyContent: "space-around",
-    boxShadow: "0 8px 20px rgba(0, 0, 0, 0.18)",
-  },
-  navItem: {
-    minWidth: 58,
-    alignItems: "center",
-  },
-  navIcon: {
-    width: 34,
-    height: 34,
-    borderRadius: 17,
-    alignItems: "center",
-    justifyContent: "center",
-  },
-  navIconActive: {
-    backgroundColor: colors.surface,
-  },
-  navText: {
-    marginTop: 2,
-    fontSize: 9,
-    lineHeight: 12,
-    color: "rgba(255,255,255,0.72)",
-  },
-  navTextActive: {
-    color: colors.onPrimary,
-    fontWeight: "700",
   },
 });
