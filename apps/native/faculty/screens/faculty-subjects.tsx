@@ -59,30 +59,25 @@ export default function FacultySubjectsScreen() {
         </View>
 
         <View style={styles.summaryCard}>
-          <View>
-            <Text style={styles.summaryTitle}>My Subjects</Text>
-            <Text style={styles.summaryMeta}>Autonomous College · Odd Semester 2026</Text>
+          <View style={styles.summaryHeader}>
+            <View style={styles.summaryHeading}>
+              <Text style={styles.summaryTitle}>My Subjects</Text>
+              <Text style={styles.summaryMeta}>Autonomous College · Odd Semester 2026</Text>
+            </View>
+            <View style={styles.assignedBadge}>
+              <Text style={styles.assignedBadgeText}>4 Assigned</Text>
+            </View>
           </View>
 
           <View style={styles.assignedRow}>
             <View style={styles.assignedIcon}>
-              <Ionicons name="business-outline" size={15} color={colors.ink} />
+              <Ionicons name="lock-closed-outline" size={14} color={colors.ink} />
             </View>
             <View style={styles.assignedText}>
-              <Text style={styles.assignedLabel}>Following only subjects assigned to</Text>
-              <Text numberOfLines={1} style={styles.assignedName}>
+              <Text style={styles.assignedLabel}>Showing only subjects assigned to</Text>
+              <Text style={styles.assignedName}>
                 Dr. Rajesh Kumar Sinha ({facultyId || "GECB-CSE-042"})
               </Text>
-            </View>
-          </View>
-
-          <View style={styles.summaryCountRow}>
-            <View style={styles.countIcon}>
-              <Ionicons name="library-outline" size={16} color={colors.inkMuted} />
-            </View>
-            <View>
-              <Text style={styles.countLabel}>Assigned Subjects</Text>
-              <Text style={styles.countValue}>4 Assigned</Text>
             </View>
           </View>
         </View>
@@ -94,43 +89,51 @@ export default function FacultySubjectsScreen() {
                 <View style={styles.subjectCodeBox}>
                   <Text style={styles.subjectCodeText}>{subject.code}</Text>
                 </View>
-                <View style={styles.attendanceBadge}>
+                <View
+                  style={[
+                    styles.attendanceBadge,
+                    subject.attendance < 80 ? styles.lowAttendanceBadge : null,
+                  ]}
+                >
                   <Text style={styles.attendanceText}>{subject.attendance.toFixed(1)}%</Text>
                 </View>
               </View>
 
               <View style={styles.subjectHeader}>
                 <Text numberOfLines={2} style={styles.subjectName}>{subject.name}</Text>
-                <Ionicons name="chevron-forward" size={16} color={colors.inkMuted} />
               </View>
 
               <View style={styles.subjectMetaRow}>
-                <View style={styles.metaItem}>
-                  <Ionicons name="business-outline" size={12} color={colors.inkMuted} />
-                  <Text style={styles.metaText}>{subject.students} Enrolled</Text>
-                </View>
-                <Text style={styles.metaDot}>·</Text>
-                <Text style={styles.metaText}>Semester {subject.semester}</Text>
-                <Text style={styles.metaDot}>·</Text>
-                <Text style={styles.metaText}>Section {subject.section}</Text>
+                {["CSE", `Semester ${subject.semester}`, `Section ${subject.section}`].map(
+                  (label) => (
+                    <View key={label} style={styles.metaChip}>
+                      <Text style={styles.metaText}>{label}</Text>
+                    </View>
+                  ),
+                )}
               </View>
 
-              <View style={styles.subjectActions}>
-                <Pressable
-                  accessibilityRole="button"
-                  onPress={() => openAction("Subject Details", subject.name)}
-                  style={styles.detailsButton}
-                >
-                  <Ionicons name="reader-outline" size={12} color={colors.ink} />
-                  <Text style={styles.detailsButtonText}>Details</Text>
-                </Pressable>
-                <Pressable
-                  accessibilityRole="button"
-                  onPress={() => openAction("Attendance", subject.name)}
-                  style={styles.attendanceButton}
-                >
-                  <Text style={styles.attendanceButtonText}>Attendance</Text>
-                </Pressable>
+              <View style={styles.subjectFooter}>
+                <View style={styles.enrolledRow}>
+                  <Ionicons name="people-outline" size={13} color={colors.inkMuted} />
+                  <Text style={styles.metaText}>{subject.students} Enrolled</Text>
+                </View>
+                <View style={styles.subjectActions}>
+                  <Pressable
+                    accessibilityRole="button"
+                    onPress={() => openAction("Subject Details", subject.name)}
+                    style={styles.detailsButton}
+                  >
+                    <Text style={styles.detailsButtonText}>Details</Text>
+                  </Pressable>
+                  <Pressable
+                    accessibilityRole="button"
+                    onPress={() => openAction("Attendance", subject.name)}
+                    style={styles.attendanceButton}
+                  >
+                    <Text style={styles.attendanceButtonText}>Attendance</Text>
+                  </Pressable>
+                </View>
               </View>
             </View>
           ))}
@@ -176,179 +179,187 @@ const styles = StyleSheet.create({
     color: colors.ink,
   },
   summaryCard: {
-    marginTop: 8,
-    borderRadius: 14,
+    marginTop: 5,
+    borderRadius: 12,
+    borderWidth: 1,
+    borderColor: colors.hairline,
     backgroundColor: colors.surface,
-    padding: 12,
+    padding: 11,
+  },
+  summaryHeader: {
+    flexDirection: "row",
+    alignItems: "center",
+    justifyContent: "space-between",
+    gap: 8,
+  },
+  summaryHeading: {
+    flex: 1,
   },
   summaryTitle: {
     fontFamily: fonts.serif,
-    fontSize: 16,
-    lineHeight: 20,
+    fontSize: 15,
+    lineHeight: 19,
     color: colors.ink,
   },
   summaryMeta: {
-    marginTop: 3,
+    marginTop: 2,
     fontSize: 9,
-    lineHeight: 13,
+    lineHeight: 12,
     color: colors.inkMuted,
   },
-  assignedRow: {
-    marginTop: 10,
-    minHeight: 44,
-    borderRadius: 12,
-    backgroundColor: "#EAF5FF",
-    flexDirection: "row",
-    alignItems: "center",
-    paddingHorizontal: 9,
+  assignedBadge: {
+    borderRadius: 999,
+    backgroundColor: colors.labelSky,
+    paddingHorizontal: 8,
+    paddingVertical: 4,
   },
-  assignedIcon: {
-    width: 28,
-    height: 28,
-    borderRadius: 14,
-    alignItems: "center",
-    justifyContent: "center",
-    backgroundColor: "#DCEEFE",
-  },
-  assignedText: {
-    flex: 1,
-    marginLeft: 8,
-  },
-  assignedLabel: {
+  assignedBadgeText: {
     fontSize: 8,
     lineHeight: 11,
-    color: colors.inkMuted,
-  },
-  assignedName: {
-    marginTop: 1,
-    fontSize: 9,
-    lineHeight: 13,
     fontWeight: "700",
     color: colors.ink,
   },
-  summaryCountRow: {
-    marginTop: 8,
-    minHeight: 44,
-    borderRadius: 12,
-    backgroundColor: "#F8F5ED",
+  assignedRow: {
+    marginTop: 9,
+    minHeight: 42,
+    borderRadius: 11,
+    borderWidth: 1,
+    borderColor: colors.hairline,
+    backgroundColor: colors.field,
     flexDirection: "row",
     alignItems: "center",
-    paddingHorizontal: 9,
+    paddingHorizontal: 8,
   },
-  countIcon: {
-    width: 30,
-    height: 30,
-    borderRadius: 15,
+  assignedIcon: {
+    width: 20,
+    height: 24,
     alignItems: "center",
     justifyContent: "center",
-    backgroundColor: colors.surface,
   },
-  countLabel: {
-    marginLeft: 8,
-    fontSize: 8,
-    lineHeight: 11,
-    color: colors.inkMuted,
+  assignedText: {
+    flex: 1,
+    marginLeft: 5,
   },
-  countValue: {
-    marginLeft: 8,
-    marginTop: 1,
-    fontSize: 10,
-    lineHeight: 14,
-    fontWeight: "800",
+  assignedLabel: {
+    fontSize: 9,
+    lineHeight: 12,
     color: colors.ink,
   },
+  assignedName: {
+    fontSize: 8,
+    lineHeight: 11,
+    fontWeight: "500",
+    color: colors.inkMuted,
+  },
   subjectList: {
-    marginTop: 10,
+    marginTop: 8,
     gap: 8,
   },
   subjectCard: {
-    minHeight: 112,
-    borderRadius: 14,
+    minHeight: 128,
+    borderRadius: 15,
+    borderWidth: 1,
+    borderColor: colors.hairline,
     backgroundColor: colors.surface,
-    paddingHorizontal: 12,
+    paddingHorizontal: 11,
     paddingTop: 9,
-    paddingBottom: 9,
+    paddingBottom: 8,
   },
   subjectTopRow: {
     flexDirection: "row",
     alignItems: "center",
+    justifyContent: "space-between",
   },
   subjectCodeBox: {
-    minWidth: 42,
-    height: 18,
-    borderRadius: 6,
+    minHeight: 18,
     alignItems: "center",
     justifyContent: "center",
-    backgroundColor: "#EEF0F3",
   },
   subjectCodeText: {
-    fontSize: 7,
-    lineHeight: 10,
-    fontWeight: "800",
-    color: colors.inkMuted,
+    fontSize: 9,
+    lineHeight: 12,
+    fontWeight: "500",
+    color: colors.ink,
   },
   attendanceBadge: {
-    height: 18,
-    marginLeft: 5,
-    borderRadius: 6,
+    minHeight: 19,
+    borderRadius: 10,
     alignItems: "center",
     justifyContent: "center",
-    backgroundColor: colors.successSoft,
-    paddingHorizontal: 6,
+    backgroundColor: colors.labelMint,
+    paddingHorizontal: 8,
+  },
+  lowAttendanceBadge: {
+    backgroundColor: colors.labelPeach,
   },
   attendanceText: {
-    fontSize: 8,
-    lineHeight: 11,
-    fontWeight: "800",
-    color: "#18794E",
+    fontSize: 9,
+    lineHeight: 12,
+    fontWeight: "700",
+    color: colors.ink,
   },
   subjectHeader: {
-    marginTop: 5,
+    marginTop: 3,
     flexDirection: "row",
     alignItems: "center",
   },
   subjectName: {
     flex: 1,
     fontFamily: fonts.serif,
-    fontSize: 14,
-    lineHeight: 18,
+    fontSize: 15,
+    lineHeight: 19,
     color: colors.ink,
   },
   subjectMetaRow: {
-    marginTop: 6,
+    marginTop: 7,
     flexDirection: "row",
     alignItems: "center",
+    flexWrap: "wrap",
+    gap: 5,
   },
-  metaItem: {
-    flexDirection: "row",
+  metaChip: {
+    minHeight: 19,
+    borderRadius: 10,
     alignItems: "center",
+    justifyContent: "center",
+    backgroundColor: colors.field,
+    paddingHorizontal: 7,
   },
   metaText: {
-    marginLeft: 3,
     fontSize: 8,
-    lineHeight: 11,
-    color: colors.inkMuted,
+    lineHeight: 10,
+    color: colors.inkSoft,
   },
-  metaDot: {
-    marginHorizontal: 5,
-    fontSize: 8,
-    color: colors.inkMuted,
+  subjectFooter: {
+    marginTop: 8,
+    paddingTop: 7,
+    borderTopWidth: 1,
+    borderTopColor: colors.hairline,
+    flexDirection: "row",
+    alignItems: "center",
+    justifyContent: "space-between",
+    gap: 6,
+  },
+  enrolledRow: {
+    flex: 1,
+    flexDirection: "row",
+    alignItems: "center",
+    gap: 4,
   },
   subjectActions: {
-    marginTop: 8,
     flexDirection: "row",
-    justifyContent: "flex-end",
     gap: 6,
   },
   detailsButton: {
     height: 28,
-    minWidth: 58,
+    minWidth: 56,
     borderRadius: 14,
-    flexDirection: "row",
     alignItems: "center",
     justifyContent: "center",
-    gap: 4,
-    backgroundColor: colors.field,
+    borderWidth: 1,
+    borderColor: colors.hairline,
+    backgroundColor: colors.surface,
+    paddingHorizontal: 10,
   },
   detailsButtonText: {
     fontSize: 8,
@@ -358,11 +369,12 @@ const styles = StyleSheet.create({
   },
   attendanceButton: {
     height: 28,
-    minWidth: 68,
+    minWidth: 74,
     borderRadius: 14,
     alignItems: "center",
     justifyContent: "center",
     backgroundColor: colors.primary,
+    paddingHorizontal: 9,
   },
   attendanceButtonText: {
     fontSize: 8,
