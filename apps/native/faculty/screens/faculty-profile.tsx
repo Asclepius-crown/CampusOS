@@ -1,14 +1,71 @@
 import { Ionicons } from "@expo/vector-icons";
 import { router } from "expo-router";
 import { useState } from "react";
-import { Alert, Pressable, ScrollView, StyleSheet, Text, View } from "react-native";
+import {
+  ActivityIndicator,
+  Alert,
+  KeyboardAvoidingView,
+  Modal,
+  Platform,
+  Pressable,
+  ScrollView,
+  StyleSheet,
+  Text,
+  TextInput,
+  View,
+} from "react-native";
 import { useSafeAreaInsets } from "react-native-safe-area-context";
 
 import { colors, fonts } from "@/constants/theme";
+import { FacultyNavigationBar } from "@/faculty/components/faculty-navigation-bar";
 import { useFaculty } from "@/faculty/context/faculty-context";
 import { authClient } from "@/lib/auth-client";
 
 const subjectCodes = ["CS-301", "CS-502", "CS-504", "CS-701"];
+
+function PasswordField({
+  label,
+  value,
+  onChangeText,
+  autoComplete,
+}: {
+  label: string;
+  value: string;
+  onChangeText: (value: string) => void;
+  autoComplete: "current-password" | "new-password";
+}) {
+  const [visible, setVisible] = useState(false);
+
+  return (
+    <View style={styles.editField}>
+      <Text style={styles.editLabel}>{label}</Text>
+      <View style={styles.passwordInputRow}>
+        <TextInput
+          accessibilityLabel={label}
+          value={value}
+          onChangeText={onChangeText}
+          secureTextEntry={!visible}
+          autoComplete={autoComplete}
+          autoCapitalize="none"
+          style={styles.passwordInput}
+        />
+        <Pressable
+          accessibilityRole="button"
+          accessibilityLabel={visible ? "Hide password" : "Show password"}
+          onPress={() => setVisible((current) => !current)}
+          hitSlop={8}
+          style={styles.passwordVisibilityButton}
+        >
+          <Ionicons
+            name={visible ? "eye-off-outline" : "eye-outline"}
+            size={19}
+            color={colors.inkMuted}
+          />
+        </Pressable>
+      </View>
+    </View>
+  );
+}
 
 function SettingsRow({
   icon,
@@ -40,9 +97,122 @@ function SettingsRow({
 export default function FacultyProfileScreen() {
   const insets = useSafeAreaInsets();
   const { facultyName, facultyId } = useFaculty();
-  const { data: session } = authClient.useSession();
+  const { data: session, refetch: refetchSession } = authClient.useSession();
   const [alertsEnabled, setAlertsEnabled] = useState(true);
+  const [activeForm, setActiveForm] = useState<"profile" | "password" | null>(null);
+  const [isSaving, setIsSaving] = useState(false);
+  const [formError, setFormError] = useState("");
+  const [editName, setEditName] = useState("");
+  const [editPhone, setEditPhone] = useState("");
+  const [editOfficeHours, setEditOfficeHours] = useState("");
+  const [currentPassword, setCurrentPassword] = useState("");
+  const [newPassword, setNewPassword] = useState("");
+  const [confirmPassword, setConfirmPassword] = useState("");
   const department = facultyId?.split("-")[1] || "CSE";
+  const profileUser = session?.user as typeof session extends null
+    ? never
+    : {
+        facultyPhone?: string;
+        officeHours?: string;
+      } | undefined;
+
+  const openProfileEditor = () => {
+    setEditName(session?.user.name ?? "");
+    setEditPhone(profileUser?.facultyPhone ?? "");
+    setEditOfficeHours(profileUser?.officeHours ?? "");
+    setFormError("");
+    setActiveForm("profile");
+  };
+
+  const saveProfile = async () => {
+    const name = editName.trim();
+    const phone = editPhone.trim();
+    const officeHours = editOfficeHours.trim();
+
+    if (name.length < 2 || name.length > 100) {
+      setFormError("Name must be between 2 and 100 characters.");
+      return;
+    }
+    if (phone && !/^\+?[0-9\s()-]{7,30}$/.test(phone)) {
+      setFormError("Enter a valid phone number, or leave it blank.");
+      return;
+    }
+    if (officeHours.length > 120) {
+      setFormError("Office hours must be 120 characters or fewer.");
+      return;
+    }
+
+    setIsSaving(true);
+    setFormError("");
+    try {
+      const { error } = await authClient.updateUser({
+        name,
+        facultyPhone: phone,
+        officeHours,
+      });
+      if (error) {
+        setFormError(error.message || "Unable to update your profile.");
+        return;
+      }
+      await refetchSession();
+      setActiveForm(null);
+      Alert.alert("Profile updated", "Your faculty profile has been saved.");
+    } catch {
+      setFormError("Unable to save changes. Check your connection and try again.");
+    } finally {
+      setIsSaving(false);
+    }
+  };
+
+  const openPasswordEditor = () => {
+    setCurrentPassword("");
+    setNewPassword("");
+    setConfirmPassword("");
+    setFormError("");
+    setActiveForm("password");
+  };
+
+  const savePassword = async () => {
+    if (!currentPassword) {
+      setFormError("Enter your current password.");
+      return;
+    }
+    if (newPassword.length < 8) {
+      setFormError("Your new password must be at least 8 characters.");
+      return;
+    }
+    if (newPassword !== confirmPassword) {
+      setFormError("The new passwords do not match.");
+      return;
+    }
+    if (newPassword === currentPassword) {
+      setFormError("Choose a new password that differs from your current password.");
+      return;
+    }
+
+    setIsSaving(true);
+    setFormError("");
+    try {
+      const { error } = await authClient.changePassword({
+        currentPassword,
+        newPassword,
+        revokeOtherSessions: true,
+      });
+      if (error) {
+        setFormError(error.message || "Unable to change your password.");
+        return;
+      }
+      setCurrentPassword("");
+      setNewPassword("");
+      setConfirmPassword("");
+      setActiveForm(null);
+      Alert.alert("Password changed", "Your password has been updated.");
+    } catch {
+      setFormError("Unable to change password. Check your connection and try again.");
+    } finally {
+      setIsSaving(false);
+    }
+  };
 
   const showComingSoon = (feature: string) => {
     Alert.alert(feature, `${feature} settings will be available in a future update.`);
@@ -115,8 +285,16 @@ export default function FacultyProfileScreen() {
           </View>
           <View style={styles.contactRow}>
             <Ionicons name="call-outline" size={16} color={colors.inkMuted} />
-            <Text style={styles.contactText}>Phone number not provided</Text>
+            <Text style={styles.contactText}>
+              {profileUser?.facultyPhone || "Phone number not provided"}
+            </Text>
           </View>
+          {profileUser?.officeHours ? (
+            <View style={styles.contactRow}>
+              <Ionicons name="time-outline" size={16} color={colors.inkMuted} />
+              <Text style={styles.contactText}>{profileUser.officeHours}</Text>
+            </View>
+          ) : null}
 
           <View style={styles.subjectTags}>
             {subjectCodes.map((code) => (
@@ -132,14 +310,14 @@ export default function FacultyProfileScreen() {
             icon="person-add-outline"
             title="Edit Profile"
             subtitle="Update contact phone & office hours"
-            onPress={() => showComingSoon("Edit Profile")}
+            onPress={openProfileEditor}
           />
           <View style={styles.rowDivider} />
           <SettingsRow
             icon="key-outline"
             title="Change Password"
             subtitle="Manage your account password"
-            onPress={() => showComingSoon("Change Password")}
+            onPress={openPasswordEditor}
           />
           <View style={styles.rowDivider} />
           <Pressable
@@ -148,7 +326,7 @@ export default function FacultyProfileScreen() {
             onPress={() => setAlertsEnabled((enabled) => !enabled)}
             style={({ pressed }) => [styles.settingsRow, pressed ? styles.rowPressed : null]}
           >
-            <Ionicons name="notifications-outline" size={19} color={colors.ink} />
+            <Ionicons name="calendar-outline" size={19} color={colors.ink} />
             <View style={styles.settingsText}>
               <Text style={styles.settingsTitle}>Class &amp; Attendance Alerts</Text>
               <Text style={styles.settingsSubtitle}>
@@ -192,40 +370,161 @@ export default function FacultyProfileScreen() {
         </Pressable>
       </ScrollView>
 
-      <View style={[styles.bottomNav, { bottom: insets.bottom + 8 }]}>
-        {[
-          { label: "Home", icon: "home-outline", route: "/(faculty)/dashboard" },
-          { label: "Subjects", icon: "book-outline", route: "/(faculty)/subjects" },
-          { label: "Attendance", icon: "clipboard-outline", route: null },
-          { label: "Timetable", icon: "calendar-outline", route: "/(faculty)/timetable" },
-          { label: "Profile", icon: "person-outline", route: "/(faculty)/profile" },
-        ].map((item) => {
-          const active = item.label === "Profile";
-          return (
-            <Pressable
-              key={item.label}
-              accessibilityRole="button"
-              accessibilityLabel={item.label}
-              onPress={() => {
-                if (item.route) router.replace(item.route as never);
-                else showComingSoon(item.label);
-              }}
-              style={styles.navItem}
-            >
-              <View style={[styles.navIcon, active ? styles.navIconActive : null]}>
-                <Ionicons
-                  name={item.icon as keyof typeof Ionicons.glyphMap}
-                  size={19}
-                  color={active ? colors.ink : colors.inkMuted}
-                />
+      <Modal
+        visible={activeForm !== null}
+        transparent
+        animationType="slide"
+        onRequestClose={() => {
+          if (!isSaving) setActiveForm(null);
+        }}
+      >
+        <KeyboardAvoidingView
+          behavior={Platform.OS === "ios" ? "padding" : "height"}
+          style={styles.modalBackdrop}
+        >
+          <ScrollView
+            keyboardShouldPersistTaps="handled"
+            contentContainerStyle={styles.modalScroll}
+          >
+            <View style={styles.editCard}>
+              <View style={styles.editHeader}>
+                <Text style={styles.editTitle}>
+                  {activeForm === "password" ? "Change Password" : "Edit Profile"}
+                </Text>
+                <Pressable
+                  accessibilityRole="button"
+                  accessibilityLabel="Close form"
+                  disabled={isSaving}
+                  onPress={() => setActiveForm(null)}
+                  hitSlop={8}
+                >
+                  <Ionicons name="close" size={23} color={colors.inkMuted} />
+                </Pressable>
               </View>
-              <Text style={[styles.navText, active ? styles.navTextActive : null]}>
-                {item.label}
+
+              <Text style={styles.editDescription}>
+                {activeForm === "password"
+                  ? "Enter your current password, then choose a new one."
+                  : "Update your faculty contact information."}
               </Text>
-            </Pressable>
-          );
-        })}
-      </View>
+
+              {activeForm === "password" ? (
+                <>
+                  <PasswordField
+                    label="Current password"
+                    value={currentPassword}
+                    onChangeText={(value) => {
+                      setCurrentPassword(value);
+                      setFormError("");
+                    }}
+                    autoComplete="current-password"
+                  />
+                  <PasswordField
+                    label="New password"
+                    value={newPassword}
+                    onChangeText={(value) => {
+                      setNewPassword(value);
+                      setFormError("");
+                    }}
+                    autoComplete="new-password"
+                  />
+                  <PasswordField
+                    label="Confirm new password"
+                    value={confirmPassword}
+                    onChangeText={(value) => {
+                      setConfirmPassword(value);
+                      setFormError("");
+                    }}
+                    autoComplete="new-password"
+                  />
+                </>
+              ) : (
+                <>
+                  <View style={styles.editField}>
+                    <Text style={styles.editLabel}>Full name</Text>
+                    <TextInput
+                      accessibilityLabel="Full name"
+                      value={editName}
+                      onChangeText={(value) => {
+                        setEditName(value);
+                        setFormError("");
+                      }}
+                      autoCapitalize="words"
+                      autoComplete="name"
+                      maxLength={100}
+                      returnKeyType="next"
+                      placeholder="Your full name"
+                      style={styles.editInput}
+                    />
+                  </View>
+
+                  <View style={styles.editField}>
+                    <Text style={styles.editLabel}>Contact phone</Text>
+                    <TextInput
+                      accessibilityLabel="Contact phone"
+                      value={editPhone}
+                      onChangeText={(value) => {
+                        setEditPhone(value);
+                        setFormError("");
+                      }}
+                      keyboardType="phone-pad"
+                      autoComplete="tel"
+                      maxLength={30}
+                      returnKeyType="next"
+                      placeholder="+91 94312 88410"
+                      style={styles.editInput}
+                    />
+                  </View>
+
+                  <View style={styles.editField}>
+                    <Text style={styles.editLabel}>Office hours</Text>
+                    <TextInput
+                      accessibilityLabel="Office hours"
+                      value={editOfficeHours}
+                      onChangeText={(value) => {
+                        setEditOfficeHours(value);
+                        setFormError("");
+                      }}
+                      maxLength={120}
+                      placeholder="Mon–Fri, 2:00 PM–4:00 PM"
+                      style={styles.editInput}
+                    />
+                  </View>
+                </>
+              )}
+
+              {formError ? (
+                <Text selectable style={styles.formError}>{formError}</Text>
+              ) : null}
+
+              <Pressable
+                accessibilityRole="button"
+                accessibilityState={{ disabled: isSaving, busy: isSaving }}
+                disabled={isSaving}
+                onPress={() => void (activeForm === "password" ? savePassword() : saveProfile())}
+                style={({ pressed }) => [
+                  styles.saveButton,
+                  pressed && !isSaving ? styles.saveButtonPressed : null,
+                  isSaving ? styles.saveButtonDisabled : null,
+                ]}
+              >
+                {isSaving ? <ActivityIndicator color={colors.onPrimary} /> : null}
+                <Text style={styles.saveButtonText}>
+                  {isSaving
+                    ? activeForm === "password"
+                      ? "Updating..."
+                      : "Saving..."
+                    : activeForm === "password"
+                      ? "Update Password"
+                      : "Save Profile"}
+                </Text>
+              </Pressable>
+            </View>
+          </ScrollView>
+        </KeyboardAvoidingView>
+      </Modal>
+
+      <FacultyNavigationBar active="Profile" />
     </View>
   );
 }
@@ -456,40 +755,108 @@ const styles = StyleSheet.create({
     fontWeight: "700",
     color: colors.dangerText,
   },
-  bottomNav: {
-    position: "absolute",
-    left: 12,
-    right: 12,
-    height: 72,
-    borderRadius: 22,
+  modalBackdrop: {
+    flex: 1,
+    justifyContent: "center",
+    padding: 20,
+    backgroundColor: "rgba(0,0,0,0.38)",
+  },
+  modalScroll: {
+    flexGrow: 1,
+    justifyContent: "center",
+  },
+  editCard: {
+    gap: 15,
+    padding: 22,
+    borderRadius: 26,
+    borderCurve: "continuous",
+    backgroundColor: colors.surface,
+    boxShadow: "0 12px 24px rgba(0, 0, 0, 0.16)",
+  },
+  editHeader: {
+    flexDirection: "row",
+    alignItems: "center",
+    justifyContent: "space-between",
+  },
+  editTitle: {
+    fontFamily: fonts.serif,
+    fontSize: 25,
+    lineHeight: 30,
+    color: colors.ink,
+  },
+  editDescription: {
+    marginTop: -8,
+    fontSize: 13,
+    lineHeight: 19,
+    color: colors.inkMuted,
+  },
+  editField: {
+    gap: 7,
+  },
+  editLabel: {
+    fontSize: 13,
+    lineHeight: 18,
+    fontWeight: "600",
+    color: colors.ink,
+  },
+  editInput: {
+    minHeight: 48,
+    borderWidth: 1,
+    borderColor: colors.hairline,
+    borderRadius: 13,
+    backgroundColor: colors.field,
+    paddingHorizontal: 13,
+    paddingVertical: 10,
+    fontSize: 14,
+    color: colors.ink,
+  },
+  passwordInputRow: {
+    minHeight: 48,
+    borderWidth: 1,
+    borderColor: colors.hairline,
+    borderRadius: 13,
+    backgroundColor: colors.field,
+    flexDirection: "row",
+    alignItems: "center",
+    paddingLeft: 13,
+    paddingRight: 12,
+  },
+  passwordInput: {
+    flex: 1,
+    minHeight: 46,
+    paddingVertical: 10,
+    fontSize: 14,
+    color: colors.ink,
+  },
+  passwordVisibilityButton: {
+    paddingLeft: 10,
+    paddingVertical: 8,
+  },
+  formError: {
+    fontSize: 13,
+    lineHeight: 18,
+    color: colors.dangerText,
+  },
+  saveButton: {
+    minHeight: 50,
+    borderRadius: 25,
     backgroundColor: colors.primary,
     flexDirection: "row",
     alignItems: "center",
-    justifyContent: "space-around",
-    boxShadow: "0 8px 20px rgba(0, 0, 0, 0.18)",
-  },
-  navItem: {
-    minWidth: 58,
-    alignItems: "center",
-  },
-  navIcon: {
-    width: 34,
-    height: 34,
-    borderRadius: 17,
-    alignItems: "center",
     justifyContent: "center",
+    gap: 8,
   },
-  navIconActive: {
-    backgroundColor: colors.surface,
+  saveButtonPressed: {
+    opacity: 0.82,
+    transform: [{ scale: 0.99 }],
   },
-  navText: {
-    marginTop: 2,
-    fontSize: 9,
-    lineHeight: 12,
-    color: "rgba(255,255,255,0.72)",
+  saveButtonDisabled: {
+    opacity: 0.65,
   },
-  navTextActive: {
-    color: colors.onPrimary,
+  saveButtonText: {
+    fontSize: 15,
+    lineHeight: 20,
     fontWeight: "700",
+    color: colors.onPrimary,
   },
 });
