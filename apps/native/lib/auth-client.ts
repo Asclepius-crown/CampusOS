@@ -32,6 +32,8 @@ export const authClient = createAuthClient({
         branch: { type: "string", required: false },
         role: { type: "string", required: false },
         facultyId: { type: "string", required: false },
+        facultyPhone: { type: "string", required: false },
+        officeHours: { type: "string", required: false },
       },
     }),
   ],

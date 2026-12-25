@@ -47,6 +47,16 @@ export function createAuth(
           required: false,
           input: true,
         },
+        facultyPhone: {
+          type: "string",
+          required: false,
+          input: true,
+        },
+        officeHours: {
+          type: "string",
+          required: false,
+          input: true,
+        },
       },
     },
     databaseHooks: {
@@ -103,6 +113,34 @@ export function createAuth(
                 });
               }
               data.name = name;
+            }
+            if (data.facultyPhone !== undefined) {
+              if (typeof data.facultyPhone !== "string") {
+                throw new APIError("BAD_REQUEST", {
+                  message: "Phone number must be text",
+                });
+              }
+              const facultyPhone = data.facultyPhone.trim();
+              if (facultyPhone.length > 30) {
+                throw new APIError("BAD_REQUEST", {
+                  message: "Phone number must be 30 characters or fewer",
+                });
+              }
+              data.facultyPhone = facultyPhone;
+            }
+            if (data.officeHours !== undefined) {
+              if (typeof data.officeHours !== "string") {
+                throw new APIError("BAD_REQUEST", {
+                  message: "Office hours must be text",
+                });
+              }
+              const officeHours = data.officeHours.trim();
+              if (officeHours.length > 120) {
+                throw new APIError("BAD_REQUEST", {
+                  message: "Office hours must be 120 characters or fewer",
+                });
+              }
+              data.officeHours = officeHours;
             }
             if (data.rollNo !== undefined) {
               const rollNo = typeof data.rollNo === "string" ? parseRollNumber(data.rollNo) : null;

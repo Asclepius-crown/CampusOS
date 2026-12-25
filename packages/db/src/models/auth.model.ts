@@ -13,6 +13,8 @@ const userSchema = new Schema(
     branch: { type: String },
     role: { type: String, enum: ["student", "faculty"], required: true, default: "student" },
     facultyId: { type: String, sparse: true, unique: true },
+    facultyPhone: { type: String, maxlength: 30 },
+    officeHours: { type: String, maxlength: 120 },
     image: { type: String },
     createdAt: { type: Date, required: true, default: Date.now },
     updatedAt: { type: Date, required: true, default: Date.now },
