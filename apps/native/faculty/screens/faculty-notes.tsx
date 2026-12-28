@@ -1,5 +1,4 @@
 import { Ionicons } from "@expo/vector-icons";
-import * as DocumentPicker from "expo-document-picker";
 import { router } from "expo-router";
 import { useState } from "react";
 import {
@@ -78,22 +77,6 @@ export default function FacultyNotesScreen() {
     ? notes.filter((note) => note.code === selectedCode)
     : notes;
 
-  const chooseUpload = async () => {
-    try {
-      const result = await DocumentPicker.getDocumentAsync({
-        type: ["application/pdf"],
-        copyToCacheDirectory: true,
-      });
-      if (result.canceled) return;
-      Alert.alert(
-        "Upload unavailable",
-        `${result.assets[0].name} was selected, but shared note storage is not connected yet.`,
-      );
-    } catch {
-      Alert.alert("Unable to select file", "Please try again.");
-    }
-  };
-
   return (
     <View style={styles.root}>
       <ScrollView
@@ -125,7 +108,7 @@ export default function FacultyNotesScreen() {
           </View>
           <Pressable
             accessibilityRole="button"
-            onPress={() => void chooseUpload()}
+            onPress={() => router.push("/(faculty)/upload-note" as never)}
             style={({ pressed }) => [styles.uploadButton, pressed ? styles.pressed : null]}
           >
             <Ionicons name="add" size={15} color={colors.onPrimary} />

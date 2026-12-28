@@ -16,6 +16,9 @@ export function FacultyNavigator() {
       <Stack.Screen name="profile" />
       <Stack.Screen name="notices" />
       <Stack.Screen name="notes" />
+      <Stack.Screen name="upload-note" />
+      <Stack.Screen name="assignments" />
+      <Stack.Screen name="new-task" />
       <Stack.Screen name="publish-notice" />
     </Stack>
   );

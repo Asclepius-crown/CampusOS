@@ -1,4 +1,5 @@
 import { Ionicons } from "@expo/vector-icons";
+import * as DocumentPicker from "expo-document-picker";
 import { router } from "expo-router";
 import { useState } from "react";
 import { Alert, Pressable, ScrollView, StyleSheet, Text, View } from "react-native";
@@ -101,6 +102,31 @@ function TimetableCard({
 export default function FacultyTimetableScreen() {
   const insets = useSafeAreaInsets();
   const [selectedDay, setSelectedDay] = useState<Day>("Mon");
+  const [hasUploadedTimetable, setHasUploadedTimetable] = useState(false);
+
+  const uploadTimetable = async () => {
+    try {
+      const result = await DocumentPicker.getDocumentAsync({
+        type: [
+          "application/pdf",
+          "text/csv",
+          "application/vnd.ms-excel",
+          "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+          "image/*",
+        ],
+        copyToCacheDirectory: true,
+      });
+      if (result.canceled) return;
+      const file = result.assets[0];
+      if ((file.size ?? 0) > 25 * 1024 * 1024) {
+        Alert.alert("File too large", "Choose a timetable file that is 25 MB or smaller.");
+        return;
+      }
+      setHasUploadedTimetable(true);
+    } catch {
+      Alert.alert("Unable to select timetable", "Please try again.");
+    }
+  };
 
   const onMarkAttendance = (subject: string) => {
     Alert.alert(
@@ -120,77 +146,134 @@ export default function FacultyTimetableScreen() {
           styles.scrollContent,
           {
             paddingTop: insets.top + 8,
-            paddingBottom: insets.bottom + 98,
+            paddingBottom: hasUploadedTimetable ? insets.bottom + 98 : insets.bottom + 24,
           },
         ]}
       >
-        <View style={styles.backRow}>
-          <Pressable
-            accessibilityRole="button"
-            accessibilityLabel="Go back"
-            onPress={() => {
-              if (router.canGoBack()) router.back();
-              else router.replace("/(faculty)/dashboard" as never);
-            }}
-            style={styles.backButton}
-          >
-            <Ionicons name="arrow-back" size={19} color={colors.ink} />
-          </Pressable>
-        </View>
-
-        <View style={styles.header}>
-          <View>
-            <Text style={styles.pageTitle}>Faculty Timetable</Text>
-            <Text style={styles.pageSubtitle}>Weekly Schedule · Mon – Sat</Text>
-          </View>
-          <View style={styles.todayBadge}>
-            <Text style={styles.todayText}>Today: Mon</Text>
-          </View>
-        </View>
-
-        <View style={styles.daySelector}>
-          {days.map((day) => {
-            const active = day === selectedDay;
-            return (
-              <Pressable
-                key={day}
-                accessibilityRole="button"
-                accessibilityState={{ selected: active }}
-                onPress={() => setSelectedDay(day)}
-                style={[styles.dayButton, active ? styles.dayButtonActive : null]}
-              >
-                <Text style={[styles.dayText, active ? styles.dayTextActive : null]}>
-                  {day}
-                </Text>
-              </Pressable>
-            );
-          })}
-        </View>
-
-        <View style={styles.scheduleList}>
-          {schedule.length > 0 ? (
-            schedule.map((item) => (
-              <TimetableCard
-                key={`${item.time}-${item.subject}`}
-                item={item}
-                onMarkAttendance={onMarkAttendance}
-              />
-            ))
-          ) : (
-            <View style={styles.emptyState}>
-              <View style={styles.emptyIcon}>
-                <Ionicons name="calendar-outline" size={23} color={colors.inkMuted} />
-              </View>
-              <Text style={styles.emptyTitle}>No classes scheduled</Text>
-              <Text style={styles.emptyDescription}>
-                There are no classes listed for {selectedDay}.
-              </Text>
+        {!hasUploadedTimetable ? (
+          <View style={styles.uploadState}>
+            <View style={styles.scheduleLabel}>
+              <Text style={styles.scheduleLabelText}>SCHEDULE</Text>
             </View>
-          )}
-        </View>
+            <Text style={styles.classesTitle}>Classes</Text>
+            <Text style={styles.classesSubtitle}>Your academic class resources</Text>
+
+            <View style={styles.uploadEmptyCard}>
+              <View style={styles.uploadEmptyIcon}>
+                <Ionicons name="cloud-upload-outline" size={23} color={colors.ink} />
+              </View>
+              <Text style={styles.uploadEmptyTitle}>No timetable uploaded</Text>
+              <Text style={styles.uploadEmptyDescription}>
+                Upload your semester timetable to view your classes day by day.
+              </Text>
+              <Pressable
+                accessibilityRole="button"
+                onPress={() => void uploadTimetable()}
+                style={({ pressed }) => [
+                  styles.uploadTimetableButton,
+                  pressed ? styles.pressed : null,
+                ]}
+              >
+                <Ionicons name="cloud-upload-outline" size={15} color={colors.onPrimary} />
+                <Text style={styles.uploadTimetableText}>Upload Timetable</Text>
+              </Pressable>
+            </View>
+
+            <Text style={styles.localNote}>
+              Timetable files are selected locally on this device.
+            </Text>
+
+            <View
+              accessible
+              accessibilityLabel="Calendar illustration"
+              style={styles.calendarIllustration}
+            >
+              <View style={styles.calendarSheet}>
+                <View style={styles.calendarHeader} />
+                <View style={styles.calendarGrid}>
+                  {Array.from({ length: 12 }, (_, index) => (
+                    <View key={index} style={styles.calendarCell} />
+                  ))}
+                </View>
+                <View style={styles.calendarRingLeft} />
+                <View style={styles.calendarRingRight} />
+              </View>
+              <View style={styles.clockBadge}>
+                <Ionicons name="time-outline" size={29} color={colors.primary} />
+              </View>
+            </View>
+          </View>
+        ) : (
+          <>
+            <View style={styles.backRow}>
+              <Pressable
+                accessibilityRole="button"
+                accessibilityLabel="Go back"
+                onPress={() => {
+                  if (router.canGoBack()) router.back();
+                  else router.replace("/(faculty)/dashboard" as never);
+                }}
+                style={styles.backButton}
+              >
+                <Ionicons name="arrow-back" size={19} color={colors.ink} />
+              </Pressable>
+            </View>
+
+            <View style={styles.header}>
+              <View>
+                <Text style={styles.pageTitle}>Faculty Timetable</Text>
+                <Text style={styles.pageSubtitle}>Weekly Schedule · Mon – Sat</Text>
+              </View>
+              <View style={styles.todayBadge}>
+                <Text style={styles.todayText}>Today: Mon</Text>
+              </View>
+            </View>
+
+            <View style={styles.daySelector}>
+              {days.map((day) => {
+                const active = day === selectedDay;
+                return (
+                  <Pressable
+                    key={day}
+                    accessibilityRole="button"
+                    accessibilityState={{ selected: active }}
+                    onPress={() => setSelectedDay(day)}
+                    style={[styles.dayButton, active ? styles.dayButtonActive : null]}
+                  >
+                    <Text style={[styles.dayText, active ? styles.dayTextActive : null]}>
+                      {day}
+                    </Text>
+                  </Pressable>
+                );
+              })}
+            </View>
+
+            <View style={styles.scheduleList}>
+              {schedule.length > 0 ? (
+                schedule.map((item) => (
+                  <TimetableCard
+                    key={`${item.time}-${item.subject}`}
+                    item={item}
+                    onMarkAttendance={onMarkAttendance}
+                  />
+                ))
+              ) : (
+                <View style={styles.emptyState}>
+                  <View style={styles.emptyIcon}>
+                    <Ionicons name="calendar-outline" size={23} color={colors.inkMuted} />
+                  </View>
+                  <Text style={styles.emptyTitle}>No classes scheduled</Text>
+                  <Text style={styles.emptyDescription}>
+                    There are no classes listed for {selectedDay}.
+                  </Text>
+                </View>
+              )}
+            </View>
+          </>
+        )}
       </ScrollView>
 
-      <FacultyNavigationBar active="Timetable" />
+      {hasUploadedTimetable ? <FacultyNavigationBar active="Timetable" /> : null}
     </View>
   );
 }
@@ -205,6 +288,166 @@ const styles = StyleSheet.create({
     maxWidth: 520,
     alignSelf: "center",
     paddingHorizontal: 16,
+  },
+  uploadState: {
+    flexGrow: 1,
+    paddingHorizontal: 20,
+  },
+  scheduleLabel: {
+    alignSelf: "flex-start",
+    minHeight: 22,
+    borderRadius: 12,
+    justifyContent: "center",
+    backgroundColor: colors.labelSky,
+    paddingHorizontal: 10,
+  },
+  scheduleLabelText: {
+    fontSize: 9,
+    lineHeight: 12,
+    letterSpacing: 0.6,
+    color: colors.inkSoft,
+  },
+  classesTitle: {
+    marginTop: 7,
+    fontFamily: fonts.serif,
+    fontSize: 31,
+    lineHeight: 38,
+    color: colors.ink,
+  },
+  classesSubtitle: {
+    fontSize: 13,
+    lineHeight: 18,
+    color: colors.inkMuted,
+  },
+  uploadEmptyCard: {
+    minHeight: 220,
+    marginTop: 28,
+    borderRadius: 20,
+    backgroundColor: colors.surface,
+    alignItems: "center",
+    justifyContent: "center",
+    paddingHorizontal: 18,
+    paddingVertical: 22,
+    boxShadow: "0 3px 8px rgba(0, 0, 0, 0.08)",
+  },
+  uploadEmptyIcon: {
+    width: 48,
+    height: 48,
+    borderRadius: 16,
+    alignItems: "center",
+    justifyContent: "center",
+    backgroundColor: colors.labelPeach,
+  },
+  uploadEmptyTitle: {
+    marginTop: 12,
+    fontSize: 14,
+    lineHeight: 19,
+    fontWeight: "700",
+    color: colors.ink,
+  },
+  uploadEmptyDescription: {
+    marginTop: 3,
+    textAlign: "center",
+    fontSize: 12,
+    lineHeight: 17,
+    color: colors.inkMuted,
+  },
+  uploadTimetableButton: {
+    minHeight: 40,
+    marginTop: 14,
+    borderRadius: 22,
+    backgroundColor: colors.primary,
+    flexDirection: "row",
+    alignItems: "center",
+    justifyContent: "center",
+    gap: 6,
+    paddingHorizontal: 16,
+  },
+  uploadTimetableText: {
+    fontSize: 11,
+    lineHeight: 15,
+    fontWeight: "700",
+    color: colors.onPrimary,
+  },
+  localNote: {
+    marginTop: 12,
+    paddingHorizontal: 3,
+    fontSize: 9,
+    lineHeight: 13,
+    color: colors.inkMuted,
+  },
+  calendarIllustration: {
+    width: 164,
+    height: 148,
+    alignSelf: "center",
+    marginTop: 32,
+  },
+  calendarSheet: {
+    position: "absolute",
+    top: 22,
+    left: 0,
+    right: 0,
+    height: 120,
+    borderRadius: 20,
+    borderWidth: 1,
+    borderColor: colors.hairline,
+    backgroundColor: colors.surface,
+    overflow: "visible",
+  },
+  calendarHeader: {
+    height: 28,
+    borderTopLeftRadius: 19,
+    borderTopRightRadius: 19,
+    backgroundColor: colors.primary,
+  },
+  calendarGrid: {
+    flexDirection: "row",
+    flexWrap: "wrap",
+    justifyContent: "center",
+    gap: 7,
+    paddingTop: 10,
+    paddingHorizontal: 10,
+  },
+  calendarCell: {
+    width: 23,
+    height: 19,
+    borderRadius: 6,
+    backgroundColor: colors.surfaceMuted,
+  },
+  calendarRingLeft: {
+    position: "absolute",
+    left: 22,
+    top: -10,
+    width: 9,
+    height: 28,
+    borderRadius: 5,
+    borderWidth: 3,
+    borderColor: colors.primary,
+    backgroundColor: colors.surface,
+  },
+  calendarRingRight: {
+    position: "absolute",
+    right: 22,
+    top: -10,
+    width: 9,
+    height: 28,
+    borderRadius: 5,
+    borderWidth: 3,
+    borderColor: colors.primary,
+    backgroundColor: colors.surface,
+  },
+  clockBadge: {
+    position: "absolute",
+    right: -16,
+    bottom: 0,
+    width: 62,
+    height: 62,
+    borderRadius: 31,
+    borderWidth: 3,
+    borderColor: colors.primary,
+    alignItems: "center",
+    justifyContent: "center",
+    backgroundColor: colors.surface,
   },
   backRow: {
     height: 44,

@@ -185,7 +185,7 @@ export default function FacultyDashboardPlaceholderScreen() {
               styles.assignmentActionCard,
               pressed && styles.pressed,
             ]}
-            onPress={() => showComingSoon("Assignment")}
+            onPress={() => router.push("/(faculty)/assignments" as never)}
           >
             <View style={styles.actionIcon}>
               <Ionicons name="clipboard-outline" size={17} color={colors.ink} />
