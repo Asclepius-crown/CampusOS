@@ -1,122 +1,191 @@
 # CampusOS
 
-This project was created with [Better-T-Stack](https://github.com/AmanVarshney01/create-better-t-stack), a modern TypeScript stack that combines React, TanStack Router, Express, TRPC, and more.
+**A connected campus experience for students and faculty.**
 
-## Features
+CampusOS brings academic resources and campus workflows into one TypeScript workspace: a web app, an Expo mobile app, and a shared API. The project includes university syllabus and previous-question-paper resources alongside student and faculty portal experiences.
 
-- **TypeScript** - For type safety and improved developer experience
-- **TanStack Router** - File-based routing with full type safety
-- **React Native** - Build mobile apps using React
-- **Expo** - Tools for React Native development
-- **TailwindCSS** - Utility-first CSS for rapid UI development
-- **Shared UI package** - shadcn/ui primitives live in `packages/ui`
-- **Express** - Fast, unopinionated web framework
-- **tRPC** - End-to-end type-safe APIs
-- **Node.js** - Runtime environment
-- **Mongoose** - TypeScript-first ORM
-- **MongoDB** - Database engine
-- **Authentication** - Better-Auth
-- **Vite+** - Unified Vite toolchain, workspace task runner, linting, and formatting
+> CampusOS is under active development. Some portal screens and workflows currently use sample or local-only data and are not yet backed by a live service.
 
-## Getting Started
+## Contents
 
-First, install the dependencies:
+- [What’s inside](#whats-inside)
+- [Technology](#technology)
+- [Getting started](#getting-started)
+- [Environment configuration](#environment-configuration)
+- [Run the apps](#run-the-apps)
+- [Workspace commands](#workspace-commands)
+- [Academic data tools](#academic-data-tools)
+- [Project layout](#project-layout)
+- [How the workspace fits together](#how-the-workspace-fits-together)
+
+## What’s inside
+
+| Area | What it provides |
+| --- | --- |
+| **Web** | React app with file-based, type-safe routing and shared UI components |
+| **Mobile** | Expo app with student and faculty portal screens |
+| **Academic resources** | Bundled BEU syllabus and previous-question-paper data, plus tools to refresh and prepare that data |
+| **API** | Express server exposing authentication and a shared, end-to-end typed tRPC API |
+| **Shared packages** | API contracts, authentication, database setup, and reusable UI |
+
+The native app includes academic resource browsing and student/faculty workflows such as schedules, attendance, notices, notes, and assignments. Availability and persistence vary by screen while the product is being developed.
+
+## Technology
+
+- **Workspace:** pnpm 12 and Vite+
+- **Web:** React 19, Vite, TanStack Router, TanStack Query, Tailwind CSS 4
+- **Mobile:** React Native, Expo, Expo Router, Uniwind
+- **API:** Node.js, Express 5, tRPC
+- **Authentication:** Better Auth
+- **Database:** MongoDB with Mongoose
+- **Validation:** TypeScript and Zod
+
+## Getting started
+
+### Prerequisites
+
+- Node.js
+- pnpm 12 (the repository pins pnpm `12.26.0`)
+- MongoDB for the API and authentication-backed flows
+- Android Studio or Xcode only if building/running the native app on an emulator or device
+
+### Install
 
 ```bash
 pnpm install
 ```
 
-## Database Setup
+Installation runs Varlock code generation for the workspace environment modules. Configure the required local environment values before starting the API or apps.
 
-This project uses MongoDB with Mongoose.
-
-1. Make sure you have MongoDB set up.
-2. Update your `apps/server/.env` file with your MongoDB connection URI.
-
-Then, run the development server:
+### Start the workspace
 
 ```bash
 pnpm run dev
 ```
 
-Open [http://localhost:3001](http://localhost:3001) in your browser to see the web application.
-From `apps/native`, run the `ios` script for iOS or the `android` script for Android to build and launch the app. See [Expo development builds](https://docs.expo.dev/develop/development-builds/introduction/) for device setup.
-The API is running at [http://localhost:3000](http://localhost:3000).
+The development web app is available at [http://localhost:3001](http://localhost:3001), and the API listens at [http://localhost:3000](http://localhost:3000). MongoDB must be available for server features that use the database.
 
-### Native app cannot connect to the API
+To run only one app, see [Run the apps](#run-the-apps).
 
-The native app reads its API address from `apps/native/.env` as `EXPO_PUBLIC_SERVER_URL`. `localhost` works in an iOS simulator; for an Android emulator, run `adb reverse tcp:3000 tcp:3000` before launching the app. A physical phone cannot use `localhost` to reach your computer: put your computer's LAN IPv4 address in the URL (for example, `http://192.168.1.25:3000`) and keep the phone and computer on the same Wi-Fi. Set `BETTER_AUTH_URL` in `apps/server/.env` to that same URL when using a physical phone.
+## Environment configuration
 
-Make sure MongoDB and the API server are running (`pnpm run dev:server`), allow port 3000 through the computer's firewall if prompted, and restart Expo after changing `.env`.
+Each app or package defines its environment contract in its own `.env.schema`:
 
-## UI Customization
+- `apps/web/.env.schema`
+- `apps/server/.env.schema`
+- `apps/native/.env.schema`
+- `packages/db/.env.schema`
 
-React web apps in this stack share shadcn/ui primitives through `packages/ui`.
+Set local values using the environment files expected by the owning app, or configure them in your deployment environment. Keep credentials and private `.env` files out of version control. Application code should access validated values through its generated Varlock `ENV` module rather than reading environment variables directly.
 
-- Change design tokens and global styles in `packages/ui/src/styles/globals.css`
-- Update shared primitives in `packages/ui/src/components/*`
-- Adjust shadcn aliases or style config in `packages/ui/components.json` and `apps/web/components.json`
+After changing an environment schema, regenerate the modules:
 
-### Add more shared components
+```bash
+pnpm run env:generate
+```
 
-Run this from the project root to add more primitives to the shared UI package:
+### Connecting a native device to the API
+
+The native app uses `EXPO_PUBLIC_SERVER_URL` from `apps/native/.env` to locate the API.
+
+- **iOS simulator:** `http://localhost:3000` is generally reachable from the simulator.
+- **Android emulator:** forward the API port with `adb reverse tcp:3000 tcp:3000`, then use `http://localhost:3000`.
+- **Physical device:** use your development computer’s LAN IPv4 address, such as `http://192.168.1.25:3000`. Keep the device and computer on the same network, and set the server’s `BETTER_AUTH_URL` to the same reachable base URL.
+
+Make sure MongoDB and the API are running, allow port `3000` through your firewall if prompted, and restart Expo after changing environment values.
+
+## Run the apps
+
+Run these commands from the repository root:
+
+```bash
+# All workspace apps
+pnpm run dev
+
+# Individual apps
+pnpm run dev:web
+pnpm run dev:server
+pnpm run dev:native
+```
+
+For native platform builds, use the scripts defined by the native workspace:
+
+```bash
+pnpm --filter native android
+pnpm --filter native ios
+```
+
+The iOS command requires macOS and Xcode. The Android command requires Android Studio and a configured emulator or device.
+
+## Workspace commands
+
+| Command | Purpose |
+| --- | --- |
+| `pnpm run build` | Build all workspaces that define a build task |
+| `pnpm run check` | Run tests, Vite+ checks, and recursive TypeScript checks |
+| `pnpm run check-types` | Type-check workspaces |
+| `pnpm run lint` | Run Vite+ lint checks |
+| `pnpm run format` | Format files with Vite+ |
+| `pnpm run staged` | Check staged files |
+| `pnpm run test` | Run the Node.js test suite |
+| `pnpm --filter native check-types` | Type-check the native app |
+| `pnpm --filter web build` | Build the web app |
+
+The current automated test suite is focused on the BEU syllabus scraper; app and authentication flows may not have automated coverage yet.
+
+## Academic data tools
+
+The repository includes scripts to scrape academic resources and prepare data for the native app:
+
+```bash
+# BEU syllabus
+pnpm run scrape:syllabus
+pnpm run build:syllabus-data
+
+# Previous question papers
+pnpm run scrape:pyq
+pnpm run build:pyq-data
+```
+
+Syllabus content is stored under `BEU_Syllabus/`, and previous question papers are stored under `BEU_PYQ/`. Review generated or refreshed data before committing it.
+
+## Project layout
+
+```text
+CampusOS/
+├── apps/
+│   ├── web/                 # React web application
+│   ├── native/              # Expo / React Native application
+│   └── server/              # Express API server
+├── packages/
+│   ├── api/                 # Shared tRPC router and procedures
+│   ├── auth/                # Better Auth configuration and types
+│   ├── db/                  # MongoDB connection and models
+│   └── ui/                  # Shared web UI primitives and styles
+├── BEU_Syllabus/            # Syllabus source and generated content
+├── BEU_PYQ/                 # Previous question paper resources
+├── scripts/                 # Scraping and native data generation
+└── docs/                    # Project specifications and implementation docs
+```
+
+## How the workspace fits together
+
+```text
+Web app ─────┐
+             ├── shared tRPC contract ── Express API ── MongoDB
+Native app ──┘                         └── Better Auth
+```
+
+Both clients use the shared `AppRouter` type from `packages/api`, keeping requests and responses typed across the workspace. The server initializes shared services centrally, and Better Auth is mounted at `/api/auth`; tRPC is available at `/trpc`.
+
+Shared web components live in `packages/ui`. To add shadcn primitives to that package, run the CLI from the repository root:
 
 ```bash
 npx shadcn@latest add accordion dialog popover sheet table -c packages/ui
 ```
 
-Import shared components like this:
+Import shared components from the package entry points:
 
 ```tsx
 import { Button } from "@CampusOS/ui/components/button";
 ```
-
-### Add app-specific blocks
-
-If you want to add app-specific blocks instead of shared primitives, run the shadcn CLI from `apps/web`.
-
-## Environment Configuration
-
-Each app owns its environment schema in `.env.schema`. Varlock generates `src/env.ts` during installation; run `pnpm run env:generate` after changing a schema. Commit schemas, and keep secrets in ignored env files or your deployment platform.
-
-Import the generated `ENV` accessor in application code. Shared database and auth packages receive configuration or initialized clients from the application. See [Varlock's monorepo guide](https://varlock.dev/guides/monorepos/).
-
-Bun's automatic env loading is disabled in `bunfig.toml`; the framework integration or server bootstrap loads Varlock. Node deployments must include Varlock and its dependencies alongside the app schema.
-
-Run standalone Node/Bun tools that use Varlock from the owning app directory so they load that app's schema and env files. `env:generate` only generates TypeScript files; it does not initialize environment values in a subsequent command.
-
-## Git Hooks and Formatting
-
-- Optional native Vite+ hooks: `pnpm run hooks:setup`
-- Docs: [Vite+ commit hooks](https://viteplus.dev/guide/commit-hooks)
-- Run checks: `pnpm run check`
-
-## Project Structure
-
-```
-CampusOS/
-├── apps/
-│   ├── web/         # Frontend application (React + TanStack Router)
-│   ├── native/      # Mobile application (React Native, Expo)
-│   └── server/      # Backend API (Express, TRPC)
-├── packages/
-│   ├── ui/          # Shared shadcn/ui components and styles
-│   ├── api/         # API layer / business logic
-│   ├── auth/        # Authentication configuration & logic
-│   └── db/          # Database schema & queries
-```
-
-## Available Scripts
-
-- `pnpm run dev`: Start all applications in development mode
-- `pnpm run build`: Build all applications
-- `pnpm run dev:web`: Start only the web application
-- `pnpm run dev:server`: Start only the server
-- `pnpm run check-types`: Check TypeScript types across all apps
-- `pnpm run test`: Run the syllabus scraper tests
-- `pnpm run dev:native`: Start the React Native/Expo development server
-- `pnpm run check`: Run Vite+ format/lint checks and workspace TypeScript checks
-- `pnpm run lint`: Run Vite+ lint checks
-- `pnpm run format`: Run Vite+ formatting
-- `pnpm run staged`: Run Vite+ checks against staged files
-- `pnpm run hooks:setup`: Install Vite+ native Git hooks with `vp config`
